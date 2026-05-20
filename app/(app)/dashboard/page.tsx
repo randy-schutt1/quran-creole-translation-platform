@@ -19,8 +19,14 @@ import { SectionCard } from "@/components/shared/section-card";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
-import { surahs, totals, alFatihah } from "@/lib/mock/surahs";
-import { recentActivity, milestones, queueSnapshot } from "@/lib/mock/activity";
+import {
+  getSurahs,
+  getSurahTotals,
+  getAlFatihah,
+  getRecentActivity,
+  getMilestones,
+  getQueueSnapshot,
+} from "@/lib/db";
 
 const activityIcon = {
   approved: { Icon: CheckCircle2, tone: "text-approval bg-approval-soft" },
@@ -33,7 +39,15 @@ const activityIcon = {
 
 const milestoneIcon = { edit: Pencil, review: ListChecks, book: BookMarked, trophy: Trophy } as const;
 
-export default function DashboardPage() {
+export default async function DashboardPage() {
+  const [surahs, totals, alFatihah, recentActivity, milestones, queueSnapshot] = await Promise.all([
+    getSurahs(),
+    getSurahTotals(),
+    getAlFatihah(),
+    getRecentActivity(),
+    getMilestones(),
+    getQueueSnapshot(),
+  ]);
   return (
     <div className="space-y-6">
       {/* Greeting */}

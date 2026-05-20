@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Donut, DonutLegend, type DonutSlice } from "@/components/shared/charts";
 import { Avatar, AvatarStack } from "@/components/shared/avatar";
-import { discussions, discussionTotals } from "@/lib/mock/discussions";
+import { getDiscussions, getDiscussionTotals } from "@/lib/db";
 
 const typeBreakdown: DonutSlice[] = [
   { label: "Terminology", value: 48, color: "#00209F" },
@@ -37,7 +37,11 @@ const statusLabel = {
 
 const impactTone = { high: "red", medium: "amber", low: "gray" } as const;
 
-export default function DiscussionNotesPage() {
+export default async function DiscussionNotesPage() {
+  const [discussions, discussionTotals] = await Promise.all([
+    getDiscussions(),
+    getDiscussionTotals(),
+  ]);
   const featured = discussions[2];
   return (
     <div className="space-y-6">

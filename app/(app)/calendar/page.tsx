@@ -5,8 +5,7 @@ import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { MiniBar } from "@/components/shared/charts";
-import { calendarEvents, calendarTotals } from "@/lib/mock/milestones";
-import { milestones } from "@/lib/mock/activity";
+import { getCalendarEvents, getCalendarTotals, getMilestones } from "@/lib/db";
 
 const legend: { label: string; color: string }[] = [
   { label: "Milestone",  color: "#00209F" },
@@ -35,7 +34,12 @@ while (cells.length % 7 !== 0) cells.push(null);
 
 const TODAY = 20;
 
-export default function CalendarPage() {
+export default async function CalendarPage() {
+  const [calendarEvents, calendarTotals, milestones] = await Promise.all([
+    getCalendarEvents(),
+    getCalendarTotals(),
+    getMilestones(),
+  ]);
   return (
     <div className="space-y-6">
       <PageHeader

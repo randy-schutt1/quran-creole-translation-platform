@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Donut, DonutLegend, Sparkline, type DonutSlice } from "@/components/shared/charts";
 import { Avatar } from "@/components/shared/avatar";
-import { glossary, glossaryTotals } from "@/lib/mock/glossary";
+import { getGlossary, getGlossaryTotals } from "@/lib/db";
 
 const categories: DonutSlice[] = [
   { label: "Names of Allah", value: 99, color: "#00209F" },
@@ -19,14 +19,6 @@ const categories: DonutSlice[] = [
 
 const usageTrend = [
   3120, 3280, 3340, 3500, 3680, 3720, 3950, 4060, 4180, 4310, 4420, 4530, 4612, 4720, 4812,
-];
-
-const tabs = [
-  { id: "all", label: "All Terms", count: glossaryTotals.total },
-  { id: "approved", label: "Approved", count: glossaryTotals.approved },
-  { id: "pending", label: "Pending Review", count: glossaryTotals.pending },
-  { id: "discussion", label: "Needs Discussion", count: glossaryTotals.needsDiscussion },
-  { id: "hidden", label: "Hidden", count: 12 },
 ];
 
 const statusTone = {
@@ -43,7 +35,15 @@ const statusLabel = {
   hidden: "Hidden",
 } as const;
 
-export default function GlossaryPage() {
+export default async function GlossaryPage() {
+  const [glossary, glossaryTotals] = await Promise.all([getGlossary(), getGlossaryTotals()]);
+  const tabs = [
+    { id: "all", label: "All Terms", count: glossaryTotals.total },
+    { id: "approved", label: "Approved", count: glossaryTotals.approved },
+    { id: "pending", label: "Pending Review", count: glossaryTotals.pending },
+    { id: "discussion", label: "Needs Discussion", count: glossaryTotals.needsDiscussion },
+    { id: "hidden", label: "Hidden", count: 12 },
+  ];
   return (
     <div className="space-y-6">
       <PageHeader

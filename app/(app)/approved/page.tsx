@@ -3,9 +3,10 @@ import { CheckCircle2, Lock, Download } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { Button } from "@/components/ui/button";
 import { StatusBadge } from "@/components/shared/status-badge";
-import { surahs } from "@/lib/mock/surahs";
+import { getSurahs } from "@/lib/db";
 
-export default function ApprovedListPage() {
+export default async function ApprovedListPage() {
+  const surahs = await getSurahs();
   const approved = surahs.filter((s) => s.status === "approved");
   return (
     <div className="space-y-6">

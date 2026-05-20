@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Badge } from "@/components/ui/badge";
-import { alFatihah } from "@/lib/mock/surahs";
+import { getAlFatihah } from "@/lib/db";
 
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
@@ -34,7 +34,8 @@ const flags = [
   { tone: "red" as const,    label: "Theological warning", text: 'Wording could imply tafsir interpretation — check against literal source.' },
 ];
 
-export default function AIDraftsPage() {
+export default async function AIDraftsPage() {
+  const alFatihah = await getAlFatihah();
   const ayah = alFatihah.ayahs[1];
   return (
     <div className="space-y-6">

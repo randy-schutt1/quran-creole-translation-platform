@@ -4,7 +4,7 @@ import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { recentExports, exportTotals } from "@/lib/mock/exports";
+import { getRecentExports, getExportTotals } from "@/lib/db";
 
 function StepHeader({ n, title }: { n: string; title: string }) {
   return (
@@ -20,7 +20,8 @@ function StepHeader({ n, title }: { n: string; title: string }) {
 const formatIcon = { PDF: FileType, DOCX: FileText, JSON: FileJson, CSV: FileSpreadsheet } as const;
 const formatTone = { PDF: "red", DOCX: "blue", JSON: "purple", CSV: "green" } as const;
 
-export default function ExportsPage() {
+export default async function ExportsPage() {
+  const [recentExports, exportTotals] = await Promise.all([getRecentExports(), getExportTotals()]);
   return (
     <div className="space-y-6">
       <PageHeader

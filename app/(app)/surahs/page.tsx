@@ -15,9 +15,9 @@ import { KpiCard } from "@/components/shared/kpi-card";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
-import { surahs, totals } from "@/lib/mock/surahs";
+import { getSurahs, getSurahTotals, type Surah } from "@/lib/db";
 
-function SurahCard({ s }: { s: (typeof surahs)[number] }) {
+function SurahCard({ s }: { s: Surah }) {
   return (
     <div className="bg-card rounded-xl border border-line shadow-card p-4 hover:shadow-pop transition-shadow">
       <div className="flex items-start justify-between">
@@ -56,7 +56,8 @@ function FilterPill({ label }: { label: string }) {
   );
 }
 
-export default function SurahsPage() {
+export default async function SurahsPage() {
+  const [surahs, totals] = await Promise.all([getSurahs(), getSurahTotals()]);
   return (
     <div className="space-y-6">
       <PageHeader

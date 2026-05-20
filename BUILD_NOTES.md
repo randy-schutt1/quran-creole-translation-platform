@@ -6,6 +6,81 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-20 (overnight) — Phase 2 complete: auth + data layer + server actions
+
+**Date:** 2026-05-20
+**Phase:** Phase 2.2 → 2.5 — all of Phase 2 wrap.
+
+**What was built**
+
+End-to-end backend integration layer, runnable with or without a Supabase project. When `NEXT_PUBLIC_SUPABASE_URL` + `NEXT_PUBLIC_SUPABASE_ANON_KEY` are present the app reads/writes the real schema from Phase 2.1; otherwise it falls back to mock data and console-logged audit events.
+
+- **Supabase clients** (`lib/supabase/`): anon server client (cookie-aware), service-role server client (audit + AI writes), browser client, SSR cookie-refresh middleware. A `SUPABASE_ENABLED` flag in `lib/supabase/config.ts` gates the whole layer.
+- **Root middleware** (`middleware.ts`): refreshes Supabase auth cookies on every request via the SSR helper. Guarding is permissive until a `/login` page exists.
+- **Role helpers** (`lib/auth/roles.ts`): `getSession()`, `hasRole()`, `requireRole()`. Mock mode returns a permissive admin/reviewer/translator session; live mode pulls `user_roles` joined with `roles` and narrows to `RoleName`.
+- **Data-access layer** (`lib/db/`): 8 domain modules (`surahs`, `glossary`, `discussions`, `milestones`, `activity`, `versions`, `exports`, `review`). Each exports async functions returning the UI shape pages already used. Real-query path queries Supabase and maps DB columns → UI shape; mock path is the historical `lib/mock/*` data.
+- **All 13 pages refactored** to `async function ... { const [...] = await Promise.all([getX(), getY(), ...]); }` consuming `lib/db` instead of `lib/mock/*`.
+- **Audit helper** (`lib/audit.ts`): writes to `audit_logs` via service-role; falls through to `console.info("[audit:mock]", ...)` in mock mode.
+- **Server actions** (`lib/actions/`):
+  - `review.ts` — `approveSegment`, `rejectSegment`, `markNeedsRevision`, `finalLockSegment` (admin-only), `unlockSegment` (admin + reason).
+  - `translation.ts` — `createTranslationVersion` (auto-increments version_number, swaps is_current via service-role), `restoreTranslationVersion` (creates new `restored` version — append-only preserved).
+  - `ai.ts` — `requestAIDraft` records request + audit; provider call deferred to Phase 3.
+  - `exports.ts` — `requestExport` records a `pending` export row + audit; file generation deferred to Phase 3.
+- **Proof-of-life UI wiring**: `components/shared/review-action-buttons.tsx` is a client component using `useTransition` + Server Actions to drive the Surah Review Workspace's Approve / Needs Revision / Reject buttons with inline confirmation messages. In mock mode the click flow emits `[audit:mock]` to the server console.
+
+**Files changed**
+
+New files:
+- `middleware.ts`
+- `lib/supabase/{config,server,browser,middleware}.ts`
+- `lib/auth/roles.ts`
+- `lib/db/{index,surahs,glossary,discussions,milestones,activity,versions,exports,review}.ts`
+- `lib/audit.ts`
+- `lib/actions/{review,translation,ai,exports}.ts`
+- `components/shared/review-action-buttons.tsx`
+
+Modified files:
+- All 13 page modules under `app/(app)/**` and `app/m/review/page.tsx` (no change — mobile page didn't use mock imports).
+- `types/database.ts` — loosened Insert/Update shape; renamed `Export` → `ProjectExport`.
+- `package.json` / `package-lock.json` — added `@supabase/supabase-js`, `@supabase/ssr`.
+
+**Requirements referenced**
+
+- `03_TECHNICAL_REQUIREMENTS.md` §6 (Supabase Auth), §7 (permissions + locked-content rule), §11 (RLS), §12 (API routes / server actions).
+- `01_BUSINESS_REQUIREMENTS.md` (sacred-text governance — append-only versioning, AI never approves, admin-only final-lock).
+- `AGENTS.md` §10 (status taxonomy mapped consistently in data layer).
+
+**Known issues / deferred**
+
+- AI provider calls (OpenAI / OpenRouter / Anthropic via AI Gateway) — Phase 3. `requestAIDraft` currently records the request but doesn't call a model.
+- File generation for exports (PDF / DOCX / XLSX) — Phase 3 worker. `requestExport` writes a `pending` row.
+- `/login` page + sign-up + role assignment UI — Phase 3.
+- Mobile Reviewer write paths — Phase 3.
+- `next gen types` regeneration — once a live Supabase project is connected, `npx supabase gen types typescript --project-id <ref> > types/database.ts` will replace the hand-authored types and the `<Database>` generic can be restored to the supabase clients.
+- The data layer's real-query paths are written but never executed (mock mode is always on locally). First true validation happens when a Supabase project is linked.
+
+**Assumptions**
+
+- The hand-authored Database type's loose Insert/Update is correct enough for the action layer to type-check. Once `supabase gen types` runs, strict required-key sets come back automatically.
+- `auth_has_role()` (the SQL helper from Phase 2.1) and `requireRole()` (the TS helper) are kept symmetric: same array semantics, same role names. Drift between the two would be a bug; checks live in both layers because RLS is the security boundary and the TS check is the user-friendly error message.
+- Mock-mode role bypass returns admin/reviewer/translator — viewer is not in the mock role set so viewer-only restrictions cannot be exercised locally. Acceptable for Phase 2; testing viewer surfaces requires a real Supabase session.
+
+**Build status**
+
+`npm run build` passes. 16 routes (14 static + 2 dynamic), middleware bundle 89.9 kB, page bundles unchanged at ~111 kB First Load JS. No new runtime dependencies leak into client bundles (`server-only` import on every server module).
+
+**Next recommended step**
+
+Phase 3 — bring the platform online:
+1. Push migrations to a real Supabase project. Validate: roles seed, settings seed, RLS denies non-admin writes to `ayahs`, `translation_versions` UPDATE attempts throw the trigger exception.
+2. Implement `/login` + sign-up flow + role assignment UI.
+3. Validated Arabic source-text import — see `DATA_SOURCE_NOTES.md`.
+4. AI provider calls in `lib/ai/*` (provider abstraction; default to OpenRouter `openai/gpt-4o` per spec §9.20 seed).
+5. Export generators in `lib/exports/*` (PDF first — `@react-pdf/renderer` or Playwright; DOCX via `docx`).
+6. Mobile Reviewer write paths.
+
+---
+
 ## 2026-05-20 (late evening) — Phase 2.1: Supabase schema + TS types
 
 **Date:** 2026-05-20

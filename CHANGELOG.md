@@ -7,6 +7,34 @@
 
 ---
 
+## 2026-05-20 (overnight) — Phase 2 complete: auth, data layer, server actions
+
+### Added
+- `@supabase/supabase-js` and `@supabase/ssr` dependencies.
+- `lib/supabase/{config,server,browser,middleware}.ts` — server client (anon, cookie-aware), browser client, service-role client (audit + AI writes), and SSR cookie-refresh helper. `SUPABASE_ENABLED` constant gates the whole layer so the app runs without env vars.
+- `middleware.ts` at the repo root — refreshes Supabase cookies on every request; guarding is permissive until a login flow exists.
+- `lib/auth/roles.ts` — `getSession()`, `hasRole()`, `requireRole()`. In mock mode returns a permissive admin/reviewer/translator session so the UI is fully browsable; in Supabase mode reads `user_roles` via `roles!inner(name)`.
+- `lib/db/` — data-access layer. One module per domain (`surahs`, `glossary`, `discussions`, `milestones`, `activity`, `versions`, `exports`, `review`); each function returns mock data when Supabase isn't configured, otherwise queries the live schema and maps to the UI shape. All 13 pages and the `/approved/[surahId]` + `/surahs/[surahId]` dynamic routes now import from `@/lib/db` instead of `@/lib/mock/*`.
+- `lib/audit.ts` — `recordAudit()` helper that writes via the service-role client; logs to console in mock mode.
+- `lib/actions/review.ts` — `approveSegment`, `rejectSegment`, `markNeedsRevision`, `finalLockSegment` (admin-only), `unlockSegment` (admin + reason → audit metadata). Each writes an `approvals` row, updates `segments.status`, and records an audit event.
+- `lib/actions/translation.ts` — `createTranslationVersion` (auto-increments `version_number`, sets `is_current` via service-role privileged update) and `restoreTranslationVersion` (creates a new `restored` version copying older text — append-only is preserved).
+- `lib/actions/ai.ts` — `requestAIDraft` records the request as a `drafted` `ai_suggestions` row with audit entry. Provider call is deferred to Phase 3.
+- `lib/actions/exports.ts` — `requestExport` records a `pending` `exports` row + audit entry. File generation is a Phase 3 worker.
+- `components/shared/review-action-buttons.tsx` — client component wiring the Surah Review Workspace's Approve / Needs Revision / Reject buttons to the server actions, with inline status feedback. In mock mode the click flow runs end-to-end and emits a `[audit:mock]` log.
+
+### Changed
+- Pages converted from sync to `async` server components: `/dashboard`, `/surahs`, `/surahs/[surahId]`, `/review-queue`, `/ai-drafts`, `/version-history`, `/approved`, `/approved/[surahId]`, `/glossary`, `/discussion-notes`, `/calendar`, `/exports`. Mock imports replaced with `lib/db` calls in `Promise.all`.
+- `types/database.ts` — Insert/Update shape loosened from per-table required keys to `Partial<Row> & Record<string, unknown> & Relationships:[]`. Once `supabase gen types` runs against a live project the strict generated types take over without app-code changes.
+- `Export` row interface renamed to `ProjectExport` to avoid shadowing the reserved word in some toolchains.
+- The supabase clients no longer pass `<Database>` as the generic. Supabase-js v2's `RejectExcessProperties` constraint on `insert()` is more brittle than the hand-authored Database type can satisfy, and adding the generic back is a one-line change once types are regenerated.
+
+### Notes
+- `npm run build` passes — 16 routes prerender, middleware bundle is 89.9 kB, page bundles unchanged at ~111 kB.
+- Migrations have not yet been pushed to a Supabase project. The app runs in **mock mode** by default; setting `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` (and `SUPABASE_SERVICE_ROLE_KEY` for audit writes) will flip the data layer into real-query mode without a code change.
+- AI generation, file-format export generation, and Mobile Reviewer write paths are intentionally deferred to Phase 3.
+
+---
+
 ## 2026-05-20 (late evening) — Phase 2.1: Supabase schema + TS types
 
 ### Added

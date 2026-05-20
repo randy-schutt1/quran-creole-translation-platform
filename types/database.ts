@@ -399,7 +399,7 @@ export interface Milestone {
   updated_at: ISODateString;
 }
 
-export interface Export {
+export interface ProjectExport {
   id: UUID;
   export_type: ExportType;
   export_format: ExportFormat;
@@ -454,30 +454,43 @@ export interface Attachment {
 // or use Database["public"]["Tables"]["surahs"]["Row"].
 // =========================================================================
 
+/**
+ * Loose Insert/Update derivation. `supabase gen types` generates much stricter
+ * required-key sets per table; hand-authoring those exhaustively is brittle.
+ * Once a Supabase project is connected and types are regenerated, the strict
+ * sets come back automatically.
+ */
+type TableShape<R> = {
+  Row: R;
+  Insert: Partial<R> & Record<string, unknown>;
+  Update: Partial<R> & Record<string, unknown>;
+  Relationships: [];
+};
+
 export interface Database {
   public: {
     Tables: {
-      profiles:              { Row: Profile;             Insert: Partial<Profile>             & Pick<Profile, "id" | "display_name" | "email">;  Update: Partial<Profile> };
-      roles:                 { Row: Role;                Insert: Pick<Role, "name"> & Partial<Role>;                                                Update: Partial<Role> };
-      user_roles:            { Row: UserRole;            Insert: Pick<UserRole, "user_id" | "role_id"> & Partial<UserRole>;                          Update: Partial<UserRole> };
-      surahs:                { Row: Surah;               Insert: Partial<Surah>               & Pick<Surah, "surah_number" | "name_arabic" | "name_english" | "name_transliteration" | "ayah_count">; Update: Partial<Surah> };
-      ayahs:                 { Row: Ayah;                Insert: Partial<Ayah>                & Pick<Ayah, "surah_id" | "surah_number" | "ayah_number" | "arabic_text">; Update: Partial<Ayah> };
-      segments:              { Row: Segment;             Insert: Partial<Segment>             & Pick<Segment, "surah_id" | "ayah_id" | "segment_number" | "arabic_segment_text" | "sort_order">; Update: Partial<Segment> };
-      translation_versions:  { Row: TranslationVersion;  Insert: Partial<TranslationVersion>  & Pick<TranslationVersion, "segment_id" | "version_number" | "source_type" | "haitian_creole_text">; Update: Partial<TranslationVersion> };
-      translation_current:   { Row: TranslationCurrent;  Insert: Partial<TranslationCurrent>  & Pick<TranslationCurrent, "segment_id" | "current_version_id" | "current_text" | "status">;        Update: Partial<TranslationCurrent> };
-      review_comments:       { Row: ReviewComment;       Insert: Partial<ReviewComment>       & Pick<ReviewComment, "comment_text">;                                                              Update: Partial<ReviewComment> };
-      approvals:             { Row: Approval;            Insert: Partial<Approval>            & Pick<Approval, "segment_id" | "version_id" | "approval_level" | "approval_status">;               Update: Partial<Approval> };
-      glossary_terms:        { Row: GlossaryTerm;        Insert: Partial<GlossaryTerm>        & Pick<GlossaryTerm, "arabic_term" | "haitian_creole_standard">;                                    Update: Partial<GlossaryTerm> };
-      glossary_usage:        { Row: GlossaryUsage;       Insert: Partial<GlossaryUsage>       & Pick<GlossaryUsage, "glossary_term_id" | "segment_id">;                                           Update: Partial<GlossaryUsage> };
-      ai_suggestions:        { Row: AISuggestion;        Insert: Partial<AISuggestion>        & Pick<AISuggestion, "segment_id" | "suggestion_type">;                                             Update: Partial<AISuggestion> };
-      discussion_notes:      { Row: DiscussionNote;      Insert: Partial<DiscussionNote>      & Pick<DiscussionNote, "title" | "discussion_type">;                                                Update: Partial<DiscussionNote> };
-      discussion_links:      { Row: DiscussionLink;      Insert: Partial<DiscussionLink>      & Pick<DiscussionLink, "discussion_id" | "object_type" | "object_id">;                              Update: Partial<DiscussionLink> };
-      calendar_events:       { Row: CalendarEvent;       Insert: Partial<CalendarEvent>       & Pick<CalendarEvent, "title" | "event_type" | "start_time">;                                      Update: Partial<CalendarEvent> };
-      milestones:            { Row: Milestone;           Insert: Partial<Milestone>           & Pick<Milestone, "title">;                                                                         Update: Partial<Milestone> };
-      exports:               { Row: Export;              Insert: Partial<Export>              & Pick<Export, "export_type" | "export_format" | "scope_type">;                                    Update: Partial<Export> };
-      audit_logs:            { Row: AuditLog;            Insert: Partial<AuditLog>            & Pick<AuditLog, "action" | "object_type">;                                                         Update: Partial<AuditLog> };
-      settings:              { Row: Setting;             Insert: Partial<Setting>             & Pick<Setting, "key">;                                                                             Update: Partial<Setting> };
-      attachments:           { Row: Attachment;          Insert: Partial<Attachment>          & Pick<Attachment, "file_name" | "file_path">;                                                      Update: Partial<Attachment> };
+      profiles:              TableShape<Profile>;
+      roles:                 TableShape<Role>;
+      user_roles:            TableShape<UserRole>;
+      surahs:                TableShape<Surah>;
+      ayahs:                 TableShape<Ayah>;
+      segments:              TableShape<Segment>;
+      translation_versions:  TableShape<TranslationVersion>;
+      translation_current:   TableShape<TranslationCurrent>;
+      review_comments:       TableShape<ReviewComment>;
+      approvals:             TableShape<Approval>;
+      glossary_terms:        TableShape<GlossaryTerm>;
+      glossary_usage:        TableShape<GlossaryUsage>;
+      ai_suggestions:        TableShape<AISuggestion>;
+      discussion_notes:      TableShape<DiscussionNote>;
+      discussion_links:      TableShape<DiscussionLink>;
+      calendar_events:       TableShape<CalendarEvent>;
+      milestones:            TableShape<Milestone>;
+      exports:               TableShape<ProjectExport>;
+      audit_logs:            TableShape<AuditLog>;
+      settings:              TableShape<Setting>;
+      attachments:           TableShape<Attachment>;
     };
     Views: Record<string, never>;
     Functions: {

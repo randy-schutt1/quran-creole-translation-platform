@@ -4,10 +4,14 @@ import { SectionCard } from "@/components/shared/section-card";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { fatihaVersions, fatihaDiff } from "@/lib/mock/versions";
-import { alFatihah } from "@/lib/mock/surahs";
+import { getFatihaVersions, getFatihaDiff, getAlFatihah } from "@/lib/db";
 
-export default function VersionHistoryPage() {
+export default async function VersionHistoryPage() {
+  const [fatihaVersions, fatihaDiff, alFatihah] = await Promise.all([
+    getFatihaVersions(),
+    getFatihaDiff(),
+    getAlFatihah(),
+  ]);
   return (
     <div className="space-y-6">
       <PageHeader

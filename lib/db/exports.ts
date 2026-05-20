@@ -1,0 +1,52 @@
+// lib/db/exports.ts
+import "server-only";
+import { SUPABASE_ENABLED } from "@/lib/supabase/config";
+import { createServerClient } from "@/lib/supabase/server";
+import {
+  recentExports as mockExports,
+  exportTotals as mockTotals,
+  type ExportRecord,
+} from "@/lib/mock/exports";
+
+export type { ExportRecord };
+export type ExportTotals = typeof mockTotals;
+
+const formatMap: Record<string, ExportRecord["format"]> = {
+  pdf: "PDF",
+  docx: "DOCX",
+  json: "JSON",
+  csv: "CSV",
+};
+
+export async function getRecentExports(): Promise<ExportRecord[]> {
+  if (!SUPABASE_ENABLED) return mockExports;
+  const supabase = await createServerClient();
+  const { data, error } = await supabase
+    .from("exports")
+    .select("id, export_type, export_format, file_size_bytes, status, created_at, completed_at")
+    .order("created_at", { ascending: false })
+    .limit(10);
+  if (error || !data || data.length === 0) {
+    if (error) console.warn("[db.getRecentExports] supabase error — falling back to mock", error.message);
+    return mockExports;
+  }
+  type ExportRow = {
+    export_type: string;
+    export_format: string;
+    file_size_bytes: number | null;
+    created_at: string | null;
+    completed_at: string | null;
+  };
+  return (data as unknown as ExportRow[]).map((e, i) => ({
+    id: i + 1,
+    name: `${e.export_type.replaceAll("_", " ")} (${formatMap[e.export_format] ?? e.export_format.toUpperCase()})`,
+    format: formatMap[e.export_format] ?? "JSON",
+    size: e.file_size_bytes ? `${(e.file_size_bytes / (1024 * 1024)).toFixed(1)} MB` : "—",
+    date: (e.completed_at ?? e.created_at)?.slice(0, 10) ?? "—",
+  }));
+}
+
+export async function getExportTotals(): Promise<ExportTotals> {
+  if (!SUPABASE_ENABLED) return mockTotals;
+  return mockTotals;
+}

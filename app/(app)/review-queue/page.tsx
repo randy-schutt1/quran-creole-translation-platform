@@ -4,28 +4,7 @@ import { KpiCard } from "@/components/shared/kpi-card";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import type { Status } from "@/components/shared/status-badge";
-
-type Row = {
-  id: number;
-  priority: "High" | "Medium" | "Low";
-  surah: string;
-  segment: string;
-  preview: string;
-  status: Status;
-  lastUpdated: string;
-};
-
-const rows: Row[] = [
-  { id: 1, priority: "High",   surah: "Al-Baqarah (البقرة)",  segment: "Segment 5",  preview: "Yon noun nan men Allah ki gen plis...",                  status: "awaiting_review",  lastUpdated: "May 20, 2026" },
-  { id: 2, priority: "High",   surah: "Al-Baqarah (البقرة)",  segment: "Segment 8",  preview: "Sa se moun ki gen lafwa nan Bondye...",                  status: "needs_discussion", lastUpdated: "May 20, 2026" },
-  { id: 3, priority: "High",   surah: "Al-Fatihah (الفاتحة)", segment: "Segment 7",  preview: "Met nou mawelitsi a, ki gen pitye anpil...",             status: "needs_revision",   lastUpdated: "May 19, 2026" },
-  { id: 4, priority: "Medium", surah: "Aal-Imran (آل عمران)", segment: "Segment 3",  preview: "Yo ki rete fèm, ki gen lafwa nan Bondye...",             status: "awaiting_review",  lastUpdated: "May 19, 2026" },
-  { id: 5, priority: "Medium", surah: "Al-Ma'idah (المائدة)", segment: "Segment 1",  preview: "Yo kwè, respekte tout angajman yo...",                   status: "needs_revision",   lastUpdated: "May 19, 2026" },
-  { id: 6, priority: "Medium", surah: "An-Nisa (النساء)",     segment: "Segment 2",  preview: "Ka, peyi nou yo, peyi Bondye a...",                      status: "awaiting_review",  lastUpdated: "May 18, 2026" },
-  { id: 7, priority: "Low",    surah: "Al-A'raf (الأعراف)",   segment: "Segment 4",  preview: "Yo gade kreyasyon syèl la avèk tè a...",                 status: "needs_discussion", lastUpdated: "May 18, 2026" },
-  { id: 8, priority: "Low",    surah: "Yusuf (يوسف)",         segment: "Segment 1",  preview: "Nou ap rakonte istwa pi bèl yo...",                      status: "approved_pending_lock", lastUpdated: "May 17, 2026" },
-];
+import { getReviewQueue } from "@/lib/db";
 
 const priTone = { High: "red", Medium: "amber", Low: "gray" } as const;
 
@@ -37,7 +16,8 @@ const tabs = [
   { id: "pending", label: "Approved Pending Lock", count: 12 },
 ];
 
-export default function ReviewQueuePage() {
+export default async function ReviewQueuePage() {
+  const rows = await getReviewQueue();
   return (
     <div className="space-y-6">
       <PageHeader

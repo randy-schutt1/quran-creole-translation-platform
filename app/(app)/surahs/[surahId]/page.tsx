@@ -4,10 +4,6 @@ import {
   AlertTriangle,
   CheckCircle2,
   TrendingUp,
-  Save,
-  Check,
-  Undo2,
-  X,
   Sparkles,
   History,
   BookMarked,
@@ -23,8 +19,8 @@ import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
-import { surahs, alFatihah } from "@/lib/mock/surahs";
-import { fatihaVersions } from "@/lib/mock/versions";
+import { ReviewActionButtons } from "@/components/shared/review-action-buttons";
+import { getSurahs, getAlFatihah, getFatihaVersions } from "@/lib/db";
 
 export default async function SurahReviewWorkspace({
   params,
@@ -32,6 +28,11 @@ export default async function SurahReviewWorkspace({
   params: Promise<{ surahId: string }>;
 }) {
   const { surahId } = await params;
+  const [surahs, alFatihah, fatihaVersions] = await Promise.all([
+    getSurahs(),
+    getAlFatihah(),
+    getFatihaVersions(),
+  ]);
   const surah = surahs.find((s) => String(s.id) === surahId) ?? surahs[0];
   if (!surah) return notFound();
 
@@ -142,11 +143,11 @@ export default async function SurahReviewWorkspace({
             <Button variant="outline" size="sm">
               <BookMarked className="h-4 w-4" /> View Surah Overview
             </Button>
-            <div className="ml-auto flex flex-wrap gap-2">
-              <Button variant="outline" size="sm"><Save className="h-4 w-4" /> Save Draft</Button>
-              <Button variant="approve" size="sm"><Check className="h-4 w-4" /> Approve</Button>
-              <Button variant="destructive" size="sm"><Undo2 className="h-4 w-4" /> Needs Revision</Button>
-              <Button variant="ghost" size="sm"><X className="h-4 w-4" /> Reject</Button>
+            <div className="ml-auto">
+              <ReviewActionButtons
+                segmentId={`mock-segment-${surah.id}-2`}
+                versionId={`mock-version-${surah.id}-2`}
+              />
             </div>
           </div>
         </div>
