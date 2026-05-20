@@ -1,0 +1,37 @@
+import { Bell, Search, ChevronDown } from "lucide-react";
+
+export function TopHeader() {
+  return (
+    <header className="h-16 bg-white border-b border-line flex items-center px-6 gap-4 sticky top-0 z-20">
+      <div className="flex-1 max-w-2xl relative">
+        <Search className="h-4 w-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+        <input
+          type="search"
+          placeholder="Search surah, ayah, or term..."
+          className="h-9 w-full rounded-md border border-line bg-slate-50/60 pl-9 pr-3 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-ring/40"
+        />
+      </div>
+      <div className="ml-auto flex items-center gap-3">
+        <button
+          aria-label="Notifications"
+          className="relative h-9 w-9 rounded-md border border-line bg-white grid place-items-center hover:bg-slate-50"
+        >
+          <Bell className="h-4 w-4 text-slate-600" />
+          <span className="absolute -top-1 -right-1 h-4 min-w-4 px-1 rounded-full bg-haiti-red text-white text-[10px] font-semibold grid place-items-center">
+            3
+          </span>
+        </button>
+        <div className="flex items-center gap-2 pl-3 pr-2 py-1 rounded-full bg-slate-50 border border-line">
+          <div className="h-7 w-7 rounded-full bg-haiti-blue text-white grid place-items-center text-[11px] font-semibold">
+            IR
+          </div>
+          <div className="leading-tight">
+            <div className="text-[12.5px] font-semibold">Imam Reviewer</div>
+            <div className="text-[10.5px] text-muted">Senior Reviewer</div>
+          </div>
+          <ChevronDown className="h-3.5 w-3.5 text-slate-500" />
+        </div>
+      </div>
+    </header>
+  );
+}

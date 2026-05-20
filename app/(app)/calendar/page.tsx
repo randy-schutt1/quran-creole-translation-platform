@@ -1,0 +1,140 @@
+import { CalendarDays, ListChecks, TrendingUp, AlertTriangle, ChevronLeft, ChevronRight, Plus } from "lucide-react";
+import { PageHeader } from "@/components/shared/page-header";
+import { KpiCard } from "@/components/shared/kpi-card";
+import { SectionCard } from "@/components/shared/section-card";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { calendarEvents, calendarTotals } from "@/lib/mock/milestones";
+import { milestones } from "@/lib/mock/activity";
+
+const eventTone = {
+  milestone:  "bg-haiti-blue/90 text-white",
+  review:     "bg-warning/90 text-white",
+  discussion: "bg-purple-accent/90 text-white",
+  ai:         "bg-purple-accent/30 text-purple-accent",
+  deadline:   "bg-haiti-red/90 text-white",
+} as const;
+
+// May 2026 starts on a Friday (day 5)
+const startOffset = 5;
+const totalDays = 31;
+const cells: (number | null)[] = [
+  ...Array(startOffset).fill(null),
+  ...Array.from({ length: totalDays }, (_, i) => i + 1),
+];
+while (cells.length % 7 !== 0) cells.push(null);
+
+const TODAY = 20;
+
+export default function CalendarPage() {
+  return (
+    <div className="space-y-6">
+      <PageHeader
+        title="Calendar / Milestones"
+        subtitle="Plan, track, and achieve key milestones in the translation project."
+        actions={
+          <div className="inline-flex gap-2">
+            <Button variant="outline" size="sm">Today</Button>
+            <Button size="sm"><Plus className="h-3.5 w-3.5" /> Add Event</Button>
+          </div>
+        }
+      />
+
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <KpiCard label="Upcoming Milestones"  value={calendarTotals.upcomingMilestones} icon={CalendarDays}  tone="blue" />
+        <KpiCard label="This Month Events"    value={calendarTotals.thisMonthEvents}     icon={ListChecks}    tone="purple" />
+        <KpiCard label="On Track"             value={`${calendarTotals.onTrack}%`}       icon={TrendingUp}    tone="green" />
+        <KpiCard label="At Risk"              value={calendarTotals.atRisk}              icon={AlertTriangle} tone="red" />
+      </div>
+
+      <div className="grid grid-cols-1 xl:grid-cols-4 gap-6">
+        {/* Calendar */}
+        <SectionCard
+          className="xl:col-span-3"
+          title={
+            <span className="inline-flex items-center gap-2">
+              <Button variant="ghost" size="icon"><ChevronLeft className="h-4 w-4" /></Button>
+              May 2026
+              <Button variant="ghost" size="icon"><ChevronRight className="h-4 w-4" /></Button>
+            </span>
+          }
+          actions={
+            <div className="inline-flex rounded-md border border-line overflow-hidden">
+              <button className="px-3 h-8 text-[12px] bg-haiti-blue text-white">Month</button>
+              <button className="px-3 h-8 text-[12px] text-ink hover:bg-slate-50">Week</button>
+              <button className="px-3 h-8 text-[12px] text-ink hover:bg-slate-50">List</button>
+            </div>
+          }
+          bodyClassName="p-0"
+        >
+          <div className="grid grid-cols-7 border-b border-line/70 text-[11.5px] uppercase tracking-wider text-muted font-medium">
+            {["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((d) => (
+              <div key={d} className="px-3 py-2 text-center">{d}</div>
+            ))}
+          </div>
+          <div className="grid grid-cols-7">
+            {cells.map((day, idx) => {
+              const events = day ? calendarEvents.filter((e) => e.date === day) : [];
+              const isToday = day === TODAY;
+              return (
+                <div
+                  key={idx}
+                  className={`min-h-[96px] border-b border-r border-line/60 p-1.5 ${
+                    !day ? "bg-slate-50/50" : "bg-white"
+                  }`}
+                >
+                  {day ? (
+                    <>
+                      <div className={`text-[12px] inline-flex items-center justify-center h-5 min-w-5 px-1.5 rounded-full ${
+                        isToday ? "bg-haiti-blue text-white font-semibold" : "text-muted"
+                      }`}>
+                        {day}
+                      </div>
+                      <div className="mt-1 space-y-1">
+                        {events.slice(0, 3).map((e) => (
+                          <div
+                            key={e.id}
+                            className={`text-[10.5px] px-1.5 py-0.5 rounded truncate ${eventTone[e.kind]}`}
+                          >
+                            {e.title}
+                          </div>
+                        ))}
+                      </div>
+                    </>
+                  ) : null}
+                </div>
+              );
+            })}
+          </div>
+        </SectionCard>
+
+        {/* Next milestone + timeline */}
+        <div className="space-y-6">
+          <SectionCard title="Next Milestone">
+            <div className="text-[12.5px] uppercase tracking-wider text-muted font-medium">
+              22 days away
+            </div>
+            <div className="text-base font-semibold text-ink mt-1">Complete Juz Amma Draft</div>
+            <div className="text-[12px] text-muted">Jun 12, 2026</div>
+            <Button size="sm" className="mt-3 w-full">View Milestone</Button>
+          </SectionCard>
+
+          <SectionCard title="Milestone Timeline">
+            <ol className="space-y-3">
+              {milestones.map((m) => (
+                <li key={m.id} className="border-l-2 border-line pl-3 -ml-px relative">
+                  <span className="absolute -left-[5px] top-1 h-2 w-2 rounded-full bg-haiti-blue" />
+                  <div className="text-[13px] font-semibold">{m.label}</div>
+                  <div className="text-[11.5px] text-muted">{m.date}</div>
+                  <div className="text-[11.5px] text-muted mt-0.5">
+                    <Badge tone={m.progress >= 50 ? "green" : "amber"}>{m.progress}%</Badge>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </SectionCard>
+        </div>
+      </div>
+    </div>
+  );
+}
