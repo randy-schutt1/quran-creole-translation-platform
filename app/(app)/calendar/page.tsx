@@ -1,18 +1,27 @@
-import { CalendarDays, ListChecks, TrendingUp, AlertTriangle, ChevronLeft, ChevronRight, Plus } from "lucide-react";
+import { CalendarDays, ListChecks, TrendingUp, AlertTriangle, ChevronLeft, ChevronRight, Plus, Download, Filter, RefreshCw } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { MiniBar } from "@/components/shared/charts";
 import { calendarEvents, calendarTotals } from "@/lib/mock/milestones";
 import { milestones } from "@/lib/mock/activity";
 
+const legend: { label: string; color: string }[] = [
+  { label: "Milestone",  color: "#00209F" },
+  { label: "Review",     color: "#D97706" },
+  { label: "Discussion", color: "#7C3AED" },
+  { label: "AI draft",   color: "#A78BFA" },
+  { label: "Deadline",   color: "#D21034" },
+];
+
 const eventTone = {
-  milestone:  "bg-haiti-blue/90 text-white",
-  review:     "bg-warning/90 text-white",
-  discussion: "bg-purple-accent/90 text-white",
-  ai:         "bg-purple-accent/30 text-purple-accent",
-  deadline:   "bg-haiti-red/90 text-white",
+  milestone:  "bg-blue-50 text-haiti-blue border-l-2 border-haiti-blue",
+  review:     "bg-amber-50 text-warning-ink border-l-2 border-warning",
+  discussion: "bg-violet-50 text-purple-accent border-l-2 border-purple-accent",
+  ai:         "bg-violet-50/60 text-purple-accent border-l-2 border-purple-accent/60",
+  deadline:   "bg-red-50 text-haiti-red border-l-2 border-haiti-red",
 } as const;
 
 // May 2026 starts on a Friday (day 5)
@@ -34,6 +43,8 @@ export default function CalendarPage() {
         subtitle="Plan, track, and achieve key milestones in the translation project."
         actions={
           <div className="inline-flex gap-2">
+            <Button variant="outline" size="sm"><RefreshCw className="h-3.5 w-3.5" /></Button>
+            <Button variant="outline" size="sm"><Filter className="h-3.5 w-3.5" /> Filter</Button>
             <Button variant="outline" size="sm">Today</Button>
             <Button size="sm"><Plus className="h-3.5 w-3.5" /> Add Event</Button>
           </div>
@@ -134,6 +145,78 @@ export default function CalendarPage() {
             </ol>
           </SectionCard>
         </div>
+      </div>
+
+      {/* Bottom strip: Upcoming, Milestone Progress, Legend, Quick Actions */}
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+        <SectionCard title="Upcoming Events" subtitle="Next 7 days">
+          <ul className="space-y-2.5 text-[13px]">
+            {calendarEvents
+              .filter((e) => e.date >= 20 && e.date <= 27)
+              .slice(0, 6)
+              .map((e) => (
+                <li key={e.id} className="flex items-start gap-2">
+                  <span
+                    className="mt-1 h-2 w-2 rounded-full shrink-0"
+                    style={{
+                      backgroundColor:
+                        legend.find((l) =>
+                          l.label.toLowerCase().startsWith(e.kind === "ai" ? "ai" : e.kind),
+                        )?.color ?? "#94A3B8",
+                    }}
+                  />
+                  <div className="flex-1 min-w-0">
+                    <div className="text-ink truncate">{e.title}</div>
+                    <div className="text-[11.5px] text-muted">May {e.date}, 2026</div>
+                  </div>
+                </li>
+              ))}
+          </ul>
+        </SectionCard>
+
+        <SectionCard title="Milestone Progress">
+          <div className="space-y-3">
+            {milestones.map((m) => (
+              <MiniBar
+                key={m.id}
+                label={m.label}
+                value={m.progress}
+                color={m.progress >= 75 ? "#15803D" : m.progress >= 40 ? "#00209F" : "#D97706"}
+              />
+            ))}
+          </div>
+        </SectionCard>
+
+        <SectionCard title="Calendar Legend">
+          <ul className="space-y-2 text-[13px]">
+            {legend.map((l) => (
+              <li key={l.label} className="flex items-center gap-2">
+                <span
+                  className="h-3 w-3 rounded-sm shrink-0"
+                  style={{ backgroundColor: l.color }}
+                />
+                <span className="text-ink">{l.label}</span>
+              </li>
+            ))}
+          </ul>
+        </SectionCard>
+
+        <SectionCard title="Quick Actions">
+          <div className="space-y-2">
+            <Button variant="outline" size="sm" className="w-full justify-start">
+              <Plus className="h-3.5 w-3.5" /> New Milestone
+            </Button>
+            <Button variant="outline" size="sm" className="w-full justify-start">
+              <ListChecks className="h-3.5 w-3.5" /> Schedule Review Block
+            </Button>
+            <Button variant="outline" size="sm" className="w-full justify-start">
+              <AlertTriangle className="h-3.5 w-3.5" /> Add Deadline
+            </Button>
+            <Button variant="outline" size="sm" className="w-full justify-start">
+              <Download className="h-3.5 w-3.5" /> Export Calendar (.ics)
+            </Button>
+          </div>
+        </SectionCard>
       </div>
     </div>
   );

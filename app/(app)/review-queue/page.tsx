@@ -97,7 +97,7 @@ export default function ReviewQueuePage() {
               {rows.map((r) => (
                 <tr key={r.id} className="hover:bg-slate-50/60">
                   <td className="px-5 py-3">
-                    <Badge tone={priTone[r.priority]}>{r.priority}</Badge>
+                    <Badge tone={priTone[r.priority]} variant="solid">{r.priority}</Badge>
                   </td>
                   <td className="px-2 py-3 font-medium text-ink">{r.surah}</td>
                   <td className="px-2 py-3 text-muted">{r.segment}</td>

@@ -7,6 +7,37 @@
 
 ---
 
+## 2026-05-20 (evening) — Phase 1 design-fidelity polish (Pass A + Pass B)
+
+### Added
+- `components/shared/avatar.tsx` — `Avatar` + `AvatarStack` with deterministic color hashing and initials. Used by Discussion Notes (Participants column + Featured Discussion + recent comments + Participation Overview) and Glossary (Recent Activity).
+- `components/shared/charts.tsx` — hand-rolled SVG `Donut`, `DonutLegend`, `Sparkline`, `MiniBar`. No new dependencies; bundle unchanged.
+- Glossary: real donut + legend for Category Overview, sparkline for Glossary Usage Impact (15-day mock trend).
+- Discussion Notes: donuts for Type Breakdown and Decision Impact.
+- Calendar: four bottom cards added per design — Upcoming Events (Next 7 Days), Milestone Progress (MiniBar), Calendar Legend, Quick Actions. Header gains Refresh + Filter buttons.
+- Admin: new Platform Performance card (default language, timezone, fiscal year, version retention, AI provider, glossary lock, API latency, error rate). Each Platform Configuration card now has a count pill.
+- Badge: `variant: "soft" | "solid"` — solid variant used by Review Queue priority pills.
+
+### Changed
+- Sidebar background switched from flat `bg-haiti-navy` to a `haiti-blue → haiti-navy` vertical gradient, matching the brighter Haitian-flag blue of the approved design.
+- Sidebar logo replaced with a gold radial-gradient disc + navy `BookOpen` glyph (was a flat white-on-translucent square).
+- Approved Reader (`/approved/[surahId]`): Arabic column moved to the **LEFT**, Creole to the **RIGHT**, matching the design (was reversed). Top "Approved & Locked" pill is now a gold-disc seal in place of a plain green badge.
+- Surah Library: KPI labels corrected — "Completed" (`totals.approved`) and "In Progress" (`totals.inReview`) were mis-mapped to each other.
+- AI Drafts: `Include Options` is now three real checkboxes (Alt wording / Translator notes / Theological flags) instead of a static icon chip. "All drafts completed" footer is a full-width green banner.
+- Calendar: event pills lightened from saturated solid backgrounds to left-bar accent style for visual calm.
+- Admin: Danger Zone tinted red; removed unnecessary `dangerouslySetInnerHTML` on Platform Configuration cards (titles/desc are now plain text).
+- Review Queue: Priority pills render `variant="solid"` for stronger hierarchy as in the design.
+
+### Fixed
+- Glossary: "Hidden" tab count corrected from `0` to `12`.
+
+### Notes
+- Build passes (`npm run build`). First Load JS unchanged at ~111 kB per route — all new chart components are hand-rolled SVG.
+- A mid-session Next.js dev-server cache corruption (`segment-explorer-node.js` / `__webpack_modules__[moduleId] is not a function`) was resolved by wiping `.next/` and restarting. Not a code defect — production build was always green.
+- Smaller audit items deferred for a possible Pass C: Surah Library table-view toggle (needs client state), Version History word-level diff (currently line-level), Review Workspace column-width tuning, Exports option-card icons + Export Categories card, Mobile Reviewer FAB tab.
+
+---
+
 ## 2026-05-20 (afternoon) — Phase 1 implementation
 
 ### Added

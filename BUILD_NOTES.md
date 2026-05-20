@@ -6,6 +6,78 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-20 (evening) — Phase 1.1: Design-fidelity polish (Pass A + Pass B)
+
+**Date:** 2026-05-20
+**Phase:** Phase 1.1 — design-fidelity polish after the initial static UI.
+
+**What was built**
+
+Two-pass design-fidelity polish after a screen-by-screen audit of the Phase 1 implementation against the approved `/Design/*.png` references.
+
+*Pass A — global polish:*
+- Sidebar: switched to a `haiti-blue → haiti-navy` gradient (brighter Haitian-flag blue per design); replaced flat book icon with a gold radial-gradient disc + navy `BookOpen` glyph.
+- Badge: added `variant: "soft" | "solid"` so designs that call for filled solid pills (e.g. Review Queue priority) render correctly.
+- New `components/shared/avatar.tsx` — `Avatar` + `AvatarStack` (deterministic color hash, initials, ring overlap).
+- New `components/shared/charts.tsx` — `Donut`, `DonutLegend`, `Sparkline`, `MiniBar`. Hand-rolled SVG, no new dependencies.
+
+*Pass B — per-screen fixes:*
+- Glossary: donut+legend for Category Overview; sparkline for Glossary Usage Impact; avatars in Recent Activity; Hidden tab count corrected (0 → 12).
+- Discussion Notes: donuts for Type Breakdown / Decision Impact; AvatarStack on the Participants column; avatars on Featured Discussion participants + recent comments + Participation Overview.
+- Calendar: lighter left-bar event pills; four missing bottom cards added (Upcoming Events / Milestone Progress / Calendar Legend / Quick Actions); Refresh + Filter buttons added to header.
+- Approved Reader: Arabic column moved to LEFT, Creole to RIGHT (was reversed vs design); top badge replaced with a gold-disc seal.
+- Surah Library: KPI labels fixed (Completed and In Progress were mapped to the wrong totals).
+- AI Drafts: Include Options is now three real checkboxes; "drafts completed" footer expanded into a full-width green banner.
+- Admin: Platform Performance card added; count pills on Platform Configuration cards; Danger Zone tinted red; unnecessary `dangerouslySetInnerHTML` removed.
+- Review Queue: priority pills switched to `variant="solid"`.
+
+**Files changed**
+
+- `components/shell/sidebar.tsx`
+- `components/ui/badge.tsx`
+- `components/shared/avatar.tsx` *(new)*
+- `components/shared/charts.tsx` *(new)*
+- `app/(app)/glossary/page.tsx`
+- `app/(app)/discussion-notes/page.tsx`
+- `app/(app)/calendar/page.tsx`
+- `app/(app)/approved/[surahId]/page.tsx`
+- `app/(app)/surahs/page.tsx`
+- `app/(app)/ai-drafts/page.tsx`
+- `app/(app)/admin/page.tsx`
+- `app/(app)/review-queue/page.tsx`
+
+**Requirements referenced**
+
+- `AGENTS.md` §10 (status taxonomy / colors), §12.1 (Phase 1 static UI fidelity rule).
+- `01_BUSINESS_REQUIREMENTS.md` (sacred-text governance, gold/green for approved-and-locked states).
+- `03_TECHNICAL_REQUIREMENTS.md` (Next.js + Tailwind + shadcn-style components; no new heavy chart deps).
+
+**Design images referenced** — all 13: `Design/1. Dashboard.png` through `Design/13. Mobile view.png`. Per-screen citations in the CHANGELOG entry above.
+
+**Known issues / not yet addressed** (candidate Pass C)
+
+- Surah Library table-view toggle is still decorative (needs client state).
+- Version History diff is line-level; the design shows inline word-level highlights.
+- Surah Review Workspace columns are equal-width; design center column is wider (~2-4-2 vs current 1-1-1).
+- Exports Step-1 option cards lack icons; "Export Categories" card is not implemented.
+- Mobile Reviewer header lacks the gold logo glyph; bottom tab bar lacks the raised "Review Queue" FAB.
+
+**Assumptions**
+
+- Solid badge variant is the right default for priority chips (Review Queue) and the gold-disc seal is the right pattern for approved-and-locked headers; both are reversible if visual review disagrees.
+- Hand-rolled SVG charts are preferred over importing `recharts` to keep the bundle small and the visual tone matched to the rest of the UI. If interactive tooltips become a requirement later, this can be revisited.
+- Mock counts on Admin Platform Configuration cards (8 / 18 / 12 / …) are placeholders; real counts come in Phase 2.
+
+**Build status**
+
+`npm run build` passes cleanly. All 16 routes (14 static, 2 dynamic) prerender. First Load JS ~111 kB per route, unchanged from the initial Phase 1 build.
+
+**Next recommended step**
+
+Either (a) complete the workspace "mandatory wiring contract" from `apps/CLAUDE.md` — verify `start.sh` against the Forge Portal port, add `launcher.js` `PROJECTS` entry and `forges.js` card — or (b) begin Phase 2: Supabase schema, auth scaffolding, and replacing mock data with real data layer per `03_TECHNICAL_REQUIREMENTS.md`. (User selected "Commit + update docs" this turn; the wiring/Phase 2 decision is open for the next session.)
+
+---
+
 ## 2026-05-20 — Phase 1: Static UI Implementation
 
 ### What was built

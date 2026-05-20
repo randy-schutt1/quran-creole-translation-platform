@@ -19,14 +19,14 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
 const configCards = [
-  { icon: Settings,    title: "General Configuration",      desc: "Project name, defaults, regional options." },
-  { icon: Users,       title: "User Management",            desc: "Roles, members, reviewer permissions." },
-  { icon: Bell,        title: "Notification Settings",      desc: "Email, in-app, and digest notifications." },
-  { icon: Shield,      title: "Security &amp; Access",      desc: "RLS, sessions, audit trails." },
-  { icon: Database,    title: "Backup &amp; Content Settings", desc: "Backups, version retention, recovery." },
-  { icon: BookMarked,  title: "Glossary &amp; Terminology Settings", desc: "Default policy, lock rules." },
-  { icon: ScrollText,  title: "Audit Logs",                 desc: "Activity stream, exports, lock events." },
-  { icon: Plug,        title: "Integrations",               desc: "Supabase, AI providers, storage." },
+  { icon: Settings,    title: "General Configuration",            desc: "Project name, defaults, regional options.", count: 8  },
+  { icon: Users,       title: "User Management",                  desc: "Roles, members, reviewer permissions.",     count: 18 },
+  { icon: Bell,        title: "Notification Settings",            desc: "Email, in-app, and digest notifications.",  count: 12 },
+  { icon: Shield,      title: "Security & Access",                desc: "RLS, sessions, audit trails.",              count: 5  },
+  { icon: Database,    title: "Backup & Content Settings",        desc: "Backups, version retention, recovery.",     count: 4  },
+  { icon: BookMarked,  title: "Glossary & Terminology Settings",  desc: "Default policy, lock rules.",               count: 6  },
+  { icon: ScrollText,  title: "Audit Logs",                       desc: "Activity stream, exports, lock events.",    count: 248 },
+  { icon: Plug,        title: "Integrations",                     desc: "Supabase, AI providers, storage.",          count: 3  },
 ];
 
 export default function AdminPage() {
@@ -49,9 +49,14 @@ export default function AdminPage() {
                   <div className="h-8 w-8 rounded-md bg-blue-50 text-haiti-blue ring-1 ring-blue-100 grid place-items-center shrink-0">
                     <c.icon className="h-4 w-4" />
                   </div>
-                  <div className="min-w-0">
-                    <div className="text-[13px] font-semibold text-ink" dangerouslySetInnerHTML={{ __html: c.title }} />
-                    <div className="text-[12px] text-muted mt-0.5" dangerouslySetInnerHTML={{ __html: c.desc }} />
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="text-[13px] font-semibold text-ink">{c.title}</div>
+                      <span className="text-[10.5px] tabular-nums px-1.5 rounded-full bg-slate-100 text-muted shrink-0">
+                        {c.count}
+                      </span>
+                    </div>
+                    <div className="text-[12px] text-muted mt-0.5">{c.desc}</div>
                   </div>
                 </button>
               ))}
@@ -83,6 +88,19 @@ export default function AdminPage() {
             </div>
           </SectionCard>
 
+          <SectionCard title="Platform Performance" subtitle="Defaults applied across the project">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-[13px]">
+              <div className="flex justify-between border-b border-line/60 pb-1.5"><span className="text-muted">Default language</span><span>Haitian Creole</span></div>
+              <div className="flex justify-between border-b border-line/60 pb-1.5"><span className="text-muted">Timezone</span><span>America/Port-au-Prince</span></div>
+              <div className="flex justify-between border-b border-line/60 pb-1.5"><span className="text-muted">Fiscal year</span><span>Calendar (Jan–Dec)</span></div>
+              <div className="flex justify-between border-b border-line/60 pb-1.5"><span className="text-muted">Version retention</span><span>Indefinite</span></div>
+              <div className="flex justify-between border-b border-line/60 pb-1.5"><span className="text-muted">AI provider</span><span>OpenRouter (gpt-4o)</span></div>
+              <div className="flex justify-between border-b border-line/60 pb-1.5"><span className="text-muted">Glossary lock</span><span>Imam-only</span></div>
+              <div className="flex justify-between"><span className="text-muted">Avg API latency</span><span className="text-approval">142 ms</span></div>
+              <div className="flex justify-between"><span className="text-muted">Error rate (7d)</span><span className="text-approval">0.04%</span></div>
+            </div>
+          </SectionCard>
+
           <SectionCard title="Role Overview">
             <ul className="space-y-2">
               {[
@@ -103,6 +121,7 @@ export default function AdminPage() {
           </SectionCard>
 
           <SectionCard
+            className="bg-red-50/60 border-red-200"
             title={<span className="inline-flex items-center gap-2 text-haiti-red"><AlertTriangle className="h-4 w-4" /> Danger Zone</span>}
             subtitle="Irreversible and project-wide actions. Use with extreme care."
           >

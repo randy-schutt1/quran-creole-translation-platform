@@ -33,7 +33,18 @@ export default async function ApprovedSurahReaderPage({
         <Button asChild variant="ghost" size="sm" className="text-muted">
           <Link href="/approved"><ArrowLeft className="h-4 w-4" /> Back to Approved</Link>
         </Button>
-        <Badge tone="green"><CheckCircle2 className="h-3 w-3" /> Approved &amp; Locked</Badge>
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-gold-soft text-gold-ink ring-1 ring-amber-300/70 pl-1 pr-2.5 py-0.5 text-xs font-semibold">
+          <span
+            className="h-5 w-5 rounded-full grid place-items-center text-haiti-navy"
+            style={{
+              background:
+                "radial-gradient(circle at 30% 30%, #F4D78A 0%, #D4AF37 55%, #9C7A1F 100%)",
+            }}
+          >
+            <CheckCircle2 className="h-3 w-3" strokeWidth={2.5} />
+          </span>
+          Approved &amp; Locked
+        </span>
         <div className="ml-auto inline-flex items-center gap-2">
           <Button variant="outline" size="sm"><Bookmark className="h-3.5 w-3.5" /> Bookmark</Button>
           <Button variant="outline" size="sm"><Type className="h-3.5 w-3.5" /> Text Size</Button>
@@ -57,15 +68,15 @@ export default async function ApprovedSurahReaderPage({
           <div className="divide-y divide-line/80">
             {ayahs.map((a) => (
               <div key={a.id} className="grid grid-cols-1 md:grid-cols-2 gap-6 px-6 py-5">
-                <div className="md:order-2">
-                  <div className="text-[11px] uppercase tracking-wider text-muted">Ayah {a.id}</div>
-                  <p className="text-[15px] text-ink leading-relaxed mt-1">{a.creole}</p>
-                </div>
-                <div className="md:order-1">
+                <div>
                   <div className="text-[11px] uppercase tracking-wider text-muted text-right">آية {a.id}</div>
                   <div className="arabic text-[26px] leading-[2] text-ink mt-1" lang="ar">
                     {a.arabic}
                   </div>
+                </div>
+                <div>
+                  <div className="text-[11px] uppercase tracking-wider text-muted">Ayah {a.id}</div>
+                  <p className="text-[15px] text-ink leading-relaxed mt-1">{a.creole}</p>
                 </div>
               </div>
             ))}

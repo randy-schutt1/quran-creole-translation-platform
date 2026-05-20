@@ -4,7 +4,22 @@ import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Donut, DonutLegend, type DonutSlice } from "@/components/shared/charts";
+import { Avatar, AvatarStack } from "@/components/shared/avatar";
 import { discussions, discussionTotals } from "@/lib/mock/discussions";
+
+const typeBreakdown: DonutSlice[] = [
+  { label: "Terminology", value: 48, color: "#00209F" },
+  { label: "Theology",    value: 32, color: "#7C3AED" },
+  { label: "Style",       value: 26, color: "#D4AF37" },
+  { label: "Meaning",     value: 22, color: "#15803D" },
+];
+
+const decisionImpact: DonutSlice[] = [
+  { label: "High impact",   value: 18, color: "#D21034" },
+  { label: "Medium impact", value: 9,  color: "#D97706" },
+  { label: "Low impact",    value: 4,  color: "#94A3B8" },
+];
 
 const statusTone = {
   open:      "amber",
@@ -67,7 +82,7 @@ export default function DiscussionNotesPage() {
                     <td className="px-2 py-3 text-muted">{d.surah}</td>
                     <td className="px-2 py-3"><Badge tone="blue">{d.type}</Badge></td>
                     <td className="px-2 py-3"><Badge tone={statusTone[d.status]}>{statusLabel[d.status]}</Badge></td>
-                    <td className="px-2 py-3 text-[12px] text-muted">{d.participants.join(", ")}</td>
+                    <td className="px-2 py-3"><AvatarStack names={d.participants} size="sm" max={4} /></td>
                     <td className="px-2 py-3"><Badge tone={impactTone[d.decisionImpact]}>{d.decisionImpact}</Badge></td>
                     <td className="px-5 py-3 text-right text-[12px] text-muted">{d.lastActivity}</td>
                   </tr>
@@ -85,31 +100,29 @@ export default function DiscussionNotesPage() {
           <h3 className="text-[14px] font-semibold text-ink">{featured.title}</h3>
           <p className="text-[13px] text-ink/85 mt-1">{featured.preview}</p>
           <div className="mt-3 flex items-center gap-2 text-[11.5px] text-muted">
-            <span className="font-medium text-ink">Participants:</span> {featured.participants.join(", ")}
+            <span className="font-medium text-ink">Participants:</span>
+            <AvatarStack names={featured.participants} size="sm" max={5} />
           </div>
           <hr className="my-4 border-line" />
           <h4 className="text-[12px] uppercase tracking-wider text-muted font-medium mb-2">
             Recent comments
           </h4>
           <ul className="space-y-3 text-[13px]">
-            <li>
-              <div className="flex items-center justify-between text-[11.5px]">
-                <span className="font-medium text-ink">Imam Reviewer</span>
-                <span className="text-muted">2h ago</span>
-              </div>
-              <p className="text-ink/85 mt-0.5">
-                We agreed on the literal translation with a tafsir footnote — adding to glossary.
-              </p>
-            </li>
-            <li>
-              <div className="flex items-center justify-between text-[11.5px]">
-                <span className="font-medium text-ink">Abdar</span>
-                <span className="text-muted">3h ago</span>
-              </div>
-              <p className="text-ink/85 mt-0.5">
-                Updating the glossary entry to reflect that decision.
-              </p>
-            </li>
+            {[
+              { name: "Imam Reviewer", when: "2h ago", body: "We agreed on the literal translation with a tafsir footnote — adding to glossary." },
+              { name: "Abdar",         when: "3h ago", body: "Updating the glossary entry to reflect that decision." },
+            ].map((c, i) => (
+              <li key={i} className="flex items-start gap-2.5">
+                <Avatar name={c.name} size="sm" />
+                <div className="flex-1 min-w-0">
+                  <div className="flex items-center justify-between text-[11.5px]">
+                    <span className="font-medium text-ink">{c.name}</span>
+                    <span className="text-muted">{c.when}</span>
+                  </div>
+                  <p className="text-ink/85 mt-0.5">{c.body}</p>
+                </div>
+              </li>
+            ))}
           </ul>
           <Button size="sm" variant="outline" className="mt-4 w-full">Open Discussion</Button>
         </SectionCard>
@@ -117,27 +130,44 @@ export default function DiscussionNotesPage() {
 
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
         <SectionCard title="Type Breakdown">
-          <ul className="space-y-3 text-[13px]">
-            <li className="flex items-center justify-between"><span>Terminology</span><span className="text-muted tabular-nums">48</span></li>
-            <li className="flex items-center justify-between"><span>Theology</span><span className="text-muted tabular-nums">32</span></li>
-            <li className="flex items-center justify-between"><span>Style</span><span className="text-muted tabular-nums">26</span></li>
-            <li className="flex items-center justify-between"><span>Meaning</span><span className="text-muted tabular-nums">22</span></li>
-          </ul>
+          <div className="flex items-center gap-5">
+            <Donut
+              slices={typeBreakdown}
+              size={128}
+              centerTop={typeBreakdown.reduce((s, x) => s + x.value, 0)}
+              centerBottom="Total"
+            />
+            <DonutLegend slices={typeBreakdown} className="flex-1 min-w-0" />
+          </div>
         </SectionCard>
         <SectionCard title="Participation Overview">
           <ul className="space-y-3 text-[13px]">
-            <li className="flex items-center justify-between"><span>Imam Reviewer</span><span className="text-muted tabular-nums">92 contributions</span></li>
-            <li className="flex items-center justify-between"><span>Abdar</span><span className="text-muted tabular-nums">86 contributions</span></li>
-            <li className="flex items-center justify-between"><span>Sheikh Y.</span><span className="text-muted tabular-nums">14 contributions</span></li>
-            <li className="flex items-center justify-between"><span>Other reviewers</span><span className="text-muted tabular-nums">9</span></li>
+            {[
+              { name: "Imam Reviewer",   count: "92 contributions" },
+              { name: "Abdar",           count: "86 contributions" },
+              { name: "Sheikh Y.",       count: "14 contributions" },
+              { name: "Other reviewers", count: "9" },
+            ].map((p) => (
+              <li key={p.name} className="flex items-center justify-between">
+                <span className="inline-flex items-center gap-2">
+                  <Avatar name={p.name} size="sm" />
+                  <span>{p.name}</span>
+                </span>
+                <span className="text-muted tabular-nums text-[12px]">{p.count}</span>
+              </li>
+            ))}
           </ul>
         </SectionCard>
         <SectionCard title="Decision Impact">
-          <ul className="space-y-3 text-[13px]">
-            <li className="flex items-center justify-between"><span>High impact (locked policies)</span><span className="text-muted tabular-nums">18</span></li>
-            <li className="flex items-center justify-between"><span>Medium impact</span><span className="text-muted tabular-nums">9</span></li>
-            <li className="flex items-center justify-between"><span>Low impact</span><span className="text-muted tabular-nums">4</span></li>
-          </ul>
+          <div className="flex items-center gap-5">
+            <Donut
+              slices={decisionImpact}
+              size={128}
+              centerTop={decisionImpact.reduce((s, x) => s + x.value, 0)}
+              centerBottom="Decisions"
+            />
+            <DonutLegend slices={decisionImpact} className="flex-1 min-w-0" />
+          </div>
         </SectionCard>
       </div>
     </div>

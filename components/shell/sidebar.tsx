@@ -36,12 +36,18 @@ const items: NavItem[] = [
 export function Sidebar() {
   const pathname = usePathname();
   return (
-    <aside className="hidden lg:flex w-64 shrink-0 flex-col bg-haiti-navy text-white relative">
+    <aside className="hidden lg:flex w-64 shrink-0 flex-col text-white relative bg-gradient-to-b from-haiti-blue via-haiti-blue to-haiti-navy">
       {/* Header */}
       <div className="px-5 pt-6 pb-5 border-b border-white/10">
         <div className="flex items-center gap-3">
-          <div className="h-9 w-9 rounded-md bg-white/10 ring-1 ring-white/20 grid place-items-center">
-            <BookOpen className="h-5 w-5 text-white" />
+          <div
+            className="h-10 w-10 rounded-full grid place-items-center ring-2 ring-white/25 shadow-[0_2px_8px_rgba(212,175,55,0.35)]"
+            style={{
+              background:
+                "radial-gradient(circle at 30% 30%, #F4D78A 0%, #D4AF37 55%, #9C7A1F 100%)",
+            }}
+          >
+            <BookOpen className="h-5 w-5 text-haiti-navy" strokeWidth={2.25} />
           </div>
           <div className="leading-tight">
             <div className="text-[15px] font-semibold">Haitian Creole</div>

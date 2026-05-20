@@ -4,14 +4,29 @@ import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Donut, DonutLegend, Sparkline, type DonutSlice } from "@/components/shared/charts";
+import { Avatar } from "@/components/shared/avatar";
 import { glossary, glossaryTotals } from "@/lib/mock/glossary";
+
+const categories: DonutSlice[] = [
+  { label: "Names of Allah", value: 99, color: "#00209F" },
+  { label: "Theology",       value: 64, color: "#7C3AED" },
+  { label: "Worship",        value: 48, color: "#15803D" },
+  { label: "Eschatology",    value: 32, color: "#D97706" },
+  { label: "Ethics",         value: 25, color: "#D4AF37" },
+  { label: "Prophets",       value: 18, color: "#D21034" },
+];
+
+const usageTrend = [
+  3120, 3280, 3340, 3500, 3680, 3720, 3950, 4060, 4180, 4310, 4420, 4530, 4612, 4720, 4812,
+];
 
 const tabs = [
   { id: "all", label: "All Terms", count: glossaryTotals.total },
   { id: "approved", label: "Approved", count: glossaryTotals.approved },
   { id: "pending", label: "Pending Review", count: glossaryTotals.pending },
   { id: "discussion", label: "Needs Discussion", count: glossaryTotals.needsDiscussion },
-  { id: "hidden", label: "Hidden", count: 0 },
+  { id: "hidden", label: "Hidden", count: 12 },
 ];
 
 const statusTone = {
@@ -110,32 +125,34 @@ export default function GlossaryPage() {
       {/* Bottom: category overview + recent activity + usage chart */}
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
         <SectionCard title="Category Overview">
-          <ul className="space-y-3">
-            {[
-              { name: "Names of Allah", count: 99, dot: "bg-haiti-blue" },
-              { name: "Theology",       count: 64, dot: "bg-purple-accent" },
-              { name: "Worship",        count: 48, dot: "bg-approval" },
-              { name: "Eschatology",    count: 32, dot: "bg-warning" },
-              { name: "Ethics",         count: 25, dot: "bg-gold" },
-              { name: "Prophets",       count: 18, dot: "bg-haiti-red" },
-            ].map((c) => (
-              <li key={c.name} className="flex items-center justify-between">
-                <span className="text-[13px] inline-flex items-center gap-2">
-                  <span className={`h-2.5 w-2.5 rounded-full ${c.dot}`} />
-                  {c.name}
-                </span>
-                <span className="tabular-nums text-[12.5px] text-muted">{c.count}</span>
-              </li>
-            ))}
-          </ul>
+          <div className="flex items-center gap-5">
+            <Donut
+              slices={categories}
+              size={140}
+              centerTop={categories.reduce((s, c) => s + c.value, 0)}
+              centerBottom="Total"
+            />
+            <DonutLegend slices={categories} className="flex-1 min-w-0" />
+          </div>
         </SectionCard>
 
         <SectionCard title="Recent Activity">
           <ul className="space-y-3 text-[13px]">
-            <li><span className="font-medium">Imam Reviewer</span> approved &quot;Ar-Rahim&quot; · <span className="text-muted">12m ago</span></li>
-            <li><span className="font-medium">Abdar</span> added discussion on &quot;shirk&quot; · <span className="text-muted">2h ago</span></li>
-            <li><span className="font-medium">Imam Reviewer</span> updated &quot;taqwa&quot; wording · <span className="text-muted">yesterday</span></li>
-            <li><span className="font-medium">Abdar</span> imported 24 new candidates · <span className="text-muted">2d ago</span></li>
+            {[
+              { name: "Imam Reviewer", action: "approved “Ar-Rahim”", when: "12m ago" },
+              { name: "Abdar",         action: "added discussion on “shirk”", when: "2h ago" },
+              { name: "Imam Reviewer", action: "updated “taqwa” wording", when: "yesterday" },
+              { name: "Abdar",         action: "imported 24 new candidates", when: "2d ago" },
+            ].map((a, i) => (
+              <li key={i} className="flex items-start gap-2.5">
+                <Avatar name={a.name} size="sm" />
+                <div className="flex-1 min-w-0">
+                  <span className="font-medium">{a.name}</span>{" "}
+                  <span className="text-ink/85">{a.action}</span>
+                  <div className="text-[11.5px] text-muted">{a.when}</div>
+                </div>
+              </li>
+            ))}
           </ul>
         </SectionCard>
 
@@ -145,9 +162,7 @@ export default function GlossaryPage() {
               <div className="text-3xl font-semibold tabular-nums">4,812</div>
               <span className="text-[12px] text-muted">term usages</span>
             </div>
-            <div className="h-32 rounded-md border border-line bg-gradient-to-t from-blue-50 to-white grid place-items-center text-[12px] text-muted">
-              [usage trend sparkline]
-            </div>
+            <Sparkline data={usageTrend} width={280} height={72} className="w-full" />
             <div className="text-[12px] text-muted">
               92% consistency rate · 16 terms ↑ usage · 3 terms ↓ usage
             </div>

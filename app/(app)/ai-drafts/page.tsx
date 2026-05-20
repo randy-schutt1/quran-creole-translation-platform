@@ -50,10 +50,19 @@ export default function AIDraftsPage() {
           <Field label="Ayah Range"><Selectish value="All Ayahs (1–7)" /></Field>
           <Field label="Translation Style"><Selectish value="Clear Haitian Creole" /></Field>
           <Field label="Include Options">
-            <div className="h-9 rounded-md border border-line bg-white px-3 text-[12px] text-muted inline-flex items-center gap-2">
-              <Check className="h-3 w-3 text-approval" /> Alt wording
-              <Check className="h-3 w-3 text-approval" /> Notes
-              <Check className="h-3 w-3 text-approval" /> Flags
+            <div className="flex flex-col gap-1 text-[12px] text-ink pt-1">
+              <label className="inline-flex items-center gap-1.5 cursor-pointer">
+                <input type="checkbox" defaultChecked className="h-3.5 w-3.5 rounded border-line accent-haiti-blue" />
+                Alt wording
+              </label>
+              <label className="inline-flex items-center gap-1.5 cursor-pointer">
+                <input type="checkbox" defaultChecked className="h-3.5 w-3.5 rounded border-line accent-haiti-blue" />
+                Translator notes
+              </label>
+              <label className="inline-flex items-center gap-1.5 cursor-pointer">
+                <input type="checkbox" defaultChecked className="h-3.5 w-3.5 rounded border-line accent-haiti-blue" />
+                Theological flags
+              </label>
             </div>
           </Field>
           <Field label="Reviewer Sources (Optional)"><Selectish value="None selected" /></Field>
@@ -107,9 +116,13 @@ export default function AIDraftsPage() {
               </tbody>
             </table>
           </div>
-          <footer className="px-5 py-3 border-t border-line/70 text-[12.5px] text-muted">
-            Showing 1 to 7 of 7 ayahs · All drafts completed successfully on May 20, 2026 · 9:15 AM
+          <footer className="px-5 py-3 border-t border-line/70 text-[12.5px] text-muted flex items-center justify-between">
+            <span>Showing 1 to 7 of 7 ayahs</span>
           </footer>
+          <div className="px-5 py-2.5 bg-approval-soft text-approval-ink text-[12.5px] inline-flex items-center gap-2 w-full border-t border-emerald-100">
+            <Check className="h-3.5 w-3.5" />
+            All drafts completed successfully on May 20, 2026 · 9:15 AM
+          </div>
         </SectionCard>
 
         {/* Inspector */}

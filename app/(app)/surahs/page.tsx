@@ -66,8 +66,8 @@ export default function SurahsPage() {
 
       <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3">
         <KpiCard label="Surahs"          value={totals.surahs}         icon={BookOpen}      tone="blue" />
-        <KpiCard label="In Progress"     value={totals.approved}        icon={Loader2}       tone="green" />
-        <KpiCard label="In Review"       value={totals.inReview}        icon={CheckCircle2}  tone="blue"   hint="Surahs" />
+        <KpiCard label="Completed"       value={totals.approved}        icon={CheckCircle2}  tone="green" hint="Surahs" />
+        <KpiCard label="In Progress"     value={totals.inReview}        icon={Loader2}       tone="blue"  hint="Surahs" />
         <KpiCard label="Awaiting Review" value={totals.awaitingReview}  icon={Clock}         tone="amber"  hint="Segments" />
         <KpiCard label="Needs Revision"  value={totals.needsRevision}   icon={AlertTriangle} tone="red"    hint="Segments" />
         <KpiCard label="Total Ayahs"     value={totals.totalAyahs.toLocaleString()} icon={Hash} tone="gold" />
