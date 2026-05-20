@@ -7,6 +7,23 @@
 
 ---
 
+## 2026-05-20 (late evening) — Phase 2.1: Supabase schema + TS types
+
+### Added
+- `supabase/migrations/0001_init.sql` — all 21 tables from spec §9.1–9.21 with CHECK constraints on every status / type / category field. Includes an `updated_at` trigger and a `trg_translation_versions_append_only` trigger that physically blocks UPDATE on translation text / version_number / segment_id / source_type / created_by / created_at to honor sacred-text governance.
+- `supabase/migrations/0002_rls.sql` — `auth_has_role(role_names text[])` helper (security definer); RLS enabled on all 21 tables; role-based policies aligned to spec §7.2 (viewers see approved/locked/published only; admins-only writes on `ayahs`; final-lock approvals admin-only; `audit_logs` write-only via service role).
+- `supabase/migrations/0003_seed.sql` — seeds the four roles (admin / reviewer / translator / viewer) and 9 default platform settings (platform_name, default_language, timezone, approval_required_levels, ai_provider, ai_model, export_defaults, source_text_locked, public_reader_enabled).
+- `supabase/migrations/0004_indexes.sql` — foreign-key indexes (Postgres does not auto-index FKs), filter/sort indexes on status + priority + due_date, and a `pg_trgm` GIN index on `ayahs.arabic_text` to prep Phase 4 Arabic search.
+- `supabase/README.md` — migration order, three apply options (CLI / `psql` / SQL editor), `supabase gen types` workflow, schema invariants (six rules that must not be violated), roles model.
+- `types/database.ts` — hand-authored Supabase-compatible types: string-literal unions for every CHECK enum, one `interface` per row, and a `Database["public"]["Tables"][T]["Row"]` aggregate matching the generator output. Will be replaced once a Supabase project is connected.
+
+### Notes
+- No app code is wired yet — the UI still reads from `lib/mock/*`. This slice is schema + types only; auth wiring and per-page data wiring come next.
+- No production Qur'an data is included in seeds. Data import is its own validated workflow (see `DATA_SOURCE_NOTES.md`).
+- `npm run build` still passes — the new files do not affect the build.
+
+---
+
 ## 2026-05-20 (evening) — Phase 1 design-fidelity polish (Pass A + Pass B)
 
 ### Added

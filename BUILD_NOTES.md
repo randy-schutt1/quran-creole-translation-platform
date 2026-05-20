@@ -6,6 +6,74 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-20 (late evening) — Phase 2.1: Supabase schema + TS types
+
+**Date:** 2026-05-20
+**Phase:** Phase 2.1 — database layer foundation.
+
+**What was built**
+
+Complete database layer matching `03_TECHNICAL_REQUIREMENTS.md` §6–§11. Schema, RLS, seed, indexes, and TypeScript types. No app code touched — `lib/mock/*` still drives every page.
+
+- 21 tables (`profiles`, `roles`, `user_roles`, `surahs`, `ayahs`, `segments`, `translation_versions`, `translation_current`, `review_comments`, `approvals`, `glossary_terms`, `glossary_usage`, `ai_suggestions`, `discussion_notes`, `discussion_links`, `calendar_events`, `milestones`, `exports`, `audit_logs`, `settings`, `attachments`).
+- CHECK constraints encoding every allowed-value enum from the spec.
+- Append-only `translation_versions`: a `before update` trigger raises an exception on any attempt to change the text/version_number/segment_id/source_type/created_by/created_at; combined with no RLS update/delete policies, history cannot be rewritten by app code or service role through normal channels.
+- Append-only `audit_logs`: no insert/update/delete policies → only service role writes.
+- `auth_has_role(text[])` security-definer helper for clean role checks in policies.
+- RLS policies for all 21 tables matching the §7.2 permission matrix.
+- Seed: 4 roles + 9 default settings.
+- Indexes: foreign keys + status/priority/due_date filters + `pg_trgm` GIN index on Arabic source.
+- Hand-authored `types/database.ts` that mirrors the `supabase gen types` output shape; ready to be swapped without app-code changes.
+- `supabase/README.md` documenting migration order, three apply options, regeneration command, six schema invariants, roles model.
+
+**Files changed**
+
+- `supabase/migrations/0001_init.sql` *(new)*
+- `supabase/migrations/0002_rls.sql` *(new)*
+- `supabase/migrations/0003_seed.sql` *(new)*
+- `supabase/migrations/0004_indexes.sql` *(new)*
+- `supabase/README.md` *(new)*
+- `types/database.ts` *(new)*
+
+**Requirements referenced**
+
+- `03_TECHNICAL_REQUIREMENTS.md` §6 (auth provider), §7 (permissions + locked-content rule), §8 (database system + table list), §9.1–§9.21 (table specs), §11 (RLS requirements).
+- `AGENTS.md` §10 (status taxonomy — segment statuses cover the union of UI statuses).
+- `01_BUSINESS_REQUIREMENTS.md` (sacred-text governance — translation history append-only, source text locked).
+- `DATA_SOURCE_NOTES.md` (no real Qur'an data seeded).
+
+**Known issues / not yet addressed**
+
+- Schema is not yet pushed to a Supabase project — migrations live in-repo only. Applying requires either `supabase link` + `supabase db push`, `psql` against `SUPABASE_DB_URL`, or pasting into the dashboard SQL editor.
+- `types/database.ts` is hand-authored; should be replaced with `supabase gen types typescript --project-id <ref> > types/database.ts` once a project ref exists.
+- No Supabase client/server helpers exist yet (`lib/supabase/*.ts`). Next slice.
+- App code still imports from `lib/mock/*`. No page reads from real data yet.
+
+**Assumptions**
+
+- All "allowed values" enums in the spec are encoded as `text` with CHECK constraints, not Postgres native enums. Trade-off: easier to extend without `ALTER TYPE` migrations; slightly larger storage; identical app-side handling via string-literal unions in `types/database.ts`. If a future migration prefers native enums, the CHECKs can be replaced 1:1.
+- The append-only translation_versions trigger blocks changes to text + version_number + segment_id + source_type + created_by + created_at, but allows `is_current` / `translator_notes` / `change_reason` / `ai_confidence` to be updated. This matches typical workflows (set `is_current` when a new version is promoted; add notes after the fact). If even those need to be locked, tighten the trigger.
+- RLS allows `text` columns where the spec used CHECK enums — service role bypasses all RLS, so AI route handlers and import scripts can write privileged rows that ordinary users cannot.
+- ON DELETE behavior is RESTRICT or SET NULL on content tables; CASCADE only where the child has no historical value (e.g. `glossary_usage`, `discussion_links`). Translation history is never cascade-deleted.
+
+**Build status**
+
+`npm run build` still passes — these files don't enter the Next.js build graph yet. SQL is not lint-checked locally; first true validation will be when the migrations apply against a Supabase instance.
+
+**Next recommended step**
+
+Phase 2.2 — Supabase client/server helpers + auth wiring:
+1. Add `@supabase/supabase-js` and `@supabase/ssr` to `package.json`.
+2. `lib/supabase/server.ts` (server-only client, reads service role + auth cookies).
+3. `lib/supabase/browser.ts` (client-side anon client).
+4. `lib/supabase/middleware.ts` (cookie refresh middleware).
+5. `middleware.ts` at repo root — route guarding for unauthenticated visitors.
+6. `lib/auth/roles.ts` — server-side role check helper (uses `auth_has_role` RPC for symmetry with RLS).
+
+After that, Phase 2.3 — pick one page (recommend `/surahs`) and take it end-to-end as a vertical slice.
+
+---
+
 ## 2026-05-20 (evening) — Phase 1.1: Design-fidelity polish (Pass A + Pass B)
 
 **Date:** 2026-05-20
