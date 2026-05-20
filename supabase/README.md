@@ -2,6 +2,8 @@
 
 Source of truth for the Postgres schema, RLS policies, seed data, and indexes for the Haitian Creole Qur'an Meanings Translation Review Platform.
 
+> **All this project's tables live in the `quran_ht` schema** (NOT `public`). This lets the project share a single Supabase instance with other personal apps without colliding in `public.*`. After running the migrations, you must add `quran_ht` to the project's **Exposed Schemas** in Supabase Dashboard → Settings → API or PostgREST will not surface the tables.
+
 ## Migration order
 
 Apply in numeric order:

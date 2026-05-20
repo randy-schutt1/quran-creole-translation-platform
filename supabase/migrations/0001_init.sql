@@ -13,14 +13,33 @@
 --     and an RLS policy in 0002_rls.sql.
 
 -- =========================================================================
--- Extensions
+-- Extensions  (live in public; available globally)
 -- =========================================================================
 create extension if not exists "pgcrypto";   -- gen_random_uuid()
 
 -- =========================================================================
+-- Dedicated schema so this project can coexist with other personal apps
+-- on the same Supabase project without colliding in `public`.
+-- After applying these migrations, add `quran_ht` to the project's
+-- "Exposed schemas" list in Supabase Dashboard → Settings → API so
+-- PostgREST will surface its tables.
+-- =========================================================================
+create schema if not exists quran_ht;
+grant usage on schema quran_ht to anon, authenticated, service_role;
+grant all on all tables    in schema quran_ht to service_role;
+grant all on all sequences in schema quran_ht to service_role;
+grant all on all functions in schema quran_ht to service_role;
+
+-- Expose `quran_ht` via PostgREST (Supabase's REST gateway). Without this the
+-- supabase-js client returns "Could not find the table 'quran_ht.X' in the
+-- schema cache" because PostgREST only serves schemas listed in pgrst.db_schemas.
+alter role authenticator set pgrst.db_schemas = 'public, quran_ht';
+notify pgrst, 'reload config';
+
+-- =========================================================================
 -- 9.1 profiles
 -- =========================================================================
-create table public.profiles (
+create table quran_ht.profiles (
   id              uuid primary key references auth.users(id) on delete cascade,
   display_name    text not null,
   email           text not null,
@@ -34,7 +53,7 @@ create table public.profiles (
 -- =========================================================================
 -- 9.2 roles
 -- =========================================================================
-create table public.roles (
+create table quran_ht.roles (
   id          uuid primary key default gen_random_uuid(),
   name        text unique not null,
   description text,
@@ -44,19 +63,19 @@ create table public.roles (
 -- =========================================================================
 -- 9.3 user_roles
 -- =========================================================================
-create table public.user_roles (
+create table quran_ht.user_roles (
   id          uuid primary key default gen_random_uuid(),
-  user_id     uuid not null references public.profiles(id) on delete cascade,
-  role_id     uuid not null references public.roles(id)    on delete restrict,
+  user_id     uuid not null references quran_ht.profiles(id) on delete cascade,
+  role_id     uuid not null references quran_ht.roles(id)    on delete restrict,
   created_at  timestamptz not null default now(),
-  created_by  uuid references public.profiles(id),
+  created_by  uuid references quran_ht.profiles(id),
   unique(user_id, role_id)
 );
 
 -- =========================================================================
 -- 9.4 surahs
 -- =========================================================================
-create table public.surahs (
+create table quran_ht.surahs (
   id                     uuid primary key default gen_random_uuid(),
   surah_number           integer unique not null check (surah_number between 1 and 114),
   name_arabic            text not null,
@@ -79,9 +98,9 @@ create table public.surahs (
 -- =========================================================================
 -- 9.5 ayahs
 -- =========================================================================
-create table public.ayahs (
+create table quran_ht.ayahs (
   id                 uuid primary key default gen_random_uuid(),
-  surah_id           uuid not null references public.surahs(id) on delete restrict,
+  surah_id           uuid not null references quran_ht.surahs(id) on delete restrict,
   surah_number       integer not null,
   ayah_number        integer not null,
   arabic_text        text not null,
@@ -98,10 +117,10 @@ create table public.ayahs (
 -- =========================================================================
 -- 9.6 segments
 -- =========================================================================
-create table public.segments (
+create table quran_ht.segments (
   id                   uuid primary key default gen_random_uuid(),
-  surah_id             uuid not null references public.surahs(id) on delete restrict,
-  ayah_id              uuid not null references public.ayahs(id)  on delete restrict,
+  surah_id             uuid not null references quran_ht.surahs(id) on delete restrict,
+  ayah_id              uuid not null references quran_ht.ayahs(id)  on delete restrict,
   segment_number       integer not null,
   segment_label        text,
   arabic_segment_text  text not null,
@@ -112,7 +131,7 @@ create table public.segments (
                          'needs_revision','needs_discussion','approved',
                          'approved_pending_lock','final_locked','published'
                        )),
-  assigned_to          uuid references public.profiles(id) on delete set null,
+  assigned_to          uuid references quran_ht.profiles(id) on delete set null,
   due_date             date,
   priority             text not null default 'medium'
                        check (priority in ('low','medium','high','urgent')),
@@ -124,15 +143,15 @@ create table public.segments (
 -- =========================================================================
 -- 9.7 translation_versions  (append-only — see RLS + trigger below)
 -- =========================================================================
-create table public.translation_versions (
+create table quran_ht.translation_versions (
   id                    uuid primary key default gen_random_uuid(),
-  segment_id            uuid not null references public.segments(id) on delete restrict,
+  segment_id            uuid not null references quran_ht.segments(id) on delete restrict,
   version_number        integer not null check (version_number > 0),
   source_type           text not null
                         check (source_type in (
                           'ai_generated','human_edit','imported','restored','system_generated'
                         )),
-  created_by            uuid references public.profiles(id) on delete set null,
+  created_by            uuid references quran_ht.profiles(id) on delete set null,
   haitian_creole_text   text not null,
   translator_notes      text,
   change_reason         text,
@@ -144,30 +163,30 @@ create table public.translation_versions (
 
 -- At most one current version per segment.
 create unique index translation_versions_one_current_per_segment
-  on public.translation_versions(segment_id)
+  on quran_ht.translation_versions(segment_id)
   where is_current;
 
 -- =========================================================================
 -- 9.8 translation_current  (denorm performance table)
 -- =========================================================================
-create table public.translation_current (
+create table quran_ht.translation_current (
   id                  uuid primary key default gen_random_uuid(),
-  segment_id          uuid unique not null references public.segments(id)             on delete cascade,
-  current_version_id  uuid not null references public.translation_versions(id)        on delete restrict,
+  segment_id          uuid unique not null references quran_ht.segments(id)             on delete cascade,
+  current_version_id  uuid not null references quran_ht.translation_versions(id)        on delete restrict,
   current_text        text not null,
   status              text not null,
-  updated_by          uuid references public.profiles(id) on delete set null,
+  updated_by          uuid references quran_ht.profiles(id) on delete set null,
   updated_at          timestamptz not null default now()
 );
 
 -- =========================================================================
 -- 9.9 review_comments
 -- =========================================================================
-create table public.review_comments (
+create table quran_ht.review_comments (
   id            uuid primary key default gen_random_uuid(),
-  segment_id    uuid references public.segments(id)             on delete cascade,
-  version_id    uuid references public.translation_versions(id) on delete cascade,
-  author_id     uuid references public.profiles(id)             on delete set null,
+  segment_id    uuid references quran_ht.segments(id)             on delete cascade,
+  version_id    uuid references quran_ht.translation_versions(id) on delete cascade,
+  author_id     uuid references quran_ht.profiles(id)             on delete set null,
   comment_type  text not null default 'general'
                 check (comment_type in (
                   'general','review_note','scholarly_note','language_note',
@@ -184,11 +203,11 @@ create table public.review_comments (
 -- =========================================================================
 -- 9.10 approvals
 -- =========================================================================
-create table public.approvals (
+create table quran_ht.approvals (
   id               uuid primary key default gen_random_uuid(),
-  segment_id       uuid not null references public.segments(id)             on delete restrict,
-  version_id       uuid not null references public.translation_versions(id) on delete restrict,
-  approved_by      uuid references public.profiles(id) on delete set null,
+  segment_id       uuid not null references quran_ht.segments(id)             on delete restrict,
+  version_id       uuid not null references quran_ht.translation_versions(id) on delete restrict,
+  approved_by      uuid references quran_ht.profiles(id) on delete set null,
   approval_level   text not null
                    check (approval_level in (
                      'initial_review','scholarly_review','editorial_review',
@@ -203,7 +222,7 @@ create table public.approvals (
 -- =========================================================================
 -- 9.11 glossary_terms
 -- =========================================================================
-create table public.glossary_terms (
+create table quran_ht.glossary_terms (
   id                       uuid primary key default gen_random_uuid(),
   arabic_term              text not null,
   transliteration          text,
@@ -221,9 +240,9 @@ create table public.glossary_terms (
                            )),
   notes                    text,
   usage_guidance           text,
-  approved_by              uuid references public.profiles(id) on delete set null,
+  approved_by              uuid references quran_ht.profiles(id) on delete set null,
   approved_at              timestamptz,
-  created_by               uuid references public.profiles(id) on delete set null,
+  created_by               uuid references quran_ht.profiles(id) on delete set null,
   created_at               timestamptz not null default now(),
   updated_at               timestamptz not null default now()
 );
@@ -231,10 +250,10 @@ create table public.glossary_terms (
 -- =========================================================================
 -- 9.12 glossary_usage
 -- =========================================================================
-create table public.glossary_usage (
+create table quran_ht.glossary_usage (
   id                 uuid primary key default gen_random_uuid(),
-  glossary_term_id   uuid not null references public.glossary_terms(id) on delete cascade,
-  segment_id         uuid not null references public.segments(id)       on delete cascade,
+  glossary_term_id   uuid not null references quran_ht.glossary_terms(id) on delete cascade,
+  segment_id         uuid not null references quran_ht.segments(id)       on delete cascade,
   detected_text      text,
   used_translation   text,
   is_consistent      boolean,
@@ -245,9 +264,9 @@ create table public.glossary_usage (
 -- =========================================================================
 -- 9.13 ai_suggestions
 -- =========================================================================
-create table public.ai_suggestions (
+create table quran_ht.ai_suggestions (
   id               uuid primary key default gen_random_uuid(),
-  segment_id       uuid not null references public.segments(id) on delete cascade,
+  segment_id       uuid not null references quran_ht.segments(id) on delete cascade,
   suggestion_type  text not null
                    check (suggestion_type in (
                      'translation_draft','translation_review','alternative_wording',
@@ -262,14 +281,14 @@ create table public.ai_suggestions (
   confidence       numeric check (confidence is null or confidence between 0 and 1),
   status           text not null default 'drafted'
                    check (status in ('drafted','sent_to_review','accepted','rejected','archived')),
-  created_by       uuid references public.profiles(id) on delete set null,
+  created_by       uuid references quran_ht.profiles(id) on delete set null,
   created_at       timestamptz not null default now()
 );
 
 -- =========================================================================
 -- 9.14 discussion_notes
 -- =========================================================================
-create table public.discussion_notes (
+create table quran_ht.discussion_notes (
   id                uuid primary key default gen_random_uuid(),
   title             text not null,
   summary           text,
@@ -284,7 +303,7 @@ create table public.discussion_notes (
                       'informational','pending_decision','decision_made','superseded'
                     )),
   participants      uuid[],
-  created_by        uuid references public.profiles(id) on delete set null,
+  created_by        uuid references quran_ht.profiles(id) on delete set null,
   created_at        timestamptz not null default now(),
   updated_at        timestamptz not null default now()
 );
@@ -292,9 +311,9 @@ create table public.discussion_notes (
 -- =========================================================================
 -- 9.15 discussion_links
 -- =========================================================================
-create table public.discussion_links (
+create table quran_ht.discussion_links (
   id              uuid primary key default gen_random_uuid(),
-  discussion_id   uuid not null references public.discussion_notes(id) on delete cascade,
+  discussion_id   uuid not null references quran_ht.discussion_notes(id) on delete cascade,
   object_type     text not null
                   check (object_type in (
                     'surah','ayah','segment','translation_version','glossary_term','milestone'
@@ -307,7 +326,7 @@ create table public.discussion_links (
 -- =========================================================================
 -- 9.16 calendar_events
 -- =========================================================================
-create table public.calendar_events (
+create table quran_ht.calendar_events (
   id                  uuid primary key default gen_random_uuid(),
   title               text not null,
   description         text,
@@ -317,12 +336,12 @@ create table public.calendar_events (
                       )),
   start_time          timestamptz not null,
   end_time            timestamptz,
-  related_surah_id    uuid references public.surahs(id)   on delete set null,
-  related_segment_id  uuid references public.segments(id) on delete set null,
-  assigned_to         uuid references public.profiles(id) on delete set null,
+  related_surah_id    uuid references quran_ht.surahs(id)   on delete set null,
+  related_segment_id  uuid references quran_ht.segments(id) on delete set null,
+  assigned_to         uuid references quran_ht.profiles(id) on delete set null,
   status              text not null default 'scheduled'
                       check (status in ('scheduled','completed','missed','cancelled','rescheduled')),
-  created_by          uuid references public.profiles(id) on delete set null,
+  created_by          uuid references quran_ht.profiles(id) on delete set null,
   created_at          timestamptz not null default now(),
   updated_at          timestamptz not null default now(),
   check (end_time is null or end_time >= start_time)
@@ -331,7 +350,7 @@ create table public.calendar_events (
 -- =========================================================================
 -- 9.17 milestones
 -- =========================================================================
-create table public.milestones (
+create table quran_ht.milestones (
   id                     uuid primary key default gen_random_uuid(),
   title                  text not null,
   description            text,
@@ -341,8 +360,8 @@ create table public.milestones (
                          check (status in (
                            'not_started','on_track','at_risk','completed','delayed','cancelled'
                          )),
-  owner_id               uuid references public.profiles(id) on delete set null,
-  created_by             uuid references public.profiles(id) on delete set null,
+  owner_id               uuid references quran_ht.profiles(id) on delete set null,
+  created_by             uuid references quran_ht.profiles(id) on delete set null,
   created_at             timestamptz not null default now(),
   updated_at             timestamptz not null default now()
 );
@@ -350,7 +369,7 @@ create table public.milestones (
 -- =========================================================================
 -- 9.18 exports
 -- =========================================================================
-create table public.exports (
+create table quran_ht.exports (
   id                uuid primary key default gen_random_uuid(),
   export_type       text not null
                     check (export_type in (
@@ -367,7 +386,7 @@ create table public.exports (
   file_size_bytes   bigint,
   status            text not null default 'pending'
                     check (status in ('pending','processing','completed','failed','expired')),
-  created_by        uuid references public.profiles(id) on delete set null,
+  created_by        uuid references quran_ht.profiles(id) on delete set null,
   created_at        timestamptz not null default now(),
   completed_at      timestamptz
 );
@@ -375,9 +394,9 @@ create table public.exports (
 -- =========================================================================
 -- 9.19 audit_logs
 -- =========================================================================
-create table public.audit_logs (
+create table quran_ht.audit_logs (
   id           uuid primary key default gen_random_uuid(),
-  actor_id     uuid references public.profiles(id) on delete set null,
+  actor_id     uuid references quran_ht.profiles(id) on delete set null,
   action       text not null,
   object_type  text not null,
   object_id    uuid,
@@ -392,25 +411,25 @@ create table public.audit_logs (
 -- =========================================================================
 -- 9.20 settings
 -- =========================================================================
-create table public.settings (
+create table quran_ht.settings (
   id           uuid primary key default gen_random_uuid(),
   key          text unique not null,
   value        jsonb,
   description  text,
-  updated_by   uuid references public.profiles(id) on delete set null,
+  updated_by   uuid references quran_ht.profiles(id) on delete set null,
   updated_at   timestamptz not null default now()
 );
 
 -- =========================================================================
 -- 9.21 attachments
 -- =========================================================================
-create table public.attachments (
+create table quran_ht.attachments (
   id                   uuid primary key default gen_random_uuid(),
   file_name            text not null,
   file_path            text not null,
   mime_type            text,
   file_size_bytes      bigint,
-  uploaded_by          uuid references public.profiles(id) on delete set null,
+  uploaded_by          uuid references quran_ht.profiles(id) on delete set null,
   related_object_type  text,
   related_object_id    uuid,
   created_at           timestamptz not null default now()
@@ -419,7 +438,7 @@ create table public.attachments (
 -- =========================================================================
 -- updated_at maintenance trigger
 -- =========================================================================
-create or replace function public.set_updated_at()
+create or replace function quran_ht.set_updated_at()
 returns trigger
 language plpgsql
 as $$
@@ -439,8 +458,8 @@ declare
 begin
   foreach t in array tables loop
     execute format(
-      'create trigger trg_%I_updated_at before update on public.%I
-         for each row execute function public.set_updated_at()',
+      'create trigger trg_%I_updated_at before update on quran_ht.%I
+         for each row execute function quran_ht.set_updated_at()',
       t, t
     );
   end loop;
@@ -451,7 +470,7 @@ end$$;
 -- =========================================================================
 -- Sacred-text governance §12.1: every meaningful edit creates a new row.
 -- We block UPDATE on text/version_number fields to make that physically true.
-create or replace function public.translation_versions_block_mutation()
+create or replace function quran_ht.translation_versions_block_mutation()
 returns trigger
 language plpgsql
 as $$
@@ -470,5 +489,5 @@ end;
 $$;
 
 create trigger trg_translation_versions_append_only
-  before update on public.translation_versions
-  for each row execute function public.translation_versions_block_mutation();
+  before update on quran_ht.translation_versions
+  for each row execute function quran_ht.translation_versions_block_mutation();

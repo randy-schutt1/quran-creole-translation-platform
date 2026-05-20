@@ -10,7 +10,7 @@ import "server-only";
 import { cookies } from "next/headers";
 import { createServerClient as createSsrServerClient } from "@supabase/ssr";
 import { createClient } from "@supabase/supabase-js";
-import { SUPABASE_ANON_KEY, SUPABASE_URL } from "./config";
+import { SUPABASE_ANON_KEY, SUPABASE_SCHEMA, SUPABASE_URL } from "./config";
 
 // We intentionally don't pass <Database> to the clients here. Supabase-js v2's
 // `RejectExcessProperties` insert typing is more brittle than our hand-authored
@@ -26,6 +26,7 @@ import { SUPABASE_ANON_KEY, SUPABASE_URL } from "./config";
 export async function createServerClient() {
   const cookieStore = await cookies();
   return createSsrServerClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+    db: { schema: SUPABASE_SCHEMA },
     cookies: {
       getAll() {
         return cookieStore.getAll();
@@ -61,6 +62,7 @@ export function createServiceRoleClient() {
     );
   }
   return createClient(SUPABASE_URL, serviceKey, {
+    db: { schema: SUPABASE_SCHEMA },
     auth: { persistSession: false, autoRefreshToken: false },
   });
 }

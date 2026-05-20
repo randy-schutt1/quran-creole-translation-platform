@@ -2,14 +2,14 @@
 -- Seed roles (spec §6.3) and default platform settings (spec §9.20).
 -- No user accounts are created here — those are created via Supabase Auth.
 
-insert into public.roles (name, description) values
+insert into quran_ht.roles (name, description) values
   ('admin',      'Project admin — manages users, settings, locks, and exports.'),
   ('reviewer',   'Scholarly reviewer — approves translations and discussions.'),
   ('translator', 'Drafts and edits translations; sends to reviewer.'),
   ('viewer',     'Read-only access to approved and final-locked content.')
 on conflict (name) do nothing;
 
-insert into public.settings (key, value, description) values
+insert into quran_ht.settings (key, value, description) values
   ('platform_name',
     to_jsonb('Haitian Creole Qur''an Meanings Translation Review Platform'::text),
     'Display name used in headers and exports.'),
