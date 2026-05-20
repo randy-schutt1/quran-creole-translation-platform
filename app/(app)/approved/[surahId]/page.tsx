@@ -15,7 +15,7 @@ import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { getSurahs, getAlFatihah } from "@/lib/db";
+import { getSurahs, getSurahAyahs } from "@/lib/db";
 
 export default async function ApprovedSurahReaderPage({
   params,
@@ -23,8 +23,9 @@ export default async function ApprovedSurahReaderPage({
   params: Promise<{ surahId: string }>;
 }) {
   const { surahId } = await params;
-  const [surahs, alFatihah] = await Promise.all([getSurahs(), getAlFatihah()]);
-  const surah = surahs.find((s) => String(s.id) === surahId) ?? surahs[0]!;
+  const surahs = await getSurahs();
+  const surah = surahs.find((s) => String(s.id) === surahId || String(s.number) === surahId) ?? surahs[0]!;
+  const alFatihah = await getSurahAyahs(surah.number);
   const ayahs = alFatihah.ayahs;
 
   return (

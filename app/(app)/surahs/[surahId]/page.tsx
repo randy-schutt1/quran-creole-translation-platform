@@ -20,7 +20,7 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
 import { ReviewActionButtons } from "@/components/shared/review-action-buttons";
-import { getSurahs, getAlFatihah, getFatihaVersions } from "@/lib/db";
+import { getSurahs, getSurahAyahs, getFatihaVersions } from "@/lib/db";
 
 export default async function SurahReviewWorkspace({
   params,
@@ -28,15 +28,15 @@ export default async function SurahReviewWorkspace({
   params: Promise<{ surahId: string }>;
 }) {
   const { surahId } = await params;
-  const [surahs, alFatihah, fatihaVersions] = await Promise.all([
-    getSurahs(),
-    getAlFatihah(),
-    getFatihaVersions(),
-  ]);
-  const surah = surahs.find((s) => String(s.id) === surahId) ?? surahs[0];
+  const surahs = await getSurahs();
+  const surah = surahs.find((s) => String(s.id) === surahId || String(s.number) === surahId) ?? surahs[0];
   if (!surah) return notFound();
 
-  const ayah = alFatihah.ayahs[1]; // ayah 2 — used in design
+  const [alFatihah, fatihaVersions] = await Promise.all([
+    getSurahAyahs(surah.number),
+    getFatihaVersions(),
+  ]);
+  const ayah = alFatihah.ayahs[1] ?? alFatihah.ayahs[0];
 
   return (
     <div className="space-y-6">

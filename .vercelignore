@@ -1,0 +1,18 @@
+# Files larger than Vercel's 100MB-per-file deploy limit, or not needed at runtime.
+
+# Reference Quran PDF (used for local validation only — never imported at runtime).
+standard1-quran.pdf
+
+# Generated SQL chunks (only used for one-shot migrations).
+supabase/migrations/chunks/
+
+# Build artifacts.
+.next/
+node_modules/
+
+# Local env (Vercel uses its own env vars).
+.env.local
+.env
+
+# Large design assets (the live UI is rendered from code, not these PNGs).
+Design/

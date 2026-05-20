@@ -105,6 +105,75 @@ export async function getSurahTotals(): Promise<SurahTotals> {
 
 export type AlFatihahPayload = typeof mockAlFatihah;
 
+/**
+ * Load any surah's ayahs with current translation (if any). Returns the same
+ * shape as `getAlFatihah()` so pages can swap in directly.
+ */
+export async function getSurahAyahs(surahNumber: number): Promise<AlFatihahPayload> {
+  if (!SUPABASE_ENABLED || surahNumber === 1) {
+    // For surah 1 fall through to the richer getAlFatihah() which merges mock
+    // Creole text.
+    if (surahNumber === 1) return getAlFatihah();
+    return mockAlFatihah;
+  }
+  const supabase = await createServerClient();
+  // Surah metadata
+  const { data: surahData } = await supabase
+    .from("surahs")
+    .select("surah_number, name_arabic, name_transliteration, name_english, ayah_count, revelation_place, status")
+    .eq("surah_number", surahNumber)
+    .maybeSingle();
+  type SurahRow = {
+    surah_number: number;
+    name_arabic: string;
+    name_transliteration: string;
+    name_english: string;
+    ayah_count: number;
+    revelation_place: string | null;
+    status: SurahStatus;
+  };
+  const sd = surahData as unknown as SurahRow | null;
+
+  // Ayahs + current translation (LEFT JOIN through segments).
+  const { data: ayahData } = await supabase
+    .from("ayahs")
+    .select(`
+      ayah_number, arabic_text,
+      segments ( id, status, translation_current ( current_text ) )
+    `)
+    .eq("surah_number", surahNumber)
+    .order("ayah_number");
+  type AyahRow = {
+    ayah_number: number;
+    arabic_text: string;
+    segments: { status: Surah["status"]; translation_current: { current_text: string } | null }[] | null;
+  };
+  const rows = (ayahData ?? []) as unknown as AyahRow[];
+
+  return {
+    surah: {
+      ...mockAlFatihah.surah,
+      id: surahNumber,
+      number: surahNumber,
+      arabic: sd?.name_arabic ?? mockAlFatihah.surah.arabic,
+      transliteration: sd?.name_transliteration ?? mockAlFatihah.surah.transliteration,
+      english: sd?.name_english ?? mockAlFatihah.surah.english,
+      ayahs: sd?.ayah_count ?? rows.length,
+      revelation: (sd?.revelation_place ?? "Meccan") as Surah["revelation"],
+      status: surahStatusMap[sd?.status ?? "not_started"],
+    },
+    ayahs: rows.map((r) => {
+      const seg = r.segments?.[0];
+      return {
+        id: r.ayah_number,
+        arabic: r.arabic_text,
+        creole: seg?.translation_current?.current_text ?? "",
+        status: (seg?.status ?? "not_started") as Surah["status"],
+      };
+    }),
+  };
+}
+
 export async function getAlFatihah(): Promise<AlFatihahPayload> {
   if (!SUPABASE_ENABLED) return mockAlFatihah;
   const supabase = await createServerClient();
