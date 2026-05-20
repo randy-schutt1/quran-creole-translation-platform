@@ -1,0 +1,70 @@
+import { BookOpen, Lock } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { loginAction } from "@/lib/actions/auth";
+
+export default async function LoginPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ error?: string }>;
+}) {
+  const { error } = await searchParams;
+  return (
+    <main className="min-h-screen grid place-items-center bg-gradient-to-br from-haiti-blue via-haiti-navy to-haiti-deepest text-white p-6">
+      <div className="w-full max-w-md">
+        {/* Logo + title */}
+        <div className="text-center mb-8">
+          <div
+            className="mx-auto h-14 w-14 rounded-full grid place-items-center ring-2 ring-white/25 shadow-[0_2px_12px_rgba(212,175,55,0.45)] mb-4"
+            style={{
+              background:
+                "radial-gradient(circle at 30% 30%, #F4D78A 0%, #D4AF37 55%, #9C7A1F 100%)",
+            }}
+          >
+            <BookOpen className="h-7 w-7 text-haiti-navy" strokeWidth={2.25} />
+          </div>
+          <h1 className="text-2xl font-semibold leading-tight">
+            Haitian Creole<br />Qur&apos;an Meanings
+          </h1>
+          <p className="text-[12.5px] uppercase tracking-wider text-white/55 mt-2">
+            Translation Review Platform
+          </p>
+        </div>
+
+        {/* Card */}
+        <div className="rounded-xl bg-white/10 ring-1 ring-white/15 backdrop-blur-sm p-6 shadow-pop">
+          <h2 className="text-sm font-semibold flex items-center gap-2 mb-1">
+            <Lock className="h-4 w-4 text-gold" /> Reviewer Sign-In
+          </h2>
+          <p className="text-[12.5px] text-white/70 mb-5">
+            Enter the shared review password to continue.
+          </p>
+
+          <form action={loginAction} className="space-y-3">
+            <Input
+              type="password"
+              name="password"
+              required
+              autoFocus
+              autoComplete="current-password"
+              placeholder="Password"
+              className="bg-white text-ink placeholder:text-muted"
+            />
+            {error && (
+              <p className="text-[12.5px] text-red-200 bg-red-500/20 ring-1 ring-red-300/40 rounded-md px-3 py-2">
+                Incorrect password.
+              </p>
+            )}
+            <Button type="submit" className="w-full">
+              Sign In
+            </Button>
+          </form>
+        </div>
+
+        <p className="text-center text-[11.5px] text-white/45 mt-6">
+          Internal scholarly review platform. Not a public reader.
+        </p>
+      </div>
+    </main>
+  );
+}

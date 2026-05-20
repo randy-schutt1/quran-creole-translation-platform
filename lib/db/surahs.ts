@@ -106,7 +106,29 @@ export async function getSurahTotals(): Promise<SurahTotals> {
 export type AlFatihahPayload = typeof mockAlFatihah;
 
 export async function getAlFatihah(): Promise<AlFatihahPayload> {
-  // Real implementation would fetch ayahs + current translations for surah 1.
-  // No production Qur'an data is imported yet — always return mock.
-  return mockAlFatihah;
+  if (!SUPABASE_ENABLED) return mockAlFatihah;
+  const supabase = await createServerClient();
+  const { data, error } = await supabase
+    .from("ayahs")
+    .select("ayah_number, arabic_text")
+    .eq("surah_number", 1)
+    .order("ayah_number");
+  if (error || !data || data.length === 0) return mockAlFatihah;
+
+  type AyahRow = { ayah_number: number; arabic_text: string };
+  const rows = data as unknown as AyahRow[];
+  // Merge with mock Creole translations (we don't have real translations yet).
+  const mockByNum: Record<number, { creole: string; status: Surah["status"] }> = {};
+  for (const a of mockAlFatihah.ayahs) {
+    mockByNum[a.id] = { creole: a.creole, status: a.status };
+  }
+  return {
+    surah: mockAlFatihah.surah,
+    ayahs: rows.map((r) => ({
+      id: r.ayah_number,
+      arabic: r.arabic_text,
+      creole: mockByNum[r.ayah_number]?.creole ?? "",
+      status: mockByNum[r.ayah_number]?.status ?? ("ai_drafted" as Surah["status"]),
+    })),
+  };
 }

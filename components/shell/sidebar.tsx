@@ -14,6 +14,7 @@ import {
   Download,
   Settings,
   History,
+  Upload,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -21,6 +22,7 @@ type NavItem = { href: string; label: string; icon: React.ComponentType<{ classN
 
 const items: NavItem[] = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
+  { href: "/import", label: "Imam Import", icon: Upload },
   { href: "/surahs", label: "Surahs", icon: BookOpen },
   { href: "/review-queue", label: "Review Queue", icon: ListChecks },
   { href: "/ai-drafts", label: "AI Drafts", icon: Sparkles },

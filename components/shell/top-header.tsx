@@ -1,4 +1,5 @@
-import { Bell, Search, ChevronDown } from "lucide-react";
+import { Bell, LogOut, Search } from "lucide-react";
+import { logoutAction } from "@/lib/actions/auth";
 
 export function TopHeader() {
   return (
@@ -29,7 +30,16 @@ export function TopHeader() {
             <div className="text-[12.5px] font-semibold">Imam Reviewer</div>
             <div className="text-[10.5px] text-muted">Senior Reviewer</div>
           </div>
-          <ChevronDown className="h-3.5 w-3.5 text-slate-500" />
+          <form action={logoutAction}>
+            <button
+              type="submit"
+              aria-label="Sign out"
+              title="Sign out"
+              className="h-7 w-7 grid place-items-center rounded-full text-slate-500 hover:text-haiti-red hover:bg-white transition-colors"
+            >
+              <LogOut className="h-3.5 w-3.5" />
+            </button>
+          </form>
         </div>
       </div>
     </header>

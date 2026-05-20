@@ -1,34 +1,45 @@
 // middleware.ts
 //
-// Root middleware. Refreshes Supabase auth cookies and guards routes.
+// Two things on every request:
+//   1. Refresh Supabase cookies (if Supabase is configured) so server
+//      components see fresh auth state.
+//   2. Enforce the shared-password gate: anyone without the signed
+//      qctp_auth cookie is redirected to /login.
 
 import { type NextRequest, NextResponse } from "next/server";
 import { updateSession } from "@/lib/supabase/middleware";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
+import { AUTH_COOKIE_NAME, gateEnabled, verifyCookie } from "@/lib/auth/gate";
 
 const PUBLIC_PATHS = ["/login", "/auth", "/api/auth"];
 
 export async function middleware(request: NextRequest) {
-  const response = await updateSession(request);
+  const response = SUPABASE_ENABLED
+    ? await updateSession(request)
+    : NextResponse.next({ request });
+
   const { pathname } = request.nextUrl;
 
-  // When Supabase isn't configured (mock mode), don't enforce auth — the app
-  // is meant to be browsable end-to-end with mock data.
-  if (!SUPABASE_ENABLED) return response;
-
-  // Public paths are always allowed.
+  // Public paths bypass the gate.
   if (PUBLIC_PATHS.some((p) => pathname.startsWith(p))) return response;
 
-  // For now the guard is a soft check: only enforce on app routes once a
-  // login flow exists. The Supabase user is read via getUser() inside
-  // updateSession() — when a real session is required, redirect here.
-  // Intentionally permissive until /login is built.
+  // If the gate isn't configured (no APP_PASSWORD), allow through — mock mode.
+  if (!gateEnabled()) return response;
+
+  // Otherwise check the signed auth cookie.
+  const cookie = request.cookies.get(AUTH_COOKIE_NAME)?.value;
+  if (!verifyCookie(cookie)) {
+    const url = request.nextUrl.clone();
+    url.pathname = "/login";
+    url.search = "";
+    return NextResponse.redirect(url);
+  }
+
   return response;
 }
 
 export const config = {
   matcher: [
-    // Run on all routes except static files + Next internals.
     "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|woff|woff2)$).*)",
   ],
 };
