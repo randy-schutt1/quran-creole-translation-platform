@@ -10,7 +10,7 @@ export async function loginAction(formData: FormData) {
     redirect("/login?error=1");
   }
   const cookieStore = await cookies();
-  cookieStore.set(AUTH_COOKIE_NAME, signCookie(), {
+  cookieStore.set(AUTH_COOKIE_NAME, await signCookie(), {
     httpOnly: true,
     sameSite: "lax",
     secure: process.env.NODE_ENV === "production",

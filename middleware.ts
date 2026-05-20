@@ -28,7 +28,8 @@ export async function middleware(request: NextRequest) {
 
   // Otherwise check the signed auth cookie.
   const cookie = request.cookies.get(AUTH_COOKIE_NAME)?.value;
-  if (!verifyCookie(cookie)) {
+  const ok = await verifyCookie(cookie);
+  if (!ok) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
     url.search = "";
