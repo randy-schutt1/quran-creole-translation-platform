@@ -9,13 +9,21 @@ import { requestAIDraft } from "@/lib/actions/ai";
 export function AIGenerateButton({
   defaultSurah = 1,
   defaultAyah = 1,
+  modelCandidates = [],
+  defaultModel,
+  defaultTemperature = 0.3,
 }: {
   defaultSurah?: number;
   defaultAyah?: number;
+  modelCandidates?: string[];
+  defaultModel?: string;
+  defaultTemperature?: number;
 }) {
   const [pending, startTransition] = useTransition();
   const [surah, setSurah] = useState(defaultSurah);
   const [ayah, setAyah] = useState(defaultAyah);
+  const [model, setModel] = useState(defaultModel ?? modelCandidates[0] ?? "");
+  const [temperature, setTemperature] = useState(defaultTemperature);
   const [result, setResult] = useState<
     | { ok: true; message: string; suggestedText: string }
     | { ok: false; message: string }
@@ -26,7 +34,12 @@ export function AIGenerateButton({
     e.preventDefault();
     setResult(null);
     startTransition(async () => {
-      const r = await requestAIDraft({ surahNumber: surah, ayahNumber: ayah });
+      const r = await requestAIDraft({
+        surahNumber: surah,
+        ayahNumber: ayah,
+        model: model || undefined,
+        temperature,
+      });
       if (r.ok) {
         setResult({ ok: true, message: r.message, suggestedText: r.suggestedText ?? "" });
       } else {
@@ -37,7 +50,7 @@ export function AIGenerateButton({
 
   return (
     <form onSubmit={onSubmit} className="space-y-3">
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid grid-cols-1 md:grid-cols-6 gap-3">
         <div>
           <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
             Surah
@@ -60,6 +73,40 @@ export function AIGenerateButton({
             min={1}
             value={ayah}
             onChange={(e) => setAyah(Math.max(1, Number(e.target.value) || 1))}
+            required
+          />
+        </div>
+        <div className="md:col-span-2">
+          <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
+            Model
+          </label>
+          <input
+            list="ai-model-candidates"
+            value={model}
+            onChange={(e) => setModel(e.target.value)}
+            className="flex h-10 w-full rounded-md border border-line bg-white px-3 py-2 text-sm"
+            placeholder="openai/gpt-4o"
+          />
+          <datalist id="ai-model-candidates">
+            {modelCandidates.map((m) => (
+              <option key={m} value={m} />
+            ))}
+          </datalist>
+        </div>
+        <div>
+          <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
+            Temp
+          </label>
+          <Input
+            type="number"
+            min={0}
+            max={2}
+            step={0.1}
+            value={temperature}
+            onChange={(e) => {
+              const n = Number(e.target.value);
+              setTemperature(Number.isFinite(n) ? Math.max(0, Math.min(2, n)) : 0.3);
+            }}
             required
           />
         </div>

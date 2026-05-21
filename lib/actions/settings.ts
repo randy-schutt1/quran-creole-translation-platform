@@ -72,8 +72,18 @@ export async function updateSetting(
     };
   }
 
-  let stored: unknown = value;
+  let stored: unknown = value.trim();
   if (key === "public_reader_enabled") stored = value === "true";
+  if (key === "ai_temperature") {
+    const n = Number(value);
+    if (!Number.isFinite(n) || n < 0 || n > 2) {
+      return { ok: false, message: "AI temperature must be a number from 0 to 2." };
+    }
+    stored = String(n);
+  }
+  if (key === "ai_provider" && !["openrouter", "vercel_ai_gateway"].includes(value.trim())) {
+    return { ok: false, message: "AI provider must be openrouter or vercel_ai_gateway." };
+  }
 
   const { error } = await svc
     .from("settings")

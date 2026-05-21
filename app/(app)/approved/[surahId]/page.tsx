@@ -8,7 +8,6 @@ import {
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { getSurahs, getSurahAyahs } from "@/lib/db";
 import { getSurahDetail } from "@/lib/db/surahs";
 import { BookmarkButton } from "@/components/shared/bookmark-button";

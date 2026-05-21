@@ -8,7 +8,7 @@
 
 import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import { requireRole } from "@/lib/auth/roles";
 import { recordAudit } from "@/lib/audit";
 import type { ExportFormat, ExportType } from "@/types/database";
@@ -26,7 +26,7 @@ export async function requestExport(input: RequestExportInput) {
   let exportId: string | null = null;
 
   if (SUPABASE_ENABLED) {
-    const supabase = await createServerClient();
+    const supabase = createServiceRoleClient();
     const { data, error } = await supabase
       .from("exports")
       .insert({

@@ -8,6 +8,10 @@ import { resolveSegmentForAyah, listSegmentVersions } from "@/lib/db/segment";
 import { AIGenerateButton } from "@/components/shared/ai-generate-button";
 import { SendToReviewButton } from "@/components/shared/send-to-review-button";
 import { AIInspector } from "@/components/shared/ai-inspector";
+import {
+  getAIModelCandidates,
+  resolveAITextGenerationConfig,
+} from "@/lib/ai/provider";
 
 export const dynamic = "force-dynamic";
 
@@ -20,7 +24,11 @@ export default async function AIDraftsPage({
   const surahNumber = Math.max(1, Math.min(114, Number(surahParam) || 1));
   const ayahNumber = Math.max(1, Number(ayahParam) || 1);
 
-  const surahPayload = await getSurahAyahs(surahNumber);
+  const [surahPayload, modelCandidates, aiConfig] = await Promise.all([
+    getSurahAyahs(surahNumber),
+    getAIModelCandidates(),
+    resolveAITextGenerationConfig(),
+  ]);
   const ayahs = surahPayload.ayahs;
   const selected =
     ayahs.find((a) => a.id === ayahNumber) ?? ayahs[0] ?? null;
@@ -40,9 +48,15 @@ export default async function AIDraftsPage({
 
       <SectionCard
         title={<span className="inline-flex items-center gap-2"><Sparkles className="h-4 w-4 text-purple-accent" /> Generate AI Draft</span>}
-        subtitle="Pick a surah + ayah. The Arabic source is fetched from the database, sent to the AI Gateway, and the Haitian Creole result is saved as both an ai_suggestion and a translation_versions row."
+        subtitle={`Pick a surah + ayah. Drafts use ${aiConfig.provider}; choose a model per run to compare outputs without code changes.`}
       >
-        <AIGenerateButton defaultSurah={surahNumber} defaultAyah={ayahNumber} />
+        <AIGenerateButton
+          defaultSurah={surahNumber}
+          defaultAyah={ayahNumber}
+          modelCandidates={modelCandidates}
+          defaultModel={aiConfig.model}
+          defaultTemperature={aiConfig.temperature}
+        />
       </SectionCard>
 
       <div className="grid grid-cols-1 xl:grid-cols-5 gap-6">
@@ -128,6 +142,9 @@ export default async function AIDraftsPage({
                 latestAIText={latestAIVersion?.haitianCreoleText ?? ""}
                 latestAIVersionNumber={latestAIVersion?.versionNumber ?? null}
                 currentText={resolved?.currentText ?? null}
+                modelCandidates={modelCandidates}
+                defaultModel={aiConfig.model}
+                defaultTemperature={aiConfig.temperature}
               />
             </SectionCard>
           ) : (

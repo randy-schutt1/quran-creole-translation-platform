@@ -6,6 +6,163 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-21 — Protected maintenance and hidden destructive controls
+
+**What was changed**
+
+- Removed the visible Danger Zone card from `/admin`.
+- Added `/admin/system/maintenance` as an intentionally non-navigation maintenance route.
+- Kept cache clearing available as a safe maintenance action.
+- Kept reviewer-generated data reset, but added backup/export acknowledgment and exact typed confirmation: `RESET REVIEWER DATA`.
+- Removed full project deletion from the UI. The server action remains disabled unless `ENABLE_HARD_PROJECT_DELETE=true` is set and still requires exact confirmation plus backup acknowledgment.
+- Added smoke tests proving `/admin` hides destructive controls and the maintenance reset button stays disabled until both safeguards are satisfied.
+
+**Why it was changed**
+
+The project contains sacred-text translation work and append-only review history. Destructive controls should not be easy to discover or accidentally activate from the normal Admin workflow.
+
+**Files modified**
+
+- `app/(app)/admin/page.tsx`
+- `app/(app)/admin/system/maintenance/page.tsx`
+- `components/shared/danger-zone.tsx`
+- `lib/actions/admin.ts`
+- `.env.example`
+- `SECURITY.md`
+- `CHANGELOG.md`
+- `tests/e2e/golden-paths.spec.ts`
+- `BUILD_NOTES.md`
+
+**Requirements referenced**
+
+- `AGENTS.md` §17, §22, §23: durable, traceable, documented maintenance.
+- `03_TECHNICAL_REQUIREMENTS.md` §7 and §11: admin operations and auditability.
+- `02_FUNCTIONAL_REQUIREMENTS.md` §17.16: Danger Zone actions require confirmation and should be restricted.
+
+**Design image referenced**
+
+- `Design/12. Admin : Settings.png` — destructive controls were intentionally removed from the main Admin surface to reduce accidental access.
+
+**Known issues**
+
+- This is UI and server-action hardening, not a substitute for per-user Supabase Auth roles. A future super-admin-only permission should gate `/admin/system/maintenance` when real user roles are fully enforced.
+
+**Next recommended step**
+
+- After deploying, bookmark `/admin/system/maintenance` only for the owner/super-admin and keep `ENABLE_HARD_PROJECT_DELETE=false` unless doing an intentional disaster-recovery drill.
+
+---
+
+## 2026-05-21 — AI provider configurability and workflow hardening
+
+**What was changed**
+
+- Added a server-only AI provider layer with OpenRouter as the default provider.
+- Added `lib/ai/prompts.ts`, `lib/ai/openrouter.ts`, and `lib/ai/provider.ts` so prompt text, provider calls, and model resolution are separated.
+- AI Drafts now supports per-run model and temperature overrides from the UI, with candidate models read from settings.
+- Admin settings now exposes `ai_provider`, `ai_model`, `ai_model_candidates`, and `ai_temperature`.
+- Added `supabase/migrations/0006_current_version_rpc.sql` with `quran_ht.set_current_translation_version(...)` so current-version promotion is atomic in the database.
+- Updated Save Draft, AI draft promotion, and generic translation-version creation to use the current-version RPC.
+- Added `AI_PROMPTS.md` and `SECURITY.md`.
+
+**Why it was changed**
+
+The owner wants to add an OpenRouter API key and compare models without code churn. The app now keeps the API key in environment variables, keeps model choices in editable settings, stores provider/model/prompt metadata with every AI suggestion, and preserves the human-review workflow.
+
+**Files modified**
+
+- `app/(app)/ai-drafts/page.tsx`
+- `components/shared/ai-generate-button.tsx`
+- `components/shared/ai-inspector.tsx`
+- `components/shared/settings-editor.tsx`
+- `lib/actions/ai.ts`
+- `lib/actions/import.ts`
+- `lib/actions/settings.ts`
+- `lib/actions/translation.ts`
+- `lib/settings/keys.ts`
+- `supabase/migrations/0003_seed.sql`
+- `supabase/migrations/0006_current_version_rpc.sql`
+- `.env.example`
+- `AI_PROMPTS.md`
+- `SECURITY.md`
+- `BUILD_NOTES.md`
+
+**Requirements referenced**
+
+- `AGENTS.md` §8 and §16: AI may draft/suggest but never approve; AI calls should be centralized and prompt/version metadata stored.
+- `03_TECHNICAL_REQUIREMENTS.md` §3, §9, §12: append-only versions, AI metadata, server-side secrets.
+- `02_FUNCTIONAL_REQUIREMENTS.md` §5: status/audit traceability.
+
+**Design image referenced**
+
+- `Design/5. AI Draft Workspace.png`
+- `Design/12. Admin : Settings.png`
+
+**Known issues**
+
+- `0006_current_version_rpc.sql` must be applied to the live Supabase project before Save Draft / Promote AI Draft can use the atomic RPC in production.
+- OpenRouter generation requires `OPENROUTER_API_KEY` in `.env.local` or deployment secrets. The key is intentionally not stored in app settings.
+- The model candidate defaults are starter values and should be adjusted after checking cost/quality for the models you want to compare.
+
+**Next recommended step**
+
+- Add your OpenRouter key, apply migration `0006_current_version_rpc.sql`, then test a small model comparison on one non-final ayah before generating larger batches.
+
+---
+
+## 2026-05-21 — Production-readiness bug sweep
+
+**What was changed**
+
+- Fixed shared-password sessions when Supabase is configured: `requireRole()` now recognizes a valid signed gate cookie and actor label, so reviewer/admin server actions do not fail with "Not authenticated" in the current deployment model.
+- Moved review, unlock, export, and generic translation-version writes to the server-only service-role client after role validation. This matches the existing shared-gate architecture while keeping audit logging intact.
+- Fixed current-version saving so `translation_current.current_version_id` is populated with the inserted version id immediately instead of attempting a not-null-violating placeholder write.
+- Fixed AI draft promotion to use the schema-approved `ai_suggestions.status = 'sent_to_review'` value.
+- Fixed `createTranslationVersion()` current-version swaps by demoting existing current rows before inserting a new current row, avoiding the partial unique index conflict.
+- Added missing production auth/AI variables to `.env.example`.
+- Fixed the Playwright harness to load `.env.local` and call the export endpoint from the logged-in browser context.
+- Removed two unused imports that caused lint warnings.
+
+**Why it was changed**
+
+The app currently combines a shared-password gate with optional Supabase Auth. Several live Supabase write paths still assumed a Supabase-authenticated `auth.uid()`, which would block production reviewer actions for shared-password users. The versioning fixes preserve append-only history while making the "current version" pointer reliable.
+
+**Files modified**
+
+- `lib/auth/roles.ts`
+- `lib/actions/review.ts`
+- `lib/actions/exports.ts`
+- `lib/actions/translation.ts`
+- `lib/actions/import.ts`
+- `lib/actions/ai.ts`
+- `app/(app)/admin/page.tsx`
+- `app/(app)/approved/[surahId]/page.tsx`
+- `.env.example`
+- `playwright.config.ts`
+- `tests/e2e/golden-paths.spec.ts`
+- `BUILD_NOTES.md`
+
+**Requirements referenced**
+
+- `AGENTS.md` §8-§10: AI cannot approve, human approval must be preserved, and meaningful edits create versions.
+- `03_TECHNICAL_REQUIREMENTS.md` §7, §9, §11: role checks, version/current tables, RLS/service-role boundaries.
+- `02_FUNCTIONAL_REQUIREMENTS.md` §5: status changes and auditability.
+
+**Design image referenced**
+
+- No visual layout changes were made. Approved Option 1 screenshots remain the visual reference set.
+
+**Known issues**
+
+- Shared-password users are treated as admin/reviewer/translator until full Supabase role assignment is enforced. This is consistent with the current app gate but should be replaced by per-user Supabase Auth before broad multi-user production use.
+- `translation_versions` current swaps are still multi-statement writes rather than a database RPC transaction. For a small internal reviewer workflow this is acceptable, but a future migration should add a single `set_current_translation_version()` SQL function for stronger concurrency guarantees.
+
+**Next recommended step**
+
+- Run the full smoke suite with a live Supabase project configured, including saving two drafts for the same ayah, approving the current version, promoting an AI draft, and generating an export.
+
+---
+
 ## 2026-05-21 — Frontend QA and interaction polish
 
 **What was changed**

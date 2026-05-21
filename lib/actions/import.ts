@@ -156,7 +156,7 @@ async function writeTranslationVersion(
   }
 
   // 5) Insert the new version.
-  const { error: insErr } = await svc.from("translation_versions").insert({
+  const { data: insertedVersion, error: insErr } = await svc.from("translation_versions").insert({
     segment_id: segmentId,
     version_number: versionNumber,
     source_type: input.sourceType,
@@ -164,33 +164,25 @@ async function writeTranslationVersion(
     translator_notes: input.translatorNotes ?? null,
     change_reason: input.changeReason,
     is_current: markCurrent,
-  });
+  }).select("id").single();
   if (insErr) {
     return { ok: false, message: `Version insert failed: ${insErr.message}` };
   }
+  if (!insertedVersion) {
+    return { ok: false, message: "Version insert failed: missing inserted version id." };
+  }
+  const versionId = (insertedVersion as { id: string }).id;
 
-  // 6) Maintain translation_current denorm.
+  // 6) Maintain translation_current denorm atomically.
   if (markCurrent) {
-    await svc.from("translation_current").upsert(
-      {
-        segment_id: segmentId,
-        current_version_id: null,
-        current_text: text,
-        status: "in_review",
-      },
-      { onConflict: "segment_id" },
-    );
-    const { data: cur } = await svc
-      .from("translation_versions")
-      .select("id")
-      .eq("segment_id", segmentId)
-      .eq("version_number", versionNumber)
-      .single();
-    if (cur) {
-      await svc
-        .from("translation_current")
-        .update({ current_version_id: (cur as { id: string }).id })
-        .eq("segment_id", segmentId);
+    const { error: currentErr } = await svc.rpc("set_current_translation_version", {
+      p_segment_id: segmentId,
+      p_version_id: versionId,
+      p_status: "in_review",
+      p_updated_by: null,
+    });
+    if (currentErr) {
+      return { ok: false, message: `Current translation update failed: ${currentErr.message}` };
     }
   }
 

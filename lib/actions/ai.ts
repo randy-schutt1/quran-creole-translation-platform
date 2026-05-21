@@ -2,23 +2,25 @@
 
 // lib/actions/ai.ts
 //
-// AI draft generation via the Vercel AI Gateway (AI SDK v6).
-// The gateway lets us use a plain `"openai/gpt-4o"` provider/model string
-// and routes through Vercel's gateway for observability + model fallbacks.
+// AI draft generation through the internal provider abstraction.
+// OpenRouter is the default provider so different models can be tested by
+// changing settings or passing a one-off model override from the UI.
 
 import { revalidatePath } from "next/cache";
-import { generateText } from "ai";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { getActorLabel } from "@/lib/auth/actor";
+import { generateTranslationDraft } from "@/lib/ai/provider";
 import type { AISuggestionType } from "@/types/database";
 
 interface RequestDraftInput {
   surahNumber: number;
   ayahNumber: number;
   suggestionType?: AISuggestionType;
+  model?: string;
+  temperature?: number;
 }
 
 export interface AIDraftResult {
@@ -27,22 +29,6 @@ export interface AIDraftResult {
   suggestedText?: string;
   confidence?: number;
 }
-
-const MODEL = process.env.AI_MODEL ?? "openai/gpt-4o";
-
-const PROMPT_TEMPLATE = (arabic: string) => `You are translating the meanings of the Qur'an into clear, scholarly Haitian Creole (Kreyòl Ayisyen).
-
-Translate the following Arabic ayah into Haitian Creole. Aim for:
-- Accuracy of meaning (mâ'na), not literal word-by-word
-- Clear, natural Haitian Creole that a literate Haitian Muslim can read aloud
-- Respectful, scholarly tone — no slang
-- Keep proper names (Allah, Allah's attributes like Ar-Rahman, prophet names) transliterated, not translated
-- If a key Islamic term has no obvious Creole equivalent, transliterate and add a brief parenthetical gloss
-
-Arabic ayah:
-${arabic}
-
-Respond with ONLY the Haitian Creole translation. No commentary, no English, no quotes.`;
 
 export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftResult> {
   const { surahNumber, ayahNumber } = input;
@@ -84,22 +70,21 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
   }
   const ayah = ayahRow as { id: string; surah_id: string; arabic_text: string };
 
-  // 2) Call the AI Gateway. The AI SDK reads AI_GATEWAY_API_KEY when running
-  //    outside Vercel; on Vercel it uses the platform's OIDC binding.
-  let suggestedText: string;
+  // 2) Call the configured AI provider. OpenRouter is the default because it
+  //    makes model comparison a settings change instead of a code change.
+  let generated: Awaited<ReturnType<typeof generateTranslationDraft>>;
   try {
-    const result = await generateText({
-      model: MODEL,
-      prompt: PROMPT_TEMPLATE(ayah.arabic_text),
-      // Modest creativity; we want consistency for sacred text.
-      temperature: 0.3,
+    generated = await generateTranslationDraft({
+      arabic: ayah.arabic_text,
+      modelOverride: input.model,
+      temperatureOverride: input.temperature,
     });
-    suggestedText = (result.text ?? "").trim();
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err);
-    return { ok: false, message: `AI Gateway error: ${msg}` };
+    return { ok: false, message: `AI provider error: ${msg}` };
   }
 
+  const suggestedText = generated.text.trim();
   if (!suggestedText) {
     return { ok: false, message: "AI returned an empty response." };
   }
@@ -139,13 +124,13 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
     .insert({
       segment_id: segmentId,
       suggestion_type: input.suggestionType ?? "translation_draft",
-      provider: "vercel-ai-gateway",
-      model: MODEL,
-      prompt_version: "v1",
-      input_payload: { arabic: ayah.arabic_text },
-      output_payload: { text: suggestedText },
+      provider: generated.provider,
+      model: generated.model,
+      prompt_version: generated.promptVersion,
+      input_payload: generated.inputPayload,
+      output_payload: generated.outputPayload,
       suggested_text: suggestedText,
-      confidence: 0.85,
+      confidence: generated.confidence,
       status: "drafted",
     })
     .select("id")
@@ -167,8 +152,8 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
     version_number: versionNumber,
     source_type: "ai_generated",
     haitian_creole_text: suggestedText,
-    change_reason: `AI draft via ${MODEL}`,
-    ai_confidence: 0.85,
+    change_reason: `AI draft via ${generated.provider}:${generated.model}`,
+    ai_confidence: generated.confidence,
     is_current: false,
   });
 
@@ -182,7 +167,9 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
       ayah: ayahNumber,
       suggestionId,
       versionNumber,
-      model: MODEL,
+      provider: generated.provider,
+      model: generated.model,
+      promptVersion: generated.promptVersion,
       length: suggestedText.length,
     },
   });
@@ -192,9 +179,9 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
 
   return {
     ok: true,
-    message: `Draft generated (v${versionNumber}).`,
+    message: `Draft generated (v${versionNumber}) with ${generated.model}.`,
     suggestedText,
-    confidence: 0.85,
+    confidence: generated.confidence,
   };
 }
 
@@ -208,7 +195,7 @@ export interface PromoteResult {
  * Promote the latest ai_generated translation_versions row for the given
  * (surah, ayah) into the segment's CURRENT translation and mark the segment
  * as in_review. The ai_suggestions row(s) tied to that segment move from
- * drafted → under_review.
+ * drafted → sent_to_review.
  */
 export async function promoteAIDraftToReview(input: {
   surahNumber: number;
@@ -264,32 +251,18 @@ export async function promoteAIDraftToReview(input: {
   if (!ver) return { ok: false, message: "No AI draft found for this ayah yet." };
   const v = ver as { id: string; version_number: number; haitian_creole_text: string };
 
-  // Demote previous current, then mark this one current.
-  await svc
-    .from("translation_versions")
-    .update({ is_current: false })
-    .eq("segment_id", segmentId)
-    .eq("is_current", true);
-  await svc.from("translation_versions").update({ is_current: true }).eq("id", v.id);
+  const { error: currentErr } = await svc.rpc("set_current_translation_version", {
+    p_segment_id: segmentId,
+    p_version_id: v.id,
+    p_status: "in_review",
+    p_updated_by: null,
+  });
+  if (currentErr) return { ok: false, message: `Current translation update failed: ${currentErr.message}` };
 
-  // Update translation_current denorm.
-  await svc.from("translation_current").upsert(
-    {
-      segment_id: segmentId,
-      current_version_id: v.id,
-      current_text: v.haitian_creole_text,
-      status: "in_review",
-    },
-    { onConflict: "segment_id" },
-  );
-
-  // Segment status → in_review.
-  await svc.from("segments").update({ status: "in_review" }).eq("id", segmentId);
-
-  // Mark all drafted suggestions for this segment as under_review.
+  // Mark all drafted suggestions for this segment as sent_to_review.
   await svc
     .from("ai_suggestions")
-    .update({ status: "under_review" })
+    .update({ status: "sent_to_review" })
     .eq("segment_id", segmentId)
     .eq("status", "drafted");
 

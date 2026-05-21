@@ -14,6 +14,9 @@ interface Props {
   latestAIText: string;
   latestAIVersionNumber: number | null;
   currentText: string | null;
+  modelCandidates?: string[];
+  defaultModel?: string;
+  defaultTemperature?: number;
 }
 
 export function AIInspector({
@@ -22,9 +25,14 @@ export function AIInspector({
   latestAIText,
   latestAIVersionNumber,
   currentText,
+  modelCandidates = [],
+  defaultModel,
+  defaultTemperature = 0.3,
 }: Props) {
   const router = useRouter();
   const [draft, setDraft] = useState(latestAIText || currentText || "");
+  const [model, setModel] = useState(defaultModel ?? modelCandidates[0] ?? "");
+  const [temperature, setTemperature] = useState(defaultTemperature);
   const [savePending, startSave] = useTransition();
   const [regenPending, startRegen] = useTransition();
   const [status, setStatus] = useState<null | "ok" | "error">(null);
@@ -55,7 +63,12 @@ export function AIInspector({
     setStatus(null);
     setMessage("");
     startRegen(async () => {
-      const r = await requestAIDraft({ surahNumber, ayahNumber });
+      const r = await requestAIDraft({
+        surahNumber,
+        ayahNumber,
+        model: model || undefined,
+        temperature,
+      });
       if (!r.ok) {
         setStatus("error");
         setMessage(r.message);
@@ -85,6 +98,43 @@ export function AIInspector({
         <div className="mt-1.5 text-[11.5px] text-muted">
           Latest AI version: {latestAIVersionNumber ? `v${latestAIVersionNumber}` : "—"} ·
           Current text: {currentText ? "set" : "none"}
+        </div>
+      </div>
+
+      <div className="mt-4 grid grid-cols-1 sm:grid-cols-[1fr_96px] gap-3">
+        <div>
+          <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
+            Test model
+          </label>
+          <input
+            list="ai-inspector-model-candidates"
+            value={model}
+            onChange={(e) => setModel(e.target.value)}
+            className="flex h-10 w-full rounded-md border border-line bg-white px-3 py-2 text-sm"
+            placeholder="openai/gpt-4o"
+          />
+          <datalist id="ai-inspector-model-candidates">
+            {modelCandidates.map((m) => (
+              <option key={m} value={m} />
+            ))}
+          </datalist>
+        </div>
+        <div>
+          <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
+            Temp
+          </label>
+          <input
+            type="number"
+            min={0}
+            max={2}
+            step={0.1}
+            value={temperature}
+            onChange={(e) => {
+              const n = Number(e.target.value);
+              setTemperature(Number.isFinite(n) ? Math.max(0, Math.min(2, n)) : 0.3);
+            }}
+            className="flex h-10 w-full rounded-md border border-line bg-white px-3 py-2 text-sm"
+          />
         </div>
       </div>
 

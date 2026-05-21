@@ -6,6 +6,8 @@
 import "server-only";
 import { createServerClient } from "@/lib/supabase/server";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
+import { AUTH_COOKIE_NAME, gateEnabled, verifyCookie } from "@/lib/auth/gate";
+import { getActorLabel } from "@/lib/auth/actor";
 import type { RoleName } from "@/types/database";
 
 export interface SessionInfo {
@@ -27,6 +29,27 @@ const MOCK_SESSION: SessionInfo = {
   isMockMode: true,
 };
 
+async function getSharedGateSession(): Promise<SessionInfo | null> {
+  if (!gateEnabled()) return null;
+  try {
+    const { cookies } = await import("next/headers");
+    const cookieStore = await cookies();
+    const ok = await verifyCookie(cookieStore.get(AUTH_COOKIE_NAME)?.value);
+    if (!ok) return null;
+    const actor = await getActorLabel();
+    return {
+      userId: null,
+      email: "shared-gate@local",
+      displayName: actor ?? "Shared Gate Reviewer",
+      roles: ["admin", "reviewer", "translator"],
+      isAuthenticated: true,
+      isMockMode: false,
+    };
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Returns the current session + roles. In mock mode (no Supabase env),
  * returns a permissive admin/reviewer/translator session so the UI is
@@ -38,6 +61,8 @@ export async function getSession(): Promise<SessionInfo> {
   const supabase = await createServerClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) {
+    const sharedGateSession = await getSharedGateSession();
+    if (sharedGateSession) return sharedGateSession;
     return { userId: null, email: null, displayName: null, roles: [], isAuthenticated: false, isMockMode: false };
   }
 

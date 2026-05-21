@@ -37,8 +37,25 @@ test("admin → audit log page loads", async ({ page }) => {
   await expect(page.getByText("Audit Logs")).toBeVisible();
 });
 
-test("export endpoint returns a PDF", async ({ request }) => {
-  const r = await request.get("/api/export?type=glossary&format=csv");
+test("admin page hides destructive maintenance controls", async ({ page }) => {
+  await page.goto("/admin");
+  await expect(page.getByText("Danger Zone")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: /reset reviewer data/i })).toHaveCount(0);
+});
+
+test("maintenance reset requires backup acknowledgement and typed phrase", async ({ page }) => {
+  await page.goto("/admin/system/maintenance");
+  await expect(page.getByText("Protected Maintenance Area")).toBeVisible();
+  const resetButton = page.getByRole("button", { name: /reset reviewer data/i });
+  await expect(resetButton).toBeDisabled();
+  await page.getByLabel(/type reset reviewer data/i).fill("RESET REVIEWER DATA");
+  await expect(resetButton).toBeDisabled();
+  await page.getByLabel(/backup\/export/i).check();
+  await expect(resetButton).toBeEnabled();
+});
+
+test("export endpoint returns a CSV", async ({ page }) => {
+  const r = await page.request.get("/api/export?type=glossary&format=csv");
   expect(r.ok()).toBeTruthy();
   expect(r.headers()["content-type"]).toContain("text/csv");
 });

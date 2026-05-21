@@ -8,7 +8,7 @@
 
 import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient, createServiceRoleClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import { requireRole } from "@/lib/auth/roles";
 import { recordAudit } from "@/lib/audit";
 import type { TranslationSourceType } from "@/types/database";
@@ -30,7 +30,7 @@ export async function createTranslationVersion(input: CreateVersionInput) {
   let versionNumber = 1;
 
   if (SUPABASE_ENABLED) {
-    const supabase = await createServerClient();
+    const supabase = createServiceRoleClient();
 
     // Compute next version number for this segment (caller could pass it, but
     // doing it server-side avoids races for the common case).
@@ -62,14 +62,13 @@ export async function createTranslationVersion(input: CreateVersionInput) {
     newVersionId = (data as { id: string }).id;
 
     if (input.setCurrent) {
-      // Use service role so the partial unique index swap can run as a
-      // privileged update (mark previous current=false, then set new=true).
-      const svc = createServiceRoleClient();
-      await svc
-        .from("translation_versions")
-        .update({ is_current: false })
-        .eq("segment_id", input.segmentId)
-        .neq("id", newVersionId);
+      const { error: currentErr } = await supabase.rpc("set_current_translation_version", {
+        p_segment_id: input.segmentId,
+        p_version_id: newVersionId,
+        p_status: "in_review",
+        p_updated_by: session.userId,
+      });
+      if (currentErr) throw new Error(`current version update failed: ${currentErr.message}`);
     }
   }
 
@@ -105,7 +104,7 @@ export async function restoreTranslationVersion(input: RestoreVersionInput) {
   const session = await requireRole("admin", "reviewer", "translator");
 
   if (SUPABASE_ENABLED) {
-    const supabase = await createServerClient();
+    const supabase = createServiceRoleClient();
     const { data: src, error: readErr } = await supabase
       .from("translation_versions")
       .select("haitian_creole_text, translator_notes")

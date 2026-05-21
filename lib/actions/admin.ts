@@ -15,6 +15,14 @@ export interface AdminResult {
   message: string;
 }
 
+interface ConfirmedDangerInput {
+  confirmation: string;
+  backupAcknowledged: boolean;
+}
+
+const RESET_CONFIRMATION = "RESET REVIEWER DATA";
+const DELETE_CONFIRMATION = "DELETE PROJECT DATA";
+
 const ALL_PATHS = [
   "/dashboard",
   "/surahs",
@@ -46,7 +54,23 @@ export async function clearCacheAction(): Promise<AdminResult> {
  * suggestions, segments) but KEEP the 114 surahs + 6,236 seeded ayahs,
  * the roles list, settings, and audit history. Useful when wiping test data.
  */
-export async function resetSystemAction(): Promise<AdminResult> {
+export async function resetSystemAction(input: ConfirmedDangerInput): Promise<AdminResult> {
+  if (input.confirmation !== RESET_CONFIRMATION || !input.backupAcknowledged) {
+    await recordAudit({
+      actorId: null,
+      action: "admin_system_reset_blocked",
+      objectType: "system",
+      metadata: {
+        backupAcknowledged: input.backupAcknowledged,
+        confirmationMatched: input.confirmation === RESET_CONFIRMATION,
+      },
+    });
+    return {
+      ok: false,
+      message: `Type ${RESET_CONFIRMATION} and confirm that a backup/export exists before resetting.`,
+    };
+  }
+
   if (!SUPABASE_ENABLED) {
     return { ok: false, message: "Supabase not configured — nothing to reset." };
   }
@@ -78,7 +102,7 @@ export async function resetSystemAction(): Promise<AdminResult> {
     actorId: null,
     action: "admin_system_reset",
     objectType: "system",
-    metadata: { cleared: counts },
+    metadata: { cleared: counts, confirmation: input.confirmation, backupAcknowledged: true },
   });
   return {
     ok: true,
@@ -93,7 +117,35 @@ export async function resetSystemAction(): Promise<AdminResult> {
  * roles, and settings. Project goes back to its post-migration empty state.
  * Audit logs are preserved.
  */
-export async function deleteProjectDataAction(): Promise<AdminResult> {
+export async function deleteProjectDataAction(input: ConfirmedDangerInput): Promise<AdminResult> {
+  if (process.env.ENABLE_HARD_PROJECT_DELETE !== "true") {
+    await recordAudit({
+      actorId: null,
+      action: "admin_project_data_delete_blocked",
+      objectType: "system",
+      metadata: { reason: "ENABLE_HARD_PROJECT_DELETE is not true" },
+    });
+    return {
+      ok: false,
+      message: "Hard project delete is disabled. Set ENABLE_HARD_PROJECT_DELETE=true server-side to allow it.",
+    };
+  }
+  if (input.confirmation !== DELETE_CONFIRMATION || !input.backupAcknowledged) {
+    await recordAudit({
+      actorId: null,
+      action: "admin_project_data_delete_blocked",
+      objectType: "system",
+      metadata: {
+        backupAcknowledged: input.backupAcknowledged,
+        confirmationMatched: input.confirmation === DELETE_CONFIRMATION,
+      },
+    });
+    return {
+      ok: false,
+      message: `Type ${DELETE_CONFIRMATION} and confirm that a backup/export exists before deleting.`,
+    };
+  }
+
   if (!SUPABASE_ENABLED) {
     return { ok: false, message: "Supabase not configured — nothing to delete." };
   }
@@ -130,7 +182,7 @@ export async function deleteProjectDataAction(): Promise<AdminResult> {
     actorId: null,
     action: "admin_project_data_deleted",
     objectType: "system",
-    metadata: { cleared: counts },
+    metadata: { cleared: counts, confirmation: input.confirmation, backupAcknowledged: true },
   });
   return {
     ok: true,

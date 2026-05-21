@@ -10,8 +10,6 @@ import {
   Cog,
   Activity,
   HardDrive,
-  AlertTriangle,
-  Trash2,
 } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
@@ -19,7 +17,6 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { SettingsEditor } from "@/components/shared/settings-editor";
 import { getEditableSettings } from "@/lib/actions/settings";
-import { DangerZone } from "@/components/shared/danger-zone";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 
@@ -173,13 +170,6 @@ export default async function AdminPage() {
             <SettingsEditor rows={settings} />
           </SectionCard>
 
-          <SectionCard
-            className="bg-red-50/60 border-red-200"
-            title={<span className="inline-flex items-center gap-2 text-haiti-red"><AlertTriangle className="h-4 w-4" /> Danger Zone</span>}
-            subtitle="Irreversible and project-wide actions. Use with extreme care."
-          >
-            <DangerZone />
-          </SectionCard>
         </div>
 
         <div className="space-y-6">

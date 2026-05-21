@@ -15,7 +15,7 @@
 
 import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import { requireRole, getSession } from "@/lib/auth/roles";
 import { recordAudit } from "@/lib/audit";
 import type {
@@ -40,7 +40,7 @@ async function transition(
   const session = await requireRole("admin", "reviewer");
 
   if (SUPABASE_ENABLED) {
-    const supabase = await createServerClient();
+    const supabase = createServiceRoleClient();
     const { error: approvalErr } = await supabase.from("approvals").insert({
       segment_id: input.segmentId,
       version_id: input.versionId,
@@ -98,7 +98,7 @@ export async function unlockSegment(input: ReviewActionInput & { reason: string 
   const session = await requireRole("admin");
 
   if (SUPABASE_ENABLED) {
-    const supabase = await createServerClient();
+    const supabase = createServiceRoleClient();
     const { error } = await supabase
       .from("segments")
       .update({ status: "approved" satisfies SegmentStatus })

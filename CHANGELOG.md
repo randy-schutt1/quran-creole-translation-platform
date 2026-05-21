@@ -35,10 +35,10 @@ addressed in full.
 - **Mobile reviewer** (`/m/review`) now loads real DB data and wires
   Approve/Reject to the actual segment/version uuids.
 - **AI Drafts inspector** Edit Draft + Regenerate are wired (above).
-- **Admin Danger Zone** now performs real actions:
-  `clearCacheAction` (revalidate all routes), `resetSystemAction` (wipe
-  reviewer-generated tables, keep surahs/ayahs/roles), and
-  `deleteProjectDataAction` (full project wipe — audit preserved).
+- **Admin destructive maintenance** is no longer visible on the main Admin
+  page. Cache clearing and reviewer-data reset now live under the protected
+  `/admin/system/maintenance` route. Reset requires backup acknowledgment and
+  exact typed confirmation. Full project delete is no longer exposed in the UI.
 - **Admin Platform Configuration** cards are real anchor links with live
   row counts; two new sub-pages `/admin/audit` (searchable audit log)
   and `/admin/users` (profiles + roles).

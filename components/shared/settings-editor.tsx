@@ -29,7 +29,7 @@ function SettingInput({ row }: RowProps) {
 
   const dirty = value !== row.value;
 
-  if (row.key === "public_reader_enabled") {
+  if (row.key === "public_reader_enabled" || row.key === "ai_provider") {
     return (
       <div className="flex items-start gap-3 py-2">
         <div className="flex-1 min-w-0">
@@ -41,8 +41,17 @@ function SettingInput({ row }: RowProps) {
           value={value}
           onChange={(e) => setValue(e.target.value)}
         >
-          <option value="false">false</option>
-          <option value="true">true</option>
+          {row.key === "public_reader_enabled" ? (
+            <>
+              <option value="false">false</option>
+              <option value="true">true</option>
+            </>
+          ) : (
+            <>
+              <option value="openrouter">openrouter</option>
+              <option value="vercel_ai_gateway">vercel_ai_gateway</option>
+            </>
+          )}
         </select>
         <Button size="sm" variant="outline" onClick={onSave} disabled={!dirty || pending}>
           <Save className="h-3.5 w-3.5" /> {pending ? "Saving…" : "Save"}
