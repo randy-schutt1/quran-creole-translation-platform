@@ -66,6 +66,54 @@ export async function getSurah(id: string | number): Promise<Surah | undefined> 
   return all.find((s) => String(s.id) === String(id)) ?? all[0];
 }
 
+export interface SurahDetail {
+  surahNumber: number;
+  arabic: string;
+  english: string;
+  transliteration: string;
+  revelationPlace: string | null;
+  ayahCount: number;
+  status: SurahStatus;
+  juzStart: number | null;
+  juzEnd: number | null;
+  updatedAt: string | null;
+}
+
+export async function getSurahDetail(surahNumber: number): Promise<SurahDetail | null> {
+  if (!SUPABASE_ENABLED) return null;
+  const supabase = createServiceRoleClient();
+  const { data } = await supabase
+    .from("surahs")
+    .select("surah_number, name_arabic, name_english, name_transliteration, revelation_place, ayah_count, status, juz_start, juz_end, updated_at")
+    .eq("surah_number", surahNumber)
+    .maybeSingle();
+  if (!data) return null;
+  const d = data as unknown as {
+    surah_number: number;
+    name_arabic: string;
+    name_english: string;
+    name_transliteration: string;
+    revelation_place: string | null;
+    ayah_count: number;
+    status: SurahStatus;
+    juz_start: number | null;
+    juz_end: number | null;
+    updated_at: string | null;
+  };
+  return {
+    surahNumber: d.surah_number,
+    arabic: d.name_arabic,
+    english: d.name_english,
+    transliteration: d.name_transliteration,
+    revelationPlace: d.revelation_place,
+    ayahCount: d.ayah_count,
+    status: d.status,
+    juzStart: d.juz_start,
+    juzEnd: d.juz_end,
+    updatedAt: d.updated_at,
+  };
+}
+
 export interface SurahTotals {
   surahs: number;
   approved: number;
@@ -117,12 +165,7 @@ export type AlFatihahPayload = typeof mockAlFatihah;
  * shape as `getAlFatihah()` so pages can swap in directly.
  */
 export async function getSurahAyahs(surahNumber: number): Promise<AlFatihahPayload> {
-  if (!SUPABASE_ENABLED || surahNumber === 1) {
-    // For surah 1 fall through to the richer getAlFatihah() which merges mock
-    // Creole text.
-    if (surahNumber === 1) return getAlFatihah();
-    return mockAlFatihah;
-  }
+  if (!SUPABASE_ENABLED) return mockAlFatihah;
   const supabase = createServiceRoleClient();
   // Surah metadata
   const { data: surahData } = await supabase
@@ -181,30 +224,7 @@ export async function getSurahAyahs(surahNumber: number): Promise<AlFatihahPaylo
   };
 }
 
+/** Kept for backwards compatibility. Use getSurahAyahs(1) instead. */
 export async function getAlFatihah(): Promise<AlFatihahPayload> {
-  if (!SUPABASE_ENABLED) return mockAlFatihah;
-  const supabase = createServiceRoleClient();
-  const { data, error } = await supabase
-    .from("ayahs")
-    .select("ayah_number, arabic_text")
-    .eq("surah_number", 1)
-    .order("ayah_number");
-  if (error || !data || data.length === 0) return mockAlFatihah;
-
-  type AyahRow = { ayah_number: number; arabic_text: string };
-  const rows = data as unknown as AyahRow[];
-  // Merge with mock Creole translations (we don't have real translations yet).
-  const mockByNum: Record<number, { creole: string; status: Surah["status"] }> = {};
-  for (const a of mockAlFatihah.ayahs) {
-    mockByNum[a.id] = { creole: a.creole, status: a.status };
-  }
-  return {
-    surah: mockAlFatihah.surah,
-    ayahs: rows.map((r) => ({
-      id: r.ayah_number,
-      arabic: r.arabic_text,
-      creole: mockByNum[r.ayah_number]?.creole ?? "",
-      status: mockByNum[r.ayah_number]?.status ?? ("ai_drafted" as Surah["status"]),
-    })),
-  };
+  return getSurahAyahs(1);
 }

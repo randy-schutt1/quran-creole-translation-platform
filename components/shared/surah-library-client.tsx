@@ -48,8 +48,8 @@ function SurahCard({ s }: { s: Surah }) {
   );
 }
 
-export function SurahLibraryClient({ surahs }: { surahs: Surah[] }) {
-  const [query, setQuery] = useState("");
+export function SurahLibraryClient({ surahs, initialQuery = "" }: { surahs: Surah[]; initialQuery?: string }) {
+  const [query, setQuery] = useState(initialQuery);
   const [status, setStatus] = useState<"all" | Status>("all");
   const [revelation, setRevelation] = useState<"all" | Surah["revelation"]>("all");
   const [sort, setSort] = useState<"number" | "progress" | "name">("number");

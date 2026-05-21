@@ -11,7 +11,12 @@ import { KpiCard } from "@/components/shared/kpi-card";
 import { SurahLibraryClient } from "@/components/shared/surah-library-client";
 import { getSurahs, getSurahTotals } from "@/lib/db";
 
-export default async function SurahsPage() {
+export default async function SurahsPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ query?: string }>;
+}) {
+  const { query } = (await searchParams) ?? {};
   const [surahs, totals] = await Promise.all([getSurahs(), getSurahTotals()]);
   return (
     <div className="space-y-6">
@@ -29,7 +34,7 @@ export default async function SurahsPage() {
         <KpiCard label="Total Ayahs"     value={totals.totalAyahs.toLocaleString()} icon={Hash} tone="gold" />
       </div>
 
-      <SurahLibraryClient surahs={surahs} />
+      <SurahLibraryClient surahs={surahs} initialQuery={query ?? ""} />
     </div>
   );
 }

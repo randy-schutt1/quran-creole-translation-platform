@@ -10,6 +10,7 @@ import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { getSurahs, getSurahAyahs } from "@/lib/db";
+import { getSurahDetail } from "@/lib/db/surahs";
 import { BookmarkButton } from "@/components/shared/bookmark-button";
 import { ApprovedReader, QuickAyahNavigation } from "@/components/shared/approved-reader";
 
@@ -21,8 +22,25 @@ export default async function ApprovedSurahReaderPage({
   const { surahId } = await params;
   const surahs = await getSurahs();
   const surah = surahs.find((s) => String(s.id) === surahId || String(s.number) === surahId) ?? surahs[0]!;
-  const alFatihah = await getSurahAyahs(surah.number);
+  const [alFatihah, detail] = await Promise.all([
+    getSurahAyahs(surah.number),
+    getSurahDetail(surah.number),
+  ]);
   const ayahs = alFatihah.ayahs;
+  const approvedDate =
+    detail && ["approved", "final_locked", "published"].includes(detail.status)
+      ? new Date(detail.updatedAt ?? Date.now()).toLocaleDateString("en-US", {
+          month: "short",
+          day: "2-digit",
+          year: "numeric",
+        })
+      : null;
+  const juzLabel =
+    detail?.juzStart && detail?.juzEnd
+      ? detail.juzStart === detail.juzEnd
+        ? `${detail.juzStart} of 30`
+        : `${detail.juzStart}–${detail.juzEnd} of 30`
+      : "—";
 
   return (
     <div className="space-y-6">
@@ -63,23 +81,13 @@ export default async function ApprovedSurahReaderPage({
         <div className="space-y-6">
           <SectionCard title="Surah Overview">
             <ul className="text-[13px] space-y-2">
-              <li className="flex justify-between"><span className="text-muted">Revelation</span><span>{surah.revelation}</span></li>
-              <li className="flex justify-between"><span className="text-muted">Ayahs</span><span className="tabular-nums">{surah.ayahs}</span></li>
+              <li className="flex justify-between"><span className="text-muted">Revelation</span><span>{detail?.revelationPlace ?? surah.revelation}</span></li>
+              <li className="flex justify-between"><span className="text-muted">Ayahs</span><span className="tabular-nums">{detail?.ayahCount ?? surah.ayahs}</span></li>
               <li className="flex justify-between"><span className="text-muted">Order</span><span>{surah.number}</span></li>
-              <li className="flex justify-between"><span className="text-muted">Juz</span><span>1 of 30</span></li>
-              <li className="flex justify-between"><span className="text-muted">Approved</span><span>May 20, 2026</span></li>
+              <li className="flex justify-between"><span className="text-muted">Juz</span><span>{juzLabel}</span></li>
+              <li className="flex justify-between"><span className="text-muted">Status</span><span>{detail?.status ?? "—"}</span></li>
+              <li className="flex justify-between"><span className="text-muted">Approved</span><span>{approvedDate ?? "Not approved yet"}</span></li>
             </ul>
-            <div className="mt-3 text-[12.5px] text-muted">
-              The Opening · al-Fatihah opens the Qur&apos;an and is recited in every unit of salah.
-            </div>
-          </SectionCard>
-
-          <SectionCard title="Key Themes">
-            <div className="flex flex-wrap gap-1.5">
-              {["Tawhid", "Praise of Allah", "Mercy", "Guidance", "Worship", "Judgment"].map((t) => (
-                <Badge key={t} tone="blue">{t}</Badge>
-              ))}
-            </div>
           </SectionCard>
 
           <SectionCard title="Quick Navigation">

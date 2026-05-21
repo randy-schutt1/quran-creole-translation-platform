@@ -6,6 +6,54 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-21 — Frontend QA and interaction polish
+
+**What was changed**
+
+- Global header search now routes to `/surahs?query=...`, and the notification bell routes to `/review-queue`.
+- Surah Library now honors the incoming `query` URL param so searches from the header appear directly on the page.
+- Verified existing wired controls for the Surah Library filters/view toggle, Review Queue filters, Surah Workspace ayah selection/actions, Approved Reader text sizing/quick ayah anchors, and Mobile Reviewer approve flow.
+- Replaced deprecated interactive `next lint` script with non-interactive `eslint .`; added a flat ESLint config and cleaned config lint issues.
+
+**Why it was changed**
+
+- The project owner requested a bug/design pass with special attention to front-end text visibility and working buttons. Always-visible header controls were previously decorative; they now perform useful navigation.
+
+**Files modified**
+
+- `components/shell/top-header.tsx`
+- `app/(app)/surahs/page.tsx`
+- `components/shared/surah-library-client.tsx`
+- `package.json`
+- `eslint.config.mjs`
+- `postcss.config.mjs`
+- `tailwind.config.ts`
+
+**Requirements referenced**
+
+- `AGENTS.md` §13 Frontend Implementation Standards
+- `AGENTS.md` §18 Design Fidelity Rules
+- `02_FUNCTIONAL_REQUIREMENTS.md` §4 Global Navigation Requirements
+- `02_FUNCTIONAL_REQUIREMENTS.md` §7 Surah Library behavior
+
+**Design image referenced**
+
+- `Design/1. Dashboard.png`
+- `Design/2. Surah Library.png`
+- `Design/3. Surah Review Workspace.png`
+- `Design/13. Mobile view.png`
+
+**Known issues**
+
+- The dev server should be restarted after running `npm run build`; running production build while `next dev` is active can temporarily show a stale `.next/server` module overlay.
+- Several secondary controls are still intentionally shallow or navigation-only in the current phase (for example advanced calendar controls, admin danger-zone operations, and AI draft edit/regenerate details). They should be wired as the matching backend behaviors are finalized.
+
+**Next recommended step**
+
+- Add lightweight Playwright smoke tests for the core reviewer paths: login, dashboard continue-review, Surah Library filtering, Review Queue filtering, Save Draft, Approve/Needs Revision, Approved Reader text-size toggle, and mobile approval.
+
+---
+
 ## 2026-05-21 — Wire-up sweep (Phase 3 polish)
 
 **What was built**

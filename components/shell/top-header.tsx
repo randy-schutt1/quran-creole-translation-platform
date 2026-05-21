@@ -1,20 +1,45 @@
+"use client";
+
 import { Bell, LogOut, Search } from "lucide-react";
+import { useRouter } from "next/navigation";
 import { logoutAction } from "@/lib/actions/auth";
 
 export function TopHeader() {
+  const router = useRouter();
+  function goToSearch(query: string) {
+    const clean = query.trim();
+    router.push(clean ? `/surahs?query=${encodeURIComponent(clean)}` : "/surahs");
+  }
+
   return (
     <header className="h-16 bg-white border-b border-line flex items-center px-6 gap-4 sticky top-0 z-20">
-      <div className="flex-1 max-w-2xl relative">
+      <form
+        className="flex-1 max-w-2xl relative"
+        onSubmit={(event) => {
+          event.preventDefault();
+          const data = new FormData(event.currentTarget);
+          goToSearch(String(data.get("q") ?? ""));
+        }}
+      >
         <Search className="h-4 w-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
         <input
           type="search"
+          name="q"
           placeholder="Search surah, ayah, or term..."
+          onKeyDown={(event) => {
+            if (event.key === "Enter") {
+              event.preventDefault();
+              goToSearch(event.currentTarget.value);
+            }
+          }}
           className="h-9 w-full rounded-md border border-line bg-slate-50/60 pl-9 pr-3 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-ring/40"
         />
-      </div>
+      </form>
       <div className="ml-auto flex items-center gap-3">
         <button
+          type="button"
           aria-label="Notifications"
+          onClick={() => router.push("/review-queue")}
           className="relative h-9 w-9 rounded-md border border-line bg-white grid place-items-center hover:bg-slate-50"
         >
           <Bell className="h-4 w-4 text-slate-600" />

@@ -1,18 +1,37 @@
-import { History, Plus, Minus, RefreshCw, Undo2, GitCompare, ChevronDown } from "lucide-react";
+import { History, Plus, Minus, RefreshCw } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
-import { StatusBadge } from "@/components/shared/status-badge";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { getFatihaVersions, getFatihaDiff, getAlFatihah } from "@/lib/db";
+import { listSegmentVersions, resolveSegmentForAyah } from "@/lib/db/segment";
+import { getSurahAyahs } from "@/lib/db";
 import { WordDiff, diffCounts } from "@/components/shared/word-diff";
 
-export default async function VersionHistoryPage() {
-  const [fatihaVersions, fatihaDiff, alFatihah] = await Promise.all([
-    getFatihaVersions(),
-    getFatihaDiff(),
-    getAlFatihah(),
+export const dynamic = "force-dynamic";
+
+export default async function VersionHistoryPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ surah?: string; ayah?: string }>;
+}) {
+  const { surah: surahParam, ayah: ayahParam } = (await searchParams) ?? {};
+  const surahNumber = Math.max(1, Math.min(114, Number(surahParam) || 1));
+  const ayahNumber = Math.max(1, Number(ayahParam) || 1);
+
+  const [surahPayload, resolved, versions] = await Promise.all([
+    getSurahAyahs(surahNumber),
+    resolveSegmentForAyah(surahNumber, ayahNumber),
+    listSegmentVersions(surahNumber, ayahNumber),
   ]);
+  const ayah =
+    surahPayload.ayahs.find((a) => a.id === ayahNumber) ??
+    surahPayload.ayahs[0];
+
+  const newer = versions[0];
+  const older = versions[1];
+  const counts = newer && older
+    ? diffCounts(older.haitianCreoleText, newer.haitianCreoleText)
+    : { added: 0, removed: 0, changed: 0 };
+
   return (
     <div className="space-y-6">
       <PageHeader
@@ -21,76 +40,91 @@ export default async function VersionHistoryPage() {
       />
 
       {/* Top header card */}
-      <div className="bg-card rounded-xl border border-line shadow-card p-4 flex flex-wrap items-center gap-4">
+      <form
+        method="get"
+        className="bg-card rounded-xl border border-line shadow-card p-4 flex flex-wrap items-end gap-4"
+      >
         <div>
+          <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
+            Surah
+          </label>
+          <input
+            type="number"
+            name="surah"
+            min={1}
+            max={114}
+            defaultValue={surahNumber}
+            className="h-9 w-24 rounded-md border border-line bg-white px-2 text-[13px]"
+          />
+        </div>
+        <div>
+          <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
+            Ayah
+          </label>
+          <input
+            type="number"
+            name="ayah"
+            min={1}
+            defaultValue={ayahNumber}
+            className="h-9 w-24 rounded-md border border-line bg-white px-2 text-[13px]"
+          />
+        </div>
+        <button
+          type="submit"
+          className="h-9 px-3 rounded-md bg-haiti-blue text-white text-[12.5px] font-medium hover:bg-haiti-navy"
+        >
+          Load
+        </button>
+        <div className="ml-auto text-right">
           <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Surah</div>
-          <div className="text-[14px] font-semibold">Al-Fatihah (الفاتحة)</div>
+          <div className="text-[14px] font-semibold">
+            {surahPayload.surah.transliteration} ({surahPayload.surah.arabic})
+          </div>
         </div>
-        <div>
-          <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Ayah</div>
-          <div className="text-[14px] font-semibold">1:2</div>
-        </div>
-        <div>
-          <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Segment</div>
-          <div className="text-[14px] font-semibold">2 of 7</div>
-        </div>
-        <div>
-          <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Current Status</div>
-          <StatusBadge status="needs_revision" />
-        </div>
-        <div className="ml-auto inline-flex items-center gap-2">
-          <button className="h-9 px-3 rounded-md border border-line bg-white text-[12.5px] inline-flex items-center gap-1.5 hover:bg-slate-50">
-            All Authors <ChevronDown className="h-3.5 w-3.5 text-muted" />
-          </button>
-          <button className="h-9 px-3 rounded-md border border-line bg-white text-[12.5px] inline-flex items-center gap-1.5 hover:bg-slate-50">
-            Unified Diff <ChevronDown className="h-3.5 w-3.5 text-muted" />
-          </button>
-        </div>
-      </div>
+      </form>
 
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
         {/* Timeline */}
         <SectionCard
           title={<span className="inline-flex items-center gap-2"><History className="h-4 w-4" /> Version Timeline</span>}
-          subtitle="Reverse chronological"
+          subtitle={`Ayah ${surahNumber}:${ayahNumber} — reverse chronological`}
         >
-          <ol className="space-y-4">
-            {fatihaVersions.map((v) => (
-              <li key={v.id} className="border-l-2 border-line pl-4 -ml-px relative">
-                <span className={`absolute -left-[6px] top-1 h-2.5 w-2.5 rounded-full ${
-                  v.status === "current" ? "bg-approval" : "bg-haiti-blue"
-                }`} />
-                <div className="flex items-center justify-between">
-                  <div className="text-[13px] font-semibold text-ink">{v.label}</div>
-                  {v.status === "current" && <Badge tone="green">Selected</Badge>}
-                  {v.status === "edit" && <Badge tone="amber">Edit</Badge>}
-                  {v.status === "review" && <Badge tone="blue">Review</Badge>}
-                  {v.status === "draft" && <Badge tone="purple">AI Draft</Badge>}
-                </div>
-                <div className="text-[11.5px] text-muted mt-0.5">{v.date}</div>
-                <div className="text-[12.5px] text-ink/85 mt-1">by {v.author}</div>
-                <div className="text-[12.5px] text-muted mt-0.5">{v.summary}</div>
-              </li>
-            ))}
-          </ol>
-          <Button variant="outline" size="sm" className="w-full mt-4">View Full History</Button>
+          {versions.length === 0 ? (
+            <p className="text-[12.5px] text-muted">No versions yet for this ayah.</p>
+          ) : (
+            <ol className="space-y-4">
+              {versions.map((v) => (
+                <li key={v.id} className="border-l-2 border-line pl-4 -ml-px relative">
+                  <span className={`absolute -left-[6px] top-1 h-2.5 w-2.5 rounded-full ${
+                    v.isCurrent ? "bg-approval" : "bg-haiti-blue"
+                  }`} />
+                  <div className="flex items-center justify-between">
+                    <div className="text-[13px] font-semibold text-ink">v{v.versionNumber}</div>
+                    {v.isCurrent && <Badge tone="green">Current</Badge>}
+                    {!v.isCurrent && v.sourceType === "ai_generated" && <Badge tone="purple">AI Draft</Badge>}
+                    {!v.isCurrent && v.sourceType === "human_edit" && <Badge tone="blue">Edit</Badge>}
+                    {!v.isCurrent && v.sourceType === "imported" && <Badge tone="amber">Imported</Badge>}
+                  </div>
+                  <div className="text-[11.5px] text-muted mt-0.5">{new Date(v.createdAt).toLocaleString()}</div>
+                  {v.changeReason && <div className="text-[12.5px] text-ink/85 mt-1">{v.changeReason}</div>}
+                </li>
+              ))}
+            </ol>
+          )}
         </SectionCard>
 
         {/* Diff Panel */}
         <SectionCard
           className="xl:col-span-2"
-          title={`Changes in Version ${fatihaVersions[0].id} (Current)`}
-          subtitle={`Compared to Version ${fatihaVersions[1].id}`}
-          actions={(() => {
-            const c = diffCounts(fatihaDiff.before, fatihaDiff.after);
-            return (
-              <div className="inline-flex items-center gap-2">
-                <Badge tone="green"><Plus className="h-3 w-3" /> {c.added} added</Badge>
-                <Badge tone="red"><Minus className="h-3 w-3" /> {c.removed} removed</Badge>
-                <Badge tone="amber"><RefreshCw className="h-3 w-3" /> {c.changed} changed</Badge>
-              </div>
-            );
-          })()}
+          title={newer ? `Changes in v${newer.versionNumber}${newer.isCurrent ? " (Current)" : ""}` : "Diff"}
+          subtitle={older ? `Compared to v${older.versionNumber}` : "Need at least two versions to diff"}
+          actions={
+            <div className="inline-flex items-center gap-2">
+              <Badge tone="green"><Plus className="h-3 w-3" /> {counts.added} added</Badge>
+              <Badge tone="red"><Minus className="h-3 w-3" /> {counts.removed} removed</Badge>
+              <Badge tone="amber"><RefreshCw className="h-3 w-3" /> {counts.changed} changed</Badge>
+            </div>
+          }
         >
           <div className="space-y-4">
             <div>
@@ -98,37 +132,46 @@ export default async function VersionHistoryPage() {
                 Arabic Text
               </div>
               <div className="rounded-md border border-line bg-slate-50/60 px-4 py-4 text-center arabic text-[26px] leading-[2]" lang="ar">
-                {alFatihah.ayahs[1].arabic}
+                {ayah?.arabic ?? ""}
               </div>
             </div>
             <div>
               <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
                 Haitian Creole Translation (Diff)
               </div>
-              <WordDiff before={fatihaDiff.before} after={fatihaDiff.after} />
+              {newer && older ? (
+                <WordDiff before={older.haitianCreoleText} after={newer.haitianCreoleText} />
+              ) : newer ? (
+                <div className="rounded-md border border-line bg-white px-3 py-2 text-[14px] leading-relaxed">
+                  {newer.haitianCreoleText}
+                </div>
+              ) : (
+                <p className="text-[12.5px] text-muted">No translation versions yet.</p>
+              )}
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-              <div className="rounded-md border border-line p-3">
-                <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Change Details</div>
-                <ul className="text-[13px] mt-1 space-y-1">
-                  <li><span className="text-muted">Author:</span> Imam Reviewer</li>
-                  <li><span className="text-muted">Date:</span> May 20, 2026</li>
-                  <li><span className="text-muted">Change reason:</span> Replaced &quot;imou&quot; with &quot;kreyasyon&quot;</li>
-                </ul>
+            {newer && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                <div className="rounded-md border border-line p-3">
+                  <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Change Details</div>
+                  <ul className="text-[13px] mt-1 space-y-1">
+                    <li><span className="text-muted">Source:</span> {newer.sourceType}</li>
+                    <li><span className="text-muted">Date:</span> {new Date(newer.createdAt).toLocaleString()}</li>
+                    <li><span className="text-muted">Change reason:</span> {newer.changeReason ?? "—"}</li>
+                  </ul>
+                </div>
+                <div className="rounded-md border border-line p-3">
+                  <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Translator Notes</div>
+                  <p className="text-[13px] mt-1">{newer.translatorNotes ?? "—"}</p>
+                </div>
               </div>
-              <div className="rounded-md border border-line p-3">
-                <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">Notes</div>
-                <p className="text-[13px] mt-1">
-                  Reviewer applied a more inclusive translation of <em>al-`alamin</em>; consistent with project glossary v1.
-                </p>
-              </div>
-            </div>
+            )}
 
-            <div className="flex items-center gap-2 pt-2">
-              <Button variant="outline" size="sm"><Undo2 className="h-3.5 w-3.5" /> Restore This Version</Button>
-              <Button size="sm" className="ml-auto"><GitCompare className="h-3.5 w-3.5" /> Compare Another Version</Button>
-            </div>
+            {resolved?.segmentId && (
+              <div className="text-[11.5px] text-muted pt-2">
+                Segment id: <code className="text-[11px]">{resolved.segmentId}</code>
+              </div>
+            )}
           </div>
         </SectionCard>
       </div>
