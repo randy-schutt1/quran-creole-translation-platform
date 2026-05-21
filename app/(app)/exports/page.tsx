@@ -47,8 +47,8 @@ export default async function ExportsPage() {
             <ul className="space-y-2">
               {recentExports.map((r) => {
                 const Icon = formatIcon[r.format];
-                return (
-                  <li key={r.id} className="flex items-center justify-between rounded-md border border-line p-2.5">
+                const body = (
+                  <div className="flex items-center justify-between rounded-md border border-line p-2.5 hover:bg-slate-50">
                     <div className="inline-flex items-center gap-2">
                       <Badge tone={formatTone[r.format] as "red" | "blue" | "purple" | "green"}>
                         <Icon className="h-3 w-3" />
@@ -58,6 +58,16 @@ export default async function ExportsPage() {
                         <div className="text-[11.5px] text-muted">{r.size} · {r.date}</div>
                       </div>
                     </div>
+                    {r.url && <Download className="h-4 w-4 text-muted" />}
+                  </div>
+                );
+                return (
+                  <li key={r.id}>
+                    {r.url ? (
+                      <a href={r.url} target="_blank" rel="noreferrer">{body}</a>
+                    ) : (
+                      body
+                    )}
                   </li>
                 );
               })}

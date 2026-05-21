@@ -4,6 +4,7 @@ export type ExportRecord = {
   format: "PDF" | "DOCX" | "JSON" | "CSV";
   size: string;
   date: string;
+  url?: string;
 };
 
 export const recentExports: ExportRecord[] = [

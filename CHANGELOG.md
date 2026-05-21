@@ -7,6 +7,82 @@
 
 ---
 
+## 2026-05-21 (production-readiness sweep) — Gaps 1–18 closed
+
+The 18-item production-readiness audit list from the prior turn is now
+addressed in full.
+
+### Data correctness (gaps 1–4, 6)
+- **Surah Workspace** resolves real `segment_id` + `current_version_id`
+  for the selected ayah and passes them to Approve / Reject / Save Draft.
+  No more `mock-segment-${surah.id}-2` fake IDs.
+- **Right sidebar** (current version, last update, lock state, version
+  history) reads live data via the new `lib/db/segment.ts` helpers.
+- **AI Drafts** page takes `?surah=&ayah=` and the Open button deep-links
+  per row. New `AIInspector` client component supports Edit Draft (saves
+  a `human_edit` version) and Regenerate this Ayah (re-hits the gateway).
+- **Version History** queries real translation_versions for any (surah,
+  ayah) chosen via a small form. Word-level diff is computed between the
+  two newest versions.
+- **getSurahAyahs / getAlFatihah** no longer merge fabricated Creole mock
+  text into Surah 1. Sacred-text governance fix.
+
+### UX polish (gaps 5, 8, 9, 10, 11, 12)
+- **Approved Reader sidebar** shows real Juz range, revelation place,
+  ayah count, status, and approval date (new `getSurahDetail`).
+- **Calendar** supports `?y=&m=` prev/next month navigation and a Today
+  reset. Calendar grid no longer hardcoded to May 2026.
+- **Mobile reviewer** (`/m/review`) now loads real DB data and wires
+  Approve/Reject to the actual segment/version uuids.
+- **AI Drafts inspector** Edit Draft + Regenerate are wired (above).
+- **Admin Danger Zone** now performs real actions:
+  `clearCacheAction` (revalidate all routes), `resetSystemAction` (wipe
+  reviewer-generated tables, keep surahs/ayahs/roles), and
+  `deleteProjectDataAction` (full project wipe — audit preserved).
+- **Admin Platform Configuration** cards are real anchor links with live
+  row counts; two new sub-pages `/admin/audit` (searchable audit log)
+  and `/admin/users` (profiles + roles).
+
+### Identity + governance (gap 7)
+- Login form requires a display name. New `lib/auth/actor.ts` stores it
+  in a cookie. `recordAudit()` injects `actor_label` into metadata so
+  every write is attributable. Activity feed shows the real "by" name.
+
+### Infrastructure (gaps 13, 14, 15, 16, 17, 18)
+- **Playwright smoke tests** under `tests/e2e/` cover login, surah
+  workspace load, approved reader, glossary, calendar month, audit log
+  page, mobile reviewer, and the export endpoint. `npm run test:e2e`.
+- **Optional Supabase Auth (magic-link)** — `SUPABASE_AUTH_ENABLED=1`
+  lights up a second sign-in path on `/login` alongside the shared
+  password. `/auth/callback` exchanges the OTP, bridges to the existing
+  cookie, and writes the actor label from `user_metadata.display_name`
+  or email. Shared-password gate remains the default so the live deploy
+  is unaffected.
+- **Types** — schema introspected via the Supabase MCP confirmed the
+  hand-authored `types/database.ts` matches every quran_ht column and
+  nullability. Documented the CLI re-gen flow in `scripts/verify-types.md`
+  for when a `SUPABASE_ACCESS_TOKEN` is available.
+- **Exports → Vercel Blob** — when `BLOB_READ_WRITE_TOKEN` is set, every
+  generated file is also persisted to Blob; the `exports` row stores the
+  public URL and the Recent Exports list links to it for re-download.
+- **Rate limiting** — new `lib/rate-limit.ts` (per-process sliding
+  window). `/api/export` limited to 20/IP/10min; `requestAIDraft` limited
+  to 15/actor/10min.
+- **review_report export** now queries real `audit_logs` actions
+  (`approved_segment`, `saved_draft`, `generated_ai_draft`, …) instead of
+  `segments.updated_at`, and attributes each row to its `actor_label`.
+
+### Dependencies added
+- `@vercel/blob` (dynamic import inside the export route)
+- `@playwright/test` (dev only)
+
+### Notes
+- The live shared-password gate is unchanged; Supabase Auth is opt-in.
+- `npm run build` passes with 22 routes (added `/api/export`,
+  `/admin/audit`, `/admin/users`, `/auth/callback`).
+
+---
+
 ## 2026-05-21 — Wire-up sweep: every decorative button now does real work
 
 The remaining mock surfaces from the imam-handoff list are now wired end-to-end.

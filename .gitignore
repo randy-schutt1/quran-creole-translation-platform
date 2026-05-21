@@ -44,3 +44,8 @@ next-env.d.ts
 
 # project-specific
 standard1-quran.pdf
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/

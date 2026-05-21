@@ -2,6 +2,8 @@ import { BookOpen, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { loginAction } from "@/lib/actions/auth";
+import { SUPABASE_AUTH_ENABLED } from "@/lib/auth/supabase-auth";
+import { MagicLinkForm } from "@/components/shared/magic-link-form";
 
 export default async function LoginPage({
   searchParams,
@@ -68,6 +70,18 @@ export default async function LoginPage({
               Sign In
             </Button>
           </form>
+
+          {SUPABASE_AUTH_ENABLED && (
+            <>
+              <div className="my-5 flex items-center gap-3 text-[11px] text-white/45">
+                <span className="flex-1 h-px bg-white/15" />
+                or
+                <span className="flex-1 h-px bg-white/15" />
+              </div>
+              <h3 className="text-sm font-semibold mb-2 text-white/90">Magic link sign-in</h3>
+              <MagicLinkForm />
+            </>
+          )}
         </div>
 
         <p className="text-center text-[11.5px] text-white/45 mt-6">

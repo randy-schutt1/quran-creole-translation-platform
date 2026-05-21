@@ -11,6 +11,8 @@ import { generateText } from "ai";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { checkRateLimit } from "@/lib/rate-limit";
+import { getActorLabel } from "@/lib/auth/actor";
 import type { AISuggestionType } from "@/types/database";
 
 interface RequestDraftInput {
@@ -46,6 +48,16 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
   const { surahNumber, ayahNumber } = input;
   if (!surahNumber || !ayahNumber) {
     return { ok: false, message: "Surah and ayah numbers are required." };
+  }
+
+  // 15 AI draft requests per actor per 10 minutes.
+  const actor = (await getActorLabel()) ?? "anon";
+  const rl = checkRateLimit(`ai:${actor}`, 15, 600);
+  if (!rl.ok) {
+    return {
+      ok: false,
+      message: `AI rate limit exceeded. Try again in ${rl.retryAfterSec}s.`,
+    };
   }
 
   if (!SUPABASE_ENABLED) {

@@ -10,6 +10,7 @@ import {
   renderMarkdown,
   renderPdf,
 } from "@/lib/exports/renderers";
+import { checkRateLimit, rateLimitKey } from "@/lib/rate-limit";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -44,6 +45,16 @@ const EXT: Record<Format, string> = {
 };
 
 export async function GET(req: NextRequest) {
+  // 20 exports per IP per 10 minutes — generous for human use, cheap protection
+  // against accidental loops.
+  const rl = checkRateLimit(rateLimitKey(req, "export"), 20, 600);
+  if (!rl.ok) {
+    return NextResponse.json(
+      { error: `Rate limit exceeded. Try again in ${rl.retryAfterSec}s.` },
+      { status: 429, headers: { "Retry-After": String(rl.retryAfterSec) } },
+    );
+  }
+
   const url = new URL(req.url);
   const type = url.searchParams.get("type") as ExportType | null;
   const format = url.searchParams.get("format") as Format | null;
@@ -79,6 +90,23 @@ export async function GET(req: NextRequest) {
   }
 
   const filename = `${type}-${new Date().toISOString().slice(0, 10)}.${EXT[format]}`;
+  const buf = typeof body === "string" ? Buffer.from(body, "utf8") : body;
+
+  // Optional: persist to Vercel Blob so re-download doesn't regenerate.
+  let blobUrl: string | null = null;
+  if (process.env.BLOB_READ_WRITE_TOKEN) {
+    try {
+      const { put } = await import("@vercel/blob");
+      const blob = await put(`exports/${Date.now()}-${filename}`, buf, {
+        access: "public",
+        contentType: MIME[format],
+        token: process.env.BLOB_READ_WRITE_TOKEN,
+      });
+      blobUrl = blob.url;
+    } catch (e) {
+      console.warn("[api/export] Blob persist failed (continuing without)", e);
+    }
+  }
 
   // Record an exports row + audit.
   if (SUPABASE_ENABLED) {
@@ -89,8 +117,8 @@ export async function GET(req: NextRequest) {
         export_format: format === "markdown" ? "markdown" : format,
         scope_type: "all",
         scope_payload: null,
-        file_path: filename,
-        file_size_bytes: typeof body === "string" ? Buffer.byteLength(body, "utf8") : body.length,
+        file_path: blobUrl ?? filename,
+        file_size_bytes: buf.length,
         status: "completed",
         completed_at: new Date().toISOString(),
       });
@@ -105,7 +133,6 @@ export async function GET(req: NextRequest) {
     metadata: { type, format, filename },
   });
 
-  const buf = typeof body === "string" ? Buffer.from(body, "utf8") : body;
   return new NextResponse(new Uint8Array(buf), {
     status: 200,
     headers: {

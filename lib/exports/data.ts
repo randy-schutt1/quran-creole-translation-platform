@@ -118,24 +118,39 @@ export async function buildExportBundle(type: ExportType): Promise<ExportBundle>
   }
 
   if (type === "review_report") {
+    // Audit-log driven: surface real reviewer actions, not just whatever
+    // happened to touch segments.updated_at.
     const { data } = await svc
-      .from("segments")
-      .select(`status, updated_at, ayahs ( surah_number, ayah_number )`)
-      .order("updated_at", { ascending: false })
+      .from("audit_logs")
+      .select("action, object_id, metadata, created_at")
+      .in("action", [
+        "approved_segment",
+        "rejected_segment",
+        "needs_revision_marked",
+        "locked_segment",
+        "unlocked_segment",
+        "imam_import",
+        "saved_draft",
+        "generated_ai_draft",
+        "promoted_ai_draft_to_review",
+        "created_translation_version",
+      ])
+      .order("created_at", { ascending: false })
       .limit(500);
-    const rows = (data ?? []) as unknown as {
-      status: string;
-      updated_at: string;
-      ayahs: { surah_number: number; ayah_number: number } | null;
-    }[];
+    type ARow = {
+      action: string;
+      object_id: string | null;
+      metadata: { surah?: number; ayah?: number; actor_label?: string } | null;
+      created_at: string;
+    };
     return {
       type,
       generatedAt,
-      reviewReport: rows.map((r) => ({
-        surahNumber: r.ayahs?.surah_number ?? 0,
-        ayahNumber: r.ayahs?.ayah_number ?? 0,
-        status: r.status,
-        updatedAt: r.updated_at,
+      reviewReport: ((data ?? []) as unknown as ARow[]).map((r) => ({
+        surahNumber: r.metadata?.surah ?? 0,
+        ayahNumber: r.metadata?.ayah ?? 0,
+        status: `${r.action}${r.metadata?.actor_label ? ` (by ${r.metadata.actor_label})` : ""}`,
+        updatedAt: r.created_at,
       })),
     };
   }
