@@ -2,12 +2,19 @@
 
 // lib/actions/import.ts
 //
-// Imam Import server actions. Lets the imam paste/upload his Haitian Creole
-// translations for any ayah of any surah. We:
-//   1. Look up (or auto-create) a default "whole-ayah" segment for that ayah.
-//   2. Insert a new translation_versions row (append-only by design — the
-//      DB trigger blocks UPDATE on existing rows).
-//   3. Refresh the dashboard + library so the new count flows through.
+// Server actions for writing a new translation_versions row for a given
+// (surah, ayah). Used by:
+//   - Imam Import page (source_type="imported")
+//   - Surah Review Workspace "Save Draft" button (source_type="human_edit")
+//
+// Both flows share the same write path:
+//   1. Look up the ayah by (surah_number, ayah_number).
+//   2. Find or auto-create the default "whole-ayah" segment (segment_number=1).
+//   3. Insert a new translation_versions row (append-only — DB trigger blocks
+//      UPDATE on existing version rows).
+//   4. Maintain `translation_current` denorm so the review queue + reader
+//      surfaces the latest text.
+//   5. Audit log entry.
 //
 // Service-role client is used so RLS doesn't block — the shared-password
 // gate is the security boundary in this deployment.
@@ -16,6 +23,7 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import type { TranslationSourceType } from "@/types/database";
 
 export interface ImamImportInput {
   surahNumber: number;
@@ -29,9 +37,19 @@ export interface ImamImportResult {
   ok: boolean;
   message: string;
   versionNumber?: number;
+  segmentId?: string;
 }
 
-export async function importTranslation(input: ImamImportInput): Promise<ImamImportResult> {
+interface InternalWriteInput extends ImamImportInput {
+  sourceType: TranslationSourceType;
+  changeReason: string;
+  auditAction: string;
+  revalidatePaths: string[];
+}
+
+async function writeTranslationVersion(
+  input: InternalWriteInput,
+): Promise<ImamImportResult> {
   // Basic validation
   if (!input.surahNumber || input.surahNumber < 1 || input.surahNumber > 114) {
     return { ok: false, message: "Surah number must be between 1 and 114." };
@@ -47,11 +65,11 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
   if (!SUPABASE_ENABLED) {
     await recordAudit({
       actorId: null,
-      action: "imam_import_mock",
+      action: `${input.auditAction}_mock`,
       objectType: "ayah",
       metadata: { ...input, note: "mock-mode" },
     });
-    return { ok: true, message: "Saved (mock mode — no DB write)." };
+    return { ok: true, message: "Saved (mock mode — no DB write).", versionNumber: 1 };
   }
 
   let svc;
@@ -76,12 +94,12 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
   if (!ayahRow) {
     return {
       ok: false,
-      message: `Ayah ${input.surahNumber}:${input.ayahNumber} doesn't exist yet. (Surah may be out of range or ayah unimported.)`,
+      message: `Ayah ${input.surahNumber}:${input.ayahNumber} doesn't exist yet.`,
     };
   }
   const ayah = ayahRow as { id: string; surah_id: string };
 
-  // 2) Find or create the default "whole-ayah" segment (segment_number = 1).
+  // 2) Find or create the default "whole-ayah" segment.
   const { data: existingSegment } = await svc
     .from("segments")
     .select("id")
@@ -93,7 +111,6 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
   if (existingSegment) {
     segmentId = (existingSegment as { id: string }).id;
   } else {
-    // Need the arabic source to populate arabic_segment_text.
     const { data: ayahDetail } = await svc
       .from("ayahs")
       .select("arabic_text")
@@ -128,8 +145,9 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
     .maybeSingle();
   const versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
 
-  // 4) If this version should become current, demote the previous one first.
-  if (input.markCurrent !== false) {
+  // 4) If this version should become current, demote the previous current.
+  const markCurrent = input.markCurrent !== false;
+  if (markCurrent) {
     await svc
       .from("translation_versions")
       .update({ is_current: false })
@@ -137,47 +155,48 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
       .eq("is_current", true);
   }
 
-  // 5) Insert the new version. Append-only trigger ensures history is preserved.
+  // 5) Insert the new version.
   const { error: insErr } = await svc.from("translation_versions").insert({
     segment_id: segmentId,
     version_number: versionNumber,
-    source_type: "imported",
+    source_type: input.sourceType,
     haitian_creole_text: text,
     translator_notes: input.translatorNotes ?? null,
-    change_reason: "Imam import",
-    is_current: input.markCurrent !== false,
+    change_reason: input.changeReason,
+    is_current: markCurrent,
   });
   if (insErr) {
     return { ok: false, message: `Version insert failed: ${insErr.message}` };
   }
 
-  // 6) Maintain translation_current denorm so the review queue picks it up.
-  await svc.from("translation_current").upsert(
-    {
-      segment_id: segmentId,
-      current_version_id: null, // we'll backfill below
-      current_text: text,
-      status: "in_review",
-    },
-    { onConflict: "segment_id" },
-  );
-  // (Pulling current_version_id requires a select — small race window OK here.)
-  const { data: cur } = await svc
-    .from("translation_versions")
-    .select("id")
-    .eq("segment_id", segmentId)
-    .eq("version_number", versionNumber)
-    .single();
-  if (cur) {
-    await svc
-      .from("translation_current")
-      .update({ current_version_id: (cur as { id: string }).id })
-      .eq("segment_id", segmentId);
+  // 6) Maintain translation_current denorm.
+  if (markCurrent) {
+    await svc.from("translation_current").upsert(
+      {
+        segment_id: segmentId,
+        current_version_id: null,
+        current_text: text,
+        status: "in_review",
+      },
+      { onConflict: "segment_id" },
+    );
+    const { data: cur } = await svc
+      .from("translation_versions")
+      .select("id")
+      .eq("segment_id", segmentId)
+      .eq("version_number", versionNumber)
+      .single();
+    if (cur) {
+      await svc
+        .from("translation_current")
+        .update({ current_version_id: (cur as { id: string }).id })
+        .eq("segment_id", segmentId);
+    }
   }
 
   await recordAudit({
     actorId: null,
-    action: "imam_import",
+    action: input.auditAction,
     objectType: "segment",
     objectId: segmentId,
     metadata: {
@@ -185,17 +204,42 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
       ayah: input.ayahNumber,
       versionNumber,
       charCount: text.length,
+      sourceType: input.sourceType,
     },
   });
 
-  revalidatePath("/import");
-  revalidatePath("/dashboard");
-  revalidatePath("/surahs");
-  revalidatePath("/review-queue");
+  for (const p of input.revalidatePaths) revalidatePath(p);
 
   return {
     ok: true,
     message: `Saved as version ${versionNumber} for Surah ${input.surahNumber}:${input.ayahNumber}.`,
     versionNumber,
+    segmentId,
   };
+}
+
+export async function importTranslation(input: ImamImportInput): Promise<ImamImportResult> {
+  return writeTranslationVersion({
+    ...input,
+    sourceType: "imported",
+    changeReason: "Imam import",
+    auditAction: "imam_import",
+    revalidatePaths: ["/import", "/dashboard", "/surahs", "/review-queue"],
+  });
+}
+
+export async function saveTranslationDraft(input: ImamImportInput): Promise<ImamImportResult> {
+  return writeTranslationVersion({
+    ...input,
+    sourceType: "human_edit",
+    changeReason: "Reviewer draft save",
+    auditAction: "saved_draft",
+    revalidatePaths: [
+      "/dashboard",
+      "/surahs",
+      `/surahs/${input.surahNumber}`,
+      "/review-queue",
+      "/version-history",
+    ],
+  });
 }

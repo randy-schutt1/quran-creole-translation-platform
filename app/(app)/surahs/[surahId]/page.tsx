@@ -17,9 +17,9 @@ import { SectionCard } from "@/components/shared/section-card";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Progress } from "@/components/ui/progress";
 import { Button } from "@/components/ui/button";
-import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
 import { ReviewActionButtons } from "@/components/shared/review-action-buttons";
+import { SaveDraftForm } from "@/components/shared/save-draft-form";
 import { getSurahs, getSurahAyahs, getFatihaVersions } from "@/lib/db";
 
 export default async function SurahReviewWorkspace({
@@ -113,30 +113,13 @@ export default async function SurahReviewWorkspace({
             </div>
           </SectionCard>
 
-          {/* Reviewer Final Translation */}
-          <SectionCard
-            title="Reviewer Final Translation (Haitian Creole)"
-            subtitle="Your authoritative translation. Saving creates a new version."
-          >
-            <Textarea
-              defaultValue={ayah.creole}
-              className="min-h-[110px] text-[14px]"
-              placeholder="Tape tradiksyon final ou la..."
-            />
-            <div className="mt-2 flex items-center justify-between text-[11.5px] text-muted">
-              <span>Auto-saves to draft. Approval requires explicit action.</span>
-              <span>v4 · edited 12m ago</span>
-            </div>
-          </SectionCard>
-
-          {/* Translator Notes */}
-          <SectionCard title="Translator Notes" subtitle="Internal context for reviewers — not exported.">
-            <Textarea
-              className="min-h-[80px] text-[14px]"
-              placeholder="Add any notes for the imam or other reviewers..."
-              defaultValue="Considered 'kreyasyon' vs 'mond yo'. 'kreyasyon' covers the broader meaning of 'al-`alamin' across schools."
-            />
-          </SectionCard>
+          {/* Reviewer Final Translation + Translator Notes + Save Draft */}
+          <SaveDraftForm
+            surahNumber={surah.number}
+            ayahNumber={ayah.id}
+            defaultText={ayah.creole ?? ""}
+            defaultNotes=""
+          />
 
           {/* Action bar */}
           <div className="flex flex-wrap items-center gap-2 bg-card rounded-xl border border-line shadow-card p-3">

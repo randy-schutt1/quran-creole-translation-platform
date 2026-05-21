@@ -1,7 +1,7 @@
 "use client";
 
 import { useTransition, useState } from "react";
-import { Check, Save, Undo2, X } from "lucide-react";
+import { Check, Undo2, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   approveSegment,
@@ -47,9 +47,6 @@ export function ReviewActionButtons({ segmentId, versionId }: Props) {
 
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <Button variant="outline" size="sm" disabled={pending}>
-        <Save className="h-4 w-4" /> Save Draft
-      </Button>
       <Button
         variant="approve"
         size="sm"
