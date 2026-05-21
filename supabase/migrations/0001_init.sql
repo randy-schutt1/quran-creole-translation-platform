@@ -26,9 +26,13 @@ create extension if not exists "pgcrypto";   -- gen_random_uuid()
 -- =========================================================================
 create schema if not exists quran_ht;
 grant usage on schema quran_ht to anon, authenticated, service_role;
-grant all on all tables    in schema quran_ht to service_role;
-grant all on all sequences in schema quran_ht to service_role;
-grant all on all functions in schema quran_ht to service_role;
+-- The `grant all on all tables` statements only cover tables that exist *now*,
+-- which is none — they're created below. So we set DEFAULT PRIVILEGES (covers
+-- future tables) AND re-grant explicitly at the bottom of this file (covers
+-- the tables we're about to create). Both belt + suspenders.
+alter default privileges in schema quran_ht grant all on tables    to service_role;
+alter default privileges in schema quran_ht grant all on sequences to service_role;
+alter default privileges in schema quran_ht grant execute on functions to service_role;
 
 -- Expose `quran_ht` via PostgREST (Supabase's REST gateway). Without this the
 -- supabase-js client returns "Could not find the table 'quran_ht.X' in the
@@ -491,3 +495,11 @@ $$;
 create trigger trg_translation_versions_append_only
   before update on quran_ht.translation_versions
   for each row execute function quran_ht.translation_versions_block_mutation();
+
+-- =========================================================================
+-- Re-issue service_role grants now that all tables exist. DEFAULT PRIVILEGES
+-- (set at the top) handle future tables; this handles the ones above.
+-- =========================================================================
+grant all on all tables    in schema quran_ht to service_role;
+grant all on all sequences in schema quran_ht to service_role;
+grant all on all functions in schema quran_ht to service_role;
