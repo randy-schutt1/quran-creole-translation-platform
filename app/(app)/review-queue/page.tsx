@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Clock, AlertTriangle, MessagesSquare, CheckCircle2, Filter } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
@@ -85,7 +86,9 @@ export default async function ReviewQueuePage() {
                   <td className="px-2 py-3"><StatusBadge status={r.status} /></td>
                   <td className="px-2 py-3 text-[12px] text-muted">{r.lastUpdated}</td>
                   <td className="px-5 py-3 text-right">
-                    <Button size="sm">Review Now</Button>
+                    <Button asChild size="sm">
+                      <Link href={`/surahs/${r.surahNumber || 1}`}>Review Now</Link>
+                    </Button>
                   </td>
                 </tr>
               ))}

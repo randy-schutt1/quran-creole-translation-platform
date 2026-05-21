@@ -16,17 +16,19 @@ export interface ReviewQueueRow {
   preview: string;
   status: Status;
   lastUpdated: string;
+  /** Surah number for deep-linking to the workspace; 0 when mock. */
+  surahNumber: number;
 }
 
 // Mock review queue — distilled from the rows historically defined in
 // app/(app)/review-queue/page.tsx.
 const mockQueue: ReviewQueueRow[] = [
-  { id: 1, priority: "High",   surah: "Al-Baqarah 2:24",   segment: "segment 2", preview: "Si nou pa kapab fè li, e nou pap janm kapab fè li ...", status: "needs_revision",   lastUpdated: "32m ago" },
-  { id: 2, priority: "High",   surah: "Al-A'raf 7:54",     segment: "segment 1", preview: "Senyè nou, se Allah ki te kreye syèl la ak tè a ...",  status: "needs_revision",   lastUpdated: "1h ago" },
-  { id: 3, priority: "Medium", surah: "An-Nisa 4:1",       segment: "segment 1", preview: "O lèzòm, gen krent pou Senyè nou an ki te kreye nou ...", status: "awaiting_review", lastUpdated: "2h ago" },
-  { id: 4, priority: "Medium", surah: "Al-Fatihah 1:7",    segment: "segment 1", preview: "Chemen moun Ou te ba yo gras Ou ...",                  status: "in_review",        lastUpdated: "yesterday" },
-  { id: 5, priority: "Low",    surah: "Yusuf 12:3",        segment: "segment 1", preview: "Nou rakonte pi bèl istwa a ak revelasyon sa a ...",      status: "in_review",        lastUpdated: "2d ago" },
-  { id: 6, priority: "Low",    surah: "Al-Baqarah 2:62",   segment: "segment 1", preview: "Sa yo ki kwè, ak Jwif yo, ak Kretyen yo, ak Sabeyen yo ...", status: "needs_discussion", lastUpdated: "2d ago" },
+  { id: 1, priority: "High",   surah: "Al-Baqarah 2:24",   segment: "segment 2", preview: "Si nou pa kapab fè li, e nou pap janm kapab fè li ...", status: "needs_revision",   lastUpdated: "32m ago", surahNumber: 2 },
+  { id: 2, priority: "High",   surah: "Al-A'raf 7:54",     segment: "segment 1", preview: "Senyè nou, se Allah ki te kreye syèl la ak tè a ...",  status: "needs_revision",   lastUpdated: "1h ago",  surahNumber: 7 },
+  { id: 3, priority: "Medium", surah: "An-Nisa 4:1",       segment: "segment 1", preview: "O lèzòm, gen krent pou Senyè nou an ki te kreye nou ...", status: "awaiting_review", lastUpdated: "2h ago",  surahNumber: 4 },
+  { id: 4, priority: "Medium", surah: "Al-Fatihah 1:7",    segment: "segment 1", preview: "Chemen moun Ou te ba yo gras Ou ...",                  status: "in_review",        lastUpdated: "yesterday", surahNumber: 1 },
+  { id: 5, priority: "Low",    surah: "Yusuf 12:3",        segment: "segment 1", preview: "Nou rakonte pi bèl istwa a ak revelasyon sa a ...",      status: "in_review",        lastUpdated: "2d ago",  surahNumber: 12 },
+  { id: 6, priority: "Low",    surah: "Al-Baqarah 2:62",   segment: "segment 1", preview: "Sa yo ki kwè, ak Jwif yo, ak Kretyen yo, ak Sabeyen yo ...", status: "needs_discussion", lastUpdated: "2d ago", surahNumber: 2 },
 ];
 
 const priorityMap = { low: "Low", medium: "Medium", high: "High", urgent: "High" } as const;
@@ -68,5 +70,6 @@ export async function getReviewQueue(): Promise<ReviewQueueRow[]> {
     preview: r.translation_current?.current_text?.slice(0, 120) ?? "—",
     status: r.status,
     lastUpdated: r.updated_at?.slice(0, 10) ?? "—",
+    surahNumber: r.ayahs?.surah_number ?? 0,
   }));
 }

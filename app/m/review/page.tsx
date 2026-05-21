@@ -3,11 +3,9 @@ import {
   Bell,
   ChevronLeft,
   ChevronRight,
-  Bookmark,
   Copy,
   GitCompare,
   Check,
-  Undo2,
   Sparkles,
   Plus,
   LayoutDashboard,
@@ -16,6 +14,7 @@ import {
   MoreHorizontal,
 } from "lucide-react";
 import Link from "next/link";
+import { ReviewActionButtons } from "@/components/shared/review-action-buttons";
 
 export default function MobileReviewerPage() {
   return (
@@ -156,14 +155,12 @@ export default function MobileReviewerPage() {
             </button>
           </section>
 
-          {/* Action buttons */}
-          <div className="grid grid-cols-2 gap-2 pt-1">
-            <button className="h-11 rounded-md border border-line text-haiti-red font-medium inline-flex items-center justify-center gap-1.5">
-              <Undo2 className="h-4 w-4" /> Request Revision
-            </button>
-            <button className="h-11 rounded-md bg-approval text-white font-medium inline-flex items-center justify-center gap-1.5">
-              <Check className="h-4 w-4" /> Approve Translation
-            </button>
+          {/* Action buttons — wired to the same server actions desktop uses */}
+          <div className="pt-1">
+            <ReviewActionButtons
+              segmentId="mock-mobile-segment"
+              versionId="mock-mobile-version"
+            />
           </div>
 
           <div className="text-[11px] text-approval-ink bg-approval-soft border border-emerald-100 rounded-md px-3 py-2 inline-flex items-center gap-1.5">

@@ -7,6 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Badge } from "@/components/ui/badge";
 import { getAlFatihah } from "@/lib/db";
+import { AIGenerateButton } from "@/components/shared/ai-generate-button";
 
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
@@ -44,39 +45,12 @@ export default async function AIDraftsPage() {
         subtitle="Generate, review, and manage AI translation drafts before sending to review."
       />
 
-      {/* Generation controls */}
-      <SectionCard>
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-3">
-          <Field label="Select Surah"><Selectish value="1. Al-Fatihah (الفاتحة)" /></Field>
-          <Field label="Ayah Range"><Selectish value="All Ayahs (1–7)" /></Field>
-          <Field label="Translation Style"><Selectish value="Clear Haitian Creole" /></Field>
-          <Field label="Include Options">
-            <div className="flex flex-col gap-1 text-[12px] text-ink pt-1">
-              <label className="inline-flex items-center gap-1.5 cursor-pointer">
-                <input type="checkbox" defaultChecked className="h-3.5 w-3.5 rounded border-line accent-haiti-blue" />
-                Alt wording
-              </label>
-              <label className="inline-flex items-center gap-1.5 cursor-pointer">
-                <input type="checkbox" defaultChecked className="h-3.5 w-3.5 rounded border-line accent-haiti-blue" />
-                Translator notes
-              </label>
-              <label className="inline-flex items-center gap-1.5 cursor-pointer">
-                <input type="checkbox" defaultChecked className="h-3.5 w-3.5 rounded border-line accent-haiti-blue" />
-                Theological flags
-              </label>
-            </div>
-          </Field>
-          <Field label="Reviewer Sources (Optional)"><Selectish value="None selected" /></Field>
-        </div>
-        <div className="mt-4 flex items-center gap-2">
-          <Button><Sparkles className="h-4 w-4" /> Generate Drafts</Button>
-          <Button variant="outline"><Settings2 className="h-4 w-4" /> Advanced Settings</Button>
-          <div className="ml-auto inline-flex items-center gap-2 text-[12px] text-muted">
-            <Badge tone="green"><Check className="h-3 w-3" /> 7 of 7 ayahs generated</Badge>
-            <span>·</span>
-            <span>Generated May 20, 2026 · 9:15 AM</span>
-          </div>
-        </div>
+      {/* Generation controls — real AI via Vercel AI Gateway */}
+      <SectionCard
+        title={<span className="inline-flex items-center gap-2"><Sparkles className="h-4 w-4 text-purple-accent" /> Generate AI Draft</span>}
+        subtitle="Pick a surah + ayah. The Arabic source is fetched from the database, sent to the AI Gateway, and the Haitian Creole result is saved as both an ai_suggestion and a translation_versions row."
+      >
+        <AIGenerateButton defaultSurah={1} defaultAyah={2} />
       </SectionCard>
 
       <div className="grid grid-cols-1 xl:grid-cols-5 gap-6">

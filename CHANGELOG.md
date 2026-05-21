@@ -7,6 +7,39 @@
 
 ---
 
+## 2026-05-20 (handoff) — Live deploy + imam-import + real AI drafts
+
+### Added
+- **`/login`** shared-password gate. Single `APP_PASSWORD` env var; signed HMAC cookie (Web Crypto so it runs in Edge middleware); 30-day session.
+- **`/import`** — Imam Import page. Picks surah + ayah, shows Arabic source from the DB, accepts Haitian Creole + translator notes, writes a new `translation_versions` row (append-only) via service-role client, updates `translation_current`, records an `imam_import` audit entry. Sidebar entry added.
+- **`/ai-drafts`** Generate button wired to **Vercel AI Gateway** (AI SDK v6, `"openai/gpt-4o"` provider/model string). Fetches Arabic from DB → sends prompt → stores result as both `ai_suggestions` row and `translation_versions` row marked `ai_generated`.
+- **Mobile Reviewer** approve/needs-revision/reject buttons wired through the same server actions the desktop workspace uses.
+- **Review Queue** "Review Now" button now deep-links to the surah workspace via real `surahNumber`.
+- **Dashboard KPIs + Recent Activity feed** now read from the real database (surahs, segments, audit_logs) instead of mock counts.
+- **All 114 surahs + 6,236 ayahs** loaded into `quran_ht.ayahs` via Supabase's `http` extension fetching from `api.alquran.cloud`.
+- **`IMAM_GUIDE.md`** — plain-English how-to for the imam: login, importing, reviewing, AI drafts, version history.
+
+### Changed
+- Schema moved from `public.*` → dedicated **`quran_ht`** schema so the app shares the user's existing Supabase project with other personal apps without colliding.
+- Supabase clients target `db.schema = 'quran_ht'`. PostgREST exposes `quran_ht` via `alter role authenticator set pgrst.db_schemas`.
+- Auth gate uses Web Crypto (`crypto.subtle.sign`) instead of `node:crypto`, fixing Edge-middleware runtime crashes.
+
+### Fixed
+- Service-role grants on `quran_ht.*` were a no-op because `grant all on all tables` ran before any tables existed. Fixed via `ALTER DEFAULT PRIVILEGES` + an explicit re-grant at the bottom of the init migration.
+- Misleading "`.env.local`" error text on the imam import when run on Vercel — now surfaces the actual underlying error.
+- Middleware was crashing with `MIDDLEWARE_INVOCATION_FAILED` because `node:crypto` doesn't run in Edge. Rewrote auth gate with Web Crypto.
+
+### Deployed
+- GitHub: https://github.com/abdarrazzaq981/quran-creole-translation-platform
+- Vercel: https://quran-creole-translation-platform.vercel.app
+- Vercel env: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `APP_PASSWORD`, `AUTH_COOKIE_SECRET` set for Production + Preview.
+- Pending Vercel env (Phase-3 polish): `AI_GATEWAY_API_KEY` for the AI Drafts generate path. On Vercel deployments the gateway can also bind via OIDC automatically.
+
+### Notes
+- The original 6 broken/static surfaces that remain decorative for the next session: Save Draft button, Bookmark, Glossary "Add Term", Discussion Notes "New Discussion", Calendar "Add Event", Exports "Download" actions. All other buttons either work or navigate sensibly.
+
+---
+
 ## 2026-05-20 (overnight) — Phase 2 complete: auth, data layer, server actions
 
 ### Added

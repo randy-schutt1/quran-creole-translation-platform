@@ -80,22 +80,29 @@ export interface SurahTotals {
 export async function getSurahTotals(): Promise<SurahTotals> {
   if (!SUPABASE_ENABLED) return mockTotals;
   const supabase = await createServerClient();
-  const { data, error } = await supabase
-    .from("surahs")
-    .select("status, ayah_count");
-  if (error || !data || data.length === 0) {
-    if (error) console.warn("[db.getSurahTotals] supabase error — falling back to mock", error.message);
+  // Count surahs by status, plus segment-level counts so the dashboard KPIs
+  // reflect actual translation progress (not just surah-level status).
+  const [{ data: surahData, error: surahErr }, { data: segData, error: segErr }] = await Promise.all([
+    supabase.from("surahs").select("status, ayah_count"),
+    supabase.from("segments").select("status"),
+  ]);
+  if (surahErr || !surahData || surahData.length === 0) {
+    if (surahErr) console.warn("[db.getSurahTotals] supabase error — falling back to mock", surahErr.message);
     return mockTotals;
   }
-  const rows = data as unknown as { status: SurahStatus; ayah_count: number }[];
+  const rows = surahData as unknown as { status: SurahStatus; ayah_count: number }[];
   const counts = (s: SurahStatus) => rows.filter((r) => r.status === s).length;
+
+  const segs = ((segErr ? [] : segData) as unknown as { status: string }[]) ?? [];
+  const segCounts = (...ss: string[]) => segs.filter((r) => ss.includes(r.status)).length;
+
   return {
     surahs: rows.length,
     approved: counts("approved") + counts("final_locked") + counts("published"),
     inReview: counts("in_review"),
-    awaitingReview: 0,
-    needsRevision: counts("needs_revision"),
-    aiDrafted: counts("ai_drafted"),
+    awaitingReview: segCounts("awaiting_review", "in_review"),
+    needsRevision: segCounts("needs_revision"),
+    aiDrafted: segCounts("ai_drafted"),
     totalAyahs: rows.reduce((s, r) => s + r.ayah_count, 0),
     approvedAyahs: rows
       .filter((r) => ["approved", "final_locked", "published"].includes(r.status))
