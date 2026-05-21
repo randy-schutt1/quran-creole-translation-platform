@@ -57,11 +57,11 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
   let svc;
   try {
     svc = createServiceRoleClient();
-  } catch {
+  } catch (err) {
     return {
       ok: false,
       message:
-        "SUPABASE_SERVICE_ROLE_KEY is not set in .env.local. The import cannot be written until you add it.",
+        `SUPABASE_SERVICE_ROLE_KEY is missing on the server. ${err instanceof Error ? err.message : ""}`.trim(),
     };
   }
 
