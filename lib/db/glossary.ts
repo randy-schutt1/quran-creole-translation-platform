@@ -42,6 +42,7 @@ export async function getGlossary(): Promise<GlossaryTerm[]> {
     return mockGlossary;
   }
   type GTRow = {
+    id: string;
     arabic_term: string;
     transliteration: string | null;
     haitian_creole_standard: string;
@@ -50,8 +51,8 @@ export async function getGlossary(): Promise<GlossaryTerm[]> {
     notes: string | null;
     updated_at: string | null;
   };
-  return (data as unknown as GTRow[]).map((g, i) => ({
-    id: i + 1,
+  return (data as unknown as GTRow[]).map((g) => ({
+    id: g.id,
     arabic: g.arabic_term,
     translit: g.transliteration ?? "",
     creole: g.haitian_creole_standard,
@@ -60,6 +61,8 @@ export async function getGlossary(): Promise<GlossaryTerm[]> {
     status: statusMap[g.status] ?? "pending",
     lastUpdated: g.updated_at?.slice(0, 10) ?? "—",
     notes: g.notes ?? undefined,
+    categoryKey: (g.category ?? "other") as GlossaryTerm["categoryKey"],
+    statusKey: (g.status ?? "pending_review") as GlossaryTerm["statusKey"],
   }));
 }
 

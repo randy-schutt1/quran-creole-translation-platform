@@ -34,11 +34,80 @@ export async function getCalendarEvents(): Promise<CalendarEvent[]> {
 
 export async function getCalendarTotals(): Promise<CalendarTotals> {
   if (!SUPABASE_ENABLED) return mockTotals;
-  return mockTotals;
+  const supabase = await createServerClient();
+  const monthStart = new Date();
+  monthStart.setDate(1);
+  monthStart.setHours(0, 0, 0, 0);
+  const monthEnd = new Date(monthStart);
+  monthEnd.setMonth(monthEnd.getMonth() + 1);
+
+  const [{ data: events }, { data: ms }] = await Promise.all([
+    supabase
+      .from("calendar_events")
+      .select("id")
+      .gte("start_time", monthStart.toISOString())
+      .lt("start_time", monthEnd.toISOString()),
+    supabase.from("milestones").select("status"),
+  ]);
+
+  const milestoneRows = (ms ?? []) as unknown as { status: string }[];
+  const upcoming = milestoneRows.filter((m) =>
+    ["not_started", "on_track", "at_risk"].includes(m.status),
+  ).length;
+  const onTrackCount = milestoneRows.filter((m) => m.status === "on_track" || m.status === "completed").length;
+  const atRisk = milestoneRows.filter((m) => m.status === "at_risk" || m.status === "delayed").length;
+  const total = milestoneRows.length || 1;
+
+  return {
+    upcomingMilestones: upcoming || mockTotals.upcomingMilestones,
+    thisMonthEvents: (events ?? []).length || mockTotals.thisMonthEvents,
+    onTrack: Math.round((onTrackCount / total) * 100),
+    atRisk,
+  };
 }
 
 export async function getMilestones() {
-  // Real impl: select from public.milestones, derive icon/status. Falls back to
-  // mock for now.
-  return mockMilestones;
+  if (!SUPABASE_ENABLED) return mockMilestones;
+  const supabase = await createServerClient();
+  const { data, error } = await supabase
+    .from("milestones")
+    .select("id, title, target_date, completion_percentage, status")
+    .order("target_date", { ascending: true, nullsFirst: false });
+  if (error || !data || data.length === 0) return mockMilestones;
+  type MRow = {
+    title: string;
+    target_date: string | null;
+    completion_percentage: number | string | null;
+    status: string;
+  };
+  const iconMap: Record<string, "edit" | "review" | "book" | "trophy"> = {
+    not_started: "edit",
+    on_track: "edit",
+    at_risk: "review",
+    delayed: "review",
+    completed: "trophy",
+    cancelled: "book",
+  };
+  const statusMap: Record<string, "in_progress" | "pending"> = {
+    on_track: "in_progress",
+    at_risk: "pending",
+    delayed: "pending",
+    not_started: "pending",
+    completed: "in_progress",
+    cancelled: "pending",
+  };
+  return (data as unknown as MRow[]).map((m, i) => ({
+    id: i + 1,
+    label: m.title,
+    date: m.target_date
+      ? new Date(m.target_date + "T00:00:00Z").toLocaleDateString("en-US", {
+          month: "short",
+          day: "2-digit",
+          year: "numeric",
+        })
+      : "—",
+    progress: Math.round(Number(m.completion_percentage ?? 0)),
+    status: statusMap[m.status] ?? "pending",
+    icon: iconMap[m.status] ?? "edit",
+  }));
 }

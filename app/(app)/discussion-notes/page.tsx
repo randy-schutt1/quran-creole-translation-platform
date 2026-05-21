@@ -1,4 +1,5 @@
-import { MessagesSquare, CheckCircle2, Clock, AlertTriangle, Plus, Filter } from "lucide-react";
+import { MessagesSquare, CheckCircle2, Clock, AlertTriangle, Filter } from "lucide-react";
+import { NewDiscussionButton } from "@/components/shared/new-discussion-button";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
@@ -42,13 +43,13 @@ export default async function DiscussionNotesPage() {
     getDiscussions(),
     getDiscussionTotals(),
   ]);
-  const featured = discussions[2];
+  const featured = discussions[2] ?? discussions[0];
   return (
     <div className="space-y-6">
       <PageHeader
         title="Discussion Notes / Decision Log"
         subtitle="Track discussion, capture decisions, and document rationale for clarity and consistency."
-        actions={<Button size="sm"><Plus className="h-3.5 w-3.5" /> New Discussion</Button>}
+        actions={<NewDiscussionButton />}
       />
 
       <div className="grid grid-cols-2 md:grid-cols-5 gap-3">

@@ -1,4 +1,5 @@
-import { CalendarDays, ListChecks, TrendingUp, AlertTriangle, ChevronLeft, ChevronRight, Plus, Download, Filter, RefreshCw } from "lucide-react";
+import { CalendarDays, ListChecks, TrendingUp, AlertTriangle, ChevronLeft, ChevronRight, Download, Filter, RefreshCw } from "lucide-react";
+import { AddEventButton, AddMilestoneButton } from "@/components/shared/calendar-buttons";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
@@ -50,7 +51,8 @@ export default async function CalendarPage() {
             <Button variant="outline" size="sm"><RefreshCw className="h-3.5 w-3.5" /></Button>
             <Button variant="outline" size="sm"><Filter className="h-3.5 w-3.5" /> Filter</Button>
             <Button variant="outline" size="sm">Today</Button>
-            <Button size="sm"><Plus className="h-3.5 w-3.5" /> Add Event</Button>
+            <AddEventButton />
+
           </div>
         }
       />
@@ -207,15 +209,19 @@ export default async function CalendarPage() {
 
         <SectionCard title="Quick Actions">
           <div className="space-y-2">
-            <Button variant="outline" size="sm" className="w-full justify-start">
-              <Plus className="h-3.5 w-3.5" /> New Milestone
-            </Button>
-            <Button variant="outline" size="sm" className="w-full justify-start">
-              <ListChecks className="h-3.5 w-3.5" /> Schedule Review Block
-            </Button>
-            <Button variant="outline" size="sm" className="w-full justify-start">
-              <AlertTriangle className="h-3.5 w-3.5" /> Add Deadline
-            </Button>
+            <AddMilestoneButton />
+            <AddEventButton
+              defaultType="review_session"
+              triggerLabel="Schedule Review Block"
+              triggerVariant="outline"
+              triggerIcon={<ListChecks className="h-3.5 w-3.5" />}
+            />
+            <AddEventButton
+              defaultType="deadline"
+              triggerLabel="Add Deadline"
+              triggerVariant="outline"
+              triggerIcon={<AlertTriangle className="h-3.5 w-3.5" />}
+            />
             <Button variant="outline" size="sm" className="w-full justify-start">
               <Download className="h-3.5 w-3.5" /> Export Calendar (.ics)
             </Button>

@@ -1,4 +1,4 @@
-import { BookMarked, CheckCircle2, Clock, AlertTriangle, Download, Upload, Plus, Filter } from "lucide-react";
+import { BookMarked, CheckCircle2, Clock, AlertTriangle, Download, Upload, Filter } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Donut, DonutLegend, Sparkline, type DonutSlice } from "@/components/shared/charts";
 import { Avatar } from "@/components/shared/avatar";
+import { GlossaryEditor } from "@/components/shared/glossary-editor";
 import { getGlossary, getGlossaryTotals } from "@/lib/db";
 
 const categories: DonutSlice[] = [
@@ -53,7 +54,8 @@ export default async function GlossaryPage() {
           <div className="inline-flex gap-2">
             <Button variant="outline" size="sm"><Upload className="h-3.5 w-3.5" /> Import Terms</Button>
             <Button variant="outline" size="sm"><Download className="h-3.5 w-3.5" /> Export Glossary (CSV)</Button>
-            <Button size="sm"><Plus className="h-3.5 w-3.5" /> Add Term</Button>
+            <GlossaryEditor />
+
           </div>
         }
       />
@@ -113,7 +115,19 @@ export default async function GlossaryPage() {
                   <td className="px-2 py-3"><Badge tone={statusTone[g.status]}>{statusLabel[g.status]}</Badge></td>
                   <td className="px-2 py-3 text-[12px] text-muted">{g.lastUpdated}</td>
                   <td className="px-5 py-3 text-right">
-                    <Button size="sm" variant="outline">Edit</Button>
+                    <GlossaryEditor
+                      termId={g.id}
+                      buttonLabel="Edit"
+                      buttonVariant="outline"
+                      initial={{
+                        arabicTerm: g.arabic,
+                        transliteration: g.translit,
+                        haitianCreoleStandard: g.creole,
+                        category: g.categoryKey ?? "other",
+                        status: g.statusKey ?? "pending_review",
+                        notes: g.notes,
+                      }}
+                    />
                   </td>
                 </tr>
               ))}
