@@ -1,4 +1,4 @@
-import { Sparkles, ChevronDown, RefreshCw, Send, Save, Settings2, Check } from "lucide-react";
+import { Sparkles, ChevronDown, RefreshCw, Save, Settings2, Check } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
@@ -8,6 +8,7 @@ import { StatusBadge } from "@/components/shared/status-badge";
 import { Badge } from "@/components/ui/badge";
 import { getAlFatihah } from "@/lib/db";
 import { AIGenerateButton } from "@/components/shared/ai-generate-button";
+import { SendToReviewButton } from "@/components/shared/send-to-review-button";
 
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
@@ -59,7 +60,7 @@ export default async function AIDraftsPage() {
           className="xl:col-span-3"
           title="Generated Drafts"
           subtitle="Click an ayah row to inspect the draft"
-          actions={<Button size="sm"><Send className="h-3.5 w-3.5" /> Send to Review Queue</Button>}
+          actions={<SendToReviewButton surahNumber={1} ayahNumber={ayah.id} />}
           bodyClassName="p-0"
         >
           <div className="overflow-x-auto">
@@ -149,7 +150,8 @@ export default async function AIDraftsPage() {
             <div className="mt-4 flex items-center gap-2">
               <Button variant="outline" size="sm"><Save className="h-3.5 w-3.5" /> Edit Draft</Button>
               <Button variant="outline" size="sm"><RefreshCw className="h-3.5 w-3.5" /> Regenerate this Ayah</Button>
-              <Button size="sm" className="ml-auto"><Send className="h-3.5 w-3.5" /> Send to Review Queue</Button>
+              <SendToReviewButton surahNumber={1} ayahNumber={ayah.id} className="ml-auto" />
+
             </div>
           </SectionCard>
         </div>

@@ -17,6 +17,8 @@ import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { SettingsEditor } from "@/components/shared/settings-editor";
+import { getEditableSettings } from "@/lib/actions/settings";
 
 const configCards = [
   { icon: Settings,    title: "General Configuration",            desc: "Project name, defaults, regional options.", count: 8  },
@@ -29,7 +31,10 @@ const configCards = [
   { icon: Plug,        title: "Integrations",                     desc: "Supabase, AI providers, storage.",          count: 3  },
 ];
 
-export default function AdminPage() {
+export const dynamic = "force-dynamic";
+
+export default async function AdminPage() {
+  const settings = await getEditableSettings();
   return (
     <div className="space-y-6">
       <PageHeader
@@ -118,6 +123,13 @@ export default function AdminPage() {
                 </li>
               ))}
             </ul>
+          </SectionCard>
+
+          <SectionCard
+            title="Editable Project Settings"
+            subtitle="Live values from quran_ht.settings. Saving writes back with an audit entry."
+          >
+            <SettingsEditor rows={settings} />
           </SectionCard>
 
           <SectionCard

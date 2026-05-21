@@ -5,6 +5,7 @@ import { StatusBadge } from "@/components/shared/status-badge";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { getFatihaVersions, getFatihaDiff, getAlFatihah } from "@/lib/db";
+import { WordDiff, diffCounts } from "@/components/shared/word-diff";
 
 export default async function VersionHistoryPage() {
   const [fatihaVersions, fatihaDiff, alFatihah] = await Promise.all([
@@ -80,13 +81,16 @@ export default async function VersionHistoryPage() {
           className="xl:col-span-2"
           title={`Changes in Version ${fatihaVersions[0].id} (Current)`}
           subtitle={`Compared to Version ${fatihaVersions[1].id}`}
-          actions={
-            <div className="inline-flex items-center gap-2">
-              <Badge tone="green"><Plus className="h-3 w-3" /> {fatihaDiff.added} added</Badge>
-              <Badge tone="red"><Minus className="h-3 w-3" /> {fatihaDiff.removed} removed</Badge>
-              <Badge tone="amber"><RefreshCw className="h-3 w-3" /> {fatihaDiff.changed} changed</Badge>
-            </div>
-          }
+          actions={(() => {
+            const c = diffCounts(fatihaDiff.before, fatihaDiff.after);
+            return (
+              <div className="inline-flex items-center gap-2">
+                <Badge tone="green"><Plus className="h-3 w-3" /> {c.added} added</Badge>
+                <Badge tone="red"><Minus className="h-3 w-3" /> {c.removed} removed</Badge>
+                <Badge tone="amber"><RefreshCw className="h-3 w-3" /> {c.changed} changed</Badge>
+              </div>
+            );
+          })()}
         >
           <div className="space-y-4">
             <div>
@@ -101,16 +105,7 @@ export default async function VersionHistoryPage() {
               <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
                 Haitian Creole Translation (Diff)
               </div>
-              <div className="rounded-md border border-line overflow-hidden divide-y divide-line/80 text-[13.5px]">
-                <div className="px-3 py-2 bg-red-50/60 text-haiti-red/95">
-                  <span className="font-medium mr-2">−</span>
-                  {fatihaDiff.before}
-                </div>
-                <div className="px-3 py-2 bg-emerald-50/60 text-approval-ink">
-                  <span className="font-medium mr-2">+</span>
-                  {fatihaDiff.after}
-                </div>
-              </div>
+              <WordDiff before={fatihaDiff.before} after={fatihaDiff.after} />
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">

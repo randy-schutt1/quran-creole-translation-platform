@@ -6,6 +6,116 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-21 — Wire-up sweep (Phase 3 polish)
+
+**What was built**
+
+Every "still mock / decorative" item from the imam-handoff list is now wired
+end-to-end (except Slice 8, see Deferred). Brief slice-by-slice index for the
+next agent:
+
+1. **Save Draft** — `SaveDraftForm` (client) on `/surahs/[surahId]` calls
+   `saveTranslationDraft({surahNumber, ayahNumber, haitianCreoleText,
+   translatorNotes})`. Reuses the same `writeTranslationVersion(...)` helper
+   as `importTranslation`, with `source_type=human_edit`.
+2. **Glossary CRUD** — `GlossaryEditor` modal (Add + Edit) → `addGlossaryTerm`
+   / `updateGlossaryTerm` in `lib/actions/glossary.ts`. `getGlossary` surfaces
+   `id` (uuid), `categoryKey`, `statusKey` for round-trip.
+3. **Discussion Notes** — `NewDiscussionButton` → `createDiscussion()`.
+   `getDiscussions` / `getDiscussionTotals` map real rows.
+4. **Calendar + Milestones** — `AddEventButton`, `AddMilestoneButton` →
+   `createCalendarEvent()` / `createMilestone()`. `getMilestones` /
+   `getCalendarTotals` query real tables. Shortcut buttons in Quick Actions
+   reuse `AddEventButton` with different `defaultType`/labels.
+5. **Exports** — `app/api/export/route.ts` Node Route Handler. Query params
+   `type` (approved_content | glossary | surah_summary | review_report |
+   all_project_data) and `format` (pdf | docx | csv | json | markdown).
+   - Data: `lib/exports/data.ts` (`buildExportBundle`).
+   - Render: `lib/exports/renderers.ts` (`renderCsv`, `renderJson`,
+     `renderMarkdown`, `renderDocx`, `renderPdf`).
+   - PDF: `@react-pdf/renderer` dynamically imported.
+   - DOCX: `docx` package dynamically imported.
+   - Records an `exports` row + audit entry.
+   - UI: `ExportBuilder` (client) wires the wizard; `ExportPresetLink`
+     wires the Quick Presets list; Glossary page's "Export Glossary (CSV)"
+     is now a direct anchor to the same endpoint.
+6. **Bookmark** — `BookmarkButton` on `/approved/[surahId]`. localStorage
+   only, key `qhct.bookmarks.v1` (no per-user auth in this deployment).
+7. **AI Send to Review Queue** — `promoteAIDraftToReview({surahNumber,
+   ayahNumber})` in `lib/actions/ai.ts`. Finds latest `ai_generated`
+   version, marks it current (demoting prior), syncs `translation_current`,
+   sets segment to `in_review`, flips related `ai_suggestions.status` from
+   `drafted` to `under_review`. Both Send buttons on `/ai-drafts` wired
+   via `SendToReviewButton`.
+8. **(Deferred)** — `supabase gen types --schema quran_ht`. MCP only emits
+   `public` schema; CLI not installed.
+9. **Word-level diff** — `components/shared/word-diff.tsx` (no deps,
+   LCS on whitespace-aware tokens). Used in `/version-history`;
+   `diffCounts()` drives the +/-/changed badges.
+10. **Admin Editable Settings** — `SettingsEditor` reads/writes the
+    allowlist in `lib/settings/keys.ts` via `getEditableSettings` /
+    `updateSetting`. `/admin` is now `dynamic = "force-dynamic"` because
+    it reads service-role data per request.
+
+**File map (new this slice)**
+
+```
+app/api/export/route.ts
+components/shared/save-draft-form.tsx
+components/shared/glossary-editor.tsx
+components/shared/new-discussion-button.tsx
+components/shared/calendar-buttons.tsx
+components/shared/export-builder.tsx
+components/shared/bookmark-button.tsx
+components/shared/send-to-review-button.tsx
+components/shared/word-diff.tsx
+components/shared/settings-editor.tsx
+lib/actions/glossary.ts
+lib/actions/discussions.ts
+lib/actions/calendar.ts
+lib/actions/settings.ts
+lib/exports/data.ts
+lib/exports/renderers.ts
+lib/settings/keys.ts
+```
+
+**Dependencies added**
+
+- `@react-pdf/renderer ^4.5.1`
+- `docx ^9.6.1`
+
+Both are dynamically imported only inside `lib/exports/renderers.ts`, so the
+page bundles are unchanged.
+
+**Gotchas for the next agent**
+
+- `lib/actions/*.ts` files cannot export plain constants — Next's
+  `"use server"` rule requires async-only exports. Constants live in plain
+  modules (e.g. `lib/settings/keys.ts`), and the action file re-imports.
+- Pages that fetch via the service-role client at request time must declare
+  `export const dynamic = "force-dynamic"` (see `/admin`). Otherwise they
+  fail at prerender with "SUPABASE_SERVICE_ROLE_KEY missing".
+- `GlossaryTerm.id` is now a string (DB uuid). If any new code does
+  `Number(g.id)`, it'll silently break for live rows.
+- The Save Draft button on Surah Workspace always targets `ayah[1] ?? ayah[0]`
+  because the page itself doesn't yet have client-side ayah selection
+  state. When the page becomes selection-aware, pass the selected ayah
+  number into `SaveDraftForm`.
+- The export's `review_report` data uses `segments.updated_at` for the
+  "recently changed" view (last 500 rows) — not the audit log.
+
+**What's left after this slice**
+
+- `supabase gen types` for `quran_ht` (Slice 8, deferred).
+- Surah Workspace client-side ayah selection (the page still pre-selects
+  a single ayah; the Save Draft + Send to Review buttons read from that).
+- Vercel Blob storage for exports (current implementation streams the
+  file directly without persisting).
+- An actual per-user auth model — the bookmark currently relies on
+  localStorage; same for any future "my drafts" view.
+
+---
+
 ## 2026-05-20 (overnight) — Phase 2 complete: auth + data layer + server actions
 
 **Date:** 2026-05-20

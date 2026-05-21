@@ -185,3 +185,123 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
     confidence: 0.85,
   };
 }
+
+export interface PromoteResult {
+  ok: boolean;
+  message: string;
+  versionNumber?: number;
+}
+
+/**
+ * Promote the latest ai_generated translation_versions row for the given
+ * (surah, ayah) into the segment's CURRENT translation and mark the segment
+ * as in_review. The ai_suggestions row(s) tied to that segment move from
+ * drafted → under_review.
+ */
+export async function promoteAIDraftToReview(input: {
+  surahNumber: number;
+  ayahNumber: number;
+}): Promise<PromoteResult> {
+  if (!input.surahNumber || !input.ayahNumber) {
+    return { ok: false, message: "Surah and ayah numbers are required." };
+  }
+  if (!SUPABASE_ENABLED) {
+    await recordAudit({
+      actorId: null,
+      action: "promote_ai_draft_mock",
+      objectType: "ayah",
+      metadata: { ...input, note: "mock-mode" },
+    });
+    return { ok: true, message: "Promoted (mock mode)." };
+  }
+
+  let svc;
+  try {
+    svc = createServiceRoleClient();
+  } catch (err) {
+    return { ok: false, message: `Server config error: ${err instanceof Error ? err.message : ""}`.trim() };
+  }
+
+  // Find segment
+  const { data: ayahRow } = await svc
+    .from("ayahs")
+    .select("id")
+    .eq("surah_number", input.surahNumber)
+    .eq("ayah_number", input.ayahNumber)
+    .maybeSingle();
+  if (!ayahRow) return { ok: false, message: `Ayah ${input.surahNumber}:${input.ayahNumber} not found.` };
+
+  const { data: segRow } = await svc
+    .from("segments")
+    .select("id")
+    .eq("ayah_id", (ayahRow as { id: string }).id)
+    .eq("segment_number", 1)
+    .maybeSingle();
+  if (!segRow) return { ok: false, message: "No segment exists for this ayah yet — generate a draft first." };
+  const segmentId = (segRow as { id: string }).id;
+
+  // Latest ai_generated version
+  const { data: ver } = await svc
+    .from("translation_versions")
+    .select("id, version_number, haitian_creole_text")
+    .eq("segment_id", segmentId)
+    .eq("source_type", "ai_generated")
+    .order("version_number", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  if (!ver) return { ok: false, message: "No AI draft found for this ayah yet." };
+  const v = ver as { id: string; version_number: number; haitian_creole_text: string };
+
+  // Demote previous current, then mark this one current.
+  await svc
+    .from("translation_versions")
+    .update({ is_current: false })
+    .eq("segment_id", segmentId)
+    .eq("is_current", true);
+  await svc.from("translation_versions").update({ is_current: true }).eq("id", v.id);
+
+  // Update translation_current denorm.
+  await svc.from("translation_current").upsert(
+    {
+      segment_id: segmentId,
+      current_version_id: v.id,
+      current_text: v.haitian_creole_text,
+      status: "in_review",
+    },
+    { onConflict: "segment_id" },
+  );
+
+  // Segment status → in_review.
+  await svc.from("segments").update({ status: "in_review" }).eq("id", segmentId);
+
+  // Mark all drafted suggestions for this segment as under_review.
+  await svc
+    .from("ai_suggestions")
+    .update({ status: "under_review" })
+    .eq("segment_id", segmentId)
+    .eq("status", "drafted");
+
+  await recordAudit({
+    actorId: null,
+    action: "promoted_ai_draft_to_review",
+    objectType: "segment",
+    objectId: segmentId,
+    metadata: {
+      surah: input.surahNumber,
+      ayah: input.ayahNumber,
+      versionId: v.id,
+      versionNumber: v.version_number,
+    },
+  });
+
+  revalidatePath("/ai-drafts");
+  revalidatePath("/review-queue");
+  revalidatePath("/dashboard");
+  revalidatePath(`/surahs/${input.surahNumber}`);
+
+  return {
+    ok: true,
+    message: `Sent to review (v${v.version_number} now current).`,
+    versionNumber: v.version_number,
+  };
+}

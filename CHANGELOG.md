@@ -7,6 +7,75 @@
 
 ---
 
+## 2026-05-21 — Wire-up sweep: every decorative button now does real work
+
+The remaining mock surfaces from the imam-handoff list are now wired end-to-end.
+
+### Added
+- **Save Draft (Surah Review Workspace)** — creates a `translation_versions`
+  row with `source_type=human_edit`. Inline status. Append-only preserved.
+  Backed by a new `saveTranslationDraft()` server action that shares a single
+  writer (`writeTranslationVersion`) with `importTranslation()`.
+- **Glossary CRUD** — Add Term and per-row Edit both open a modal and write
+  to `quran_ht.glossary_terms`. New `lib/actions/glossary.ts`,
+  `components/shared/glossary-editor.tsx`. `getGlossary` now surfaces the
+  real DB uuid + raw category/status keys so Edit round-trips correctly.
+- **Discussion Notes** — New Discussion modal writes to
+  `quran_ht.discussion_notes` (title, summary, decision, type, status).
+  `getDiscussions` / `getDiscussionTotals` now map real DB rows to the UI
+  shape instead of always returning mock.
+- **Calendar + Milestones** — Add Event (header + Schedule Review Block +
+  Add Deadline shortcuts) writes to `calendar_events`. New Milestone (Quick
+  Actions) writes to `milestones`. `getMilestones` and `getCalendarTotals`
+  now query real tables.
+- **Exports — real file generation**. New `GET /api/export?type=…&format=…`
+  Route Handler renders downloadable files for `approved_content`,
+  `glossary`, `surah_summary`, `review_report`, and `all_project_data` in
+  PDF (`@react-pdf/renderer`), DOCX (`docx`), CSV, JSON, and Markdown.
+  Records an `exports` row + audit entry per generation. Export Builder
+  wizard and Quick Export Presets now anchor to these URLs. Glossary
+  "Export Glossary (CSV)" button is wired to the same endpoint.
+- **Bookmark (Approved Reader)** — localStorage-backed bookmark toggle.
+- **AI draft → Send to Review Queue** — `promoteAIDraftToReview()` server
+  action takes the latest `ai_generated` version for an ayah, marks it
+  `is_current`, syncs `translation_current`, sets the segment to
+  `in_review`, and flips related `ai_suggestions` rows from `drafted`
+  to `under_review`. Wired to both Send buttons on the AI Drafts page.
+- **Version History — word-level diff**. New `WordDiff` component does a
+  patience-style LCS over tokens and renders inline additions/removals
+  with color + strike-through. `diffCounts()` drives the badges, replacing
+  the static mock counts.
+- **Admin — Editable Project Settings**. Reads / writes a hand-picked
+  allowlist of keys (`platform_name`, `default_language`, `timezone`,
+  `ai_model`, `public_reader_enabled`) from `quran_ht.settings` with
+  audit logging.
+
+### Changed
+- `lib/actions/import.ts` refactored: `importTranslation` and the new
+  `saveTranslationDraft` both delegate to a shared
+  `writeTranslationVersion(...)` to avoid drift between the two flows.
+- Dead "Save Draft" button removed from `ReviewActionButtons` (the wired
+  one now lives in `SaveDraftForm`).
+- `GlossaryTerm.id` is now a string (DB uuid) instead of a sequential
+  number. Mock data adjusted accordingly.
+- `/admin` is now `dynamic = "force-dynamic"` because it reads
+  service-role data at request time.
+
+### Deferred
+- Supabase `gen types` against the `quran_ht` schema. The Supabase MCP's
+  generator only emits the `public` schema, and the local environment
+  doesn't have the `supabase` CLI installed. The hand-authored
+  `types/database.ts` continues to work in the meantime.
+
+### Notes
+- New deps: `@react-pdf/renderer ^4.5.1`, `docx ^9.6.1` (both used only
+  inside the `/api/export` Route Handler, dynamically imported).
+- `npm run build` passes. 19 routes (was 18 — `/api/export` added).
+- All write paths still go through the service-role client because the
+  shared-password gate is the security boundary in this deployment.
+
+---
+
 ## 2026-05-20 (handoff) — Live deploy + imam-import + real AI drafts
 
 ### Added

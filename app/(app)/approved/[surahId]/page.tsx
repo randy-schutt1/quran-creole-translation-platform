@@ -5,7 +5,6 @@ import {
   Lock,
   BookOpen,
   Download,
-  Bookmark,
   Hash,
   ChevronDown,
   ChevronRight,
@@ -16,6 +15,7 @@ import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { getSurahs, getSurahAyahs } from "@/lib/db";
+import { BookmarkButton } from "@/components/shared/bookmark-button";
 
 export default async function ApprovedSurahReaderPage({
   params,
@@ -48,9 +48,11 @@ export default async function ApprovedSurahReaderPage({
           Approved &amp; Locked
         </span>
         <div className="ml-auto inline-flex items-center gap-2">
-          <Button variant="outline" size="sm"><Bookmark className="h-3.5 w-3.5" /> Bookmark</Button>
+          <BookmarkButton surahNumber={surah.number} />
           <Button variant="outline" size="sm"><Type className="h-3.5 w-3.5" /> Text Size</Button>
-          <Button variant="outline" size="sm"><Download className="h-3.5 w-3.5" /> Export</Button>
+          <a href={`/api/export?type=approved_content&format=pdf`} download>
+            <Button variant="outline" size="sm"><Download className="h-3.5 w-3.5" /> Export</Button>
+          </a>
         </div>
       </div>
 

@@ -53,7 +53,9 @@ export default async function GlossaryPage() {
         actions={
           <div className="inline-flex gap-2">
             <Button variant="outline" size="sm"><Upload className="h-3.5 w-3.5" /> Import Terms</Button>
-            <Button variant="outline" size="sm"><Download className="h-3.5 w-3.5" /> Export Glossary (CSV)</Button>
+            <a href="/api/export?type=glossary&format=csv" download>
+              <Button variant="outline" size="sm"><Download className="h-3.5 w-3.5" /> Export Glossary (CSV)</Button>
+            </a>
             <GlossaryEditor />
 
           </div>
