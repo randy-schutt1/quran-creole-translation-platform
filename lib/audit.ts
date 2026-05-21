@@ -9,6 +9,7 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
+import { getActorLabel } from "@/lib/auth/actor";
 
 export interface AuditEvent {
   actorId: string | null;
@@ -23,8 +24,27 @@ export interface AuditEvent {
 }
 
 export async function recordAudit(evt: AuditEvent): Promise<void> {
+  // Try to attach the per-session actor label so the audit log shows
+  // *who* did each action even though we have no per-user Supabase auth.
+  let actorLabel: string | null = null;
+  try {
+    actorLabel = await getActorLabel();
+  } catch {
+    /* outside a request scope (e.g. background task) — fine */
+  }
+  const metadata = {
+    ...(evt.metadata ?? {}),
+    ...(actorLabel ? { actor_label: actorLabel } : {}),
+  };
+
   if (!SUPABASE_ENABLED) {
-    console.info("[audit:mock]", evt.action, evt.objectType, evt.objectId ?? "", evt.metadata ?? {});
+    console.info(
+      "[audit:mock]",
+      evt.action,
+      evt.objectType,
+      evt.objectId ?? "",
+      metadata,
+    );
     return;
   }
 
@@ -37,7 +57,7 @@ export async function recordAudit(evt: AuditEvent): Promise<void> {
       object_id: evt.objectId ?? null,
       old_value: evt.oldValue ?? null,
       new_value: evt.newValue ?? null,
-      metadata: evt.metadata ?? null,
+      metadata,
       ip_address: evt.ipAddress ?? null,
       user_agent: evt.userAgent ?? null,
     });

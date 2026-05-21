@@ -42,10 +42,19 @@ export default async function LoginPage({
 
           <form action={loginAction} className="space-y-3">
             <Input
+              type="text"
+              name="displayName"
+              required
+              autoFocus
+              autoComplete="name"
+              placeholder="Your name (for audit log)"
+              className="bg-white text-ink placeholder:text-muted"
+              maxLength={80}
+            />
+            <Input
               type="password"
               name="password"
               required
-              autoFocus
               autoComplete="current-password"
               placeholder="Password"
               className="bg-white text-ink placeholder:text-muted"

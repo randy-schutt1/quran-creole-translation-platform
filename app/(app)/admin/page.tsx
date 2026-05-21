@@ -19,22 +19,47 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { SettingsEditor } from "@/components/shared/settings-editor";
 import { getEditableSettings } from "@/lib/actions/settings";
+import { DangerZone } from "@/components/shared/danger-zone";
+import { SUPABASE_ENABLED } from "@/lib/supabase/config";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 
-const configCards = [
-  { icon: Settings,    title: "General Configuration",            desc: "Project name, defaults, regional options.", count: 8  },
-  { icon: Users,       title: "User Management",                  desc: "Roles, members, reviewer permissions.",     count: 18 },
-  { icon: Bell,        title: "Notification Settings",            desc: "Email, in-app, and digest notifications.",  count: 12 },
-  { icon: Shield,      title: "Security & Access",                desc: "RLS, sessions, audit trails.",              count: 5  },
-  { icon: Database,    title: "Backup & Content Settings",        desc: "Backups, version retention, recovery.",     count: 4  },
-  { icon: BookMarked,  title: "Glossary & Terminology Settings",  desc: "Default policy, lock rules.",               count: 6  },
-  { icon: ScrollText,  title: "Audit Logs",                       desc: "Activity stream, exports, lock events.",    count: 248 },
-  { icon: Plug,        title: "Integrations",                     desc: "Supabase, AI providers, storage.",          count: 3  },
-];
+async function getCounts() {
+  if (!SUPABASE_ENABLED) {
+    return { profiles: 0, glossary: 0, audit: 0, exports: 0 };
+  }
+  const svc = createServiceRoleClient();
+  const head = { count: "exact" as const, head: true };
+  const [p, g, a, e] = await Promise.all([
+    svc.from("profiles").select("*", head),
+    svc.from("glossary_terms").select("*", head),
+    svc.from("audit_logs").select("*", head),
+    svc.from("exports").select("*", head),
+  ]);
+  return {
+    profiles: p.count ?? 0,
+    glossary: g.count ?? 0,
+    audit: a.count ?? 0,
+    exports: e.count ?? 0,
+  };
+}
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminPage() {
-  const settings = await getEditableSettings();
+  const [settings, counts] = await Promise.all([
+    getEditableSettings(),
+    getCounts(),
+  ]);
+  const configCards = [
+    { icon: Settings,    title: "General Configuration",            desc: "Project name, defaults, regional options.", count: settings.length, href: "#settings" },
+    { icon: Users,       title: "User Management",                  desc: "Roles, members, reviewer permissions.",     count: counts.profiles, href: "/admin/users" },
+    { icon: BookMarked,  title: "Glossary & Terminology",           desc: "Standardized terms used in the translation.", count: counts.glossary, href: "/glossary" },
+    { icon: ScrollText,  title: "Audit Logs",                       desc: "Activity stream, exports, lock events.",    count: counts.audit, href: "/admin/audit" },
+    { icon: Database,    title: "Exports & Backups",                desc: "Generated downloads and project backups.",  count: counts.exports, href: "/exports" },
+    { icon: Plug,        title: "AI Integration",                   desc: "Provider/model string. Editable in Settings.", count: 1, href: "#settings" },
+    { icon: Bell,        title: "Notification Settings",            desc: "Email + in-app digests (not yet enabled).", count: 0, href: null },
+    { icon: Shield,      title: "Security & Access",                desc: "RLS, sessions, password gate.",             count: 0, href: null },
+  ];
   return (
     <div className="space-y-6">
       <PageHeader
@@ -46,25 +71,40 @@ export default async function AdminPage() {
         <div className="xl:col-span-2 space-y-6">
           <SectionCard title="Platform Configuration">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              {configCards.map((c) => (
-                <button
-                  key={c.title}
-                  className="text-left rounded-md border border-line p-3 hover:bg-slate-50 inline-flex items-start gap-3"
-                >
-                  <div className="h-8 w-8 rounded-md bg-blue-50 text-haiti-blue ring-1 ring-blue-100 grid place-items-center shrink-0">
-                    <c.icon className="h-4 w-4" />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="text-[13px] font-semibold text-ink">{c.title}</div>
-                      <span className="text-[10.5px] tabular-nums px-1.5 rounded-full bg-slate-100 text-muted shrink-0">
-                        {c.count}
-                      </span>
+              {configCards.map((c) => {
+                const Inner = (
+                  <>
+                    <div className="h-8 w-8 rounded-md bg-blue-50 text-haiti-blue ring-1 ring-blue-100 grid place-items-center shrink-0">
+                      <c.icon className="h-4 w-4" />
                     </div>
-                    <div className="text-[12px] text-muted mt-0.5">{c.desc}</div>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="text-[13px] font-semibold text-ink">{c.title}</div>
+                        <span className="text-[10.5px] tabular-nums px-1.5 rounded-full bg-slate-100 text-muted shrink-0">
+                          {c.href ? c.count : "Soon"}
+                        </span>
+                      </div>
+                      <div className="text-[12px] text-muted mt-0.5">{c.desc}</div>
+                    </div>
+                  </>
+                );
+                return c.href ? (
+                  <a
+                    key={c.title}
+                    href={c.href}
+                    className="text-left rounded-md border border-line p-3 hover:bg-slate-50 inline-flex items-start gap-3"
+                  >
+                    {Inner}
+                  </a>
+                ) : (
+                  <div
+                    key={c.title}
+                    className="text-left rounded-md border border-line p-3 inline-flex items-start gap-3 opacity-60"
+                  >
+                    {Inner}
                   </div>
-                </button>
-              ))}
+                );
+              })}
             </div>
           </SectionCard>
 
@@ -126,6 +166,7 @@ export default async function AdminPage() {
           </SectionCard>
 
           <SectionCard
+            id="settings"
             title="Editable Project Settings"
             subtitle="Live values from quran_ht.settings. Saving writes back with an audit entry."
           >
@@ -137,11 +178,7 @@ export default async function AdminPage() {
             title={<span className="inline-flex items-center gap-2 text-haiti-red"><AlertTriangle className="h-4 w-4" /> Danger Zone</span>}
             subtitle="Irreversible and project-wide actions. Use with extreme care."
           >
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-              <Button variant="outline" size="sm">Clear Cache</Button>
-              <Button variant="outline" size="sm">Reset System</Button>
-              <Button variant="destructive" size="sm"><Trash2 className="h-3.5 w-3.5" /> Delete Project Data</Button>
-            </div>
+            <DangerZone />
           </SectionCard>
         </div>
 

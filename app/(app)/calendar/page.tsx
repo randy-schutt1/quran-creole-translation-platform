@@ -30,7 +30,14 @@ const MONTH_NAMES = [
   "July", "August", "September", "October", "November", "December",
 ];
 
-export default async function CalendarPage() {
+export const dynamic = "force-dynamic";
+
+export default async function CalendarPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ y?: string; m?: string }>;
+}) {
+  const { y, m } = (await searchParams) ?? {};
   const [calendarEvents, calendarTotals, milestones] = await Promise.all([
     getCalendarEvents(),
     getCalendarTotals(),
@@ -38,9 +45,14 @@ export default async function CalendarPage() {
   ]);
 
   const now = new Date();
-  const viewYear = now.getFullYear();
-  const viewMonth = now.getMonth();
-  const viewToday = now.getDate();
+  const todayY = now.getFullYear();
+  const todayM = now.getMonth();
+  const todayD = now.getDate();
+  const viewYear = Number(y) || todayY;
+  const viewMonth = Number.isFinite(Number(m)) ? Math.max(0, Math.min(11, Number(m))) : todayM;
+  const viewToday = viewYear === todayY && viewMonth === todayM ? todayD : -1;
+  const prev = viewMonth === 0 ? { y: viewYear - 1, m: 11 } : { y: viewYear, m: viewMonth - 1 };
+  const next = viewMonth === 11 ? { y: viewYear + 1, m: 0 } : { y: viewYear, m: viewMonth + 1 };
   const firstOfMonth = new Date(viewYear, viewMonth, 1);
   const startOffset = firstOfMonth.getDay();
   const totalDays = new Date(viewYear, viewMonth + 1, 0).getDate();
@@ -63,7 +75,9 @@ export default async function CalendarPage() {
           <div className="inline-flex gap-2">
             <Button variant="outline" size="sm"><RefreshCw className="h-3.5 w-3.5" /></Button>
             <Button variant="outline" size="sm"><Filter className="h-3.5 w-3.5" /> Filter</Button>
-            <Button variant="outline" size="sm">Today</Button>
+            <Button asChild variant="outline" size="sm">
+              <a href="/calendar">Today</a>
+            </Button>
             <AddEventButton />
 
           </div>
@@ -83,9 +97,17 @@ export default async function CalendarPage() {
           className="xl:col-span-3"
           title={
             <span className="inline-flex items-center gap-2">
-              <Button variant="ghost" size="icon"><ChevronLeft className="h-4 w-4" /></Button>
+              <Button asChild variant="ghost" size="icon">
+                <a href={`?y=${prev.y}&m=${prev.m}`} aria-label="Previous month">
+                  <ChevronLeft className="h-4 w-4" />
+                </a>
+              </Button>
               {monthLabel}
-              <Button variant="ghost" size="icon"><ChevronRight className="h-4 w-4" /></Button>
+              <Button asChild variant="ghost" size="icon">
+                <a href={`?y=${next.y}&m=${next.m}`} aria-label="Next month">
+                  <ChevronRight className="h-4 w-4" />
+                </a>
+              </Button>
             </span>
           }
           actions={

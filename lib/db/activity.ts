@@ -92,7 +92,10 @@ export async function getRecentActivity(): Promise<Activity[]> {
       type: ACTION_TO_TYPE[r.action] ?? "edited",
       surah,
       detail,
-      by: ((r.metadata as { actor?: string } | null)?.actor) ?? "System",
+      by:
+        ((r.metadata as { actor_label?: string; actor?: string } | null)?.actor_label) ??
+        ((r.metadata as { actor?: string } | null)?.actor) ??
+        "System",
       time: relativeTime(r.created_at),
     };
   });

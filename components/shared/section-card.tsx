@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
 
 export function SectionCard({
+  id,
   title,
   subtitle,
   actions,
@@ -8,6 +9,7 @@ export function SectionCard({
   bodyClassName,
   children,
 }: {
+  id?: string;
   title?: React.ReactNode;
   subtitle?: React.ReactNode;
   actions?: React.ReactNode;
@@ -16,7 +18,7 @@ export function SectionCard({
   children: React.ReactNode;
 }) {
   return (
-    <section className={cn("bg-card rounded-xl border border-line shadow-card", className)}>
+    <section id={id} className={cn("bg-card rounded-xl border border-line shadow-card", className)}>
       {(title || actions) && (
         <header className="flex items-center justify-between px-5 py-4 border-b border-line/70">
           <div>

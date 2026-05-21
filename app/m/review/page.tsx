@@ -4,10 +4,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Copy,
-  GitCompare,
-  Check,
   Sparkles,
-  Plus,
   LayoutDashboard,
   ListChecks,
   History,
@@ -15,18 +12,39 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { ReviewActionButtons } from "@/components/shared/review-action-buttons";
+import { SaveDraftForm } from "@/components/shared/save-draft-form";
+import { getSurahs, getSurahAyahs } from "@/lib/db";
+import { resolveSegmentForAyah, listSegmentVersions } from "@/lib/db/segment";
 
-export default function MobileReviewerPage() {
+export const dynamic = "force-dynamic";
+
+export default async function MobileReviewerPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ surah?: string; ayah?: string }>;
+}) {
+  const { surah: surahParam, ayah: ayahParam } = (await searchParams) ?? {};
+  const surahNumber = Math.max(1, Math.min(114, Number(surahParam) || 1));
+  const ayahNumber = Math.max(1, Number(ayahParam) || 1);
+
+  const [surahs, surahPayload, resolved, versions] = await Promise.all([
+    getSurahs(),
+    getSurahAyahs(surahNumber),
+    resolveSegmentForAyah(surahNumber, ayahNumber),
+    listSegmentVersions(surahNumber, ayahNumber),
+  ]);
+  const surah = surahs.find((s) => s.number === surahNumber) ?? surahs[0];
+  const ayah =
+    surahPayload.ayahs.find((a) => a.id === ayahNumber) ?? surahPayload.ayahs[0];
+  const prevAyah = ayahNumber > 1 ? ayahNumber - 1 : null;
+  const nextAyah = ayah && ayah.id < surahPayload.ayahs.length ? ayah.id + 1 : null;
+
+  const latestAI = versions.find((v) => v.sourceType === "ai_generated");
+  const progressPct = surah?.progress ?? 0;
+
   return (
     <div className="min-h-screen bg-bg flex justify-center">
       <div className="w-full max-w-md bg-card min-h-screen shadow-pop">
-        {/* Faux status bar */}
-        <div className="h-8 flex items-center justify-between px-4 text-[11px] text-muted">
-          <span>9:41</span>
-          <span>···  •  ⌁</span>
-        </div>
-
-        {/* Top header */}
         <header className="flex items-center justify-between px-4 py-2 border-b border-line">
           <div className="flex items-center gap-2">
             <div className="h-7 w-7 rounded-md bg-haiti-navy text-white grid place-items-center">
@@ -38,136 +56,101 @@ export default function MobileReviewerPage() {
             </div>
           </div>
           <div className="flex items-center gap-2">
-            <button className="h-8 px-3 rounded-md border border-line text-[11.5px] inline-flex items-center gap-1.5">
-              <BookOpen className="h-3.5 w-3.5" /> View Surah
-            </button>
-            <button className="h-8 w-8 grid place-items-center rounded-md border border-line relative">
+            <Link href={`/surahs/${surahNumber}`} className="h-8 px-3 rounded-md border border-line text-[11.5px] inline-flex items-center gap-1.5">
+              <BookOpen className="h-3.5 w-3.5" /> Open
+            </Link>
+            <Link href="/review-queue" className="h-8 w-8 grid place-items-center rounded-md border border-line">
               <Bell className="h-3.5 w-3.5" />
-              <span className="absolute -top-1 -right-1 h-3.5 min-w-3.5 px-1 rounded-full bg-haiti-red text-white text-[9px] font-semibold grid place-items-center">
-                3
-              </span>
-            </button>
-            <div className="h-7 w-7 rounded-full bg-haiti-blue text-white grid place-items-center text-[10px] font-semibold">IR</div>
+            </Link>
           </div>
         </header>
 
         <main className="px-4 py-4 space-y-4">
-          {/* Title */}
           <div>
             <h1 className="text-[18px] font-semibold text-ink">Reviewer View</h1>
-            <p className="text-[12px] text-muted">Review and approve translations with clarity and precision.</p>
+            <p className="text-[12px] text-muted">Review and approve translations from your phone.</p>
           </div>
 
-          {/* Progress */}
           <div className="rounded-lg border border-line p-3">
             <div className="flex items-center justify-between text-[12px]">
-              <span className="font-medium">Surah 2 (Al-Baqarah) Progress</span>
-              <span className="tabular-nums text-muted">154 / 286 ayahs · 65%</span>
+              <span className="font-medium">
+                Surah {surahNumber} ({surah?.transliteration ?? "—"}) Progress
+              </span>
+              <span className="tabular-nums text-muted">{progressPct}%</span>
             </div>
             <div className="mt-2 h-1.5 rounded-full bg-slate-100 overflow-hidden">
-              <div className="h-full bg-haiti-blue" style={{ width: "65%" }} />
+              <div className="h-full bg-haiti-blue" style={{ width: `${progressPct}%` }} />
             </div>
           </div>
 
-          {/* Prev/Next nav */}
           <div className="flex items-center justify-between text-[12.5px]">
-            <button className="inline-flex items-center gap-1 text-muted">
-              <ChevronLeft className="h-3.5 w-3.5" /> Previous · Ayah 2:153
-            </button>
-            <span className="text-ink font-medium">Ayah 2:154</span>
-            <button className="inline-flex items-center gap-1 text-muted">
-              Next · Ayah 2:155 <ChevronRight className="h-3.5 w-3.5" />
-            </button>
+            {prevAyah ? (
+              <Link href={`/m/review?surah=${surahNumber}&ayah=${prevAyah}`} className="inline-flex items-center gap-1 text-muted">
+                <ChevronLeft className="h-3.5 w-3.5" /> Prev · {surahNumber}:{prevAyah}
+              </Link>
+            ) : (
+              <span className="text-muted/50">—</span>
+            )}
+            <span className="text-ink font-medium">Ayah {surahNumber}:{ayah?.id ?? "—"}</span>
+            {nextAyah ? (
+              <Link href={`/m/review?surah=${surahNumber}&ayah=${nextAyah}`} className="inline-flex items-center gap-1 text-muted">
+                Next · {surahNumber}:{nextAyah} <ChevronRight className="h-3.5 w-3.5" />
+              </Link>
+            ) : (
+              <span className="text-muted/50">—</span>
+            )}
           </div>
-          <div className="text-[11px] text-muted text-center">Juz 2 · Page 24</div>
 
-          {/* Arabic */}
           <section className="rounded-lg border border-line p-4">
             <div className="flex items-center justify-between">
               <span className="text-[11px] uppercase tracking-wider text-muted font-medium">Arabic Text</span>
-              <button className="text-[11px] text-haiti-blue inline-flex items-center gap-1">
-                <Copy className="h-3 w-3" /> Copy Arabic
+              <button className="text-[11px] text-haiti-blue inline-flex items-center gap-1" disabled title="Copy">
+                <Copy className="h-3 w-3" /> Copy
               </button>
             </div>
             <div className="arabic text-[24px] leading-[2] mt-2 text-center text-ink" lang="ar">
-              وَلَا تَقُولُوا لِمَنْ يُقْتَلُ فِي سَبِيلِ اللَّهِ أَمْوَاتٌ ۚ بَلْ أَحْيَاءٌ وَلَٰكِنْ لَا تَشْعُرُونَ
+              {ayah?.arabic ?? ""}
             </div>
           </section>
 
-          {/* AI Draft */}
-          <section className="rounded-lg border border-line p-4">
-            <div className="flex items-center justify-between">
-              <span className="text-[11px] uppercase tracking-wider text-purple-accent font-medium inline-flex items-center gap-1">
-                <Sparkles className="h-3 w-3" /> AI Draft Translation
-              </span>
-              <button className="text-[11px] text-haiti-blue inline-flex items-center gap-1">
-                <GitCompare className="h-3 w-3" /> Compare
-              </button>
-            </div>
-            <p className="text-[13.5px] text-ink mt-1.5 leading-relaxed">
-              Epi pa di moun yo ki mouri nan chemen Bondye yo mouri. Okontrè, yo vivan, men nou pa konnen sa.
-            </p>
-            <div className="mt-2 text-[11px] text-muted inline-flex items-center gap-1.5">
-              AI Confidence: <span className="text-approval font-medium">92%</span>
-              · Generated May 20, 2026 · 9:02 AM
-            </div>
-          </section>
-
-          {/* Your Final Translation */}
-          <section className="rounded-lg border border-haiti-blue/30 ring-1 ring-haiti-blue/20 p-4">
-            <div className="flex items-center justify-between">
-              <span className="text-[11px] uppercase tracking-wider text-haiti-blue font-medium">
-                Your Final Translation
-              </span>
-              <span className="text-[11px] inline-flex items-center gap-1 text-warning">
-                <span className="h-1.5 w-1.5 rounded-full bg-warning" /> Edited
-              </span>
-            </div>
-            <textarea
-              className="mt-2 w-full min-h-[88px] rounded-md border border-line bg-white px-3 py-2 text-[14px] text-ink focus:outline-none focus:ring-2 focus:ring-ring/40"
-              defaultValue="Epi pa di moun yo ki mouri nan chemen Bondye yo mouri. Okontrè, yo vivan, men nou pa konnen."
-            />
-            <div className="mt-1.5 flex items-center justify-between text-[11px] text-muted">
-              <span>10 / 12</span>
-              <span>Make sure translation is accurate, clear, and faithful to the Arabic meaning.</span>
-            </div>
-          </section>
-
-          {/* Reviewer Comments */}
-          <section className="rounded-lg border border-line p-4">
-            <div className="text-[11px] uppercase tracking-wider text-muted font-medium mb-2">
-              Reviewer Comments
-            </div>
-            <div className="rounded-md border border-line bg-slate-50/60 p-3">
-              <div className="flex items-center justify-between text-[11.5px]">
-                <span className="font-medium text-ink inline-flex items-center gap-1.5">
-                  Imam Reviewer
-                  <span className="pill pill-blue">Internal Note</span>
+          {latestAI && (
+            <section className="rounded-lg border border-line p-4">
+              <div className="flex items-center justify-between">
+                <span className="text-[11px] uppercase tracking-wider text-purple-accent font-medium inline-flex items-center gap-1">
+                  <Sparkles className="h-3 w-3" /> AI Draft v{latestAI.versionNumber}
                 </span>
-                <span className="text-muted">May 20, 2026</span>
               </div>
-              <p className="text-[13px] text-ink mt-1">
-                Good. Clear and faithful. &quot;Okontrè&quot; captures the contrast well.
+              <p className="text-[13.5px] text-ink mt-1.5 leading-relaxed">
+                {latestAI.haitianCreoleText}
               </p>
-            </div>
-            <button className="mt-2 inline-flex items-center gap-1 text-[12px] text-haiti-blue font-medium">
-              <Plus className="h-3.5 w-3.5" /> Add Comment
-            </button>
-          </section>
+            </section>
+          )}
 
-          {/* Action buttons — wired to the same server actions desktop uses */}
-          <div className="pt-1">
-            <ReviewActionButtons
-              segmentId="mock-mobile-segment"
-              versionId="mock-mobile-version"
+          {/* Reviewer save draft */}
+          {ayah && (
+            <SaveDraftForm
+              surahNumber={surahNumber}
+              ayahNumber={ayah.id}
+              defaultText={resolved?.currentText ?? ""}
+              defaultNotes={resolved?.translatorNotes ?? ""}
+              versionLabel={resolved?.currentVersionNumber ? `v${resolved.currentVersionNumber}` : undefined}
             />
+          )}
+
+          {/* Action buttons — real segment + version */}
+          <div className="pt-1">
+            {resolved?.segmentId && resolved?.currentVersionId ? (
+              <ReviewActionButtons
+                segmentId={resolved.segmentId}
+                versionId={resolved.currentVersionId}
+              />
+            ) : (
+              <p className="text-[12px] text-muted">
+                Save a draft before approving.
+              </p>
+            )}
           </div>
 
-          <div className="text-[11px] text-approval-ink bg-approval-soft border border-emerald-100 rounded-md px-3 py-2 inline-flex items-center gap-1.5">
-            <Check className="h-3 w-3" /> Auto-saved · Last saved May 20, 2026 · 9:36 AM
-          </div>
-
-          {/* Bottom tabbar */}
           <nav className="grid grid-cols-5 gap-1 pt-4 pb-2 border-t border-line mt-4 -mx-4 px-4">
             {[
               { icon: LayoutDashboard, label: "Dashboard", href: "/dashboard" },
