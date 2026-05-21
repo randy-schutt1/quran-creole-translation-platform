@@ -111,14 +111,14 @@ export default async function DiscussionNotesPage() {
 
         <SectionCard
           title="Featured Discussion"
-          subtitle={featured.surah}
-          actions={<Badge tone={statusTone[featured.status]}>{statusLabel[featured.status]}</Badge>}
+          subtitle={featured?.surah ?? "—"}
+          actions={featured ? <Badge tone={statusTone[featured.status]}>{statusLabel[featured.status]}</Badge> : null}
         >
-          <h3 className="text-[14px] font-semibold text-ink">{featured.title}</h3>
-          <p className="text-[13px] text-ink/85 mt-1">{featured.preview}</p>
+          <h3 className="text-[14px] font-semibold text-ink">{featured?.title ?? "No discussions yet"}</h3>
+          <p className="text-[13px] text-ink/85 mt-1">{featured?.preview ?? "Use the New Discussion button to create one."}</p>
           <div className="mt-3 flex items-center gap-2 text-[11.5px] text-muted">
             <span className="font-medium text-ink">Participants:</span>
-            <AvatarStack names={featured.participants} size="sm" max={5} />
+            <AvatarStack names={featured?.participants ?? []} size="sm" max={5} />
           </div>
           <hr className="my-4 border-line" />
           <h4 className="text-[12px] uppercase tracking-wider text-muted font-medium mb-2">

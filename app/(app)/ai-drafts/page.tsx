@@ -1,8 +1,7 @@
-import { Sparkles, ChevronDown, RefreshCw, Save, Settings2, Check } from "lucide-react";
+import { Sparkles, RefreshCw, Save, Check } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { StatusBadge } from "@/components/shared/status-badge";
 import { Badge } from "@/components/ui/badge";
@@ -18,15 +17,6 @@ function Field({ label, children }: { label: string; children: React.ReactNode }
       </label>
       {children}
     </div>
-  );
-}
-
-function Selectish({ value }: { value: string }) {
-  return (
-    <button className="h-9 w-full rounded-md border border-line bg-white px-3 text-sm text-ink text-left inline-flex items-center justify-between hover:bg-slate-50">
-      <span>{value}</span>
-      <ChevronDown className="h-3.5 w-3.5 text-muted" />
-    </button>
   );
 }
 
