@@ -1,7 +1,7 @@
 // lib/db/surahs.ts
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import {
   surahs as mockSurahs,
   totals as mockTotals,
@@ -26,7 +26,7 @@ const surahStatusMap: Record<SurahStatus, Surah["status"]> = {
 
 export async function getSurahs(): Promise<Surah[]> {
   if (!SUPABASE_ENABLED) return mockSurahs;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("surahs")
     .select("id, surah_number, name_arabic, name_english, name_transliteration, revelation_place, ayah_count, status, completion_percentage, updated_at")
@@ -79,7 +79,7 @@ export interface SurahTotals {
 
 export async function getSurahTotals(): Promise<SurahTotals> {
   if (!SUPABASE_ENABLED) return mockTotals;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   // Count surahs by status, plus segment-level counts so the dashboard KPIs
   // reflect actual translation progress (not just surah-level status).
   const [{ data: surahData, error: surahErr }, { data: segData, error: segErr }] = await Promise.all([
@@ -123,7 +123,7 @@ export async function getSurahAyahs(surahNumber: number): Promise<AlFatihahPaylo
     if (surahNumber === 1) return getAlFatihah();
     return mockAlFatihah;
   }
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   // Surah metadata
   const { data: surahData } = await supabase
     .from("surahs")
@@ -183,7 +183,7 @@ export async function getSurahAyahs(surahNumber: number): Promise<AlFatihahPaylo
 
 export async function getAlFatihah(): Promise<AlFatihahPayload> {
   if (!SUPABASE_ENABLED) return mockAlFatihah;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("ayahs")
     .select("ayah_number, arabic_text")

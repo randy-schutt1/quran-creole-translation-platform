@@ -1,7 +1,7 @@
 // lib/db/exports.ts
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import {
   recentExports as mockExports,
   exportTotals as mockTotals,
@@ -20,7 +20,7 @@ const formatMap: Record<string, ExportRecord["format"]> = {
 
 export async function getRecentExports(): Promise<ExportRecord[]> {
   if (!SUPABASE_ENABLED) return mockExports;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("exports")
     .select("id, export_type, export_format, file_size_bytes, status, created_at, completed_at")

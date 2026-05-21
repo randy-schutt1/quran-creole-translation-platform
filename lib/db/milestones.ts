@@ -1,7 +1,7 @@
 // lib/db/milestones.ts
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import {
   calendarEvents as mockEvents,
   calendarTotals as mockTotals,
@@ -14,7 +14,7 @@ export type CalendarTotals = typeof mockTotals;
 
 export async function getCalendarEvents(): Promise<CalendarEvent[]> {
   if (!SUPABASE_ENABLED) return mockEvents;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("calendar_events")
     .select("id, title, event_type, start_time, status")
@@ -24,17 +24,22 @@ export async function getCalendarEvents(): Promise<CalendarEvent[]> {
     return mockEvents;
   }
   type CERow = { title: string; event_type: string; start_time: string };
-  return (data as unknown as CERow[]).map((e, i) => ({
-    id: i + 1,
-    date: new Date(e.start_time).getDate(),
-    title: e.title,
-    kind: (e.event_type === "team_meeting" ? "discussion" : e.event_type) as CalendarEvent["kind"],
-  }));
+  return (data as unknown as CERow[]).map((e, i) => {
+    const d = new Date(e.start_time);
+    return {
+      id: i + 1,
+      date: d.getDate(),
+      year: d.getFullYear(),
+      month: d.getMonth(),
+      title: e.title,
+      kind: (e.event_type === "team_meeting" ? "discussion" : e.event_type) as CalendarEvent["kind"],
+    };
+  });
 }
 
 export async function getCalendarTotals(): Promise<CalendarTotals> {
   if (!SUPABASE_ENABLED) return mockTotals;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const monthStart = new Date();
   monthStart.setDate(1);
   monthStart.setHours(0, 0, 0, 0);
@@ -68,7 +73,7 @@ export async function getCalendarTotals(): Promise<CalendarTotals> {
 
 export async function getMilestones() {
   if (!SUPABASE_ENABLED) return mockMilestones;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("milestones")
     .select("id, title, target_date, completion_percentage, status")

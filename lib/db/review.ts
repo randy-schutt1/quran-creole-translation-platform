@@ -5,7 +5,7 @@
 
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import type { Status } from "@/components/shared/status-badge";
 
 export interface ReviewQueueRow {
@@ -35,7 +35,7 @@ const priorityMap = { low: "Low", medium: "Medium", high: "High", urgent: "High"
 
 export async function getReviewQueue(): Promise<ReviewQueueRow[]> {
   if (!SUPABASE_ENABLED) return mockQueue;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("segments")
     .select(`

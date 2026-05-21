@@ -24,16 +24,10 @@ const eventTone = {
   deadline:   "bg-red-50 text-haiti-red border-l-2 border-haiti-red",
 } as const;
 
-// May 2026 starts on a Friday (day 5)
-const startOffset = 5;
-const totalDays = 31;
-const cells: (number | null)[] = [
-  ...Array(startOffset).fill(null),
-  ...Array.from({ length: totalDays }, (_, i) => i + 1),
+const MONTH_NAMES = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
 ];
-while (cells.length % 7 !== 0) cells.push(null);
-
-const TODAY = 20;
 
 export default async function CalendarPage() {
   const [calendarEvents, calendarTotals, milestones] = await Promise.all([
@@ -41,6 +35,24 @@ export default async function CalendarPage() {
     getCalendarTotals(),
     getMilestones(),
   ]);
+
+  const now = new Date();
+  const viewYear = now.getFullYear();
+  const viewMonth = now.getMonth();
+  const viewToday = now.getDate();
+  const firstOfMonth = new Date(viewYear, viewMonth, 1);
+  const startOffset = firstOfMonth.getDay();
+  const totalDays = new Date(viewYear, viewMonth + 1, 0).getDate();
+  const cells: (number | null)[] = [
+    ...Array(startOffset).fill(null),
+    ...Array.from({ length: totalDays }, (_, i) => i + 1),
+  ];
+  while (cells.length % 7 !== 0) cells.push(null);
+
+  const monthLabel = `${MONTH_NAMES[viewMonth]} ${viewYear}`;
+  const monthEvents = calendarEvents.filter(
+    (e) => e.year === viewYear && e.month === viewMonth,
+  );
   return (
     <div className="space-y-6">
       <PageHeader
@@ -71,7 +83,7 @@ export default async function CalendarPage() {
           title={
             <span className="inline-flex items-center gap-2">
               <Button variant="ghost" size="icon"><ChevronLeft className="h-4 w-4" /></Button>
-              May 2026
+              {monthLabel}
               <Button variant="ghost" size="icon"><ChevronRight className="h-4 w-4" /></Button>
             </span>
           }
@@ -91,8 +103,8 @@ export default async function CalendarPage() {
           </div>
           <div className="grid grid-cols-7">
             {cells.map((day, idx) => {
-              const events = day ? calendarEvents.filter((e) => e.date === day) : [];
-              const isToday = day === TODAY;
+              const events = day ? monthEvents.filter((e) => e.date === day) : [];
+              const isToday = day === viewToday;
               return (
                 <div
                   key={idx}
@@ -158,7 +170,12 @@ export default async function CalendarPage() {
         <SectionCard title="Upcoming Events" subtitle="Next 7 days">
           <ul className="space-y-2.5 text-[13px]">
             {calendarEvents
-              .filter((e) => e.date >= 20 && e.date <= 27)
+              .filter((e) => {
+                const evDate = new Date(e.year, e.month, e.date);
+                const today = new Date(viewYear, viewMonth, viewToday);
+                const in7 = new Date(viewYear, viewMonth, viewToday + 7);
+                return evDate >= today && evDate <= in7;
+              })
               .slice(0, 6)
               .map((e) => (
                 <li key={e.id} className="flex items-start gap-2">
@@ -173,7 +190,9 @@ export default async function CalendarPage() {
                   />
                   <div className="flex-1 min-w-0">
                     <div className="text-ink truncate">{e.title}</div>
-                    <div className="text-[11.5px] text-muted">May {e.date}, 2026</div>
+                    <div className="text-[11.5px] text-muted">
+                      {MONTH_NAMES[e.month].slice(0, 3)} {e.date}, {e.year}
+                    </div>
                   </div>
                 </li>
               ))}

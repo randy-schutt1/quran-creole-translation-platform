@@ -1,7 +1,7 @@
 // lib/db/discussions.ts
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import {
   discussions as mockDiscussions,
   discussionTotals as mockTotals,
@@ -30,7 +30,7 @@ const statusMap: Record<string, Discussion["status"]> = {
 
 export async function getDiscussions(): Promise<Discussion[]> {
   if (!SUPABASE_ENABLED) return mockDiscussions;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("discussion_notes")
     .select("id, title, summary, discussion_type, status, participants, updated_at")
@@ -64,7 +64,7 @@ export async function getDiscussions(): Promise<Discussion[]> {
 
 export async function getDiscussionTotals(): Promise<DiscussionTotals> {
   if (!SUPABASE_ENABLED) return mockTotals;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("discussion_notes")
     .select("status");

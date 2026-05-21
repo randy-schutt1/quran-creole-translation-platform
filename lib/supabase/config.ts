@@ -6,6 +6,7 @@
 
 export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
 export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
+export const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY ?? "";
 
 /**
  * Postgres schema this project's tables live in. The schema is dedicated
@@ -15,4 +16,10 @@ export const SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? ""
  */
 export const SUPABASE_SCHEMA = "quran_ht" as const;
 
-export const SUPABASE_ENABLED = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
+// The data layer now reads via the service-role client (because the
+// shared-password gate doesn't authenticate to Supabase, so RLS would
+// block all anon reads). Treat Supabase as enabled only when the
+// service-role key is present too.
+export const SUPABASE_ENABLED = Boolean(
+  SUPABASE_URL && SUPABASE_ANON_KEY && SUPABASE_SERVICE_ROLE_KEY,
+);

@@ -1,7 +1,7 @@
 // lib/db/glossary.ts
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { createServerClient } from "@/lib/supabase/server";
+import { createServiceRoleClient } from "@/lib/supabase/server";
 import {
   glossary as mockGlossary,
   glossaryTotals as mockGlossaryTotals,
@@ -32,7 +32,7 @@ const statusMap: Record<string, GlossaryTerm["status"]> = {
 
 export async function getGlossary(): Promise<GlossaryTerm[]> {
   if (!SUPABASE_ENABLED) return mockGlossary;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase
     .from("glossary_terms")
     .select("id, arabic_term, transliteration, haitian_creole_standard, category, status, notes, updated_at")
@@ -68,7 +68,7 @@ export async function getGlossary(): Promise<GlossaryTerm[]> {
 
 export async function getGlossaryTotals(): Promise<GlossaryTotals> {
   if (!SUPABASE_ENABLED) return mockGlossaryTotals;
-  const supabase = await createServerClient();
+  const supabase = createServiceRoleClient();
   const { data, error } = await supabase.from("glossary_terms").select("status");
   if (error || !data) return mockGlossaryTotals;
   const rows = data as unknown as { status: string }[];
