@@ -1,5 +1,6 @@
 export type Discussion = {
   id: number;
+  dbId?: string;
   title: string;
   surah: string;
   type: "Terminology" | "Theology" | "Style" | "Meaning";

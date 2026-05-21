@@ -1,5 +1,6 @@
 export type CalendarEvent = {
   id: number;
+  dbId?: string;
   date: number; // day-of-month
   year: number;
   month: number; // 0-indexed (Date.getMonth())

@@ -37,10 +37,11 @@ export async function getGlossary(): Promise<GlossaryTerm[]> {
     .from("glossary_terms")
     .select("id, arabic_term, transliteration, haitian_creole_standard, category, status, notes, updated_at")
     .order("updated_at", { ascending: false });
-  if (error || !data || data.length === 0) {
-    if (error) console.warn("[db.getGlossary] supabase error — falling back to mock", error.message);
+  if (error) {
+    console.warn("[db.getGlossary] supabase error — falling back to mock", error.message);
     return mockGlossary;
   }
+  if (!data) return [];
   type GTRow = {
     id: string;
     arabic_term: string;

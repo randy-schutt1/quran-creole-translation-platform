@@ -1,5 +1,6 @@
 import { CalendarDays, ListChecks, TrendingUp, AlertTriangle, ChevronLeft, ChevronRight, Download, Filter, RefreshCw } from "lucide-react";
 import { AddEventButton, AddMilestoneButton } from "@/components/shared/calendar-buttons";
+import { DeleteButton } from "@/components/shared/delete-button";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
@@ -153,10 +154,25 @@ export default async function CalendarPage() {
               {milestones.map((m) => (
                 <li key={m.id} className="border-l-2 border-line pl-3 -ml-px relative">
                   <span className="absolute -left-[5px] top-1 h-2 w-2 rounded-full bg-haiti-blue" />
-                  <div className="text-[13px] font-semibold">{m.label}</div>
-                  <div className="text-[11.5px] text-muted">{m.date}</div>
-                  <div className="text-[11.5px] text-muted mt-0.5">
-                    <Badge tone={m.progress >= 50 ? "green" : "amber"}>{m.progress}%</Badge>
+                  <div className="flex items-start justify-between gap-2">
+                    <div>
+                      <div className="text-[13px] font-semibold">{m.label}</div>
+                      <div className="text-[11.5px] text-muted">{m.date}</div>
+                      <div className="text-[11.5px] text-muted mt-0.5">
+                        <Badge tone={m.progress >= 50 ? "green" : "amber"}>{m.progress}%</Badge>
+                      </div>
+                    </div>
+                    {(() => {
+                      const dbId = (m as { dbId?: string }).dbId;
+                      return dbId ? (
+                        <DeleteButton
+                          table="milestones"
+                          id={dbId}
+                          iconOnly
+                          confirmMessage={`Delete milestone "${m.label}"?`}
+                        />
+                      ) : null;
+                    })()}
                   </div>
                 </li>
               ))}
@@ -194,6 +210,14 @@ export default async function CalendarPage() {
                       {MONTH_NAMES[e.month].slice(0, 3)} {e.date}, {e.year}
                     </div>
                   </div>
+                  {e.dbId && (
+                    <DeleteButton
+                      table="calendar_events"
+                      id={e.dbId}
+                      iconOnly
+                      confirmMessage={`Delete event "${e.title}"?`}
+                    />
+                  )}
                 </li>
               ))}
           </ul>

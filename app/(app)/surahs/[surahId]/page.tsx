@@ -10,6 +10,7 @@ import {
   MessagesSquare,
   Lock,
 } from "lucide-react";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
@@ -24,10 +25,13 @@ import { getSurahs, getSurahAyahs, getFatihaVersions } from "@/lib/db";
 
 export default async function SurahReviewWorkspace({
   params,
+  searchParams,
 }: {
   params: Promise<{ surahId: string }>;
+  searchParams?: Promise<{ ayah?: string }>;
 }) {
   const { surahId } = await params;
+  const { ayah: ayahParam } = (await searchParams) ?? {};
   const surahs = await getSurahs();
   const surah = surahs.find((s) => String(s.id) === surahId || String(s.number) === surahId) ?? surahs[0];
   if (!surah) return notFound();
@@ -36,7 +40,11 @@ export default async function SurahReviewWorkspace({
     getSurahAyahs(surah.number),
     getFatihaVersions(),
   ]);
-  const ayah = alFatihah.ayahs[1] ?? alFatihah.ayahs[0];
+  const selectedAyahNumber = Number(ayahParam);
+  const ayah =
+    alFatihah.ayahs.find((a) => a.id === selectedAyahNumber) ??
+    alFatihah.ayahs[1] ??
+    alFatihah.ayahs[0];
 
   return (
     <div className="space-y-6">
@@ -62,18 +70,22 @@ export default async function SurahReviewWorkspace({
         >
           <ul className="space-y-2">
             {alFatihah.ayahs.map((a) => (
-              <li
-                key={a.id}
-                className={`rounded-md border px-3 py-2 cursor-pointer transition-colors ${
-                  a.id === ayah.id
-                    ? "border-haiti-blue/30 bg-blue-50/50"
-                    : "border-line hover:bg-slate-50"
-                }`}
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-[13px] font-medium text-ink">Ayah {a.id}</span>
-                  <StatusBadge status={a.status} />
-                </div>
+              <li key={a.id}>
+                <Link
+                  href={`/surahs/${surah.id}?ayah=${a.id}`}
+                  scroll={false}
+                  className={`block rounded-md border px-3 py-2 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
+                    a.id === ayah.id
+                      ? "border-haiti-blue/30 bg-blue-50/50"
+                      : "border-line hover:bg-slate-50"
+                  }`}
+                  aria-current={a.id === ayah.id ? "true" : undefined}
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-[13px] font-medium text-ink">Ayah {a.id}</span>
+                    <StatusBadge status={a.status} />
+                  </div>
+                </Link>
               </li>
             ))}
           </ul>
@@ -123,13 +135,15 @@ export default async function SurahReviewWorkspace({
 
           {/* Action bar */}
           <div className="flex flex-wrap items-center gap-2 bg-card rounded-xl border border-line shadow-card p-3">
-            <Button variant="outline" size="sm">
-              <BookMarked className="h-4 w-4" /> View Surah Overview
+            <Button asChild variant="outline" size="sm">
+              <Link href={`/approved/${surah.id}`}>
+                <BookMarked className="h-4 w-4" /> View Surah Overview
+              </Link>
             </Button>
             <div className="ml-auto">
               <ReviewActionButtons
-                segmentId={`mock-segment-${surah.id}-2`}
-                versionId={`mock-version-${surah.id}-2`}
+                segmentId={`mock-segment-${surah.id}-${ayah.id}`}
+                versionId={`mock-version-${surah.id}-${ayah.id}`}
               />
             </div>
           </div>
@@ -204,7 +218,11 @@ export default async function SurahReviewWorkspace({
 
           <SectionCard
             title={<span className="inline-flex items-center gap-2"><MessagesSquare className="h-4 w-4" /> Discussion / Comments</span>}
-            actions={<Button size="sm" variant="outline">Add note</Button>}
+            actions={
+              <Button asChild size="sm" variant="outline">
+                <Link href="/discussion-notes">Add note</Link>
+              </Button>
+            }
           >
             <ul className="space-y-3 text-[13px]">
               <li className="rounded-md border border-line p-2.5">

@@ -36,10 +36,11 @@ export async function getDiscussions(): Promise<Discussion[]> {
     .select("id, title, summary, discussion_type, status, participants, updated_at")
     .order("updated_at", { ascending: false })
     .limit(50);
-  if (error || !data || data.length === 0) {
-    if (error) console.warn("[db.getDiscussions] supabase error — falling back to mock", error.message);
+  if (error) {
+    console.warn("[db.getDiscussions] supabase error — falling back to mock", error.message);
     return mockDiscussions;
   }
+  if (!data) return [];
   type DRow = {
     id: string;
     title: string;
@@ -51,6 +52,7 @@ export async function getDiscussions(): Promise<Discussion[]> {
   };
   return (data as unknown as DRow[]).map((d, i) => ({
     id: i + 1,
+    dbId: d.id,
     title: d.title,
     surah: "Project-wide",
     type: typeMap[d.discussion_type] ?? "Meaning",

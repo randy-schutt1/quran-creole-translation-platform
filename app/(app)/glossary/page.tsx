@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Donut, DonutLegend, Sparkline, type DonutSlice } from "@/components/shared/charts";
 import { Avatar } from "@/components/shared/avatar";
 import { GlossaryEditor } from "@/components/shared/glossary-editor";
+import { DeleteButton } from "@/components/shared/delete-button";
 import { getGlossary, getGlossaryTotals } from "@/lib/db";
 
 const categories: DonutSlice[] = [
@@ -117,19 +118,29 @@ export default async function GlossaryPage() {
                   <td className="px-2 py-3"><Badge tone={statusTone[g.status]}>{statusLabel[g.status]}</Badge></td>
                   <td className="px-2 py-3 text-[12px] text-muted">{g.lastUpdated}</td>
                   <td className="px-5 py-3 text-right">
-                    <GlossaryEditor
-                      termId={g.id}
-                      buttonLabel="Edit"
-                      buttonVariant="outline"
-                      initial={{
-                        arabicTerm: g.arabic,
-                        transliteration: g.translit,
-                        haitianCreoleStandard: g.creole,
-                        category: g.categoryKey ?? "other",
-                        status: g.statusKey ?? "pending_review",
-                        notes: g.notes,
-                      }}
-                    />
+                    <div className="inline-flex items-center gap-1.5 justify-end">
+                      <GlossaryEditor
+                        termId={g.id}
+                        buttonLabel="Edit"
+                        buttonVariant="outline"
+                        initial={{
+                          arabicTerm: g.arabic,
+                          transliteration: g.translit,
+                          haitianCreoleStandard: g.creole,
+                          category: g.categoryKey ?? "other",
+                          status: g.statusKey ?? "pending_review",
+                          notes: g.notes,
+                        }}
+                      />
+                      {/^[0-9a-f-]{36}$/i.test(g.id) && (
+                        <DeleteButton
+                          table="glossary_terms"
+                          id={g.id}
+                          iconOnly
+                          confirmMessage={`Delete glossary term "${g.arabic}"? This cannot be undone.`}
+                        />
+                      )}
+                    </div>
                   </td>
                 </tr>
               ))}

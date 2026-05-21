@@ -1,5 +1,6 @@
 import { MessagesSquare, CheckCircle2, Clock, AlertTriangle, Filter } from "lucide-react";
 import { NewDiscussionButton } from "@/components/shared/new-discussion-button";
+import { DeleteButton } from "@/components/shared/delete-button";
 import { PageHeader } from "@/components/shared/page-header";
 import { KpiCard } from "@/components/shared/kpi-card";
 import { SectionCard } from "@/components/shared/section-card";
@@ -78,6 +79,7 @@ export default async function DiscussionNotesPage() {
                   <th className="text-left font-medium px-2 py-2.5">Participants</th>
                   <th className="text-left font-medium px-2 py-2.5">Impact</th>
                   <th className="text-right font-medium px-5 py-2.5">Last Activity</th>
+                  <th className="text-right font-medium px-5 py-2.5">Actions</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-line/80">
@@ -90,6 +92,16 @@ export default async function DiscussionNotesPage() {
                     <td className="px-2 py-3"><AvatarStack names={d.participants} size="sm" max={4} /></td>
                     <td className="px-2 py-3"><Badge tone={impactTone[d.decisionImpact]}>{d.decisionImpact}</Badge></td>
                     <td className="px-5 py-3 text-right text-[12px] text-muted">{d.lastActivity}</td>
+                    <td className="px-5 py-3 text-right">
+                      {d.dbId && (
+                        <DeleteButton
+                          table="discussion_notes"
+                          id={d.dbId}
+                          iconOnly
+                          confirmMessage={`Delete discussion "${d.title}"?`}
+                        />
+                      )}
+                    </td>
                   </tr>
                 ))}
               </tbody>

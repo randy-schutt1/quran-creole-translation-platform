@@ -19,15 +19,17 @@ export async function getCalendarEvents(): Promise<CalendarEvent[]> {
     .from("calendar_events")
     .select("id, title, event_type, start_time, status")
     .order("start_time");
-  if (error || !data || data.length === 0) {
-    if (error) console.warn("[db.getCalendarEvents] supabase error — falling back to mock", error.message);
+  if (error) {
+    console.warn("[db.getCalendarEvents] supabase error — falling back to mock", error.message);
     return mockEvents;
   }
-  type CERow = { title: string; event_type: string; start_time: string };
+  if (!data) return [];
+  type CERow = { id: string; title: string; event_type: string; start_time: string };
   return (data as unknown as CERow[]).map((e, i) => {
     const d = new Date(e.start_time);
     return {
       id: i + 1,
+      dbId: e.id,
       date: d.getDate(),
       year: d.getFullYear(),
       month: d.getMonth(),
@@ -78,8 +80,10 @@ export async function getMilestones() {
     .from("milestones")
     .select("id, title, target_date, completion_percentage, status")
     .order("target_date", { ascending: true, nullsFirst: false });
-  if (error || !data || data.length === 0) return mockMilestones;
+  if (error) return mockMilestones;
+  if (!data) return [];
   type MRow = {
+    id: string;
     title: string;
     target_date: string | null;
     completion_percentage: number | string | null;
@@ -103,6 +107,7 @@ export async function getMilestones() {
   };
   return (data as unknown as MRow[]).map((m, i) => ({
     id: i + 1,
+    dbId: m.id,
     label: m.title,
     date: m.target_date
       ? new Date(m.target_date + "T00:00:00Z").toLocaleDateString("en-US", {

@@ -97,8 +97,10 @@ export default async function DashboardPage() {
                 <div className="text-[11.5px] text-muted mt-2">
                   Due Friday, May 22, 2026
                 </div>
-                <Button size="sm" className="mt-3">
-                  Continue Reviewing
+                <Button asChild size="sm" className="mt-3">
+                  <Link href="/surahs/1?ayah=2">
+                    Continue Reviewing
+                  </Link>
                 </Button>
               </div>
               <div className="rounded-lg border border-line p-4 bg-bg/50">

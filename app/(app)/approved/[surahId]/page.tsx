@@ -3,12 +3,7 @@ import {
   ArrowLeft,
   CheckCircle2,
   Lock,
-  BookOpen,
   Download,
-  Hash,
-  ChevronDown,
-  ChevronRight,
-  Type,
 } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
@@ -16,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { getSurahs, getSurahAyahs } from "@/lib/db";
 import { BookmarkButton } from "@/components/shared/bookmark-button";
+import { ApprovedReader, QuickAyahNavigation } from "@/components/shared/approved-reader";
 
 export default async function ApprovedSurahReaderPage({
   params,
@@ -49,7 +45,6 @@ export default async function ApprovedSurahReaderPage({
         </span>
         <div className="ml-auto inline-flex items-center gap-2">
           <BookmarkButton surahNumber={surah.number} />
-          <Button variant="outline" size="sm"><Type className="h-3.5 w-3.5" /> Text Size</Button>
           <a href={`/api/export?type=approved_content&format=pdf`} download>
             <Button variant="outline" size="sm"><Download className="h-3.5 w-3.5" /> Export</Button>
           </a>
@@ -62,35 +57,7 @@ export default async function ApprovedSurahReaderPage({
       />
 
       <div className="grid grid-cols-1 xl:grid-cols-4 gap-6">
-        {/* Two-column reader */}
-        <SectionCard
-          className="xl:col-span-3"
-          title={<span className="inline-flex items-center gap-2"><BookOpen className="h-4 w-4" /> Reader</span>}
-          subtitle="Arabic text · Haitian Creole approved translation"
-          bodyClassName="p-0"
-        >
-          <div className="divide-y divide-line/80">
-            {ayahs.map((a) => (
-              <div key={a.id} className="grid grid-cols-1 md:grid-cols-2 gap-6 px-6 py-5">
-                <div>
-                  <div className="text-[11px] uppercase tracking-wider text-muted text-right">آية {a.id}</div>
-                  <div className="arabic text-[26px] leading-[2] text-ink mt-1" lang="ar">
-                    {a.arabic}
-                  </div>
-                </div>
-                <div>
-                  <div className="text-[11px] uppercase tracking-wider text-muted">Ayah {a.id}</div>
-                  <p className="text-[15px] text-ink leading-relaxed mt-1">{a.creole}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-          <footer className="px-6 py-4 border-t border-line/70 flex items-center justify-between text-[12.5px] text-muted">
-            <Button variant="ghost" size="sm"><ChevronDown className="h-3.5 w-3.5" /> Previous Surah</Button>
-            <span>Surah {surah.number} of 114</span>
-            <Button variant="ghost" size="sm">Next Surah <ChevronRight className="h-3.5 w-3.5" /></Button>
-          </footer>
-        </SectionCard>
+        <ApprovedReader surahId={surah.id} surahNumber={surah.number} ayahs={ayahs} />
 
         {/* Sidebar */}
         <div className="space-y-6">
@@ -116,15 +83,7 @@ export default async function ApprovedSurahReaderPage({
           </SectionCard>
 
           <SectionCard title="Quick Navigation">
-            <ul className="grid grid-cols-4 gap-2">
-              {ayahs.map((a) => (
-                <li key={a.id}>
-                  <button className="h-8 w-full rounded-md border border-line bg-white text-[12px] hover:bg-slate-50 inline-flex items-center justify-center gap-1">
-                    <Hash className="h-3 w-3" /> {a.id}
-                  </button>
-                </li>
-              ))}
-            </ul>
+            <QuickAyahNavigation ayahs={ayahs} />
           </SectionCard>
 
           <div className="rounded-xl border border-amber-200 bg-gold-soft p-4 text-center">
