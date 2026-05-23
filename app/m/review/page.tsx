@@ -9,6 +9,9 @@ import {
   ListChecks,
   History,
   MoreHorizontal,
+  ShieldCheck,
+  MessageSquareText,
+  Save,
 } from "lucide-react";
 import Link from "next/link";
 import { ReviewActionButtons } from "@/components/shared/review-action-buttons";
@@ -43,35 +46,47 @@ export default async function MobileReviewerPage({
   const progressPct = surah?.progress ?? 0;
 
   return (
-    <div className="min-h-screen bg-bg flex justify-center">
-      <div className="w-full max-w-md bg-card min-h-screen shadow-pop">
-        <header className="flex items-center justify-between px-4 py-2 border-b border-line">
+    <div className="min-h-screen bg-haiti-navy/95 flex justify-center">
+      <div className="w-full max-w-md bg-bg min-h-screen shadow-pop">
+        <header className="sticky top-0 z-20 bg-haiti-navy text-white">
+          <div className="flex items-center justify-between px-4 py-3">
           <div className="flex items-center gap-2">
-            <div className="h-7 w-7 rounded-md bg-haiti-navy text-white grid place-items-center">
+            <div className="h-8 w-8 rounded-full bg-gold text-haiti-navy grid place-items-center">
               <BookOpen className="h-4 w-4" />
             </div>
             <div className="leading-tight">
-              <div className="text-[12.5px] font-semibold text-ink">Haitian Creole</div>
-              <div className="text-[11px] text-muted -mt-0.5">Qur&apos;an Meanings</div>
+              <div className="text-[13px] font-semibold">Haitian Creole</div>
+              <div className="text-[11px] text-white/65 -mt-0.5">Qur&apos;an Meanings Review</div>
             </div>
           </div>
           <div className="flex items-center gap-2">
-            <Link href={`/surahs/${surahNumber}`} className="h-8 px-3 rounded-md border border-line text-[11.5px] inline-flex items-center gap-1.5">
+            <Link href={`/surahs/${surahNumber}`} className="h-8 px-3 rounded-md border border-white/15 bg-white/10 text-[11.5px] inline-flex items-center gap-1.5">
               <BookOpen className="h-3.5 w-3.5" /> Open
             </Link>
-            <Link href="/review-queue" className="h-8 w-8 grid place-items-center rounded-md border border-line">
+            <Link href="/review-queue" className="h-8 w-8 grid place-items-center rounded-md border border-white/15 bg-white/10">
               <Bell className="h-3.5 w-3.5" />
             </Link>
+          </div>
           </div>
         </header>
 
         <main className="px-4 py-4 space-y-4">
-          <div>
-            <h1 className="text-[18px] font-semibold text-ink">Reviewer View</h1>
-            <p className="text-[12px] text-muted">Review and approve translations from your phone.</p>
+          <div className="rounded-xl bg-white border border-line shadow-card p-4">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <p className="text-[11px] uppercase tracking-wider font-semibold text-haiti-blue">Mobile Reviewer</p>
+                <h1 className="mt-1 text-[20px] font-semibold text-ink">
+                  {surah?.transliteration ?? "Surah"} · Ayah {surahNumber}:{ayah?.id ?? "—"}
+                </h1>
+                <p className="text-[12px] text-muted">Arabic source, AI draft, final translation, and review decision.</p>
+              </div>
+              <span className="rounded-full bg-approval-soft px-2.5 py-1 text-[11px] font-semibold text-approval-ink inline-flex items-center gap-1">
+                <ShieldCheck className="h-3 w-3" /> Human
+              </span>
+            </div>
           </div>
 
-          <div className="rounded-lg border border-line p-3">
+          <div className="rounded-xl border border-line bg-white p-3 shadow-card">
             <div className="flex items-center justify-between text-[12px]">
               <span className="font-medium">
                 Surah {surahNumber} ({surah?.transliteration ?? "—"}) Progress
@@ -83,7 +98,7 @@ export default async function MobileReviewerPage({
             </div>
           </div>
 
-          <div className="flex items-center justify-between text-[12.5px]">
+          <div className="flex items-center justify-between text-[12.5px] rounded-lg border border-line bg-white px-3 py-2">
             {prevAyah ? (
               <Link href={`/m/review?surah=${surahNumber}&ayah=${prevAyah}`} className="inline-flex items-center gap-1 text-muted">
                 <ChevronLeft className="h-3.5 w-3.5" /> Prev · {surahNumber}:{prevAyah}
@@ -101,7 +116,7 @@ export default async function MobileReviewerPage({
             )}
           </div>
 
-          <section className="rounded-lg border border-line p-4">
+          <section className="rounded-xl border border-line bg-white p-4 shadow-card">
             <div className="flex items-center justify-between">
               <span className="text-[11px] uppercase tracking-wider text-muted font-medium">Arabic Text</span>
               <button className="text-[11px] text-haiti-blue inline-flex items-center gap-1" disabled title="Copy">
@@ -113,18 +128,16 @@ export default async function MobileReviewerPage({
             </div>
           </section>
 
-          {latestAI && (
-            <section className="rounded-lg border border-line p-4">
+          <section className="rounded-xl border border-purple-100 bg-white p-4 shadow-card">
               <div className="flex items-center justify-between">
                 <span className="text-[11px] uppercase tracking-wider text-purple-accent font-medium inline-flex items-center gap-1">
-                  <Sparkles className="h-3 w-3" /> AI Draft v{latestAI.versionNumber}
+                  <Sparkles className="h-3 w-3" /> AI Draft v{latestAI?.versionNumber ?? "—"}
                 </span>
               </div>
               <p className="text-[13.5px] text-ink mt-1.5 leading-relaxed">
-                {latestAI.haitianCreoleText}
+                {latestAI?.haitianCreoleText || "No AI draft has been generated for this ayah yet."}
               </p>
-            </section>
-          )}
+          </section>
 
           {/* Reviewer save draft */}
           {ayah && (
@@ -137,8 +150,25 @@ export default async function MobileReviewerPage({
             />
           )}
 
+          <section className="rounded-xl border border-line bg-white p-4 shadow-card">
+            <div className="flex items-center gap-2 text-[13px] font-semibold text-ink">
+              <MessageSquareText className="h-4 w-4 text-haiti-blue" />
+              Reviewer Comment
+            </div>
+            <textarea
+              className="mt-3 min-h-[82px] w-full rounded-md border border-line bg-white px-3 py-2 text-[13.5px] outline-none focus:ring-2 focus:ring-ring"
+              placeholder="Add a short review note before approval..."
+              defaultValue={resolved?.translatorNotes ?? ""}
+              aria-label="Reviewer comment"
+            />
+            <div className="mt-2 inline-flex items-center gap-1.5 text-[11.5px] text-muted">
+              <Save className="h-3 w-3" />
+              Notes are preserved with the next saved draft.
+            </div>
+          </section>
+
           {/* Action buttons — real segment + version */}
-          <div className="pt-1">
+          <div className="rounded-xl border border-line bg-white p-3 shadow-card">
             {resolved?.segmentId && resolved?.currentVersionId ? (
               <ReviewActionButtons
                 segmentId={resolved.segmentId}
@@ -151,7 +181,7 @@ export default async function MobileReviewerPage({
             )}
           </div>
 
-          <nav className="grid grid-cols-5 gap-1 pt-4 pb-2 border-t border-line mt-4 -mx-4 px-4">
+          <nav className="grid grid-cols-5 gap-1 py-2 border-t border-line mt-4 -mx-4 px-4 bg-white">
             {[
               { icon: LayoutDashboard, label: "Dashboard", href: "/dashboard" },
               { icon: BookOpen, label: "Surahs", href: "/surahs" },

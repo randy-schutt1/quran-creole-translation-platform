@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
-import { Save, RefreshCw, Loader2, Sparkles } from "lucide-react";
+import { Save, RefreshCw, Loader2, Sparkles, AlertTriangle, Languages, MessageSquareText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { saveTranslationDraft } from "@/lib/actions/import";
@@ -85,7 +85,7 @@ export function AIInspector({
 
   return (
     <>
-      <div>
+      <div className="rounded-lg border border-line bg-slate-50/60 p-4">
         <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
           AI Draft (Haitian Creole) — editable
         </label>
@@ -98,6 +98,36 @@ export function AIInspector({
         <div className="mt-1.5 text-[11.5px] text-muted">
           Latest AI version: {latestAIVersionNumber ? `v${latestAIVersionNumber}` : "—"} ·
           Current text: {currentText ? "set" : "none"}
+        </div>
+      </div>
+
+      <div className="mt-4 grid grid-cols-1 gap-3">
+        <div className="rounded-lg border border-line bg-white p-3">
+          <div className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-ink">
+            <Languages className="h-3.5 w-3.5 text-haiti-blue" />
+            Alternative Wording
+          </div>
+          <p className="mt-1.5 text-[12.5px] leading-relaxed text-muted">
+            Use this panel to compare model outputs. Regenerating creates a new version instead of replacing the review trail.
+          </p>
+        </div>
+        <div className="rounded-lg border border-amber-200 bg-warning-soft p-3">
+          <div className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-warning-ink">
+            <AlertTriangle className="h-3.5 w-3.5" />
+            Theological Warning
+          </div>
+          <p className="mt-1.5 text-[12.5px] leading-relaxed text-warning-ink/80">
+            Check for omissions, additions, and glossary drift before sending this draft to human review.
+          </p>
+        </div>
+        <div className="rounded-lg border border-line bg-white p-3">
+          <div className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-ink">
+            <MessageSquareText className="h-3.5 w-3.5 text-haiti-blue" />
+            Translator Notes
+          </div>
+          <p className="mt-1.5 text-[12.5px] leading-relaxed text-muted">
+            Notes entered in the review workspace remain internal and are not included in final exports.
+          </p>
         </div>
       </div>
 

@@ -6,6 +6,61 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-23 — Approved design fidelity update
+
+**What was changed**
+
+- Brought the main dashboard closer to the approved command-center reference with a navy header band, focused status summary, and darker progress table header.
+- Expanded the Surah Review Workspace into the approved three-column reviewer layout: segment rail, Arabic source panel, AI/current translation comparison, glossary guidance, approval status, version history, and discussion/decision context.
+- Reworked AI Drafts toward the approved workspace: generation controls, model badge, draft controls, dark generated-drafts table header, AI governance warning, and richer inspector panels for alternatives, translator notes, and theological warnings.
+- Updated the Approved Surah Reader with the approved dark column header, locked status column, and stronger final-reader presentation.
+- Updated the Mobile Reviewer flow with a navy mobile header, reviewer summary, progress band, Arabic source, AI draft, comment area, sticky review actions, and bottom navigation.
+- Tightened Surah Library and Review Queue visual treatment with command-center table headers and more structured cards.
+
+**Why it was changed**
+
+The design audit found the app was directionally correct but simplified compared with the approved screenshots, especially on the review workspace, AI drafts, approved reader, and mobile reviewer screens. This pass improves fidelity while preserving the existing real actions and sacred-text governance.
+
+**Files modified**
+
+- `app/(app)/dashboard/page.tsx`
+- `app/(app)/surahs/[surahId]/page.tsx`
+- `app/(app)/ai-drafts/page.tsx`
+- `app/m/review/page.tsx`
+- `components/shared/ai-inspector.tsx`
+- `components/shared/approved-reader.tsx`
+- `components/shared/review-queue-client.tsx`
+- `components/shared/surah-library-client.tsx`
+- `tests/e2e/golden-paths.spec.ts`
+- `BUILD_NOTES.md`
+
+**Requirements referenced**
+
+- `AGENTS.md` §2, §4, §6, §18, §19: Option 1 Enterprise Blue Command Center, approved screenshots, visual tokens, design fidelity, and responsive reviewer flow.
+- `AGENTS.md` §8-§10: AI must not approve, human approval is required, and locked/final states must remain explicit.
+- `02_FUNCTIONAL_REQUIREMENTS.md` review, AI drafts, approved reader, and mobile reviewer page requirements.
+
+**Design image referenced**
+
+- `Design/1. Dashboard.png`
+- `Design/2. Surah Library.png`
+- `Design/3. Surah Review Workspace.png`
+- `Design/4. Review Queue.png`
+- `Design/5. AI Draft Workspace.png`
+- `Design/7. Approved Surah Reader View.png`
+- `Design/13. Mobile view.png`
+
+**Known issues**
+
+- Admin remains an intentional approved deviation from `Design/12. Admin : Settings.png`: the visible Danger Zone is still hidden from normal navigation per the owner's safety request.
+- Some detailed controls remain visual/contextual until their matching backend workflows are finalized, but the core save, AI draft, review action, reader, filtering, and navigation flows remain wired.
+
+**Next recommended step**
+
+- Do a final owner review against the approved screenshots, especially the Surah Review Workspace and Mobile Reviewer, then tune spacing/copy if any page needs stricter pixel-level matching.
+
+---
+
 ## 2026-05-21 — Protected maintenance and hidden destructive controls
 
 **What was changed**

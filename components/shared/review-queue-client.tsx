@@ -49,7 +49,11 @@ export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
   }, [activeTab, priority, query, rows]);
 
   return (
-    <div className="bg-card rounded-xl border border-line shadow-card">
+    <div className="bg-card rounded-xl border border-line shadow-card overflow-hidden">
+      <div className="bg-haiti-navy px-5 py-4 text-white">
+        <div className="text-[12px] uppercase tracking-wider text-white/60">Review Workbench</div>
+        <div className="mt-1 text-[16px] font-semibold">Sections requiring human decision</div>
+      </div>
       <div className="flex flex-wrap items-center gap-1 px-3 pt-2 border-b border-line/70">
         {tabs.map((tab) => (
           <button
@@ -113,7 +117,7 @@ export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
 
       <div className="overflow-x-auto">
         <table className="w-full text-sm">
-          <thead className="bg-slate-50/70 text-[11.5px] uppercase tracking-wider text-muted">
+          <thead className="bg-slate-100 text-[11.5px] uppercase tracking-wider text-slate-600">
             <tr>
               <th className="text-left font-medium px-5 py-2.5">Priority</th>
               <th className="text-left font-medium px-2 py-2.5">Surah / Ayah</th>

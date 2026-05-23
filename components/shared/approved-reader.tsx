@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ChevronDown, ChevronRight, Hash, Type } from "lucide-react";
+import { ChevronDown, ChevronRight, Hash, Type, Columns3, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SectionCard } from "@/components/shared/section-card";
 import { cn } from "@/lib/utils";
@@ -30,8 +30,13 @@ export function ApprovedReader({
   return (
     <SectionCard
       className="xl:col-span-3"
-      title="Reader"
-      subtitle="Arabic text · Haitian Creole approved translation"
+      title={
+        <span className="inline-flex items-center gap-2">
+          <Columns3 className="h-4 w-4 text-haiti-blue" />
+          Approved Reader
+        </span>
+      }
+      subtitle="Final locked Arabic source and approved Haitian Creole rendering"
       bodyClassName="p-0"
       actions={
         <Button
@@ -45,12 +50,17 @@ export function ApprovedReader({
         </Button>
       }
     >
+      <div className="grid grid-cols-1 md:grid-cols-[1fr_1fr_86px] bg-haiti-navy px-6 py-3 text-[11.5px] font-semibold uppercase tracking-wider text-white/75">
+        <div>Arabic Text</div>
+        <div className="hidden md:block">Haitian Creole Translation</div>
+        <div className="hidden md:block text-right">Status</div>
+      </div>
       <div className="divide-y divide-line/80">
         {ayahs.map((a) => (
           <div
             key={a.id}
             id={`ayah-${a.id}`}
-            className="grid grid-cols-1 md:grid-cols-2 gap-6 px-6 py-5 scroll-mt-24"
+            className="grid grid-cols-1 md:grid-cols-[1fr_1fr_86px] gap-6 px-6 py-5 scroll-mt-24 hover:bg-blue-50/25"
           >
             <div>
               <div className="text-[11px] uppercase tracking-wider text-muted text-right">آية {a.id}</div>
@@ -69,6 +79,12 @@ export function ApprovedReader({
               <p className={cn("text-ink leading-relaxed mt-1", textSize === "large" ? "text-[18px]" : "text-[15px]")}>
                 {a.creole}
               </p>
+            </div>
+            <div className="flex md:justify-end">
+              <span className="mt-1 inline-flex h-7 items-center gap-1.5 rounded-full bg-gold-soft px-2.5 text-[11px] font-semibold text-gold-ink ring-1 ring-amber-200">
+                <CheckCircle2 className="h-3 w-3" />
+                Locked
+              </span>
             </div>
           </div>
         ))}

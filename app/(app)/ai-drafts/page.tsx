@@ -1,4 +1,4 @@
-import { Sparkles, Check } from "lucide-react";
+import { Sparkles, Check, SlidersHorizontal, ShieldAlert, BookOpen } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
 import { StatusBadge } from "@/components/shared/status-badge";
@@ -46,25 +46,52 @@ export default async function AIDraftsPage({
         subtitle="Generate, review, and manage AI translation drafts before sending to review."
       />
 
-      <SectionCard
-        title={<span className="inline-flex items-center gap-2"><Sparkles className="h-4 w-4 text-purple-accent" /> Generate AI Draft</span>}
-        subtitle={`Pick a surah + ayah. Drafts use ${aiConfig.provider}; choose a model per run to compare outputs without code changes.`}
-      >
-        <AIGenerateButton
-          defaultSurah={surahNumber}
-          defaultAyah={ayahNumber}
-          modelCandidates={modelCandidates}
-          defaultModel={aiConfig.model}
-          defaultTemperature={aiConfig.temperature}
-        />
-      </SectionCard>
+      <div className="grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_320px] gap-6">
+        <SectionCard
+          title={<span className="inline-flex items-center gap-2"><Sparkles className="h-4 w-4 text-purple-accent" /> Generate AI Draft</span>}
+          subtitle={`Drafts use ${aiConfig.provider}; choose a model per run to compare outputs without code changes.`}
+          actions={<Badge tone="purple">{aiConfig.model}</Badge>}
+        >
+          <AIGenerateButton
+            defaultSurah={surahNumber}
+            defaultAyah={ayahNumber}
+            modelCandidates={modelCandidates}
+            defaultModel={aiConfig.model}
+            defaultTemperature={aiConfig.temperature}
+          />
+        </SectionCard>
+
+        <SectionCard
+          title={<span className="inline-flex items-center gap-2"><SlidersHorizontal className="h-4 w-4" /> Draft Controls</span>}
+          subtitle="Reference-aligned review settings"
+        >
+          <div className="grid grid-cols-2 gap-3 text-[12.5px]">
+            <div className="rounded-lg border border-line bg-slate-50 px-3 py-2">
+              <div className="text-muted">Style</div>
+              <div className="font-semibold text-ink">Clear Creole</div>
+            </div>
+            <div className="rounded-lg border border-line bg-slate-50 px-3 py-2">
+              <div className="text-muted">Tone</div>
+              <div className="font-semibold text-ink">Scholarly</div>
+            </div>
+            <div className="rounded-lg border border-line bg-slate-50 px-3 py-2">
+              <div className="text-muted">References</div>
+              <div className="font-semibold text-ink">Glossary</div>
+            </div>
+            <div className="rounded-lg border border-line bg-slate-50 px-3 py-2">
+              <div className="text-muted">Approval</div>
+              <div className="font-semibold text-ink">Human only</div>
+            </div>
+          </div>
+        </SectionCard>
+      </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-5 gap-6">
         {/* Drafts list */}
         <SectionCard
           className="xl:col-span-3"
-          title={`Surah ${surahPayload.surah.transliteration} — Ayahs`}
-          subtitle="Click an ayah row to inspect the AI draft."
+          title={`Generated Drafts — ${surahPayload.surah.transliteration}`}
+          subtitle="Select an ayah, compare generated output, then send only suitable drafts to review."
           actions={
             selected ? (
               <SendToReviewButton surahNumber={surahNumber} ayahNumber={selected.id} />
@@ -74,12 +101,12 @@ export default async function AIDraftsPage({
         >
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
-              <thead className="bg-slate-50/70 text-[11.5px] uppercase tracking-wider text-muted">
+              <thead className="bg-haiti-navy text-[11.5px] uppercase tracking-wider text-white/75">
                 <tr>
                   <th className="text-left font-medium px-5 py-2.5">Ayah</th>
                   <th className="text-left font-medium px-2 py-2.5">Arabic Text (Preview)</th>
                   <th className="text-left font-medium px-2 py-2.5">Status</th>
-                  <th className="text-right font-medium px-5 py-2.5">Action</th>
+                  <th className="text-right font-medium px-5 py-2.5">Review</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-line/80">
@@ -91,7 +118,7 @@ export default async function AIDraftsPage({
                     <td className="px-5 py-3 tabular-nums font-medium">
                       {surahNumber}:{a.id}
                     </td>
-                    <td className="px-2 py-3 arabic text-[15px] max-w-[420px] truncate" lang="ar">
+                    <td className="px-2 py-3 arabic text-[16px] max-w-[420px] truncate" lang="ar">
                       {a.arabic}
                     </td>
                     <td className="px-2 py-3"><StatusBadge status={a.status} /></td>
@@ -110,6 +137,7 @@ export default async function AIDraftsPage({
           </div>
           <footer className="px-5 py-3 border-t border-line/70 text-[12.5px] text-muted flex items-center justify-between">
             <span>Showing {ayahs.length} ayahs of Surah {surahNumber}.</span>
+            <span className="inline-flex items-center gap-1.5"><ShieldAlert className="h-3.5 w-3.5" /> AI cannot approve final text.</span>
           </footer>
           {ayahs.length > 0 && (
             <div className="px-5 py-2.5 bg-approval-soft text-approval-ink text-[12.5px] inline-flex items-center gap-2 w-full border-t border-emerald-100">
@@ -123,8 +151,8 @@ export default async function AIDraftsPage({
         <div className="xl:col-span-2 space-y-6">
           {selected ? (
             <SectionCard
-              title={`Ayah ${surahNumber}:${selected.id}`}
-              subtitle="AI draft inspector"
+              title={<span className="inline-flex items-center gap-2"><BookOpen className="h-4 w-4" /> Ayah {surahNumber}:{selected.id}</span>}
+              subtitle="Draft inspector, alternatives, notes, and reviewer handoff"
               actions={
                 <div className="inline-flex items-center gap-2">
                   <span className="text-[11.5px] text-muted">Latest AI version</span>

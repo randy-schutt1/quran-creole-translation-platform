@@ -10,6 +10,9 @@ import {
   MessagesSquare,
   Lock,
   Unlock,
+  ShieldCheck,
+  BookOpenCheck,
+  FileWarning,
 } from "lucide-react";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/shared/page-header";
@@ -72,6 +75,13 @@ export default async function SurahReviewWorkspace({
     : "in_review") as import("@/components/shared/status-badge").Status;
 
   const locked = sidebarStatus === "final_locked";
+  const latestAI = versions.find((v) => v.sourceType === "ai_generated");
+  const latestHuman = versions.find((v) => v.sourceType === "human_edit");
+  const glossaryTerms = [
+    { term: "Allah", guidance: "Retain Allah consistently; do not replace with a generic term." },
+    { term: "Rabb", guidance: "Use Seyè when context means Lord, Sustainer, and Caregiver." },
+    { term: "Rahman", guidance: "Prefer Mizerikòd in passages emphasizing mercy." },
+  ];
 
   return (
     <div className="space-y-6">
@@ -89,27 +99,39 @@ export default async function SurahReviewWorkspace({
         <KpiCard label="Ayahs Total"       value={ayahs.length}                                  icon={Loader2}       tone="purple" />
       </div>
 
-      <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 xl:grid-cols-[280px_minmax(0,1fr)_360px] gap-6">
         {/* LEFT: ayah picker */}
         <SectionCard
           title="Surah Segments"
           subtitle={`${surah.transliteration} · ${surah.english}`}
+          actions={<Badge tone="blue">{ayahs.length} ayahs</Badge>}
+          bodyClassName="p-0"
         >
-          <ul className="space-y-2">
+          <div className="px-4 py-3 border-b border-line/70 bg-slate-50/70">
+            <div className="flex items-center justify-between text-[12px]">
+              <span className="text-muted">Progress</span>
+              <span className="font-semibold text-ink tabular-nums">{surah.progress}%</span>
+            </div>
+            <div className="mt-2 h-1.5 rounded-full bg-white ring-1 ring-line overflow-hidden">
+              <div className="h-full bg-haiti-blue" style={{ width: `${surah.progress}%` }} />
+            </div>
+          </div>
+          <ul className="max-h-[720px] overflow-y-auto divide-y divide-line/70">
             {ayahs.map((a) => (
               <li key={a.id}>
                 <a
                   href={`?ayah=${a.id}`}
-                  className={`block rounded-md border px-3 py-2 transition-colors ${
+                  className={`block px-4 py-3 transition-colors ${
                     a.id === ayah.id
-                      ? "border-haiti-blue/30 bg-blue-50/50"
-                      : "border-line hover:bg-slate-50"
+                      ? "bg-blue-50/70 shadow-[inset_3px_0_0_#00209F]"
+                      : "hover:bg-slate-50"
                   }`}
                 >
                   <div className="flex items-center justify-between">
                     <span className="text-[13px] font-medium text-ink">Ayah {a.id}</span>
                     <StatusBadge status={a.status} />
                   </div>
+                  <div className="arabic mt-1 truncate text-[15px] text-muted" lang="ar">{a.arabic}</div>
                 </a>
               </li>
             ))}
@@ -119,34 +141,50 @@ export default async function SurahReviewWorkspace({
         {/* CENTER: workspace */}
         <div className="xl:col-span-1 space-y-6">
           {/* Arabic ayah card */}
-          <SectionCard
-            title={`Surah ${surah.transliteration} (${surah.arabic})`}
-            subtitle={`Ayah ${ayah.id} of ${ayahs.length}`}
-            actions={<StatusBadge status={sidebarStatus} />}
-          >
-            <div className="py-8 px-4 text-center">
-              <div className="arabic text-[34px] leading-[2] text-ink" lang="ar">
+          <SectionCard bodyClassName="p-0">
+            <div className="rounded-t-xl bg-haiti-navy px-5 py-4 text-white">
+              <div className="flex items-center justify-between gap-3">
+                <div>
+                  <div className="text-[12px] uppercase tracking-wider text-white/65">Arabic Source</div>
+                  <h2 className="mt-1 text-[18px] font-semibold">
+                    Surah {surah.transliteration} · Ayah {surah.number}:{ayah.id}
+                  </h2>
+                </div>
+                <StatusBadge status={sidebarStatus} />
+              </div>
+            </div>
+            <div className="py-9 px-6 text-center bg-white">
+              <div className="arabic text-[36px] leading-[2.15] text-ink" lang="ar">
                 {ayah.arabic}
               </div>
             </div>
           </SectionCard>
 
-          {/* Current translation (if any) */}
-          {resolved?.currentText && (
-            <SectionCard
-              title={
-                <span className="inline-flex items-center gap-2">
-                  <Sparkles className="h-4 w-4 text-purple-accent" />
-                  Current Translation (Haitian Creole)
-                </span>
-              }
-              subtitle={`Version ${resolved.currentVersionNumber} · source: ${resolved.currentSourceType ?? "—"}`}
-            >
-              <div className="rounded-md border border-line bg-slate-50/60 px-3 py-2.5 text-[14px] text-ink leading-relaxed">
-                {resolved.currentText}
+          <SectionCard
+            title={
+              <span className="inline-flex items-center gap-2">
+                <Sparkles className="h-4 w-4 text-purple-accent" />
+                AI Draft / Current Working Text
+              </span>
+            }
+            subtitle={`Latest AI v${latestAI?.versionNumber ?? "—"} · current v${resolved?.currentVersionNumber ?? "—"}`}
+            actions={<Badge tone={latestAI ? "purple" : "gray"}>{latestAI ? "AI available" : "No AI draft"}</Badge>}
+          >
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              <div className="rounded-lg border border-purple-100 bg-purple-soft/60 p-4">
+                <div className="text-[11px] uppercase tracking-wider text-purple-accent font-semibold">AI Draft</div>
+                <p className="mt-2 text-[14px] leading-relaxed text-ink">
+                  {latestAI?.haitianCreoleText || "No AI draft has been generated for this ayah yet."}
+                </p>
               </div>
-            </SectionCard>
-          )}
+              <div className="rounded-lg border border-line bg-slate-50/70 p-4">
+                <div className="text-[11px] uppercase tracking-wider text-muted font-semibold">Current Translation</div>
+                <p className="mt-2 text-[14px] leading-relaxed text-ink">
+                  {resolved?.currentText || "Save a reviewer draft to establish the current working translation."}
+                </p>
+              </div>
+            </div>
+          </SectionCard>
 
           {/* Reviewer Final Translation + Translator Notes + Save Draft */}
           <SaveDraftForm
@@ -182,9 +220,18 @@ export default async function SurahReviewWorkspace({
         {/* RIGHT: sidebar */}
         <div className="space-y-6">
           <SectionCard
-            title="Approval &amp; Status"
+            title="Approval & Status"
             actions={<StatusBadge status={sidebarStatus} />}
           >
+            <div className="rounded-lg border border-emerald-100 bg-approval-soft/70 p-3 mb-4">
+              <div className="inline-flex items-center gap-2 text-[13px] font-semibold text-approval-ink">
+                <ShieldCheck className="h-4 w-4" />
+                Human approval required
+              </div>
+              <p className="mt-1 text-[12px] leading-relaxed text-approval-ink/75">
+                AI output can assist review, but only a qualified reviewer can approve or lock final text.
+              </p>
+            </div>
             <ul className="text-[13px] space-y-2.5">
               <li className="flex justify-between">
                 <span className="text-muted">Current version</span>
@@ -210,6 +257,20 @@ export default async function SurahReviewWorkspace({
                 </span>
               </li>
             </ul>
+          </SectionCard>
+
+          <SectionCard
+            title={<span className="inline-flex items-center gap-2"><BookOpenCheck className="h-4 w-4" /> Glossary Guidance</span>}
+            subtitle="Approved terminology for this review pass"
+          >
+            <div className="space-y-3">
+              {glossaryTerms.map((item) => (
+                <div key={item.term} className="rounded-lg border border-line bg-slate-50/70 px-3 py-2.5">
+                  <div className="text-[13px] font-semibold text-ink">{item.term}</div>
+                  <div className="mt-1 text-[12.5px] leading-relaxed text-muted">{item.guidance}</div>
+                </div>
+              ))}
+            </div>
           </SectionCard>
 
           <SectionCard
@@ -254,9 +315,28 @@ export default async function SurahReviewWorkspace({
               </a>
             }
           >
-            <p className="text-[12.5px] text-muted">
-              Per-ayah discussion threads are tracked under the Discussion Notes page.
-            </p>
+            <div className="space-y-3">
+              <div className="rounded-lg border border-line bg-white px-3 py-2.5">
+                <div className="text-[12.5px] font-semibold text-ink">Reviewer note</div>
+                <p className="mt-1 text-[12.5px] text-muted leading-relaxed">
+                  {resolved?.translatorNotes || "No translator note has been saved for this ayah."}
+                </p>
+              </div>
+              <div className="rounded-lg border border-amber-200 bg-warning-soft px-3 py-2.5">
+                <div className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-warning-ink">
+                  <FileWarning className="h-3.5 w-3.5" />
+                  Decision log
+                </div>
+                <p className="mt-1 text-[12.5px] text-warning-ink/80 leading-relaxed">
+                  Record doctrinal or terminology disputes before approval.
+                </p>
+              </div>
+              {latestHuman && (
+                <div className="text-[11.5px] text-muted">
+                  Last human edit: v{latestHuman.versionNumber} · {new Date(latestHuman.createdAt).toLocaleString()}
+                </div>
+              )}
+            </div>
           </SectionCard>
         </div>
       </div>

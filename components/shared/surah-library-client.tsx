@@ -20,7 +20,9 @@ const statusOptions: { value: "all" | Status; label: string }[] = [
 
 function SurahCard({ s }: { s: Surah }) {
   return (
-    <div className="bg-card rounded-xl border border-line shadow-card p-4 hover:shadow-pop transition-shadow">
+    <div className="bg-card rounded-xl border border-line shadow-card overflow-hidden hover:shadow-pop transition-shadow">
+      <div className="h-1.5 bg-haiti-blue" />
+      <div className="p-4">
       <div className="flex items-start justify-between">
         <div className="flex items-center gap-2">
           <div className="h-8 w-8 rounded-md bg-haiti-blue/10 text-haiti-blue grid place-items-center text-[12px] font-semibold tabular-nums ring-1 ring-blue-100">
@@ -43,6 +45,7 @@ function SurahCard({ s }: { s: Surah }) {
         <Button asChild size="sm" className="w-full">
           <Link href={`/surahs/${s.id}`}>Open Surah</Link>
         </Button>
+      </div>
       </div>
     </div>
   );
@@ -179,7 +182,7 @@ export function SurahLibraryClient({ surahs, initialQuery = "" }: { surahs: Sura
           </header>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
-              <thead className="bg-slate-50/70 text-[11.5px] uppercase tracking-wider text-muted">
+              <thead className="bg-haiti-navy text-[11.5px] uppercase tracking-wider text-white/75">
                 <tr>
                   <th className="text-left font-medium px-5 py-2.5">#</th>
                   <th className="text-left font-medium px-2 py-2.5">Surah (Arabic)</th>

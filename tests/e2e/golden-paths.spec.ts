@@ -62,5 +62,6 @@ test("export endpoint returns a CSV", async ({ page }) => {
 
 test("mobile reviewer loads", async ({ page }) => {
   await page.goto("/m/review?surah=1&ayah=1");
-  await expect(page.getByText("Reviewer View")).toBeVisible();
+  await expect(page.getByText("Mobile Reviewer")).toBeVisible();
+  await expect(page.getByText("Arabic Text")).toBeVisible();
 });

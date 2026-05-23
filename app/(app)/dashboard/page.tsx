@@ -51,14 +51,29 @@ export default async function DashboardPage() {
   return (
     <div className="space-y-6">
       {/* Greeting */}
-      <div className="flex items-start justify-between">
-        <div>
-          <h1 className="text-[24px] font-semibold tracking-tight text-ink">
+      <div className="rounded-xl border border-line bg-white shadow-card overflow-hidden">
+        <div className="bg-haiti-navy px-6 py-5 text-white">
+          <div className="text-[12px] uppercase tracking-wider text-white/60">Command Center</div>
+          <h1 className="text-[24px] font-semibold tracking-tight text-white">
             Assalamu alaikum, Imam
           </h1>
-          <p className="text-sm text-muted mt-1">
+          <p className="text-sm text-white/70 mt-1">
             Here&apos;s what&apos;s happening with the translation project.
           </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-line/70">
+          <div className="px-6 py-4">
+            <div className="text-[11.5px] uppercase tracking-wider text-muted">Today&apos;s Focus</div>
+            <div className="mt-1 text-[15px] font-semibold text-ink">Surah Al-Fatihah</div>
+          </div>
+          <div className="px-6 py-4">
+            <div className="text-[11.5px] uppercase tracking-wider text-muted">Human Review</div>
+            <div className="mt-1 text-[15px] font-semibold text-ink">{totals.awaitingReview} awaiting segments</div>
+          </div>
+          <div className="px-6 py-4">
+            <div className="text-[11.5px] uppercase tracking-wider text-muted">Governance</div>
+            <div className="mt-1 text-[15px] font-semibold text-ink">Versioned and audit-ready</div>
+          </div>
         </div>
       </div>
 
@@ -160,7 +175,7 @@ export default async function DashboardPage() {
         >
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
-              <thead className="bg-slate-50/70 text-[11.5px] uppercase tracking-wider text-muted">
+              <thead className="bg-haiti-navy text-[11.5px] uppercase tracking-wider text-white/75">
                 <tr>
                   <th className="text-left font-medium px-5 py-2.5">#</th>
                   <th className="text-left font-medium px-2 py-2.5">Surah</th>
