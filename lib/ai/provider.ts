@@ -37,6 +37,29 @@ function parseProvider(value: string): AIProviderKey {
   return value === "vercel_ai_gateway" ? "vercel_ai_gateway" : "openrouter";
 }
 
+/**
+ * Best-effort check that an AI provider key is present so the UI can
+ * disable Generate / Regenerate buttons up-front instead of letting the
+ * imam click into a "OPENROUTER_API_KEY is missing" error.
+ *
+ * This runs server-side at request time; if all keys are missing we return
+ * false so the buttons render disabled with a helpful tooltip.
+ */
+export async function isAIConfigured(): Promise<boolean> {
+  const config = await resolveAITextGenerationConfig();
+  if (config.provider === "openrouter") {
+    return Boolean(process.env.OPENROUTER_API_KEY);
+  }
+  // Vercel AI Gateway path: either AI_GATEWAY_API_KEY (explicit gateway) or
+  // any direct provider key the SDK can route to.
+  return Boolean(
+    process.env.AI_GATEWAY_API_KEY ||
+      process.env.OPENAI_API_KEY ||
+      process.env.ANTHROPIC_API_KEY ||
+      process.env.OPENROUTER_API_KEY,
+  );
+}
+
 function parseTemperature(value: string | undefined): number {
   const n = Number(value);
   if (!Number.isFinite(n)) return 0.3;

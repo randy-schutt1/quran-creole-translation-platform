@@ -12,12 +12,14 @@ export function AIGenerateButton({
   modelCandidates = [],
   defaultModel,
   defaultTemperature = 0.3,
+  aiEnabled = true,
 }: {
   defaultSurah?: number;
   defaultAyah?: number;
   modelCandidates?: string[];
   defaultModel?: string;
   defaultTemperature?: number;
+  aiEnabled?: boolean;
 }) {
   const [pending, startTransition] = useTransition();
   const [surah, setSurah] = useState(defaultSurah);
@@ -50,6 +52,17 @@ export function AIGenerateButton({
 
   return (
     <form onSubmit={onSubmit} className="space-y-3">
+      {!aiEnabled && (
+        <div className="rounded-md border border-amber-200 bg-warning-soft p-3 text-[12.5px] text-warning-ink flex items-start gap-2">
+          <AlertCircle className="h-4 w-4 mt-0.5 shrink-0" />
+          <span>
+            AI generation is disabled — no provider key is configured. Set
+            <code className="mx-1 rounded bg-white/60 px-1">OPENROUTER_API_KEY</code>
+            (or <code className="mx-1 rounded bg-white/60 px-1">AI_GATEWAY_API_KEY</code>)
+            in your deployment env to enable Generate.
+          </span>
+        </div>
+      )}
       <div className="grid grid-cols-1 md:grid-cols-6 gap-3">
         <div>
           <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">
@@ -111,7 +124,7 @@ export function AIGenerateButton({
           />
         </div>
         <div className="flex items-end">
-          <Button type="submit" disabled={pending} className="w-full">
+          <Button type="submit" disabled={pending || !aiEnabled} className="w-full">
             {pending ? (
               <>
                 <Loader2 className="h-4 w-4 animate-spin" /> Generating…

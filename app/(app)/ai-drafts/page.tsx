@@ -10,6 +10,7 @@ import { SendToReviewButton } from "@/components/shared/send-to-review-button";
 import { AIInspector } from "@/components/shared/ai-inspector";
 import {
   getAIModelCandidates,
+  isAIConfigured,
   resolveAITextGenerationConfig,
 } from "@/lib/ai/provider";
 
@@ -24,10 +25,11 @@ export default async function AIDraftsPage({
   const surahNumber = Math.max(1, Math.min(114, Number(surahParam) || 1));
   const ayahNumber = Math.max(1, Number(ayahParam) || 1);
 
-  const [surahPayload, modelCandidates, aiConfig] = await Promise.all([
+  const [surahPayload, modelCandidates, aiConfig, aiEnabled] = await Promise.all([
     getSurahAyahs(surahNumber),
     getAIModelCandidates(),
     resolveAITextGenerationConfig(),
+    isAIConfigured(),
   ]);
   const ayahs = surahPayload.ayahs;
   const selected =
@@ -58,6 +60,7 @@ export default async function AIDraftsPage({
             modelCandidates={modelCandidates}
             defaultModel={aiConfig.model}
             defaultTemperature={aiConfig.temperature}
+            aiEnabled={aiEnabled}
           />
         </SectionCard>
 
@@ -173,6 +176,7 @@ export default async function AIDraftsPage({
                 modelCandidates={modelCandidates}
                 defaultModel={aiConfig.model}
                 defaultTemperature={aiConfig.temperature}
+                aiEnabled={aiEnabled}
               />
             </SectionCard>
           ) : (

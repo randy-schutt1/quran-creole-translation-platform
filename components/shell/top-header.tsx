@@ -4,8 +4,17 @@ import { Bell, LogOut, Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { logoutAction } from "@/lib/actions/auth";
 
-export function TopHeader() {
+function initialsFor(name: string): string {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "—";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
+export function TopHeader({ actorLabel }: { actorLabel: string | null }) {
   const router = useRouter();
+  const displayName = actorLabel?.trim() || "Reviewer";
+  const initials = initialsFor(displayName);
   function goToSearch(query: string) {
     const clean = query.trim();
     router.push(clean ? `/surahs?query=${encodeURIComponent(clean)}` : "/surahs");
@@ -49,11 +58,11 @@ export function TopHeader() {
         </button>
         <div className="flex items-center gap-2 pl-3 pr-2 py-1 rounded-full bg-slate-50 border border-line">
           <div className="h-7 w-7 rounded-full bg-haiti-blue text-white grid place-items-center text-[11px] font-semibold">
-            IR
+            {initials}
           </div>
           <div className="leading-tight">
-            <div className="text-[12.5px] font-semibold">Imam Reviewer</div>
-            <div className="text-[10.5px] text-muted">Senior Reviewer</div>
+            <div className="text-[12.5px] font-semibold">{displayName}</div>
+            <div className="text-[10.5px] text-muted">Reviewer</div>
           </div>
           <form action={logoutAction}>
             <button

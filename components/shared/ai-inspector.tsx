@@ -17,6 +17,7 @@ interface Props {
   modelCandidates?: string[];
   defaultModel?: string;
   defaultTemperature?: number;
+  aiEnabled?: boolean;
 }
 
 export function AIInspector({
@@ -28,6 +29,7 @@ export function AIInspector({
   modelCandidates = [],
   defaultModel,
   defaultTemperature = 0.3,
+  aiEnabled = true,
 }: Props) {
   const router = useRouter();
   const [draft, setDraft] = useState(latestAIText || currentText || "");
@@ -184,7 +186,8 @@ export function AIInspector({
           size="sm"
           type="button"
           onClick={regenerate}
-          disabled={pending}
+          disabled={pending || !aiEnabled}
+          title={aiEnabled ? undefined : "No AI provider key configured"}
         >
           {regenPending ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <RefreshCw className="h-3.5 w-3.5" />}
           {regenPending ? "Regenerating…" : "Regenerate this Ayah"}

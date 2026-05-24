@@ -27,6 +27,7 @@ import {
   getMilestones,
   getQueueSnapshot,
 } from "@/lib/db";
+import { getActorLabel } from "@/lib/auth/actor";
 
 const activityIcon = {
   approved: { Icon: CheckCircle2, tone: "text-approval bg-approval-soft" },
@@ -40,14 +41,17 @@ const activityIcon = {
 const milestoneIcon = { edit: Pencil, review: ListChecks, book: BookMarked, trophy: Trophy } as const;
 
 export default async function DashboardPage() {
-  const [surahs, totals, alFatihah, recentActivity, milestones, queueSnapshot] = await Promise.all([
+  const [surahs, totals, alFatihah, recentActivity, milestones, queueSnapshot, actorLabel] = await Promise.all([
     getSurahs(),
     getSurahTotals(),
     getAlFatihah(),
     getRecentActivity(),
     getMilestones(),
     getQueueSnapshot(),
+    getActorLabel(),
   ]);
+  const firstName = (actorLabel ?? "").trim().split(/\s+/)[0];
+  const greetingName = firstName || "friend";
   return (
     <div className="space-y-6">
       {/* Greeting */}
@@ -55,7 +59,7 @@ export default async function DashboardPage() {
         <div className="bg-haiti-navy px-6 py-5 text-white">
           <div className="text-[12px] uppercase tracking-wider text-white/60">Command Center</div>
           <h1 className="text-[24px] font-semibold tracking-tight text-white">
-            Assalamu alaikum, Imam
+            Assalamu alaikum, {greetingName}
           </h1>
           <p className="text-sm text-white/70 mt-1">
             Here&apos;s what&apos;s happening with the translation project.
