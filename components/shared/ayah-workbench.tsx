@@ -80,7 +80,8 @@ export function AyahWorkbench({
         setMessage({ tone: "err", text: r.message });
         return;
       }
-      setMessage({ tone: "ok", text: r.message });
+      // Success: let the UI state (new draft appearing, status badge,
+      // progress bar) speak for itself. No verbose system message.
       router.refresh();
     });
   }
@@ -104,7 +105,8 @@ export function AyahWorkbench({
         setMessage({ tone: "err", text: r.message });
         return;
       }
-      setMessage({ tone: "ok", text: r.message });
+      // Success: let the UI state (new draft appearing, status badge,
+      // progress bar) speak for itself. No verbose system message.
       router.refresh();
     });
   }
@@ -146,10 +148,19 @@ export function AyahWorkbench({
         setMessage({ tone: "err", text: r.message });
         return;
       }
-      setMessage({ tone: "ok", text: r.message });
       setEditing(false);
+      // Success — let the UI reflect the new state silently.
       router.refresh();
     });
+  }
+
+  function openBlankEdit() {
+    // "Write manually" path — open the editor with a clean slate so the
+    // imam can type a translation without going through AI first.
+    clearMessage();
+    setEditText("");
+    setNotes(currentNotes ?? "");
+    setEditing(true);
   }
 
   return (
@@ -186,32 +197,42 @@ export function AyahWorkbench({
         </div>
 
         <div className="p-5 space-y-4">
-          {/* Generate-only state (no draft yet) */}
+          {/* No-draft state: two paths — let AI start it, or write it yourself. */}
           {!hasDraft && !editing && (
             <div className="rounded-lg border border-dashed border-line bg-slate-50/60 p-6 text-center">
               <p className="text-[13.5px] text-muted mb-4">
-                No translation yet. Generate an AI draft to start.
+                No translation yet. Start with an AI draft, or write your own.
               </p>
-              <Button
-                size="default"
-                onClick={() => runGenerate("generate")}
-                disabled={pending || !aiEnabled}
-                title={aiEnabled ? undefined : "No AI provider key configured"}
-              >
-                {busy === "generate" ? (
-                  <>
-                    <Loader2 className="h-4 w-4 animate-spin" /> Generating…
-                  </>
-                ) : (
-                  <>
-                    <Sparkles className="h-4 w-4" /> Generate with AI
-                  </>
-                )}
-              </Button>
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <Button
+                  size="default"
+                  onClick={() => runGenerate("generate")}
+                  disabled={pending || !aiEnabled}
+                  title={aiEnabled ? undefined : "No AI provider key configured"}
+                >
+                  {busy === "generate" ? (
+                    <>
+                      <Loader2 className="h-4 w-4 animate-spin" /> Generating…
+                    </>
+                  ) : (
+                    <>
+                      <Sparkles className="h-4 w-4" /> Generate with AI
+                    </>
+                  )}
+                </Button>
+                <Button
+                  variant="outline"
+                  size="default"
+                  onClick={openBlankEdit}
+                  disabled={pending}
+                >
+                  <Pencil className="h-4 w-4" /> Write manually
+                </Button>
+              </div>
               {!aiEnabled && (
-                <div className="mt-3 text-[11.5px] text-haiti-red inline-flex items-center gap-1.5">
+                <div className="mt-3 text-[11.5px] text-muted inline-flex items-center gap-1.5">
                   <AlertCircle className="h-3.5 w-3.5" />
-                  AI provider key not configured — ask admin.
+                  AI provider key not configured — write manually or ask admin.
                 </div>
               )}
             </div>
@@ -311,19 +332,10 @@ export function AyahWorkbench({
             </>
           )}
 
-          {message && (
-            <div
-              className={`rounded-md px-3 py-2 text-[12.5px] flex items-start gap-2 ${
-                message.tone === "ok"
-                  ? "bg-emerald-50 border border-emerald-200 text-emerald-900"
-                  : "bg-red-50 border border-red-200 text-haiti-red"
-              }`}
-            >
-              {message.tone === "ok" ? (
-                <Check className="h-4 w-4 mt-0.5 shrink-0" />
-              ) : (
-                <AlertCircle className="h-4 w-4 mt-0.5 shrink-0" />
-              )}
+          {/* Errors only — success state is reflected by the UI itself. */}
+          {message && message.tone === "err" && (
+            <div className="rounded-md px-3 py-2 text-[12.5px] flex items-start gap-2 bg-red-50 border border-red-200 text-haiti-red">
+              <AlertCircle className="h-4 w-4 mt-0.5 shrink-0" />
               <span>{message.text}</span>
             </div>
           )}
