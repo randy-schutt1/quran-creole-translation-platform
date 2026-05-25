@@ -1,17 +1,24 @@
 // middleware.ts
 //
-// Two things on every request:
+// Three things on every request:
 //   1. Refresh Supabase cookies (if Supabase is configured) so server
 //      components see fresh auth state.
 //   2. Enforce the shared-password gate: anyone without the signed
 //      qctp_auth cookie is redirected to /login.
+//   3. Gate admin-only routes: anyone whose signed cookie role isn't
+//      "a" (admin) is bounced from /admin/** to /dashboard.
 
 import { type NextRequest, NextResponse } from "next/server";
 import { updateSession } from "@/lib/supabase/middleware";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { AUTH_COOKIE_NAME, gateEnabled, verifyCookie } from "@/lib/auth/gate";
+import {
+  AUTH_COOKIE_NAME,
+  gateEnabled,
+  verifyCookieDetailed,
+} from "@/lib/auth/gate";
 
 const PUBLIC_PATHS = ["/login", "/auth", "/api/auth"];
+const ADMIN_PREFIXES = ["/admin"];
 
 export async function middleware(request: NextRequest) {
   const response = SUPABASE_ENABLED
@@ -23,15 +30,27 @@ export async function middleware(request: NextRequest) {
   // Public paths bypass the gate.
   if (PUBLIC_PATHS.some((p) => pathname.startsWith(p))) return response;
 
-  // If the gate isn't configured (no APP_PASSWORD), allow through — mock mode.
+  // If the gate isn't configured (no APP_PASSWORD/ADMIN_PASSWORD), allow
+  // through — mock mode for first-boot.
   if (!gateEnabled()) return response;
 
   // Otherwise check the signed auth cookie.
   const cookie = request.cookies.get(AUTH_COOKIE_NAME)?.value;
-  const ok = await verifyCookie(cookie);
+  const { ok, role } = await verifyCookieDetailed(cookie);
   if (!ok) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
+    url.search = "";
+    return NextResponse.redirect(url);
+  }
+
+  // Admin-only sections — bounce reviewers out of /admin/**.
+  const isAdminPath = ADMIN_PREFIXES.some(
+    (p) => pathname === p || pathname.startsWith(p + "/"),
+  );
+  if (isAdminPath && role !== "a") {
+    const url = request.nextUrl.clone();
+    url.pathname = "/dashboard";
     url.search = "";
     return NextResponse.redirect(url);
   }

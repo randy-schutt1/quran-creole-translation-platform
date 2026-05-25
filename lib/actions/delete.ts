@@ -10,6 +10,7 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { isCurrentUserAdmin } from "@/lib/auth/actor";
 
 export type DeletableTable =
   | "glossary_terms"
@@ -34,6 +35,21 @@ export async function deleteRow(
   id: string,
 ): Promise<DeleteResult> {
   if (!id) return { ok: false, message: "Missing id." };
+
+  // Hard requirement: only the project admin may delete anything. The
+  // client UI hides delete buttons for reviewers, but a malicious caller
+  // could still hit this server action, so we re-check the signed cookie.
+  const admin = await isCurrentUserAdmin();
+  if (!admin) {
+    await recordAudit({
+      actorId: null,
+      action: `${table}_delete_denied`,
+      objectType: table,
+      objectId: id,
+      metadata: { reason: "not_admin" },
+    });
+    return { ok: false, message: "Forbidden: only the project admin can delete." };
+  }
 
   if (!SUPABASE_ENABLED) {
     await recordAudit({

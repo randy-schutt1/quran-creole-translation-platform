@@ -52,6 +52,44 @@ export default async function AdminAuditPage({
       <SectionCard
         title="Filter"
       >
+        <div className="flex flex-wrap gap-1.5 mb-3">
+          <Link
+            href="/admin/audit?q=signed_in"
+            className="inline-flex items-center h-7 px-2.5 rounded-md border border-line bg-white text-[12px] hover:bg-slate-50"
+          >
+            Sign-ins
+          </Link>
+          <Link
+            href="/admin/audit?q=signed_out"
+            className="inline-flex items-center h-7 px-2.5 rounded-md border border-line bg-white text-[12px] hover:bg-slate-50"
+          >
+            Sign-outs
+          </Link>
+          <Link
+            href="/admin/audit?q=signin_failed"
+            className="inline-flex items-center h-7 px-2.5 rounded-md border border-line bg-white text-[12px] hover:bg-slate-50"
+          >
+            Failed sign-ins
+          </Link>
+          <Link
+            href="/admin/audit?q=approved"
+            className="inline-flex items-center h-7 px-2.5 rounded-md border border-line bg-white text-[12px] hover:bg-slate-50"
+          >
+            Approvals
+          </Link>
+          <Link
+            href="/admin/audit?q=deleted"
+            className="inline-flex items-center h-7 px-2.5 rounded-md border border-line bg-white text-[12px] hover:bg-slate-50"
+          >
+            Deletes
+          </Link>
+          <Link
+            href="/admin/audit"
+            className="inline-flex items-center h-7 px-2.5 rounded-md border border-line bg-white text-[12px] hover:bg-slate-50"
+          >
+            All
+          </Link>
+        </div>
         <form method="get" className="flex flex-wrap items-end gap-3">
           <div>
             <label className="block text-[11.5px] uppercase tracking-wider text-muted font-medium mb-1.5">

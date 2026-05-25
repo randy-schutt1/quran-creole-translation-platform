@@ -1,6 +1,13 @@
 // lib/auth/gate.ts
 //
-// Shared-password gate. One password (APP_PASSWORD env var) used by everyone.
+// Shared-password gate with optional admin role.
+//
+// Two passwords are supported:
+//   - APP_PASSWORD     — everyone (reviewer / imam)   → role "u"
+//   - ADMIN_PASSWORD   — project owner / Abdar        → role "a"
+//
+// The signed cookie carries the role so middleware / server actions can
+// gate /admin and destructive endpoints without re-asking for the password.
 //
 // Uses the Web Crypto API (not node:crypto) so this module is safe to import
 // from Edge-runtime middleware AND from Node-runtime route handlers and
@@ -8,11 +15,17 @@
 
 export const AUTH_COOKIE_NAME = "qctp_auth";
 
+/** Cookie role values. "u" = user/reviewer, "a" = admin. */
+export type AuthRole = "u" | "a";
+
 function getSecret(): string {
   return process.env.AUTH_COOKIE_SECRET ?? "dev-secret-please-change";
 }
 function getAppPassword(): string {
   return process.env.APP_PASSWORD ?? "";
+}
+function getAdminPassword(): string {
+  return process.env.ADMIN_PASSWORD ?? "";
 }
 
 /** Constant-time string comparison. Works in Edge runtime (no Buffer). */
@@ -44,37 +57,101 @@ async function hmacHex(message: string, secret: string): Promise<string> {
   return bytesToHex(sig);
 }
 
-/** Returns true iff the submitted password matches APP_PASSWORD. */
+/**
+ * Returns the role the submitted password unlocks, or null if neither
+ * password matches. Admin is checked first so that if both env vars
+ * accidentally collide on the same value, admin wins (fail-secure for
+ * the legitimate operator).
+ */
+export function rolePasswordMatches(submitted: string): AuthRole | null {
+  const adminExpected = getAdminPassword();
+  if (adminExpected && safeEqual(submitted, adminExpected)) return "a";
+  const userExpected = getAppPassword();
+  if (userExpected && safeEqual(submitted, userExpected)) return "u";
+  return null;
+}
+
+/** Back-compat helper used by anything that just wants a yes/no. */
 export function passwordMatches(submitted: string): boolean {
-  const expected = getAppPassword();
-  if (!expected) return false;
-  return safeEqual(submitted, expected);
+  return rolePasswordMatches(submitted) !== null;
 }
 
 /**
- * Cookie value is `<timestamp>.<hmac(timestamp)>`. The HMAC is keyed on
- * AUTH_COOKIE_SECRET so a stolen cookie can't be re-signed elsewhere.
+ * Cookie value is `<timestamp>.<role>.<hmac(timestamp + "." + role)>`.
+ * The HMAC binds the timestamp AND the role so a reviewer cannot
+ * promote themselves to admin by flipping a single byte.
  */
-export async function signCookie(): Promise<string> {
+export async function signCookie(role: AuthRole = "u"): Promise<string> {
   const ts = String(Date.now());
-  const mac = await hmacHex(ts, getSecret());
-  return `${ts}.${mac}`;
+  const message = `${ts}.${role}`;
+  const mac = await hmacHex(message, getSecret());
+  return `${ts}.${role}.${mac}`;
 }
 
-/** Returns true iff the cookie is a valid signed timestamp not older than 30 days. */
-export async function verifyCookie(value: string | undefined): Promise<boolean> {
-  if (!value) return false;
-  const [ts, mac] = value.split(".");
-  if (!ts || !mac) return false;
-  const expectedMac = await hmacHex(ts, getSecret());
-  if (!safeEqual(mac, expectedMac)) return false;
+interface VerifyResult {
+  ok: boolean;
+  role: AuthRole | null;
+}
+
+/**
+ * Parse + verify a signed cookie. Returns `{ ok, role }` so callers can
+ * gate features on role without a second round-trip.
+ *
+ * Accepts the legacy 2-part format `<timestamp>.<hmac>` issued before the
+ * role field was added and treats it as role "u" so existing reviewer
+ * sessions don't get evicted by a deploy.
+ */
+export async function verifyCookieDetailed(value: string | undefined): Promise<VerifyResult> {
+  if (!value) return { ok: false, role: null };
+  const parts = value.split(".");
+  if (parts.length !== 2 && parts.length !== 3) return { ok: false, role: null };
+
+  let ts: string;
+  let role: AuthRole;
+  let mac: string;
+  let message: string;
+
+  if (parts.length === 2) {
+    // Legacy format: <ts>.<mac> — implicit role "u".
+    [ts, mac] = parts;
+    role = "u";
+    message = ts;
+  } else {
+    const [tsPart, rolePart, macPart] = parts;
+    if (rolePart !== "u" && rolePart !== "a") return { ok: false, role: null };
+    ts = tsPart;
+    role = rolePart;
+    mac = macPart;
+    message = `${ts}.${role}`;
+  }
+
+  const expectedMac = await hmacHex(message, getSecret());
+  if (!safeEqual(mac, expectedMac)) return { ok: false, role: null };
   const ageMs = Date.now() - Number(ts);
-  if (!Number.isFinite(ageMs) || ageMs < 0) return false;
+  if (!Number.isFinite(ageMs) || ageMs < 0) return { ok: false, role: null };
   const THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
-  return ageMs < THIRTY_DAYS;
+  if (ageMs >= THIRTY_DAYS) return { ok: false, role: null };
+  return { ok: true, role };
 }
 
-/** True if APP_PASSWORD is configured. When unset, the gate is open (mock mode). */
+/** Back-compat: true iff the cookie is a valid signed timestamp not older than 30 days. */
+export async function verifyCookie(value: string | undefined): Promise<boolean> {
+  const r = await verifyCookieDetailed(value);
+  return r.ok;
+}
+
+/** True iff the cookie is valid AND the role is admin. */
+export async function verifyAdminCookie(value: string | undefined): Promise<boolean> {
+  const r = await verifyCookieDetailed(value);
+  return r.ok && r.role === "a";
+}
+
+/** True if at least the reviewer password is configured. When unset, the gate is open (mock mode). */
 export function gateEnabled(): boolean {
-  return Boolean(getAppPassword());
+  return Boolean(getAppPassword() || getAdminPassword());
+}
+
+/** True if an admin password is configured. When unset, no one can be admin. */
+export function adminGateEnabled(): boolean {
+  return Boolean(getAdminPassword());
 }

@@ -11,10 +11,17 @@ function initialsFor(name: string): string {
   return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 }
 
-export function TopHeader({ actorLabel }: { actorLabel: string | null }) {
+export function TopHeader({
+  actorLabel,
+  isAdmin = false,
+}: {
+  actorLabel: string | null;
+  isAdmin?: boolean;
+}) {
   const router = useRouter();
   const displayName = actorLabel?.trim() || "Reviewer";
   const initials = initialsFor(displayName);
+  const roleLabel = isAdmin ? "Project Admin" : "Reviewer";
   function goToSearch(query: string) {
     const clean = query.trim();
     router.push(clean ? `/surahs?query=${encodeURIComponent(clean)}` : "/surahs");
@@ -62,7 +69,7 @@ export function TopHeader({ actorLabel }: { actorLabel: string | null }) {
           </div>
           <div className="leading-tight">
             <div className="text-[12.5px] font-semibold">{displayName}</div>
-            <div className="text-[10.5px] text-muted">Reviewer</div>
+            <div className="text-[10.5px] text-muted">{roleLabel}</div>
           </div>
           <form action={logoutAction}>
             <button

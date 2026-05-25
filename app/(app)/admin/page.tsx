@@ -16,7 +16,9 @@ import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { SettingsEditor } from "@/components/shared/settings-editor";
+import { EnvStatusCard } from "@/components/shared/env-status-card";
 import { getEditableSettings } from "@/lib/actions/settings";
+import { getActorLabel } from "@/lib/auth/actor";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 
@@ -43,10 +45,13 @@ async function getCounts() {
 export const dynamic = "force-dynamic";
 
 export default async function AdminPage() {
-  const [settings, counts] = await Promise.all([
+  const [settings, counts, actorLabel] = await Promise.all([
     getEditableSettings(),
     getCounts(),
+    getActorLabel(),
   ]);
+  const vercelProjectUrl =
+    "https://vercel.com/brightwaveai-7821s-projects/quran-creole-translation-platform/settings/environment-variables";
   const configCards = [
     { icon: Settings,    title: "General Configuration",            desc: "Project name, defaults, regional options.", count: settings.length, href: "#settings" },
     { icon: Users,       title: "User Management",                  desc: "Roles, members, reviewer permissions.",     count: counts.profiles, href: "/admin/users" },
@@ -66,6 +71,8 @@ export default async function AdminPage() {
 
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
         <div className="xl:col-span-2 space-y-6">
+          <EnvStatusCard vercelProjectUrl={vercelProjectUrl} />
+
           <SectionCard title="Platform Configuration">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {configCards.map((c) => {
@@ -175,11 +182,10 @@ export default async function AdminPage() {
         <div className="space-y-6">
           <SectionCard title="Admin Information">
             <ul className="text-[13px] space-y-2">
-              <li className="flex justify-between"><span className="text-muted">Name</span><span>Abdar</span></li>
+              <li className="flex justify-between"><span className="text-muted">Signed in as</span><span>{actorLabel ?? "—"}</span></li>
               <li className="flex justify-between"><span className="text-muted">Role</span><span>Project Admin</span></li>
-              <li className="flex justify-between"><span className="text-muted">Email</span><span>abdar@example.com</span></li>
-              <li className="flex justify-between"><span className="text-muted">2FA</span><span className="text-approval">Enabled</span></li>
-              <li className="flex justify-between"><span className="text-muted">Last login</span><span>2h ago</span></li>
+              <li className="flex justify-between"><span className="text-muted">Session length</span><span>Up to 30 days</span></li>
+              <li className="flex justify-between"><span className="text-muted">Audit log</span><a className="text-haiti-blue" href="/admin/audit">View all sign-ins</a></li>
             </ul>
           </SectionCard>
 
