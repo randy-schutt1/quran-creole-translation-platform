@@ -17,6 +17,9 @@ export interface ResolvedSegmentVersion {
   currentSourceType: string | null;
   translatorNotes: string | null;
   updatedAt: string | null;
+  /** Latest ai_generated draft for the segment, regardless of whether it's current. */
+  latestAIText: string | null;
+  latestAIVersionNumber: number | null;
 }
 
 export interface SegmentVersionRow {
@@ -55,12 +58,22 @@ export async function resolveSegmentForAyah(
   if (!segRow) return null;
   const seg = segRow as { id: string; status: string; updated_at: string };
 
-  const { data: curVer } = await svc
-    .from("translation_versions")
-    .select("id, version_number, haitian_creole_text, source_type, translator_notes")
-    .eq("segment_id", seg.id)
-    .eq("is_current", true)
-    .maybeSingle();
+  const [{ data: curVer }, { data: aiVer }] = await Promise.all([
+    svc
+      .from("translation_versions")
+      .select("id, version_number, haitian_creole_text, source_type, translator_notes")
+      .eq("segment_id", seg.id)
+      .eq("is_current", true)
+      .maybeSingle(),
+    svc
+      .from("translation_versions")
+      .select("version_number, haitian_creole_text")
+      .eq("segment_id", seg.id)
+      .eq("source_type", "ai_generated")
+      .order("version_number", { ascending: false })
+      .limit(1)
+      .maybeSingle(),
+  ]);
   const v = curVer as
     | {
         id: string;
@@ -69,6 +82,9 @@ export async function resolveSegmentForAyah(
         source_type: string;
         translator_notes: string | null;
       }
+    | null;
+  const ai = aiVer as
+    | { version_number: number; haitian_creole_text: string }
     | null;
 
   return {
@@ -80,6 +96,8 @@ export async function resolveSegmentForAyah(
     currentSourceType: v?.source_type ?? null,
     translatorNotes: v?.translator_notes ?? null,
     updatedAt: seg.updated_at,
+    latestAIText: ai?.haitian_creole_text ?? null,
+    latestAIVersionNumber: ai?.version_number ?? null,
   };
 }
 

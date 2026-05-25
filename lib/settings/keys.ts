@@ -6,6 +6,7 @@ export const EDITABLE_SETTING_KEYS = [
   "ai_model",
   "ai_model_candidates",
   "ai_temperature",
+  "bismillah_translation_ht",
   "public_reader_enabled",
 ] as const;
 
@@ -22,9 +23,10 @@ export const SETTING_DEFAULTS: Record<EditableSettingKey, string> = {
   default_language: "ht",
   timezone: "America/Port-au-Prince",
   ai_provider: "openrouter",
-  ai_model: "openai/gpt-4o",
-  ai_model_candidates: "openai/gpt-4o, anthropic/claude-sonnet-4.5, google/gemini-2.5-pro",
+  ai_model: "deepseek/deepseek-r1",
+  ai_model_candidates: "deepseek/deepseek-r1, qwen/qwen3-235b-a22b, google/gemma-3-27b-it, tencent/hy3-preview",
   ai_temperature: "0.3",
+  bismillah_translation_ht: "",
   public_reader_enabled: "false",
 };
 
@@ -33,8 +35,9 @@ export const SETTING_DESCRIPTIONS: Record<EditableSettingKey, string> = {
   default_language: "Primary translation language (ISO code).",
   timezone: "Default timezone for dates shown in the UI.",
   ai_provider: "AI provider for draft generation: openrouter or vercel_ai_gateway.",
-  ai_model: "Default model for AI drafts. For OpenRouter, use provider/model format.",
-  ai_model_candidates: "Comma-separated model ids shown in the AI Drafts model selector.",
+  ai_model: "Active model for AI drafts. Pick one from your candidates list.",
+  ai_model_candidates: "Comma-separated model ids shown in the AI Model dropdown above.",
   ai_temperature: "AI draft sampling temperature from 0 to 2. Lower is more conservative.",
+  bismillah_translation_ht: "Fixed Haitian Creole translation of \"Bismillah ar-Rahman ar-Rahim\". Shown above ayah 1 of every surah except Al-Fatihah (1) and At-Tawbah (9). Decide once; applied everywhere.",
   public_reader_enabled: "Expose /approved publicly (true/false).",
 };
