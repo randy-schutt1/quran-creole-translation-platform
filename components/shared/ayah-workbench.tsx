@@ -89,7 +89,16 @@ export function AyahWorkbench({
     clearMessage();
     setBusy("accept");
     startTransition(async () => {
-      const r = await promoteAIDraftToReview({ surahNumber, ayahNumber });
+      // `approve: true` makes the workspace's Accept button a single-click
+      // approval — promotes the AI draft to current AND moves the segment
+      // to status `approved`, which is what advances the surah progress
+      // bar. The qualified reviewer (the imam) IS the approval authority,
+      // so the extra round-trip through /review-queue is bureaucratic.
+      const r = await promoteAIDraftToReview({
+        surahNumber,
+        ayahNumber,
+        approve: true,
+      });
       setBusy(null);
       if (!r.ok) {
         setMessage({ tone: "err", text: r.message });
@@ -128,6 +137,9 @@ export function AyahWorkbench({
         haitianCreoleText: trimmed,
         translatorNotes: notes.trim() || undefined,
         markCurrent: true,
+        // Workspace edits also count as the imam's approval — same logic
+        // as the Accept & Approve button.
+        approve: true,
       });
       setBusy(null);
       if (!r.ok) {
@@ -220,11 +232,11 @@ export function AyahWorkbench({
                   <Button onClick={runAccept} disabled={pending}>
                     {busy === "accept" ? (
                       <>
-                        <Loader2 className="h-4 w-4 animate-spin" /> Accepting…
+                        <Loader2 className="h-4 w-4 animate-spin" /> Approving…
                       </>
                     ) : (
                       <>
-                        <Check className="h-4 w-4" /> Accept
+                        <Check className="h-4 w-4" /> Accept &amp; Approve
                       </>
                     )}
                   </Button>
@@ -288,7 +300,7 @@ export function AyahWorkbench({
                     </>
                   ) : (
                     <>
-                      <Save className="h-4 w-4" /> Save
+                      <Save className="h-4 w-4" /> Save &amp; Approve
                     </>
                   )}
                 </Button>

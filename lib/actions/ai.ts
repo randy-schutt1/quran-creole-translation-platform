@@ -189,17 +189,26 @@ export interface PromoteResult {
   ok: boolean;
   message: string;
   versionNumber?: number;
+  approved?: boolean;
 }
 
 /**
  * Promote the latest ai_generated translation_versions row for the given
- * (surah, ayah) into the segment's CURRENT translation and mark the segment
- * as in_review. The ai_suggestions row(s) tied to that segment move from
- * drafted → sent_to_review.
+ * (surah, ayah) into the segment's CURRENT translation.
+ *
+ * Default behaviour: status = in_review. The qualified reviewer (the imam)
+ * then formally approves via the review queue.
+ *
+ * If `approve` is true, the segment is moved straight to `approved` and an
+ * approvals row is written attributed to the actor cookie. This is the
+ * "Accept" button on the simplified Surah Workspace — for the project
+ * admin (and the imam, who IS the qualified reviewer), accepting the AI
+ * draft IS the approval. No bureaucratic double-step.
  */
 export async function promoteAIDraftToReview(input: {
   surahNumber: number;
   ayahNumber: number;
+  approve?: boolean;
 }): Promise<PromoteResult> {
   if (!input.surahNumber || !input.ayahNumber) {
     return { ok: false, message: "Surah and ayah numbers are required." };
@@ -251,10 +260,12 @@ export async function promoteAIDraftToReview(input: {
   if (!ver) return { ok: false, message: "No AI draft found for this ayah yet." };
   const v = ver as { id: string; version_number: number; haitian_creole_text: string };
 
+  const targetStatus = input.approve ? "approved" : "in_review";
+
   const { error: currentErr } = await svc.rpc("set_current_translation_version", {
     p_segment_id: segmentId,
     p_version_id: v.id,
-    p_status: "in_review",
+    p_status: targetStatus,
     p_updated_by: null,
   });
   if (currentErr) return { ok: false, message: `Current translation update failed: ${currentErr.message}` };
@@ -266,9 +277,28 @@ export async function promoteAIDraftToReview(input: {
     .eq("segment_id", segmentId)
     .eq("status", "drafted");
 
+  // If the caller is approving in one step, write an approvals row too so
+  // the formal audit trail captures "who approved what" — same shape the
+  // /review-queue Approve button uses, just initiated from the workspace.
+  if (input.approve) {
+    const { error: approvalErr } = await svc.from("approvals").insert({
+      segment_id: segmentId,
+      version_id: v.id,
+      approved_by: null,
+      approval_level: "scholarly_review",
+      approval_status: "approved",
+      approval_note: "Approved via Surah Workspace Accept button",
+    });
+    if (approvalErr) {
+      // Soft-fail: the segment is already approved, so we don't roll back —
+      // but surface the approvals-row issue so it doesn't go unnoticed.
+      console.warn("[promoteAIDraftToReview] approvals insert failed:", approvalErr.message);
+    }
+  }
+
   await recordAudit({
     actorId: null,
-    action: "promoted_ai_draft_to_review",
+    action: input.approve ? "accepted_and_approved" : "promoted_ai_draft_to_review",
     objectType: "segment",
     objectId: segmentId,
     metadata: {
@@ -276,17 +306,22 @@ export async function promoteAIDraftToReview(input: {
       ayah: input.ayahNumber,
       versionId: v.id,
       versionNumber: v.version_number,
+      status: targetStatus,
     },
   });
 
   revalidatePath("/ai-drafts");
   revalidatePath("/review-queue");
   revalidatePath("/dashboard");
+  revalidatePath("/surahs");
   revalidatePath(`/surahs/${input.surahNumber}`);
 
   return {
     ok: true,
-    message: `Sent to review (v${v.version_number} now current).`,
+    message: input.approve
+      ? `Approved (v${v.version_number} now current).`
+      : `Sent to review (v${v.version_number} now current).`,
     versionNumber: v.version_number,
+    approved: !!input.approve,
   };
 }

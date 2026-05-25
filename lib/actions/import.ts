@@ -31,6 +31,13 @@ export interface ImamImportInput {
   haitianCreoleText: string;
   translatorNotes?: string;
   markCurrent?: boolean;
+  /**
+   * When true, the new version is also marked approved in one step (an
+   * approvals row is written and segments.status becomes "approved").
+   * Used by the Surah Workspace Save button so the imam doesn't have to
+   * make a second trip to /review-queue.
+   */
+  approve?: boolean;
 }
 
 export interface ImamImportResult {
@@ -174,11 +181,12 @@ async function writeTranslationVersion(
   const versionId = (insertedVersion as { id: string }).id;
 
   // 6) Maintain translation_current denorm atomically.
+  const targetStatus = input.approve ? "approved" : "in_review";
   if (markCurrent) {
     const { error: currentErr } = await svc.rpc("set_current_translation_version", {
       p_segment_id: segmentId,
       p_version_id: versionId,
-      p_status: "in_review",
+      p_status: targetStatus,
       p_updated_by: null,
     });
     if (currentErr) {
@@ -186,9 +194,25 @@ async function writeTranslationVersion(
     }
   }
 
+  // If approving in one step, write an approvals row so the audit trail
+  // matches the regular /review-queue Approve flow.
+  if (input.approve && markCurrent) {
+    const { error: approvalErr } = await svc.from("approvals").insert({
+      segment_id: segmentId,
+      version_id: versionId,
+      approved_by: null,
+      approval_level: "scholarly_review",
+      approval_status: "approved",
+      approval_note: "Approved via Surah Workspace Save button",
+    });
+    if (approvalErr) {
+      console.warn("[writeTranslationVersion] approvals insert failed:", approvalErr.message);
+    }
+  }
+
   await recordAudit({
     actorId: null,
-    action: input.auditAction,
+    action: input.approve ? `${input.auditAction}_and_approved` : input.auditAction,
     objectType: "segment",
     objectId: segmentId,
     metadata: {
@@ -197,6 +221,7 @@ async function writeTranslationVersion(
       versionNumber,
       charCount: text.length,
       sourceType: input.sourceType,
+      status: targetStatus,
     },
   });
 
