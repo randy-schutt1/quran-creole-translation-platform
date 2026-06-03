@@ -44,7 +44,10 @@ export function Sidebar({ isAdmin = false }: { isAdmin?: boolean }) {
   const pathname = usePathname();
   const visibleItems = items.filter((i) => !i.adminOnly || isAdmin);
   return (
-    <aside className="hidden lg:flex w-64 shrink-0 flex-col text-white relative bg-gradient-to-b from-haiti-blue via-haiti-blue to-haiti-navy">
+    <aside
+      data-tour="sidebar"
+      className="hidden lg:flex w-64 shrink-0 flex-col text-white relative bg-gradient-to-b from-haiti-blue via-haiti-blue to-haiti-navy"
+    >
       {/* Header */}
       <div className="px-5 pt-6 pb-5 border-b border-white/10">
         <div className="flex items-center gap-3">
@@ -78,6 +81,7 @@ export function Sidebar({ isAdmin = false }: { isAdmin?: boolean }) {
             <Link
               key={href}
               href={href}
+              data-tour={`nav-${href}`}
               className={cn(
                 "flex items-center gap-3 rounded-md px-3 py-2 text-[13.5px] font-medium transition-colors",
                 active

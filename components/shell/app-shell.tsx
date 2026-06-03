@@ -1,5 +1,6 @@
 import { Sidebar } from "./sidebar";
 import { TopHeader } from "./top-header";
+import { OnboardingTour } from "@/components/shared/onboarding-tour";
 import { getActorLabel, isCurrentUserAdmin } from "@/lib/auth/actor";
 
 export async function AppShell({ children }: { children: React.ReactNode }) {
@@ -14,6 +15,7 @@ export async function AppShell({ children }: { children: React.ReactNode }) {
         <TopHeader actorLabel={actorLabel} isAdmin={isAdmin} />
         <main className="flex-1 p-6">{children}</main>
       </div>
+      <OnboardingTour />
     </div>
   );
 }
