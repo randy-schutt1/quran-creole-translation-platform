@@ -1,6 +1,8 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
+import { calculateSurahProgress } from "@/lib/progress";
+import type { SegmentStatus, SurahStatus } from "@/types/database";
 
 export type ExportType =
   | "approved_content"
@@ -93,27 +95,51 @@ export async function buildExportBundle(type: ExportType): Promise<ExportBundle>
   }
 
   if (type === "surah_summary") {
-    const { data } = await svc
-      .from("surahs")
-      .select("surah_number, name_english, ayah_count, status, completion_percentage")
-      .order("surah_number");
+    const [{ data }, { data: segmentData }] = await Promise.all([
+      svc
+        .from("surahs")
+        .select("id, surah_number, name_english, ayah_count, status")
+        .order("surah_number"),
+      svc.from("segments").select("surah_id, ayah_id, status"),
+    ]);
     const rows = (data ?? []) as unknown as {
+      id: string;
       surah_number: number;
       name_english: string;
       ayah_count: number;
-      status: string;
-      completion_percentage: number | string;
+      status: SurahStatus;
     }[];
+    const segmentsBySurah = new Map<string, Array<{ ayah_id: string; status: SegmentStatus }>>();
+    for (const segment of (segmentData ?? []) as unknown as Array<{
+      surah_id: string;
+      ayah_id: string;
+      status: SegmentStatus;
+    }>) {
+      const list = segmentsBySurah.get(segment.surah_id) ?? [];
+      list.push(segment);
+      segmentsBySurah.set(segment.surah_id, list);
+    }
     return {
       type,
       generatedAt,
-      surahSummary: rows.map((s) => ({
-        surahNumber: s.surah_number,
-        surahName: s.name_english,
-        ayahCount: s.ayah_count,
-        status: s.status,
-        completionPercentage: Number(s.completion_percentage),
-      })),
+      surahSummary: rows.map((s) => {
+        const progress = calculateSurahProgress({
+          ayahCount: s.ayah_count,
+          segmentStatuses: (segmentsBySurah.get(s.id) ?? []).map((segment) => ({
+            ayahId: segment.ayah_id,
+            status: segment.status,
+          })),
+          storedStatus: s.status,
+        });
+
+        return {
+          surahNumber: s.surah_number,
+          surahName: s.name_english,
+          ayahCount: s.ayah_count,
+          status: progress.status,
+          completionPercentage: progress.progress,
+        };
+      }),
     };
   }
 

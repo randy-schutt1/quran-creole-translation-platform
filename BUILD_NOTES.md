@@ -6,6 +6,63 @@ Build log for AI coding agents. Newest entries first. Each entry should let the 
 
 ---
 
+## 2026-05-25 — Accurate ayah progress and bulk imam import mapping
+
+**What was changed**
+
+- Replaced stale/hard-coded dashboard progress with approval-derived ayah progress.
+- Added a shared progress helper that counts completed ayahs from approved/final/locked/published segment states.
+- Updated Dashboard KPI/progress display to show completed ayahs as `approved / total`, e.g. `2 / 6,236`.
+- Updated Surah Library and mobile review progress to use derived per-surah progress instead of `surahs.completion_percentage`.
+- Updated surah summary exports to use the same derived progress calculation.
+- Added bulk Imam Import for CSV/TSV, one-ayah-per-line sequential imports, and OpenRouter-backed AI document mapping.
+- Added an explicit human checkbox for whether bulk imports are imam-approved completed work; AI mapping never approves by itself.
+- Added focused tests for progress calculation and bulk import parsing.
+
+**Why it was changed**
+
+The dashboard showed inaccurate progress because the main percentage was hard-coded and approved ayah totals were derived from whole-surah statuses instead of real ayah/segment approval state. The imam also needs an efficient path to import completed surahs such as Al-Baqarah, Aal-Imran, An-Nisa, and Al-Ma'idah without manually entering one ayah at a time.
+
+**Files modified**
+
+- `app/(app)/dashboard/page.tsx`
+- `app/(app)/import/page.tsx`
+- `components/shared/import-form.tsx`
+- `lib/actions/import.ts`
+- `lib/db/surahs.ts`
+- `lib/exports/data.ts`
+- `lib/import-parser.ts`
+- `lib/progress.ts`
+- `tests/import-parser.test.ts`
+- `tests/progress-calculation.test.ts`
+- `BUILD_NOTES.md`
+
+**Requirements referenced**
+
+- `AGENTS.md` §8-§10: human approval remains authoritative; version history and approval records are preserved.
+- `AGENTS.md` §11, §18, §23: progress must reflect real ayah/segment state and decisions must be documented.
+- `02_FUNCTIONAL_REQUIREMENTS.md` §6: dashboard must show accurate translation progress, approved segments/ayahs, and review workload.
+- `03_TECHNICAL_REQUIREMENTS.md` §3 and §9: no destructive overwrites; every imported translation creates a new version.
+
+**Design image referenced**
+
+- `Design/1. Dashboard.png`
+- `Design/2. Surah Library.png`
+- `Design/3. Surah Review Workspace.png`
+- `Design/13. Mobile view.png`
+
+**Known issues**
+
+- Native `.xlsx` and `.docx` binary parsing is not implemented yet. The supported path is CSV/TSV export from Excel, plain text upload, paste, or AI-assisted mapping from pasted document text.
+- AI document mapping depends on `OPENROUTER_API_KEY` and the app's AI provider being set to OpenRouter.
+- Bulk imports are capped at 1,000 ayahs per run to avoid accidental oversized submissions.
+
+**Next recommended step**
+
+- Test an imam-provided CSV export for one completed surah, verify the mapped rows, then import with "Mark as imam-approved completed work" enabled so progress advances from the actual approved ayah count.
+
+---
+
 ## 2026-05-23 — Approved design fidelity update
 
 **What was changed**

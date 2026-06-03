@@ -8,7 +8,8 @@ import {
   alFatihah as mockAlFatihah,
   type Surah,
 } from "@/lib/mock/surahs";
-import type { SurahStatus } from "@/types/database";
+import { calculateOverallAyahProgress, calculateSurahProgress } from "@/lib/progress";
+import type { SegmentStatus, SurahStatus } from "@/types/database";
 
 export type { Surah };
 
@@ -27,15 +28,24 @@ const surahStatusMap: Record<SurahStatus, Surah["status"]> = {
 export async function getSurahs(): Promise<Surah[]> {
   if (!SUPABASE_ENABLED) return mockSurahs;
   const supabase = createServiceRoleClient();
-  const { data, error } = await supabase
+  const [{ data, error }, { data: segmentData, error: segmentError }] = await Promise.all([
+    supabase
     .from("surahs")
-    .select("id, surah_number, name_arabic, name_english, name_transliteration, revelation_place, ayah_count, status, completion_percentage, updated_at")
-    .order("surah_number", { ascending: true });
+      .select("id, surah_number, name_arabic, name_english, name_transliteration, revelation_place, ayah_count, status, updated_at")
+      .order("surah_number", { ascending: true }),
+    supabase
+      .from("segments")
+      .select("surah_id, ayah_id, status"),
+  ]);
   if (error || !data || data.length === 0) {
     if (error) console.warn("[db.getSurahs] supabase error — falling back to mock", error.message);
     return mockSurahs;
   }
+  if (segmentError) {
+    console.warn("[db.getSurahs] segment progress error — using zero progress", segmentError.message);
+  }
   type SRow = {
+    id: string;
     surah_number: number;
     name_arabic: string;
     name_english: string;
@@ -43,22 +53,44 @@ export async function getSurahs(): Promise<Surah[]> {
     revelation_place: string | null;
     ayah_count: number;
     status: SurahStatus;
-    completion_percentage: number | string;
     updated_at: string | null;
   };
-  return (data as unknown as SRow[]).map((s, i) => ({
-    id: i + 1,
-    number: s.surah_number,
-    arabic: s.name_arabic,
-    transliteration: s.name_transliteration,
-    english: s.name_english,
-    ayahs: s.ayah_count,
-    revelation: (s.revelation_place ?? "Meccan") as Surah["revelation"],
-    status: surahStatusMap[s.status],
-    progress: Number(s.completion_percentage),
-    awaiting: 0,
-    lastUpdated: s.updated_at?.slice(0, 10) ?? "—",
-  }));
+  type SegmentRow = {
+    surah_id: string;
+    ayah_id: string;
+    status: SegmentStatus;
+  };
+  const segmentsBySurah = new Map<string, SegmentRow[]>();
+  for (const segment of ((segmentError ? [] : segmentData) ?? []) as unknown as SegmentRow[]) {
+    const rows = segmentsBySurah.get(segment.surah_id) ?? [];
+    rows.push(segment);
+    segmentsBySurah.set(segment.surah_id, rows);
+  }
+
+  return (data as unknown as SRow[]).map((s) => {
+    const progress = calculateSurahProgress({
+      ayahCount: s.ayah_count,
+      segmentStatuses: (segmentsBySurah.get(s.id) ?? []).map((segment) => ({
+        ayahId: segment.ayah_id,
+        status: segment.status,
+      })),
+      storedStatus: s.status,
+    });
+
+    return {
+      id: s.surah_number,
+      number: s.surah_number,
+      arabic: s.name_arabic,
+      transliteration: s.name_transliteration,
+      english: s.name_english,
+      ayahs: s.ayah_count,
+      revelation: (s.revelation_place ?? "Meccan") as Surah["revelation"],
+      status: surahStatusMap[progress.status],
+      progress: progress.progress,
+      awaiting: progress.awaitingCount,
+      lastUpdated: s.updated_at?.slice(0, 10) ?? "—",
+    };
+  });
 }
 
 export async function getSurah(id: string | number): Promise<Surah | undefined> {
@@ -131,30 +163,51 @@ export async function getSurahTotals(): Promise<SurahTotals> {
   // Count surahs by status, plus segment-level counts so the dashboard KPIs
   // reflect actual translation progress (not just surah-level status).
   const [{ data: surahData, error: surahErr }, { data: segData, error: segErr }] = await Promise.all([
-    supabase.from("surahs").select("status, ayah_count"),
-    supabase.from("segments").select("status"),
+    supabase.from("surahs").select("id, status, ayah_count"),
+    supabase.from("segments").select("surah_id, ayah_id, status"),
   ]);
   if (surahErr || !surahData || surahData.length === 0) {
     if (surahErr) console.warn("[db.getSurahTotals] supabase error — falling back to mock", surahErr.message);
     return mockTotals;
   }
-  const rows = surahData as unknown as { status: SurahStatus; ayah_count: number }[];
-  const counts = (s: SurahStatus) => rows.filter((r) => r.status === s).length;
+  const rows = surahData as unknown as { id: string; status: SurahStatus; ayah_count: number }[];
 
-  const segs = ((segErr ? [] : segData) as unknown as { status: string }[]) ?? [];
+  const segs = ((segErr ? [] : segData) as unknown as {
+    surah_id: string;
+    ayah_id: string;
+    status: SegmentStatus;
+  }[]) ?? [];
   const segCounts = (...ss: string[]) => segs.filter((r) => ss.includes(r.status)).length;
+  const segmentsBySurah = new Map<string, typeof segs>();
+  for (const segment of segs) {
+    const list = segmentsBySurah.get(segment.surah_id) ?? [];
+    list.push(segment);
+    segmentsBySurah.set(segment.surah_id, list);
+  }
+  const surahProgress = rows.map((surah) =>
+    calculateSurahProgress({
+      ayahCount: surah.ayah_count,
+      segmentStatuses: (segmentsBySurah.get(surah.id) ?? []).map((segment) => ({
+        ayahId: segment.ayah_id,
+        status: segment.status,
+      })),
+      storedStatus: surah.status,
+    }),
+  );
+  const overall = calculateOverallAyahProgress({
+    totalAyahs: rows.reduce((sum, row) => sum + row.ayah_count, 0),
+    completedAyahs: surahProgress.reduce((sum, progress) => sum + progress.completedAyahs, 0),
+  });
 
   return {
     surahs: rows.length,
-    approved: counts("approved") + counts("final_locked") + counts("published"),
-    inReview: counts("in_review"),
+    approved: surahProgress.filter((p) => ["approved", "final_locked", "published"].includes(p.status)).length,
+    inReview: surahProgress.filter((p) => p.status === "in_review").length,
     awaitingReview: segCounts("awaiting_review", "in_review"),
     needsRevision: segCounts("needs_revision"),
     aiDrafted: segCounts("ai_drafted"),
-    totalAyahs: rows.reduce((s, r) => s + r.ayah_count, 0),
-    approvedAyahs: rows
-      .filter((r) => ["approved", "final_locked", "published"].includes(r.status))
-      .reduce((s, r) => s + r.ayah_count, 0),
+    totalAyahs: overall.totalAyahs,
+    approvedAyahs: overall.completedAyahs,
   };
 }
 

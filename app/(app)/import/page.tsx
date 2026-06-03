@@ -37,7 +37,7 @@ export default async function ImportPage({
     <div className="space-y-6">
       <PageHeader
         title="Imam Import"
-        subtitle="Bring in Haitian Creole translation work the imam has prepared. Each import becomes a new version on the chosen ayah — nothing is overwritten."
+        subtitle="Bring in Haitian Creole translation work the imam has prepared. Import one ayah, CSV/TSV from Excel, or document text for AI-assisted mapping — every saved row becomes a preserved version."
         actions={
           <div className="inline-flex gap-2">
             <Button asChild variant="outline" size="sm">
@@ -173,9 +173,14 @@ export default async function ImportPage({
             all pick this up.
           </li>
           <li>
-            <strong>Goes into the review queue.</strong> Each imported segment is marked
-            <code className="text-[11.5px] bg-slate-100 px-1 rounded">in_review</code> so a
-            reviewer (or the imam themself) can verify and approve it later.
+            <strong>Progress is approval-based.</strong> If the imam marks a bulk import as
+            completed work, each mapped ayah is saved, approved, and counted in the dashboard
+            progress totals. Otherwise it stays in review.
+          </li>
+          <li>
+            <strong>Excel and documents.</strong> Export spreadsheets from Excel as CSV/TSV, or
+            paste document text into AI-assisted mapping so the platform can extract ayah rows
+            before saving them.
           </li>
         </ol>
       </SectionCard>

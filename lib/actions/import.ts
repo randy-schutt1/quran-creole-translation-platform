@@ -23,6 +23,9 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { parseBulkImportRows, type BulkImportParseMode, type ParsedBulkImportRow } from "@/lib/import-parser";
+import { generateWithOpenRouter } from "@/lib/ai/openrouter";
+import { resolveAITextGenerationConfig } from "@/lib/ai/provider";
 import type { TranslationSourceType } from "@/types/database";
 
 export interface ImamImportInput {
@@ -45,6 +48,24 @@ export interface ImamImportResult {
   message: string;
   versionNumber?: number;
   segmentId?: string;
+}
+
+export interface BulkImportInput {
+  rawText: string;
+  defaultSurahNumber: number;
+  mode: BulkImportParseMode | "ai_document";
+  startAyahNumber?: number;
+  markCurrent?: boolean;
+  approve?: boolean;
+}
+
+export interface BulkImportResult {
+  ok: boolean;
+  message: string;
+  mappedCount: number;
+  savedCount: number;
+  failedCount: number;
+  errors: string[];
 }
 
 interface InternalWriteInput extends ImamImportInput {
@@ -243,6 +264,153 @@ export async function importTranslation(input: ImamImportInput): Promise<ImamImp
     auditAction: "imam_import",
     revalidatePaths: ["/import", "/dashboard", "/surahs", "/review-queue"],
   });
+}
+
+function extractJsonArray(text: string): unknown {
+  const trimmed = text.trim();
+  const fenced = trimmed.match(/```(?:json)?\s*([\s\S]*?)```/i)?.[1]?.trim();
+  const candidate = fenced ?? trimmed;
+  const start = candidate.indexOf("[");
+  const end = candidate.lastIndexOf("]");
+  if (start === -1 || end === -1 || end <= start) {
+    throw new Error("AI mapper did not return a JSON array.");
+  }
+  return JSON.parse(candidate.slice(start, end + 1));
+}
+
+async function mapDocumentWithAI(input: BulkImportInput): Promise<ParsedBulkImportRow[]> {
+  const config = await resolveAITextGenerationConfig();
+  if (config.provider !== "openrouter") {
+    throw new Error("AI document mapping is currently configured for OpenRouter. Set AI provider to OpenRouter first.");
+  }
+
+  const result = await generateWithOpenRouter({
+    model: config.model,
+    temperature: 0,
+    maxTokens: 8000,
+    messages: [
+      {
+        role: "system",
+        content:
+          "You map Haitian Creole Qur'an meanings translation documents into structured import rows for human review. Do not translate, rewrite, approve, or fabricate any ayah text.",
+      },
+      {
+        role: "user",
+        content: `Extract Haitian Creole ayah translations from the document below.
+
+Return only strict JSON. Shape:
+[
+  {"surahNumber":2,"ayahNumber":1,"haitianCreoleText":"...","translatorNotes":"optional note"}
+]
+
+Rules:
+- Use surah ${input.defaultSurahNumber} when the document omits a surah number.
+- Preserve the Haitian Creole wording exactly except for trimming whitespace.
+- Only include rows that have a clear ayah number or clear sequential ayah structure.
+- If the document is one translation per line without explicit ayah references, map the first line to ayah ${input.startAyahNumber ?? 1} and continue sequentially.
+- Do not include Arabic source text as Haitian Creole text.
+- Do not mark anything approved. This import tool records the human user's choice separately.
+
+Document:
+${input.rawText}`,
+      },
+    ],
+  });
+
+  const parsed = extractJsonArray(result.text);
+  if (!Array.isArray(parsed)) throw new Error("AI mapper returned JSON, but it was not an array.");
+
+  return parsed
+    .map((row): ParsedBulkImportRow | null => {
+      if (!row || typeof row !== "object") return null;
+      const value = row as Record<string, unknown>;
+      const surahNumber = Number(value.surahNumber ?? input.defaultSurahNumber);
+      const ayahNumber = Number(value.ayahNumber);
+      const haitianCreoleText = String(value.haitianCreoleText ?? "").trim();
+      const translatorNotes =
+        typeof value.translatorNotes === "string" && value.translatorNotes.trim()
+          ? value.translatorNotes.trim()
+          : undefined;
+      if (!surahNumber || !ayahNumber || !haitianCreoleText) return null;
+      return { surahNumber, ayahNumber, haitianCreoleText, translatorNotes };
+    })
+    .filter((row): row is ParsedBulkImportRow => Boolean(row));
+}
+
+export async function bulkImportTranslations(input: BulkImportInput): Promise<BulkImportResult> {
+  const rawText = input.rawText.trim();
+  if (!rawText) {
+    return { ok: false, message: "Paste or upload translation text first.", mappedCount: 0, savedCount: 0, failedCount: 0, errors: [] };
+  }
+
+  let rows: ParsedBulkImportRow[];
+  try {
+    rows =
+      input.mode === "ai_document"
+        ? await mapDocumentWithAI(input)
+        : parseBulkImportRows({
+            rawText,
+            defaultSurahNumber: input.defaultSurahNumber,
+            mode: input.mode,
+            startAyahNumber: input.startAyahNumber,
+          });
+  } catch (err) {
+    return {
+      ok: false,
+      message: err instanceof Error ? err.message : "Bulk import mapping failed.",
+      mappedCount: 0,
+      savedCount: 0,
+      failedCount: 0,
+      errors: [],
+    };
+  }
+
+  if (rows.length === 0) {
+    return { ok: false, message: "No ayah translations could be mapped from that input.", mappedCount: 0, savedCount: 0, failedCount: 0, errors: [] };
+  }
+  if (rows.length > 1000) {
+    return { ok: false, message: "Bulk import is limited to 1,000 ayahs at a time.", mappedCount: rows.length, savedCount: 0, failedCount: rows.length, errors: [] };
+  }
+
+  let savedCount = 0;
+  const errors: string[] = [];
+  for (const row of rows) {
+    const result = await writeTranslationVersion({
+      surahNumber: row.surahNumber,
+      ayahNumber: row.ayahNumber,
+      haitianCreoleText: row.haitianCreoleText,
+      translatorNotes: row.translatorNotes,
+      markCurrent: input.markCurrent,
+      approve: input.approve,
+      sourceType: "imported",
+      changeReason: input.mode === "ai_document" ? "AI-assisted imam document import" : "Bulk imam import",
+      auditAction: input.mode === "ai_document" ? "ai_mapped_imam_import" : "bulk_imam_import",
+      revalidatePaths: [],
+    });
+
+    if (result.ok) savedCount += 1;
+    else errors.push(`Surah ${row.surahNumber}:${row.ayahNumber} — ${result.message}`);
+  }
+
+  const paths = ["/import", "/dashboard", "/surahs", "/review-queue", "/version-history", "/approved"];
+  for (const path of paths) revalidatePath(path);
+  for (const surahNumber of new Set(rows.map((row) => row.surahNumber))) {
+    revalidatePath(`/surahs/${surahNumber}`);
+    revalidatePath(`/approved/${surahNumber}`);
+  }
+
+  const failedCount = rows.length - savedCount;
+  return {
+    ok: savedCount > 0,
+    message:
+      failedCount === 0
+        ? `Imported ${savedCount} mapped ayah translations.`
+        : `Imported ${savedCount} of ${rows.length} mapped ayah translations.`,
+    mappedCount: rows.length,
+    savedCount,
+    failedCount,
+    errors: errors.slice(0, 10),
+  };
 }
 
 export async function saveTranslationDraft(input: ImamImportInput): Promise<ImamImportResult> {

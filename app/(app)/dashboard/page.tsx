@@ -28,6 +28,11 @@ import {
   getQueueSnapshot,
 } from "@/lib/db";
 import { getActorLabel } from "@/lib/auth/actor";
+import {
+  calculateOverallAyahProgress,
+  formatCompletedAyahs,
+  formatProgressPercent,
+} from "@/lib/progress";
 
 const activityIcon = {
   approved: { Icon: CheckCircle2, tone: "text-approval bg-approval-soft" },
@@ -52,6 +57,10 @@ export default async function DashboardPage() {
   ]);
   const firstName = (actorLabel ?? "").trim().split(/\s+/)[0];
   const greetingName = firstName || "friend";
+  const overallProgress = calculateOverallAyahProgress({
+    completedAyahs: totals.approvedAyahs,
+    totalAyahs: totals.totalAyahs,
+  });
   return (
     <div className="space-y-6">
       {/* Greeting */}
@@ -82,13 +91,14 @@ export default async function DashboardPage() {
       </div>
 
       {/* KPI strip */}
-      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-7 gap-3">
+      <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-8 gap-3">
         <KpiCard label="Surahs"           value={totals.surahs}         icon={BookOpen}      tone="blue"   hint="Total" />
         <KpiCard label="Approved"         value={totals.approved}        icon={CheckCircle2}  tone="green"  hint="Surahs" />
         <KpiCard label="In Progress"      value={totals.inReview}        icon={Loader2}       tone="blue"   hint="Surahs" />
         <KpiCard label="Awaiting Review"  value={totals.awaitingReview}  icon={Clock}         tone="amber"  hint="Segments" />
         <KpiCard label="Needs Revision"   value={totals.needsRevision}   icon={AlertTriangle} tone="red"    hint="Segments" />
         <KpiCard label="AI Drafted"       value={totals.aiDrafted}       icon={Sparkles}      tone="purple" hint="Segments" />
+        <KpiCard label="Completed Ayahs"  value={formatCompletedAyahs(overallProgress)} icon={CheckCircle2} tone="green" hint="Approved / Total" />
         <KpiCard label="Total Ayahs"      value={totals.totalAyahs.toLocaleString()} icon={Hash} tone="gold" hint="Across 114 Surahs" />
       </div>
 
@@ -99,11 +109,13 @@ export default async function DashboardPage() {
           title="Overall Translation Progress"
           subtitle={`${totals.approvedAyahs.toLocaleString()} of ${totals.totalAyahs.toLocaleString()} ayahs approved`}
           actions={
-            <span className="text-[12px] font-medium text-haiti-blue">18%</span>
+            <span className="text-[12px] font-medium text-haiti-blue">
+              {formatProgressPercent(overallProgress.percentage)}
+            </span>
           }
         >
           <div className="space-y-4">
-            <Progress value={18} className="h-3" />
+            <Progress value={overallProgress.percentage} className="h-3" />
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="rounded-lg border border-line p-4 bg-bg/50">
                 <div className="text-[11.5px] uppercase tracking-wider text-muted font-medium">

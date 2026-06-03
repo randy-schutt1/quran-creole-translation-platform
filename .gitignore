@@ -49,3 +49,4 @@ standard1-quran.pdf
 test-results/
 playwright-report/
 playwright/.cache/
+.claude/
