@@ -1,6 +1,6 @@
 "use client";
 
-import { Bell, LogOut, Search } from "lucide-react";
+import { Bell, HelpCircle, LogOut, Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { logoutAction } from "@/lib/actions/auth";
 
@@ -30,6 +30,7 @@ export function TopHeader({
   return (
     <header className="h-16 bg-white border-b border-line flex items-center px-6 gap-4 sticky top-0 z-20">
       <form
+        data-tour="search"
         className="flex-1 max-w-2xl relative"
         onSubmit={(event) => {
           event.preventDefault();
@@ -54,6 +55,15 @@ export function TopHeader({
       <div className="ml-auto flex items-center gap-3">
         <button
           type="button"
+          data-tour="help"
+          onClick={() => window.dispatchEvent(new Event("start-onboarding"))}
+          className="inline-flex items-center gap-1.5 h-9 px-3 rounded-md border border-line bg-white text-[12.5px] font-medium text-haiti-blue hover:bg-blue-50 hover:border-blue-200 transition-colors"
+        >
+          <HelpCircle className="h-4 w-4" />
+          <span className="hidden sm:inline">Gid</span>
+        </button>
+        <button
+          type="button"
           aria-label="Notifications"
           onClick={() => router.push("/review-queue")}
           className="relative h-9 w-9 rounded-md border border-line bg-white grid place-items-center hover:bg-slate-50"
@@ -63,7 +73,10 @@ export function TopHeader({
             3
           </span>
         </button>
-        <div className="flex items-center gap-2 pl-3 pr-2 py-1 rounded-full bg-slate-50 border border-line">
+        <div
+          data-tour="profile"
+          className="flex items-center gap-2 pl-3 pr-2 py-1 rounded-full bg-slate-50 border border-line"
+        >
           <div className="h-7 w-7 rounded-full bg-haiti-blue text-white grid place-items-center text-[11px] font-semibold">
             {initials}
           </div>
