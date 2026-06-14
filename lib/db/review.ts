@@ -36,19 +36,35 @@ const priorityMap = { low: "Low", medium: "Medium", high: "High", urgent: "High"
 export async function getReviewQueue(): Promise<ReviewQueueRow[]> {
   if (!SUPABASE_ENABLED) return mockQueue;
   const supabase = createServiceRoleClient();
-  const { data, error } = await supabase
-    .from("segments")
-    .select(`
-      id, segment_number, status, priority, updated_at,
-      ayahs ( ayah_number, surah_number ),
-      surahs ( name_transliteration ),
-      translation_current ( current_text )
-    `)
-    .in("status", ["awaiting_review", "in_review", "needs_revision", "needs_discussion"])
-    .order("priority", { ascending: false })
-    .order("updated_at", { ascending: true })
-    .limit(50);
-  if (error || !data || data.length === 0) {
+  // No fixed cap: Supabase limits a single request to ~1000 rows, so we page
+  // through with .range() until we've fetched every matching segment. The
+  // queue can legitimately hold thousands of ayahs (e.g. all of Juz Amma).
+  const PAGE = 1000;
+  const collected: unknown[] = [];
+  let error: { message: string } | null = null;
+  for (let from = 0; ; from += PAGE) {
+    const { data, error: pageError } = await supabase
+      .from("segments")
+      .select(`
+        id, segment_number, status, priority, updated_at,
+        ayahs ( ayah_number, surah_number ),
+        surahs ( name_transliteration ),
+        translation_current ( current_text )
+      `)
+      .in("status", ["awaiting_review", "in_review", "needs_revision", "needs_discussion"])
+      .order("priority", { ascending: false })
+      .order("updated_at", { ascending: true })
+      .order("id", { ascending: true }) // stable tiebreaker across pages
+      .range(from, from + PAGE - 1);
+    if (pageError) {
+      error = pageError;
+      break;
+    }
+    collected.push(...(data ?? []));
+    if (!data || data.length < PAGE) break;
+  }
+  const data = collected;
+  if (error || data.length === 0) {
     if (error) console.warn("[db.getReviewQueue] supabase error — falling back to mock", error.message);
     return mockQueue;
   }
