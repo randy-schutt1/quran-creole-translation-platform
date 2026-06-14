@@ -1,0 +1,266 @@
+{
+  "surah_number": 81,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Lè solèy la vlope (epi limyè li disparèt),",
+      "notes": "\"Kuwwirat\" — vlope/anwoule, sa ki vle di limyè li etenn. Sans la byen etabli.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont arab la ak Ibn Kathir/Saheeh Intl. Sans 'rolled up / darkened' kòrèk."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi lè zetwal yo tonbe (epi limyè yo etenn),",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Inkadarat\" — tonbe/pèdi klète. Egzak."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi lè mòn yo deplase (yo fè yo mache),",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Suyyirat\" — mòn yo fè deplase. Egzak."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "epi lè chamo ki gwo vant (dis mwa ansent), yo kite yo san moun pa okipe yo,",
+      "notes": "\"Al-'ishar\" se chamo femèl ki ansent depi dis mwa — pi gwo richès Arab yo te genyen, men yo abandone yo nèt nan laperèz Jou a.",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Konsève flag draft la. Sans byen etabli (chamo femèl ansent neglije), men imam ka vle deside sou klarifikasyon kiltirèl la pou Ayiti."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "epi lè bèt sovaj yo rasanble ansanm,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Wuhush hushirat\" — bèt sovaj yo rasanble. Egzak."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "epi lè lanmè yo limen ak dife (oswa yo debòde melanje ansanm),",
+      "notes": "\"Sujjirat\" — tafsir bay de sans: limen/vin dife, oswa debòde/melanje. Toulède aksepte.",
+      "confidence": 0.8,
+      "flag_for_imam": true,
+      "review_action": "edited",
+      "review_note": "Edite: te bay yon sèl sans ('limen ak dife') nan creole la pandan li te rekonèt de sans nan nòt la. Mete toulède sans nan tradiksyon an pou onètete, paske de lekti yo (Ibn Kathir vs al-Tabari) toulède valab. Konsève flag."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "epi lè nanm yo mete ansanm ak parèy yo (chak moun ak parèy li),",
+      "notes": "\"Zuwwijat\" — nanm yo asosye ak parèy yo: bon ak bon, move ak move; oswa nanm yo rejwenn kò yo. Sans 'mete ak parèy yo' kenbe.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "edited",
+      "review_note": "Edite: retire gloss '(zam)' ki pa kreyòl reyèl epi ki t ap twouble lektè a. Sans menm jan. Konsève flag (de lekti tafsir)."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "epi lè y a mande tifi yo te antere vivan an",
+      "notes": "\"Al-maw'udah\" — koutim Arab anvan Islam ki te antere tifi vivan. Y ap mande li.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Ale ansanm ak ayah 9."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "pou ki peche yo te touye l —",
+      "notes": "Ayah 8-9 ale ansanm.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Bi-ayyi dhanbin qutilat\" — pou ki krim yo touye l. Egzak."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "epi lè yo ouvri liv (dosye) zèv yo,",
+      "notes": "\"As-suhuf\" — fèy/dosye kote zèv chak moun ekri.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Nushirat\" — gaye/ouvri. Egzak."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "epi lè syèl la rache (retire) tankou yon po,",
+      "notes": "\"Kushitat\" — rache/dechire/retire, tankou yo kale po yon bèt.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (stripped away)."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "epi lè y a limen Dife a (Lanfè) byen cho,",
+      "notes": "\"Al-Jahim\" — youn nan non Lanfè.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Su'irat\" — limen/ofE byen cho. Egzak."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "epi lè y a pwoche Paradi a (rapwoche l) bay moun ki gen lakrentif Allah,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Uzlifat\" — rapwoche. Egzak. (Bay moun ki pieu — implisit men estanda nan tafsir.)"
+    },
+    {
+      "ayah_number": 14,
+      "creole": "chak nanm ap konnen sa li te pote (zèv li fè).",
+      "notes": "Repons prensipal la apre tout sèman yo nan ayah 1-13.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"'Alimat nafsun ma ahdarat\" — egzak."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Mwen sèmante sou zetwal yo ki kache,",
+      "notes": "\"Al-khunnas\" — pifò tafsir di se planèt/zetwal ki disparèt nan jounen an. \"La uqsimu\" se yon fòm sèman ki ranfòse.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "edited",
+      "review_note": "Edite: te di 'planèt yo' men ayah 16 ('al-jawar al-kunnas' — ki kouri epi ki kache) dekri menm bagay la, e tradiksyon tradisyonèl la (Saheeh Intl) sèvi 'stars that run and hide'. Mete 'zetwal yo' pou konsistans ak v.16. Konsève flag."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "ki kouri nan chemen yo epi ki kache (lè yo kouche),",
+      "notes": "Kontinye ak ayah 15 — deskripsyon zetwal/planèt yo.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "kept",
+      "review_note": "Egzak (ki deplase epi ki kache). Konsève flag."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "epi sou lannwit lè li vini (oswa lè l ap pati),",
+      "notes": "\"'As'asa\" gen de sans nan tafsir: lè lannwit vini OSWA lè li ale. Toulède aksepte.",
+      "confidence": 0.83,
+      "flag_for_imam": true,
+      "review_action": "kept",
+      "review_note": "De sans byen prezante. Konsève flag."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "epi sou maten an lè li respire (lè li klere),",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Tanaffasa\" — maten an respire/klere. Egzak."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "vrèman, sa a (Koran an) se pawòl yon Mesaje ki nòb (zanj Jibril),",
+      "notes": "\"Rasul karim\" isit la se zanj Jibril, ki pote revelasyon an, dapre majorite tafsir.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Majorite tafsir = Jibril (kontèks v.20-21 konfime: bò Twòn nan)."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "ki gen gwo fòs, ki gen yon plas wo bò kote Mèt Twòn nan (Allah),",
+      "notes": "\"Dhi al-'Arsh\" — Mèt Twòn nan, ki vle di Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "yo obeyi l la (anwo), epi li se yon moun fidèl.",
+      "notes": "\"Mutaa'\" — lòt zanj yo obeyi l; \"thamma\" — la (nan syèl la); \"amin\" — fidèl/onèt.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Edite: 'yon moun fidèl' enkòrèk paske referan an se zanj Jibril, pa yon moun. Chanje pou 'fidèl' san 'moun'. Sans menm jan."
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Epi konpayon nou an (Pwofèt Mohammad) pa fou ditou.",
+      "notes": "\"Sahibukum\" — konpayon nou an, ki vle di Pwofèt la, ki te byen konnen pami yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Vrèman, li te wè l (zanj Jibril) nan orizon ki klè a.",
+      "notes": "Referans a Pwofèt la ki te wè zanj Jibril nan vrè fòm li nan orizon an.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (al-ufuq al-mubin = orizon klè a)."
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Epi li pa kenbe pou tèt li (li pa avar) sou sa Allah revele l de bagay ki kache yo.",
+      "notes": "De lekti: \"daninn\" (kenbe/avar ak revelasyon an) — lekti pi kouran; lòt lekti \"zaninn\" vle di \"sispèk\". Lekti \"daninn\" swiv.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "edited",
+      "review_note": "Edite pou klète: te di 'li pa kache' ki te ka konfonn ak sans 'zaninn'; mete 'li pa avar' ki kole pi pre ak lekti daninn (withholding) ke draft la chwazi. Konsève flag (de qira'at)."
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Epi sa a (Koran an) se pa pawòl yon dyab yo modi (chase lwen).",
+      "notes": "\"Shaytan rajim\" — dyab yo modi/chase lwen.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Alò, ki bò n ap prale (kite verite a)?",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Fa-ayna tadhhabun\" — egzak."
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Sa a se anyen lòt pase yon rapèl pou tout lemonn,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Edite: 'anyen lòt ke' se yon kalk; 'anyen lòt pase' pi natirèl an kreyòl. Sans idantik."
+    },
+    {
+      "ayah_number": 28,
+      "creole": "pou nenpòt nan nou ki vle mache dwat.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (li-man sha'a minkum an yastaqim)."
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Epi nou pa ka vle anyen sof si Allah, Senyè tout lemonn, vle l.",
+      "notes": "Ayah enpòtan sou volonte Allah ak volonte moun. \"Rabb al-'alamin\" → \"Senyè tout lemonn\".",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Term standard respekte."
+    }
+  ]
+}

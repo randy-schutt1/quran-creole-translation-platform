@@ -1,0 +1,146 @@
+{
+  "surah_number": 96,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+      "creole": "Li, nan non Senyè ou, Li menm ki kreye,",
+      "notes": "Premye revelasyon an. \"Iqra\" = Li / Resite.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ",
+      "creole": "ki kreye lèzòm soti nan yon ti boul san ki kole.",
+      "notes": "'alaq = bagay ki kole / boul san ki tache (anbriyon byen bonè).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+      "creole": "Li! Epi Senyè ou se Sila ki pi Jenere a,",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+      "creole": "ki te montre (lèzòm) sèvi ak plim nan,",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ",
+      "creole": "te montre lèzòm sa li pa t konnen.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "كَلَّآ إِنَّ ٱلْإِنسَٰنَ لَيَطْغَىٰٓ",
+      "creole": "Non! Vrèman, lèzòm depase limit (rebele),",
+      "notes": "tagha = depase tout limit, vin awogan/rebèl.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ",
+      "creole": "lè li wè tèt li gen kont li (li pa bezwen anyen).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+      "creole": "Vrèman, se nan Senyè ou tout bagay ap retounen.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ",
+      "creole": "Èske ou wè moun ki anpeche a,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "عَبْدًا إِذَا صَلَّىٰٓ",
+      "creole": "yon sèvitè lè l ap fè lapriyè (Salat)?",
+      "notes": "Referans tradisyonèl: Abu Jahl ki t ap anpeche Pwofèt la priye.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ",
+      "creole": "Èske ou wè — si (sèvitè a) te sou bon chemen an,",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ",
+      "creole": "oswa li t ap kòmande pou gen lakrentif Allah (takwa)?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ",
+      "creole": "Èske ou wè — si (moun k ap anpeche a) demanti e vire do (bay verite a)?",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+      "creole": "Èske li pa konnen ke Allah wè?",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ",
+      "creole": "Non! Si li pa sispann, vrèman, N ap rale l pa devan tèt li (cheve fwon an),",
+      "notes": "nasiya = cheve devan fwon an; imaj sezi yon moun pou rale l nan Lanfè.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "نَاصِيَةٍۢ كَٰذِبَةٍ خَاطِئَةٍۢ",
+      "creole": "yon devan tèt ki mantè, ki nan peche.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "فَلْيَدْعُ نَادِيَهُۥ",
+      "creole": "Donk se pou l rele gwoup zanmi l yo (asanble l).",
+      "notes": "nadi = asanble/konsèy moun li yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "سَنَدْعُ ٱلزَّبَانِيَةَ",
+      "creole": "N ap rele zanj gadyen Lanfè yo (az-Zabaniya).",
+      "notes": "az-Zabaniya = zanj ki dirije pinisyon nan Lanfè. Kenbe non an ak yon glòs.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩",
+      "creole": "Non! Pa obeyi l. Pwostène (bese tèt ou atè nan adorasyon) epi pwoche pre (Senyè ou).",
+      "notes": "Vèsè sajda (pwostènasyon). \"usjud\" = pwostène nan lapriyè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

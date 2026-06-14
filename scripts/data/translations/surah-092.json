@@ -1,0 +1,173 @@
+{
+  "surah_number": 92,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَٱلَّيْلِ إِذَا يَغْشَىٰ",
+      "creole": "Mwen sèmante sou lannwit lè li kouvri tout bagay,",
+      "notes": "'Yaghsha' = kouvri ak fènwa.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَٱلنَّهَارِ إِذَا تَجَلَّىٰ",
+      "creole": "ak sou jounen an lè li klere,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+      "creole": "ak sou Sila a ki kreye gason an ak fanm nan,",
+      "notes": "'Ma' la pifò konprann kòm 'Sila a ki' (Allah). Gen yon lekti minoritè kòm 'kreyasyon gason ak fanm'.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ",
+      "creole": "anverite, efò nou yo divès e diferan (gen sa ki bon, gen sa ki mal).",
+      "notes": "'Sa'yakum la-shatta' = efò/zèv nou yo diferan youn ak lòt nan rezilta yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ",
+      "creole": "Konsa, pou sa ki bay (nan chemen Allah) epi ki gen krentif Allah,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "وَصَدَّقَ بِٱلْحُسْنَىٰ",
+      "creole": "epi ki kwè nan pi bèl rekonpans lan,",
+      "notes": "'Al-husna' = sa ki pi bèl la; pifò tafsir: rekonpans Paradi a oswa konfime verite/lafwa. Mwen kenbe 'pi bèl rekonpans lan'.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "فَسَنُيَسِّرُهُۥ لِلْيُسْرَىٰ",
+      "creole": "Nou pral fasilite pou li chemen ki fasil la (chemen byen an).",
+      "notes": "'Al-yusra' = chemen ki fasil la, sa vle di chemen byen ak fasilite.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ",
+      "creole": "Men pou sa ki kenbe lajan li (peng) epi ki konsidere li pa bezwen Allah,",
+      "notes": "'Istaghna' = wè tèt li kòm endepandan, pa bezwen Allah ni rekonpans Li.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "وَكَذَّبَ بِٱلْحُسْنَىٰ",
+      "creole": "epi ki demanti pi bèl rekonpans lan,",
+      "notes": "Menm tèm 'al-husna' ak vèsè 6, men isit la nan sans demanti li.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ",
+      "creole": "Nou pral fasilite pou li chemen ki difisil la (chemen mizè a).",
+      "notes": "'Al-'usra' = chemen difisil la, kontrè 'al-yusra'; sa vle di chemen mal ak mizè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "وَمَا يُغْنِى عَنْهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ",
+      "creole": "Epi lajan li p ap sèvi li anyen lè l tonbe (nan destriksyon).",
+      "notes": "'Taradda' = tonbe nan twou/destriksyon, sa vle di lè l mouri oswa tonbe nan Lanfè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "إِنَّ عَلَيْنَا لَلْهُدَىٰ",
+      "creole": "Anverite, se sou Nou li ye pou Nou montre chemen dwat la (bay gid).",
+      "notes": "Allah te pran sou Li pou L klarifye chemen dwat la pou lèzòm.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "وَإِنَّ لَنَا لَلْءَاخِرَةَ وَٱلْأُولَىٰ",
+      "creole": "Epi anverite, se pou Nou lòt monn nan ak monn sa a ye.",
+      "notes": "'Al-akhira wal-ula' = lòt vi a ak premye vi a (monn sa a). Tou de pou Allah.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "فَأَنذَرْتُكُمْ نَارًۭا تَلَظَّىٰ",
+      "creole": "Konsa, Mwen avèti nou kont yon Dife k ap flanbe rèd.",
+      "notes": "'Talazza' = anflame, boule ak gwo flanm.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى",
+      "creole": "Se sèlman moun ki pi mizerab la (pi mechan an) k ap antre boule ladan l,",
+      "notes": "'Al-ashqa' = moun ki pi malere/mechan an; isit la moun ki rejte lafwa nèt la. (Wè vèsè 16 pou definisyon an.)",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ",
+      "creole": "moun ki te demanti (verite a) epi ki te vire do bay [li].",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+      "creole": "Men moun ki gen plis krentif Allah la ap rete byen lwen l (Dife a),",
+      "notes": "'Al-atqa' = moun ki pi pyetan an, ki gen plis krentif Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+      "creole": "moun ki bay nan byen li pou l pirifye tèt li,",
+      "notes": "'Yatazakka' = pou l pirifye tèt li, grandi nan byen ak devan Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍۢ تُجْزَىٰٓ",
+      "creole": "san pèsonn pa t fè li okenn favè li ta dwe remèt,",
+      "notes": "Li pa bay pou remèt yon dèt favè bay yon moun; li bay sèlman pou Allah.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ",
+      "creole": "men sèlman pou l chèche figi (kontantman) Senyè li a, Sila a ki Pi Wo a.",
+      "notes": "'Wajh Rabbihi' = figi Senyè li; ahl as-sunnah kenbe atribi 'figi' la jan li ye, e sans lan se chèche agreman/kontantman Allah.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "arabic": "وَلَسَوْفَ يَرْضَىٰ",
+      "creole": "Epi anverite, byento l ap byen satisfè.",
+      "notes": "Allah ap ba li sa k ap fè l satisfè nèt (nan Paradi a).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

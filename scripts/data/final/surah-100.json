@@ -1,0 +1,104 @@
+{
+  "surah_number": 100,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou chwal yo k ap galope ak souf k ap rèl,",
+      "notes": "'Al-'aadiyaat dabhan' = chwal lagè k ap kouri rèd jiskaske y ap rann souf ak bri. Sans majoritè (Ibn Kathir, al-Tabari).",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Meaning verified correct and standard among mufassirin, so I removed the draft's flag (not genuinely contested). Tightened 'ak souf yo k ap rèl' to 'ak souf k ap rèl' for natural Creole."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi sou sa ki fè etensèl dife pete lè zago yo frape wòch yo,",
+      "notes": "Zago chwal yo frape wòch epi fè etensèl.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Al-muriyaati qadhan' = striking sparks. Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi sou sa k ap atake lènmi an granmaten,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Al-mughiraati subhan' = raiding at dawn. Accurate."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "epi yo leve yon nyaj pousyè avèk sa,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Accurate rendering of stirring up dust."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "epi yo antre nan mitan twoup [lènmi] an,",
+      "notes": "'Jam'an' = rasanbleman/twoup lènmi an.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Fawasatna bihi jam'an' = penetrate the gathered enemy. Accurate, bracketed clarification appropriate."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Anverite, lèzòm engra anpil anvè Senyè li.",
+      "notes": "'Kanud' = engra, ki refize rekonèt byenfè Allah yo.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Inna al-insana li-rabbihi la-kanud' = ungrateful to his Lord. Accurate; Rabb rendered as Senyè per standard."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Epi anverite, li menm li temwen sou sa.",
+      "notes": "Pifò egzejèt di pwonon 'li' a vize lèzòm ki temwen pwòp engratitid li; gen kèk ki di se Allah. Sans majoritè kenbe.",
+      "confidence": 0.8,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Referent of the pronoun is genuinely contested (man as witness of his own ingratitude vs. Allah as witness). Majority view kept; flag preserved for imam."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Epi anverite, li renmen byen materyèl la ak yon fòs ki rèd.",
+      "notes": "'Al-khayr' isit la vle di richès/byen materyèl.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Li-hubbi al-khayri la-shadid' = intense in love of wealth. Accurate; 'al-khayr' = wealth here per tafsir."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Èske li pa konnen, lè sa ki nan tonm yo va vide deyò,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Removed the inserted 'ki sa k ap rive' (not in Arabic; 'afala ya'lamu' = does he not know). Repunctuated so ayahs 9-11 read as one sentence: 'Does he not know — when... that his Lord is fully aware of them?'"
+    },
+    {
+      "ayah_number": 10,
+      "creole": "epi sa ki nan kè yo va parèt aklè?",
+      "notes": "'Ma fi as-sudur' = sa ki kache nan kè yo (sekrè ak entansyon).",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Husila ma fi as-sudur' = what is in the breasts is made known. Accurate."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Anverite, jou sa a, Senyè yo a konnen tout bagay sou yo.",
+      "notes": "'Khabir' = pafètman okouran de tout bagay.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Inna rabbahum bihim yawma'idhin la-khabir' = their Lord is fully aware of them. Accurate."
+    }
+  ]
+}

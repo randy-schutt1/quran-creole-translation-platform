@@ -1,0 +1,41 @@
+{
+  "surah_number": 106,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Pou abitid Koreich yo,",
+      "notes": "'Ilaf Quraysh' = abitid/atachman moun Koreich yo (espesyalman vwayaj komès yo). Egzejèt yo lye ayah sa a ak surah anvan an (Al-Fil).",
+      "confidence": 0.8,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "The opening lam ('li-ilaf') and its connection to Surah Al-Fil are discussed differently by scholars (cause vs. continuation). The 'accustoming/habit' sense is sound; flag preserved for the imam."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "abitid yo pou fè vwayaj an sezon fredi a ak an sezon chalè a,",
+      "notes": "Vwayaj komès Koreich yo: nan livè (sid, Yemèn) ak nan ete (nò, Cham/Siri).",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Ilafihim rihlata ash-shita'i was-sayf' = the journey of winter and summer. Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "se pou yo adore Senyè Kay sa a [Kaaba a],",
+      "notes": "'Hadha al-bayt' = Kaaba a, Kay Sakre a nan Lamèk.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Falya'budu rabba hadha al-bayt' = let them worship the Lord of this House. Accurate; Rabb = Senyè."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Li menm ki ba yo manje kont grangou epi ki ba yo sekirite kont laperèz.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Alladhi at'amahum min ju'in wa amanahum min khawf' = fed them against hunger and secured them from fear. Accurate."
+    }
+  ]
+}

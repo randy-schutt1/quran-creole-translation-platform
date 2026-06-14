@@ -1,0 +1,37 @@
+{
+  "surah_number": 106,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "لِإِيلَٰفِ قُرَيْشٍ",
+      "creole": "Pou abitid Koreich yo,",
+      "notes": "'Ilaf Quraysh' = abitid/atachman moun Koreich yo (espesyalman vwayaj komès yo). Egzejèt yo lye ayah sa a ak surah anvan an (Al-Fil). Sans difisil pou rann; mwen flage.",
+      "confidence": 0.78,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+      "creole": "abitid yo pou fè vwayaj an sezon fredi a ak an sezon chalè a,",
+      "notes": "Vwayaj komès Koreich yo: nan livè (sid, Yemèn) ak nan ete (nò, Cham/Siri).",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+      "creole": "se pou yo adore Senyè Kay sa a [Kaaba a],",
+      "notes": "'Hadha al-bayt' = Kaaba a, Kay Sakre a nan Lamèk.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍۢ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+      "creole": "Li menm ki ba yo manje kont grangou epi ki ba yo sekirite kont laperèz.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    }
+  ]
+}

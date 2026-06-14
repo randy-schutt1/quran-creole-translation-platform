@@ -1,0 +1,157 @@
+{
+  "surah_number": 82,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ",
+      "creole": "Lè syèl la fann (kraze nèt),",
+      "notes": "\"Infatarat\" — fann/kraze. Se tit sourat la (Al-Infitaar).",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ",
+      "creole": "epi lè zetwal yo gaye (tonbe toupatou),",
+      "notes": "\"Al-kawakib\" — zetwal/planèt; \"intatharat\" — gaye/dispèse.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَإِذَا ٱلْبِحَارُ فُجِّرَتْ",
+      "creole": "epi lè lanmè yo eklate (epi yo melanje ansanm),",
+      "notes": "\"Fujjirat\" — kreve/fè debòde; tafsir di lanmè yo melanje ansanm epi pèdi baryè yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَإِذَا ٱلْقُبُورُ بُعْثِرَتْ",
+      "creole": "epi lè tonm yo chavire (epi sa ki anndan yo soti),",
+      "notes": "\"Bu'thirat\" — chavire/devire, ki vle di mò yo leve soti nan tonm yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "عَلِمَتْ نَفْسٌۭ مَّا قَدَّمَتْ وَأَخَّرَتْ",
+      "creole": "chak nanm ap konnen sa li te voye devan l (zèv li fè) ak sa li te kite dèyè (sa li pa fè).",
+      "notes": "\"Ma qaddamat wa akhkharat\" — sa li te fè anvan ak sa li te neglije/kite; lòt sans: bon zèv yo te fè ak konsekans yo kite dèyè. Sans prensipal kenbe.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "يَٰٓأَيُّهَا ٱلْإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلْكَرِيمِ",
+      "creole": "O moun! Kisa ki twonpe ou (ki fè ou neglije) sou Senyè ou ki Jenere a,",
+      "notes": "\"Al-Karim\" — Jenere/Nòb (atribi Allah). \"Ma gharraka\" — kisa ki twonpe/dekonsantre ou.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ",
+      "creole": "Li menm ki kreye ou, ki ranje ou byen fòme, epi ki mete ou nan bon balans?",
+      "notes": "\"Sawwaka\" — fòme ou byen pwòp; \"'adalaka\" — mete ou nan bon pwopòsyon/balans.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "فِىٓ أَىِّ صُورَةٍۢ مَّا شَآءَ رَكَّبَكَ",
+      "creole": "Nan nenpòt fòm li te vle, Li monte (asanble) ou.",
+      "notes": "",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "كَلَّا بَلْ تُكَذِّبُونَ بِٱلدِّينِ",
+      "creole": "Non! Okontrè, nou demanti Jou Jijman an (Jou Rekonpans lan).",
+      "notes": "\"Ad-din\" isit la — Jou Jijman/Rekonpans, pa relijyon. \"Tukadhdhibun\" — nou trete l kòm manti.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَإِنَّ عَلَيْكُمْ لَحَٰفِظِينَ",
+      "creole": "Epi vrèman, gen gadyen (zanj) sou nou,",
+      "notes": "Zanj ki anrejistre zèv chak moun.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "كِرَامًۭا كَٰتِبِينَ",
+      "creole": "ki nòb, ki ekri (tout sa nou fè),",
+      "notes": "\"Kiram katibin\" — zanj nòb ki ekri/anrejistre zèv yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "يَعْلَمُونَ مَا تَفْعَلُونَ",
+      "creole": "yo konnen tout sa n ap fè.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍۢ",
+      "creole": "Vrèman, moun ki dwat yo (vèti) ap nan delis (Paradi),",
+      "notes": "\"Al-abrar\" — moun ki fè byen, ki dwat. \"Na'im\" — delis/benediksyon Paradi.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "وَإِنَّ ٱلْفُجَّارَ لَفِى جَحِيمٍۢ",
+      "creole": "epi vrèman, moun ki mechan yo (peche) ap nan Dife a (Lanfè),",
+      "notes": "\"Al-fujjar\" — moun mechan, lib nan peche. \"Jahim\" — Lanfè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "يَصْلَوْنَهَا يَوْمَ ٱلدِّينِ",
+      "creole": "y a antre boule ladan l nan Jou Jijman an,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "وَمَا هُمْ عَنْهَا بِغَآئِبِينَ",
+      "creole": "epi yo p ap janm ka soti (sove) ladan l.",
+      "notes": "Literalman: yo p ap absan de li — yo p ap manke ladan l/yo p ap echape.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+      "creole": "Epi kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "ثُمَّ مَآ أَدْرَىٰكَ مَا يَوْمُ ٱلدِّينِ",
+      "creole": "Ankò, kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+      "notes": "Repetisyon pou mete anfaz sou gwosè Jou a.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "يَوْمَ لَا تَمْلِكُ نَفْسٌۭ لِّنَفْسٍۢ شَيْـًۭٔا ۖ وَٱلْأَمْرُ يَوْمَئِذٍۢ لِّلَّهِ",
+      "creole": "Se Jou kote okenn nanm p ap ka fè anyen pou yon lòt nanm, epi komandman an jou sa a se pou Allah sèl.",
+      "notes": "Ayah enpòtan: pèsòn pa ka ede yon lòt jou sa a; tout otorite se pou Allah.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    }
+  ]
+}

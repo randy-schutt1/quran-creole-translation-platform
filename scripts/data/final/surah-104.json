@@ -1,0 +1,86 @@
+{
+  "surah_number": 104,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Malè pou tout moun ki renmen pale moun mal epi ki renmen joure ak meprize lòt yo,",
+      "notes": "'Humaza' = moun ki bay kout lang/kalomnye; 'lumaza' = moun ki meprize ak fè jès derespektan.",
+      "confidence": 0.87,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Waylun li-kulli humazatin lumaza' = woe to every scorner and backbiter. Accurate; both nuances captured."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "ki ranmase richès epi ki kontinye konte li [ankò e ankò].",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Jama'a malan wa 'addadah' = amasses wealth and counts it. Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Li panse richès li ap fè l viv pou tout tan.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Yahsabu anna malahu akhladah' = thinks his wealth will make him immortal. Accurate."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Non! Asireman y ap voye l jete nan Houtama a.",
+      "notes": "'Al-Hutama' = yon non pou Lanfè, dife ki kraze epi devore tout sa yo voye ladan l. Non Arab la kenbe epi eksplike nan ayah ki vin apre yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Meaning of al-Hutama is established (a name of Hell, the Crusher); not contested, so removed the draft flag. Translation kept."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Epi kisa ki fè ou konnen kisa Houtama a ye?",
+      "notes": "",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Wa ma adraka ma al-hutama' = And what can make you know what the Crusher is. Accurate."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Se dife Allah la ki limen rèd,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Naru-llahi al-muqada' = the fire of Allah, kindled. Accurate; divine name Allah preserved."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "ki monte rive jouk nan kè yo.",
+      "notes": "'Al-af'ida' = kè yo. Dife a penetre jiska kè moun yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Allati tattali'u 'ala al-af'ida' = which mounts up to the hearts. Accurate."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Anverite, l ap fèmen sou yo [san chape],",
+      "notes": "'Mu'sada' = fèmen byen sere sou yo (yo pa ka soti).",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Innaha 'alayhim mu'sada' = it will be closed down upon them. Accurate."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "nan kolòn ki long byen lonje [k ap kenbe yo].",
+      "notes": "'Amad mumaddada' = poto/kolòn byen long. Egzejèt yo divize: kolòn dife ki lonje, oswa poto ki sere pòt Lanfè a sou yo.",
+      "confidence": 0.76,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "'Fi 'amadin mumaddada' is genuinely interpreted two ways (outstretched columns of fire vs. pillars bolting the gate shut). Literal sense kept; flag preserved."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "surah_number": 113,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Di: \"Mwen chèche pwoteksyon nan men Senyè granmaten an (Senyè ki fè limyè a pèse fènwa a),",
+      "notes": "'Al-falaq' = pwentè jou / limyè ki pèse fènwa a. Rann kòm granmaten ak yon ti glose.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Retire flag: 'Rabb al-falaq' = Senyè limyè/granmaten an se lekti plat ki dakò (Saheeh Intl). Lòd 'Qul' (Di) ak 'a'udhu' (chèche pwoteksyon) byen rann."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "kont mal tout sa Li kreye,",
+      "notes": "'Sharr ma khalaq' = mal sa Li kreye yo.",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi kont mal fènwa lannwit la lè li tonbe,",
+      "notes": "'Ghasiq idha waqab' = fènwa lannwit la lè li enstale (kèk tafsir: lalin lan lè li kouche). Lekti plat: lannwit/fènwa lè li gaye.",
+      "confidence": 0.87,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Kenbe flag: 'ghasiq' gen plizyè lekti otantik (fènwa lannwit / lalin lè li kouche). Rann plat la korèk; imam an ka deside si li vle mansyone lekti lalin lan."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "epi kont mal moun k ap soufle sou ne yo (moun k ap fè maji ak wanga),",
+      "notes": "'An-naffathat fil-'uqad' = sila yo k ap soufle sou ne — sa vle di maji/sòsèlri. Glose 'maji ak wanga' pou klète nan kontèks ayisyen.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Retire flag: sans 'sila yo k ap soufle sou ne (maji)' se entèpretasyon estanda inanim. Glose 'maji ak wanga' apwopriye pou odyans ayisyen e fidèl ak sans la."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "epi kont mal yon moun ki jalou lè l ap fè jalouzi.\"",
+      "notes": "'Hasid idha hasad' = yon moun ki anvye lè l anvye.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "surah_number": 98,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "لَمْ يَكُنِ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ وَٱلْمُشْرِكِينَ مُنفَكِّينَ حَتَّىٰ تَأْتِيَهُمُ ٱلْبَيِّنَةُ",
+      "creole": "Moun ki pa kwè yo, ni pami Moun Liv la (Jwif ak Kretyen) ni pami moun k ap asosye lòt bagay ak Allah yo, pa t ap kite (move chemen yo) toutotan prèv klè a pa t rive jwenn yo,",
+      "notes": "Ahl al-Kitab = Moun Liv la (Jwif/Kretyen). al-mushrikin = moun k ap fè chirik (asosye lòt ak Allah). al-bayyina = prèv klè a (Pwofèt la / Koran an).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "رَسُولٌۭ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًۭا مُّطَهَّرَةًۭ",
+      "creole": "yon Mesaje ki soti nan Allah k ap resite paj ki pwòp (san fòt),",
+      "notes": "suhuf mutahhara = paj/ekriti ki pirifye, ki vle di vèsè Koran an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "فِيهَا كُتُبٌۭ قَيِّمَةٌۭ",
+      "creole": "kote ki gen ekriti dwat e jis.",
+      "notes": "kutub qayyima = lòd/desizyon ki dwat, kòrèk e fèm.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَمَا تَفَرَّقَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَةُ",
+      "creole": "Epi sa ki te resevwa Liv la pa t divize ant yo eksepte apre prèv klè a te fin rive jwenn yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+      "creole": "Epi yo pa t resevwa lòt lòd pase pou yo adore Allah ak tout senserite, dedye relijyon an sèlman pou Li, kòm moun ki dwat (hunafa), epi pou yo etabli lapriyè (Salat) e bay zakat (charite obligatwa). Se sa ki relijyon ki dwat la.",
+      "notes": "hunafa = moun ki vire kite chirik pou monoteyis pi; din al-qayyima = relijyon dwat/kòrèk la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ وَٱلْمُشْرِكِينَ فِى نَارِ جَهَنَّمَ خَٰلِدِينَ فِيهَآ ۚ أُو۟لَٰٓئِكَ هُمْ شَرُّ ٱلْبَرِيَّةِ",
+      "creole": "Vrèman, moun ki pa kwè yo, pami Moun Liv la ak moun k ap fè chirik yo, ap nan Dife Lanfè a, y ap rete la pou toutan. Se yo menm ki pi move nan tout kreyati yo.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ أُو۟لَٰٓئِكَ هُمْ خَيْرُ ٱلْبَرِيَّةِ",
+      "creole": "Vrèman, sa ki kwè e ki fè bon zèv yo, se yo menm ki pi bon nan tout kreyati yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "جَزَآؤُهُمْ عِندَ رَبِّهِمْ جَنَّٰتُ عَدْنٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدًۭا ۖ رَّضِىَ ٱللَّهُ عَنْهُمْ وَرَضُوا۟ عَنْهُ ۚ ذَٰلِكَ لِمَنْ خَشِىَ رَبَّهُۥ",
+      "creole": "Rekonpans yo bò kote Senyè yo se Jaden Edèn kote dlo larivyè ap koule anba yo; y ap rete la pou tout tan, pou tout letènite. Allah kontan ak yo, e yo kontan ak Li. Sa se pou moun ki gen lakrentif pou Senyè li.",
+      "notes": "Jannat 'Adn = Jaden Edèn (Paradi pèmanan). khashiya = gen lakrentif/respè pwofon.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

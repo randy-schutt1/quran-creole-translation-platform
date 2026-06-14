@@ -1,0 +1,45 @@
+{
+  "surah_number": 113,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "creole": "Di: \"Mwen chèche pwoteksyon nan men Senyè granmaten an (Senyè ki fè limyè a pèse fènwa a),",
+      "notes": "'Al-falaq' = the daybreak / the splitting of dawn (also read more broadly as 'all that He brings into being from nothing'). Rendered as daybreak with brief gloss.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "مِن شَرِّ مَا خَلَقَ",
+      "creole": "kont mal tout sa Li kreye,",
+      "notes": "'Sharr ma khalaq' = the evil of what He has created.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "creole": "epi kont mal fènwa lannwit la lè li tonbe,",
+      "notes": "'Ghasiq idha waqab' = the darkening night when it settles in (some tafsir: the moon when it sets). Plain reading: night/darkness when it overspreads.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+      "creole": "epi kont mal moun k ap soufle sou ne yo (moun k ap fè maji ak wanga),",
+      "notes": "'An-naffathat fil-'uqad' = those (women/practitioners) who blow on knots — i.e., witchcraft/sorcery. Glossed 'maji ak wanga' for clarity.",
+      "confidence": 0.83,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "creole": "epi kont mal yon moun ki jalou lè l ap fè jalouzi.\"",
+      "notes": "'Hasid idha hasad' = an envier when he envies.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    }
+  ]
+}

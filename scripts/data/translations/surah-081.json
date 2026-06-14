@@ -1,0 +1,237 @@
+{
+  "surah_number": 81,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "إِذَا ٱلشَّمْسُ كُوِّرَتْ",
+      "creole": "Lè solèy la vlope (epi limyè li disparèt),",
+      "notes": "\"Kuwwirat\" — vlope/anwoule (tankou yo woule yon tèk), sa ki vle di limyè li etenn. Sans la byen etabli.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتْ",
+      "creole": "epi lè zetwal yo tonbe (epi limyè yo etenn),",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَإِذَا ٱلْجِبَالُ سُيِّرَتْ",
+      "creole": "epi lè mòn yo deplase (yo fè yo mache),",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَإِذَا ٱلْعِشَارُ عُطِّلَتْ",
+      "creole": "epi lè chamo ki gwo vant (dis mwa ansent), yo kite yo san moun pa okipe yo,",
+      "notes": "\"Al-'ishar\" se chamo femèl ki ansent depi dis mwa — pi gwo richès Arab yo te genyen, men yo abandone yo nèt nan laperèz Jou a. Mwen mete yon ti klarifikasyon paske \"chamo\" pa kouran an Ayiti.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَإِذَا ٱلْوُحُوشُ حُشِرَتْ",
+      "creole": "epi lè bèt sovaj yo rasanble ansanm,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "وَإِذَا ٱلْبِحَارُ سُجِّرَتْ",
+      "creole": "epi lè lanmè yo limen ak dife (yo fè yo bouyi),",
+      "notes": "\"Sujjirat\" — tafsir bay de sans: limen/vin dife, oswa debòde/melanje ansanm. \"Limen ak dife\" se sans pi kouran (Ibn Kathir).",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ",
+      "creole": "epi lè nanm yo (zam) marye ansanm (yo mete chak moun ak parèy li),",
+      "notes": "\"Zuwwijat\" — nanm yo asosye/met ansanm ak parèy yo: bon ak bon, move ak move; oswa nanm yo rejwenn kò yo. Mwen kenbe sans \"mete ak parèy yo\".",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ",
+      "creole": "epi lè y a mande tifi yo te antere vivan an",
+      "notes": "\"Al-maw'udah\" — referans a koutim Arab anvan Islam ki te antere tifi toutouvi vivan. Y ap mande li (devan moun ki touye l la).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "بِأَىِّ ذَنۢبٍۢ قُتِلَتْ",
+      "creole": "pou ki peche yo te touye l —",
+      "notes": "Ayah 8-9 ale ansanm.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَإِذَا ٱلصُّحُفُ نُشِرَتْ",
+      "creole": "epi lè yo ouvri liv (dosye) zèv yo,",
+      "notes": "\"As-suhuf\" — fèy/dosye kote zèv chak moun ekri.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "وَإِذَا ٱلسَّمَآءُ كُشِطَتْ",
+      "creole": "epi lè syèl la rache (retire) tankou yon po,",
+      "notes": "\"Kushitat\" — rache/dechire/retire, tankou yo kale po yon bèt.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ",
+      "creole": "epi lè y a limen Dife a (Lanfè) byen cho,",
+      "notes": "\"Al-Jahim\" — youn nan non Lanfè.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ",
+      "creole": "epi lè y a pwoche Paradi a (rapwoche l) bay moun ki gen lakrentif Allah,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "عَلِمَتْ نَفْسٌۭ مَّآ أَحْضَرَتْ",
+      "creole": "chak nanm ap konnen sa li te pote (zèv li fè).",
+      "notes": "Repons prensipal la apre tout sèman yo nan ayah 1-13.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "فَلَآ أُقْسِمُ بِٱلْخُنَّسِ",
+      "creole": "Mwen sèmante sou planèt yo ki kache (ki retire),",
+      "notes": "\"Al-khunnas\" — pifò tafsir di se planèt/zetwal ki disparèt nan jounen an. \"La uqsimu\" se yon fòm sèman ki ranfòse (\"Wi, Mwen sèmante\").",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "ٱلْجَوَارِ ٱلْكُنَّسِ",
+      "creole": "ki kouri nan chemen yo epi ki kache (lè yo kouche),",
+      "notes": "Kontinye ak ayah 15 — deskripsyon planèt/zetwal yo.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "وَٱلَّيْلِ إِذَا عَسْعَسَ",
+      "creole": "epi sou lannwit lè li vini (oswa lè l ap pati),",
+      "notes": "\"'As'asa\" gen de sans nan tafsir: lè lannwit vini OSWA lè li ale. Toulède aksepte.",
+      "confidence": 0.83,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "وَٱلصُّبْحِ إِذَا تَنَفَّسَ",
+      "creole": "epi sou maten an lè li respire (lè li klere),",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "إِنَّهُۥ لَقَوْلُ رَسُولٍۢ كَرِيمٍۢ",
+      "creole": "vrèman, sa a (Koran an) se pawòl yon Mesaje ki nòb (zanj Jibril),",
+      "notes": "\"Rasul karim\" isit la se zanj Jibril (Gabriel), ki pote revelasyon an, dapre majorite tafsir.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍۢ",
+      "creole": "ki gen gwo fòs, ki gen yon plas wo bò kote Mèt Twòn nan (Allah),",
+      "notes": "\"Dhi al-'Arsh\" — Mèt Twòn nan, ki vle di Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "arabic": "مُّطَاعٍۢ ثَمَّ أَمِينٍۢ",
+      "creole": "yo obeyi l la (anwo), epi li se yon moun fidèl.",
+      "notes": "\"Mutaa'\" — lòt zanj yo obeyi l; \"thamma\" — la (nan syèl la); \"amin\" — fidèl/onèt.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "arabic": "وَمَا صَاحِبُكُم بِمَجْنُونٍۢ",
+      "creole": "Epi konpayon nou an (Pwofèt Mohammad) pa fou ditou.",
+      "notes": "\"Sahibukum\" — konpayon nou an, ki vle di Pwofèt la, ki te byen konnen pami yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "arabic": "وَلَقَدْ رَءَاهُ بِٱلْأُفُقِ ٱلْمُبِينِ",
+      "creole": "Vrèman, li te wè l (zanj Jibril) nan orizon ki klè a.",
+      "notes": "Referans a Pwofèt la ki te wè zanj Jibril nan vrè fòm li nan orizon an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "arabic": "وَمَا هُوَ عَلَى ٱلْغَيْبِ بِضَنِينٍۢ",
+      "creole": "Epi li pa kenbe pou tèt li (li pa kache) sa Allah revele l de bagay ki kache yo.",
+      "notes": "Genyen de lekti: \"daninn\" (kenbe/avar ak revelasyon an, pa kache l) — sa se lekti pi kouran an. Yon lòt lekti \"zaninn\" vle di \"sispèk\". Mwen swiv lekti \"daninn\".",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 25,
+      "arabic": "وَمَا هُوَ بِقَوْلِ شَيْطَٰنٍۢ رَّجِيمٍۢ",
+      "creole": "Epi sa a (Koran an) se pa pawòl yon dyab yo modi (chase lwen).",
+      "notes": "\"Shaytan rajim\" — dyab yo modi/chase. \"Rajim\" tradui kòm \"chase lwen / madichonnen\".",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "arabic": "فَأَيْنَ تَذْهَبُونَ",
+      "creole": "Alò, ki bò n ap prale (kite verite a)?",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "arabic": "إِنْ هُوَ إِلَّا ذِكْرٌۭ لِّلْعَٰلَمِينَ",
+      "creole": "Sa a se anyen lòt ke yon rapèl pou tout lemonn,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "arabic": "لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ",
+      "creole": "pou nenpòt nan nou ki vle mache dwat.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "arabic": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+      "creole": "Epi nou pa ka vle anyen sof si Allah, Senyè tout lemonn, vle l.",
+      "notes": "Ayah enpòtan sou volonte Allah ak volonte moun. \"Rabb al-'alamin\" → \"Senyè tout lemonn\" dapre estanda a.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "surah_number": 90,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+      "creole": "Mwen sèmante sou vil sa a (Lameka),",
+      "notes": "'La uqsimu' isit la se yon fason ranfòse sèman an, pa yon negasyon; pifò tradiksyon rann li kòm 'Mwen sèmante'. Vil la se Lameka.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ",
+      "creole": "epi ou menm [Pwofèt la] ou abite tout bon nan vil sa a —",
+      "notes": "'Hill' gen plizyè sans: ou rete la lib, oswa (selon tafsir) gen yon moman vil sakre a t ap pèmèt pou ou. Mwen kenbe sans 'ou abite/ou lib ladan l'.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَوَالِدٍۢ وَمَا وَلَدَ",
+      "creole": "ak sou yon paran ak sa li fè pitit,",
+      "notes": "'Walid wa ma walad' = yon paran ak sa li bay nesans. Kèk konprann li espesyalman kòm Adan ak desandans li; sans jeneral la sifi.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ",
+      "creole": "Anverite, Nou kreye lèzòm nan mitan fatig ak difikilte.",
+      "notes": "'Kabad' = traka, soufrans, lit. Lavi lèzòm plen ak eprèv depi nan vant.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌۭ",
+      "creole": "Èske li panse pèsonn p ap janm gen pouvwa sou li?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "يَقُولُ أَهْلَكْتُ مَالًۭا لُّبَدًا",
+      "creole": "L ap di: \"Mwen depanse yon gwo pakèt lajan.\"",
+      "notes": "'Mal-an lubad-an' = anpil lajan anpile. Vante tèt sou sa l depanse (souvan nan move chemen).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ",
+      "creole": "Èske li panse pèsonn pa t wè li?",
+      "notes": "Vle di Allah wè tout sa l fè ak tout sa l depanse.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ",
+      "creole": "Èske Nou pa ba li de je,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "وَلِسَانًۭا وَشَفَتَيْنِ",
+      "creole": "yon lang ak de po bouch?",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ",
+      "creole": "Epi Nou montre li de chemen yo (chemen byen an ak chemen mal la)?",
+      "notes": "'An-najdayn' = de wout ki klè; tafsir esplike yo kòm chemen byen ak chemen mal.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ",
+      "creole": "Men li pa t pase sou wout ki difisil la (li pa t monte gwo pant lan).",
+      "notes": "'Al-'aqaba' = yon pant rèd/baryè; isit la yon imaj pou efò difisil bon zèv yo mande. Vèsè 12-16 esplike sa l ye.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+      "creole": "Epi kisa ki fè ou konnen sa wout difisil la ye?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "فَكُّ رَقَبَةٍ",
+      "creole": "Se libere yon esklav (delivre yon moun ki nan chenn),",
+      "notes": "'Fakku raqaba' = afranchi/libere yon esklav.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "أَوْ إِطْعَٰمٌۭ فِى يَوْمٍۢ ذِى مَسْغَبَةٍۢ",
+      "creole": "oswa bay manje nan yon jou grangou,",
+      "notes": "'Yawm dhi masghaba' = jou ki gen grangou rèd/fanmin.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "يَتِيمًۭا ذَا مَقْرَبَةٍ",
+      "creole": "yon òfelen ki gen lyen fanmi avè ou,",
+      "notes": "'Dha maqraba' = ki pre nan fanmi, yon òfelen ki fanmi ou.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "أَوْ مِسْكِينًۭا ذَا مَتْرَبَةٍۢ",
+      "creole": "oswa yon malere ki kouche atè nan mizè.",
+      "notes": "'Dha matraba' = ki kole atè ak pousyè akoz gwo povrete.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ",
+      "creole": "Epitou, li te pami kwayan yo ki konseye youn lòt pou yo pran pasyans, e ki konseye youn lòt pou yo gen mizèrikòd.",
+      "notes": "'Tawasaw bi-s-sabr ... bi-l-marhama' = ankouraje youn lòt nan pasyans ak nan konpasyon.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+      "creole": "Se moun sa yo ki se konpayon men dwat la (moun ki beni yo).",
+      "notes": "'Ashab al-maymana' = moun bò dwat la, sa vle di moun ki sove yo, moun benediksyon an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِنَا هُمْ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ",
+      "creole": "Men moun ki pa kwè nan siy Nou yo, se yo menm ki konpayon men gòch la (moun malè a).",
+      "notes": "'Ashab al-mash'ama' = moun bò gòch la, sa vle di moun ki kondane yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "عَلَيْهِمْ نَارٌۭ مُّؤْصَدَةٌۢ",
+      "creole": "Sou yo va gen yon Dife ki fèmen sou yo nèt.",
+      "notes": "'Nar-un mu'sada' = yon dife ki fèmen/kadnase sou moun yo, san sòti.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    }
+  ]
+}

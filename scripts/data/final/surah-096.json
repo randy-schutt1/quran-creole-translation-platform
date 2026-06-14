@@ -1,0 +1,176 @@
+{
+  "surah_number": 96,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Li (resite), nan non Senyè ou, Li menm ki kreye,",
+      "notes": "Premye revelasyon an. \"Iqra\" = Li / Resite.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Te ajoute glòs \"(resite)\" sou vèb \"Li\" paske an kreyòl \"Li\" ka konfonn ak pwonon \"li\". Sans la: Iqra = Li/Resite. Konsève rès la."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "ki kreye lèzòm soti nan yon ti boul san ki kole.",
+      "notes": "'alaq = bagay ki kole / boul san ki tache (anbriyon byen bonè).",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'alaq = bagay ki kole (boul san). Rann byen. Konsève."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Li (resite)! Epi Senyè ou se Sila ki pi Jenere a,",
+      "notes": "al-akram = pi nòb/pi jenere.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Te ajoute menm glòs \"(resite)\" sou \"Li\" pou konsistans ak vèsè 1. Sans menm."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "ki te montre (lèzòm) sèvi ak plim nan,",
+      "notes": "'allama bil-qalam = anseye pa mwayen plim nan (ekriti).",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "te montre lèzòm sa li pa t konnen.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'allama al-insana ma lam ya'lam. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Non! Vrèman, lèzòm depase limit (rebele),",
+      "notes": "tagha = depase tout limit, vin awogan/rebèl.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "kalla inna al-insana la-yatgha. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "lè li wè tèt li gen kont li (li pa bezwen anyen).",
+      "notes": "an ra'ahu istaghna = paske li wè tèt li endepandan/rich.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Vrèman, se nan Senyè ou tout bagay ap retounen.",
+      "notes": "ar-ruj'a = retou final la (nan Allah).",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "inna ila rabbika ar-ruj'a. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Èske ou wè moun ki anpeche a,",
+      "notes": "alladhi yanha = sila ki entèdi/anpeche.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "yon sèvitè lè l ap fè lapriyè (Salat)?",
+      "notes": "Referans tradisyonèl: Abu Jahl ki t ap anpeche Pwofèt la priye.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'abdan idha salla. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Èske ou wè — si (sèvitè a) te sou bon chemen an,",
+      "notes": "al-huda = bon chemen / direksyon.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "oswa li t ap kòmande pou gen lakrentif Allah (takwa)?",
+      "notes": "at-taqwa = lakrentif/pyete devan Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Èske ou wè — si (moun k ap anpeche a) demanti e vire do (bay verite a)?",
+      "notes": "kadhdhaba wa tawalla = demanti epi vire do.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Èske li pa konnen ke Allah wè?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "alam ya'lam bi-anna Allaha yara. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Non! Si li pa sispann, vrèman, N ap rale l pa cheve devan tèt li (cheve fwon an),",
+      "notes": "nasiya = cheve devan fwon an; imaj sezi yon moun pou rale l.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Te chanje \"rale l pa devan tèt li\" an \"rale l pa cheve devan tèt li\" pou pi klè (nasfa'an bin-nasiya = sezi/rale pa cheve fwon an). Sans pi presi."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "yon devan tèt ki mantè, ki nan peche.",
+      "notes": "nasiya kadhiba khatia = fwon mantè e plen peche.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Donk se pou l rele gwoup zanmi l yo (asanble l).",
+      "notes": "nadi = asanble/konsèy moun li yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "fal-yad'u nadiyah = se pou l rele asanble/gwoup li. Rann byen. Konsève."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "N ap rele zanj gadyen Lanfè yo (az-Zabaniya).",
+      "notes": "az-Zabaniya = zanj ki dirije pinisyon nan Lanfè.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "sanad'u az-zabaniya. Rann byen ak glòs. Konsève."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Non! Pa obeyi l. Pwostène (bese tèt ou atè nan adorasyon) epi pwoche pre (Senyè ou).",
+      "notes": "Vèsè sajda (pwostènasyon). \"usjud\" = pwostène nan lapriyè.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "kalla la tuti'hu wasjud waqtarib. Egzat (vèsè sajda). Konsève."
+    }
+  ]
+}

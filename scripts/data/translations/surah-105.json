@@ -1,0 +1,45 @@
+{
+  "surah_number": 105,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ",
+      "creole": "Èske ou pa wè kijan Senyè ou te trete moun ki te gen elefan yo?",
+      "notes": "'Ashab al-fil' = lame Abraha ki te vin ak elefan pou detwi Kaaba a. Referans istorik byen koni nan tafsir la.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍۢ",
+      "creole": "Èske li pa fè konplo yo a vire an gwo echèk?",
+      "notes": "'Tadlil' = pèdi, echwe, vin pou granmesi.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+      "creole": "Epi li voye sou yo gwoup zwazo an bann,",
+      "notes": "'Tayran ababil' = bann zwazo ki vini youn dèyè lòt, an gwoup.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
+      "creole": "ki t ap voye sou yo wòch ki te fèt ak ajil kwit di.",
+      "notes": "'Sijjil' = wòch nan ajil/labou ki vin di tankou brik kwit. Tradisyon ki pi laj.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "فَجَعَلَهُمْ كَعَصْفٍۢ مَّأْكُولٍۭ",
+      "creole": "Konsa li fè yo tounen tankou pay ki fin manje [pa bèt].",
+      "notes": "'Asf ma'kul' = fèy/pay rekòt ki fin manje epi kraze. Imaj destriksyon total.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    }
+  ]
+}

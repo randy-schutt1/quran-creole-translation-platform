@@ -1,0 +1,43 @@
+{
+  "surah_number": 97,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+      "creole": "Vrèman, Nou fè l (Koran an) desann nan Nwit Pouvwa a (Laylat al-Qadr).",
+      "notes": "Laylat al-Qadr = Nwit Desten/Pouvwa a. Kenbe non an ak yon glòs.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+      "creole": "Epi kisa ki fè ou konnen sa Nwit Pouvwa a ye?",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌۭ مِّنْ أَلْفِ شَهْرٍۢ",
+      "creole": "Nwit Pouvwa a pi bon pase mil mwa.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍۢ",
+      "creole": "Zanj yo ak Lespri a (Jibril) desann ladan l, ak pèmisyon Senyè yo, ak chak lòd.",
+      "notes": "ar-Ruh = Jibril (Gabriel) selon majorite tafsir. \"min kulli amr\" = ak/pou chak afè dekrete.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+      "creole": "Li se lapè nèt, jiska leve bajou a.",
+      "notes": "matla' al-fajr = lè bajou a kase / leve granmaten.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    }
+  ]
+}

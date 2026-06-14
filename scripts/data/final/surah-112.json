@@ -1,0 +1,41 @@
+{
+  "surah_number": 112,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Di: \"Li menm, Allah, se Youn sèl (Inik).",
+      "notes": "'Ahad' = Youn, absoliman inik, endivizib.",
+      "confidence": 0.97,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. 'Qul huwa Allahu ahad' byen rann; Allah kenbe kòm non divin."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Allah, Sila a tout bagay depann de Li, men ki pa bezwen anyen (As-Samad).",
+      "notes": "'As-Samad' difisil pou rann nan yon sèl mo: Mèt Etènèl, Otosifizan, ke tout kreyati bezwen e ki pa bezwen pèsonn. Term Arab kenbe ak glose.",
+      "confidence": 0.86,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Kenbe flag: 'As-Samad' se yon non divin rich ki pa gen yon ekivalan egzak. Glose a ('tout bagay depann de Li, men ki pa bezwen anyen') konfòm ak Ibn Kathir/al-Sa'di. Imam an ka rafine fòmilasyon an."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Li pa fè pitit, ni yo pa t fè L (Li pa t fèt).",
+      "notes": "'Lam yalid wa lam yulad' = Li pa anjandre okenn pitit, ni Li pa t anjandre/fèt.",
+      "confidence": 0.96,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Korije: bouyon an te di 'yo pa t fè L tou' ki te ka anbigwi. 'Wa lam yulad' se yon pasif ki vle di 'ni Li pa t fèt/anjandre'. Ranfòse ak parantèz '(Li pa t fèt)' pou klète teyolojik la rete egzak."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Epi pa gen anyen ni pèsonn ki egal ak Li.\"",
+      "notes": "'Kufuwan ahad' = pa gen anyen ki konparab/egal ak Li.",
+      "confidence": 0.96,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    }
+  ]
+}

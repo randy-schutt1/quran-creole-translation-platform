@@ -1,0 +1,383 @@
+{
+  "surah_number": 80,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Li te fwonse figi l epi li te vire do l,",
+      "notes": "Sijè a (Pwofèt la) pa nonmen dirèkteman; Arab la sèvi ak twazyèm pèsòn. Konteks la se evènman ak nonm avèg la.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "paske nonm avèg la te vin jwenn li.",
+      "notes": "Avèg la se Abdoullah ibn Oumm Maktoum dapre tafsir la.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Men ki sa ki fè ou konnen? Petèt li ta ka pirifye tèt li,",
+      "notes": "\"Yazzakka\" = pirifye/grandi nan lafwa.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "oswa li ta ka sonje, epi rapèl la ta itil li.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Kanta pou moun ki konsidere tèt li pa bezwen anyen,",
+      "notes": "\"Istaghna\" = wè tèt li kòm rich/endepandan, pa bezwen mesaj la.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "se li menm ou bay tout atansyon ou.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Poutan se pa responsablite ou si li pa pirifye tèt li.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Men kanta pou moun ki vin jwenn ou ak anpil anvi,",
+      "notes": "\"Yas'a\" = kouri/fè efò pou vini; isit la avèg la ki t ap chache konesans.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "epi l ap gen lakrentif pou Allah,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "se li menm ou pa okipe.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Non! Anverite, sa a se yon rapèl.",
+      "notes": "\"Kalla\" = repwòch/koreksyon: \"Non, fò sa pa rive ankò.\"",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Konsa, nenpòt moun ki vle, l ap sonje l.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Li nan kèk paj ki gen anpil onè,",
+      "notes": "Referans a paj/feyè kote Koran an ekri (al-Lawh al-Mahfuz).",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "ki leve byen wo, ki pwòp nèt,",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "nan men kèk eskrib (zanj),",
+      "notes": "\"Safara\" = zanj k ap ekri/pote mesaj la, dapre tafsir la.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "ki nòb e ki vètye.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Madichon sou lèzòm! Ala engra li engra!",
+      "notes": "\"Qutila\" se yon ekspresyon malediksyon/repwòch. \"Ma akfarahu\" = jan li enkredil/engra. Konfime ton fò a ak imam nan.",
+      "confidence": 0.83,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Pre­zève flag draft la. \"Qutila l-insan\" se yon ekspresyon malediksyon/repwòch byen etabli ('madichon sou lèzòm'); ton fò a kòrèk. Imam dwe konfime nivo entansite ekspresyon an pou odyans la."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Ak ki bagay [Allah] kreye li?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Li kreye l ak yon ti gout dlo (espèm), epi li detèmine mezi l.",
+      "notes": "\"Nutfa\" = ti kantite likid repwodiksyon. \"Qaddarahu\" = fikse mezi/desten li.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Apre sa, li fasilite chemen an pou li.",
+      "notes": "Pifò tafsir: chemen soti nan vant manman an; oswa chemen lavi/gidans.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Apre sa, li fè l mouri epi li mete l nan tonm.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Epi, lè li vle, l ap fè l leve vivan ankò.",
+      "notes": "Referans a rezirèksyon an.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Non! Lèzòm poko akonpli sa [Allah] te kòmande l fè.",
+      "notes": "",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Se pou lèzòm gade manje l,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 25,
+      "creole": "kijan nou vide dlo a an kantite,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 26,
+      "creole": "epi nou fann tè a byen fann,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 27,
+      "creole": "epi nou fè grenn pouse ladan l,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 28,
+      "creole": "ak rezen ak zèb fre,",
+      "notes": "\"Qadb\" = plant fre/zèb pou bèt, dapre tafsir la.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 29,
+      "creole": "ak pye oliv ak pye palmis,",
+      "notes": "\"Nakhl\" = pye dat (palmis dat).",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 30,
+      "creole": "ak jaden ki plen pye bwa byen founi,",
+      "notes": "\"Ghulb\" = epè/touf, pyebwa gwo e founi.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 31,
+      "creole": "ak fwi ak zèb patiraj,",
+      "notes": "\"Abb\" = patiraj/zèb pou bèt; sans egzak la diskite men sa a se opinyon dominan.",
+      "confidence": 0.83,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Prezève flag draft la. Sans egzak \"abb\" diskite pami savan yo (patiraj/zèb pou bèt se opinyon dominan an, Ibn Kathir). Rann nan kòrèk; imam dwe deside."
+    },
+    {
+      "ayah_number": 32,
+      "creole": "kòm pwovizyon pou nou menm ak pou bèt nou yo.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 33,
+      "creole": "Konsa, lè Gwo Bri Asoudisan an vini,",
+      "notes": "\"As-Sakhkha\" = bri asoudisan an, yon non pou Jou Rezirèksyon an / dezyèm kout twonpèt la.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 34,
+      "creole": "jou sa a, moun nan ap kouri kite frè l,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 35,
+      "creole": "ak manman l ak papa l,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 36,
+      "creole": "ak madanm li ak pitit li yo.",
+      "notes": "\"Sahibatihi\" = madanm li (konpay li).",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 37,
+      "creole": "Chak moun nan yo, jou sa a, ap gen yon afè ki konsène l ase pou okipe l nèt.",
+      "notes": "Sans: chak moun pral tèlman okipe ak pwòp sitiyasyon l li p ap gen tan pou lòt moun.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 38,
+      "creole": "Jou sa a, gen kèk figi k ap klere,",
+      "notes": "\"Musfira\" = limen/klere ak jwa.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 39,
+      "creole": "k ap ri, ki kontan ak bòn nouvèl la.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 40,
+      "creole": "Epi gen kèk lòt figi, jou sa a, ki gen pousyè sou yo,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 41,
+      "creole": "yon nwasè ap kouvri yo.",
+      "notes": "\"Qatara\" = lafimen nwa/nwasè ki kouvri figi a.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    },
+    {
+      "ayah_number": 42,
+      "creole": "Se moun sa yo ki enkredil yo, malfektè yo.",
+      "notes": "\"Al-kafara\" = moun ki pa kwè yo; \"al-fajara\" = moun ki kòwonpi/malfektè.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
+    }
+  ]
+}

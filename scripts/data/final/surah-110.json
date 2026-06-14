@@ -1,0 +1,32 @@
+{
+  "surah_number": 110,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Lè èd Allah ak viktwa a rive,",
+      "notes": "'Al-fath' selon tafsir tradisyonèl = konkèt Lameka; rann kòm 'viktwa' jeneral.",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. 'Nasr Allah' = èd/sekou Allah; Allah kenbe kòm non divin."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi ou wè moun yo ap antre nan relijyon (din) Allah an gwoup gwoup,",
+      "notes": "'Afwajan' = an foul, an gwoup.",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Korije yon ti fot tap: 'Allah an an gwoup' te gen yon 'an' an twòp; ranplase ak 'Allah an gwoup gwoup'. Sans la rete egzak."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "lè sa a, fè glwa Senyè ou la ak louwanj, epi mande l padon. Anverite, Li toujou aksepte repantans (Li se Tawwab).",
+      "notes": "'Sabbih bihamdi' = glorifye avèk louwanj. 'Tawwab' = Sila a ki toujou aksepte repantans.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. 'Rabbika' rann 'Senyè ou la' selon estanda; 'Tawwab' kenbe ak glose."
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "surah_number": 89,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou douvanjou a (Fajr la),",
+      "notes": "Allah sèmante sou douvanjou a. 'Mwen sèmante sou' se fason tradisyonèl pou rann sèman an (wa al-...).",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont arab la: 'wa al-fajr' = sèman sou douvanjou a. Egzat."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "ak sou dis nwit yo,",
+      "notes": "Pifò tafsir konprann sa kòm dis premye nwit mwa Zoulhija a; men li pa presize nan tèks la.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa layalin 'ashr' rann kòm 'dis nwit'. Egzat; nòt tafsir la apwopriye."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "ak sou sa ki an pè a ak sa ki poukont li a (chif pè ak chif enpè),",
+      "notes": "'Ash-shaf' wal-watr' = pè ak enpè. Gen plizyè entèpretasyon (lapriyè, kreyasyon an pè, elatriye); sans literal la se pè/enpè.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Sans literal pè/enpè byen rann. Kenbe flag la: gen plizyè entèpretasyon tafsir pou imam an deside."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "ak sou lannwit lè l ap pase ale.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa al-layli idha yasr' = lannwit lè l ap pase. Egzat."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Èske pa gen nan tout sa a yon sèman ki sifi pou yon moun ki gen bon konprann?",
+      "notes": "'Dhi hijr' = moun ki gen rezon/lespri klè. Vèsè a se yon kesyon retorik ki vle di: wi, sa sifi kòm sèman.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Kesyon retorik byen rann; 'dhi hijr' = moun ki gen bon konprann. Egzat."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Èske ou pa wè kijan Senyè ou a te aji ak pèp Aad la,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Rabbuka rann kòm 'Senyè ou a' (konsistan ak estanda a). Egzat."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Iram, vil ki te gen gwo pilye yo,",
+      "notes": "'Iram' se non branch/vil pèp Aad la. 'Dhat al-'imad' = ki te gen pilye/poto wo; kèk konprann li kòm gwo batiman, lòt kòm wotè moun yo.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Iram kenbe kòm pwòp non. Kenbe flag: 'dhat al-'imad' gen plizyè entèpretasyon (pilye/batiman/wotè) pou imam an."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "ki pa t gen parèy li kreye nan okenn lòt peyi?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Vèsyon orijinal la ('ki te tankou pa t gen parèy li te kreye') te malonèt ann kreyòl ak yon 'tankou' deplase. Mwen senplifye an: 'ki pa t gen parèy li kreye nan okenn lòt peyi' — sans pasif la (lam yukhlaq mithluha) byen kenbe."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Ak pèp Tamoud la, ki te taye wòch yo nan fon vale a (pou fè kay),",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'jabu as-sakhra bil-wad' = taye wòch nan vale a. Egzat; klarifikasyon '(pou fè kay)' apwopriye."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "ak Farawon, mèt pikèt yo?",
+      "notes": "'Dhi al-awtad' = mèt pikèt/poto. Tafsir esplike li kòm referans a pouvwa solid Farawon an, oswa a fason li te toupizi moun (lakloure yo); sans literal la se 'pikèt'.",
+      "confidence": 0.8,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Sans literal 'pikèt' byen kenbe. Kenbe flag: 'dhi al-awtad' gen plizyè entèpretasyon."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Yo tout te depase tout limit nan peyi yo,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'taghaw fil-bilad' = depase limit nan peyi yo. Egzat."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "epi yo te gaye anpil koripsyon ladan yo.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fa-aktharu fihal-fasad' = yo ogmante koripsyon. Egzat."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Se konsa Senyè ou a te vide sou yo yon kout fwèt pinisyon.",
+      "notes": "'Sawt 'adhab' (kout fwèt pinisyon) se yon imaj pou pinisyon ki rèd e ki vini youn dèyè lòt.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'sabba ... sawta 'adhab' = vide yon kout fwèt pinisyon. Imaj byen rann. Egzat."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Anverite, Senyè ou a toujou ap veye (li pa janm pèdi anyen de vi).",
+      "notes": "'Lab-il-mirsad' = li nan pwen kote l ap gade/veye; vle di anyen pa chape anba li.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'la-bil-mirsad' byen rann kòm Allah ap veye. Egzat."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Konsa, lè Senyè li a eseye lèzòm nan, li ba li onè epi li ba li byen, lè sa a li di: \"Senyè m onore m.\"",
+      "notes": "'Ibtala' = eseye/teste. Vèsè a montre fason lèzòm twonpe tèt li: li wè byen kòm siy onè san l pa konprann se yon eprèv.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Tout eleman yo prezan: ibtala (eseye), akrama (onè), na''ama (byen), rabbi akraman. Egzat."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Men lè li eseye li epi li limite pwovizyon (rizik) li, li di: \"Senyè m imilye m.\"",
+      "notes": "'Qadara 'alayhi rizqahu' = sere/limite pwovizyon li. Sa montre move jijman lèzòm: li wè mank kòm imilyasyon.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'qadara 'alayhi rizqahu' = limite pwovizyon li; ahanani = imilye m. Egzat."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Non, se pa konsa! Okontrè, nou pa onore òfelen an,",
+      "notes": "'Kalla' se yon mo ki kanpe move panse a sèk: 'Non, se pa sa!'",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Kalla + la tukrimun al-yatim. Egzat; chanjman vè dezyèm pèsòn pliryèl la (nou) konsistan ak arab la."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "epi nou pa ankouraje youn lòt pou bay malere a manje.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'la tahaddun 'ala ta'am al-miskin' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Epi nou devore eritaj la nèt (san fè diferans ant sa ki pou nou ak sa ki pou lòt).",
+      "notes": "'Akl-an lamm-an' = manje a antye/an blòk, san distenksyon ant byen lejitim ak byen ki pa pou ou.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'akl-an lamma' = manje an blòk san distenksyon. Egzat."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Epi nou renmen lajan ak yon renmen san mezi.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'hubban jamma' = renmen san mezi. Egzat."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Non, se pa konsa! Lè tè a va kraze an miyèt moso, kou sou kou,",
+      "notes": "'Dukkat dakkan dakkan' = kraze pilonnen anpil fwa, jiskaske l vin plat.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Repetisyon 'dakkan dakkan' rann kòm 'kou sou kou'. Egzat."
+    },
+    {
+      "ayah_number": 22,
+      "creole": "epi Senyè ou a va vini, ak zanj yo aliyen ranje pa ranje,",
+      "notes": "Sou vini Allah la, ahl as-sunnah kenbe sans lan jan li ye san poze kesyon 'kijan'. 'Al-malak' isit la vle di zanj yo (an gwoup).",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "'Ja'a Rabbuka' rann literalman ('Senyè ou a va vini') ak yon nòt akida solid. Kenbe flag: vèsè atribi pou imam an konfime apwòch la."
+    },
+    {
+      "ayah_number": 23,
+      "creole": "epi jou sa a y ap mennen Lanfè (Jahannam) vini. Jou sa a lèzòm va sonje, men a kisa sa va sèvi li pou l sonje?",
+      "notes": "'Anna lahu adh-dhikra' = a kisa sa sèvi li sonje koulye a — kesyon retorik: regrè a vin twò ta.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Pasif 'ji'a bi-jahannam' (y ap mennen Lanfè vini) + kesyon retorik. Egzat."
+    },
+    {
+      "ayah_number": 24,
+      "creole": "L ap di: \"O, si sèlman mwen te voye bon zèv devan pou lavi m (lavi etènèl la)!\"",
+      "notes": "'Li-hayati' konprann kòm lavi nan lòt monn nan, lavi ki kont vre a.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'qaddamtu li-hayati' = voye bagay devan pou lavi m (lòt monn). Egzat."
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Donk jou sa a, pèsonn p ap pini jan Li [Allah] pini.",
+      "notes": "Pifò resitasyon li 'la yu'adhdhibu' (li pini) — okenn moun pa ka pini jan Allah pini. Gen yon lòt resitasyon (la yu'adhdhabu) ki chanje sans lan; mwen swiv resitasyon majoritè a.",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Swiv qira'at Hafs majoritè a (la yu'adhdhibu, aktif). Kenbe flag: gen yon lòt qira'at (pasif) — imam an ka deside si li vle yon nòt sou sa."
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Epi pèsonn p ap mare jan Li mare.",
+      "notes": "Menm jan ak vèsè 25: pa gen pinisyon ni chenn ki ka konpare ak sa Allah fè.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Paralèl ak v.25, qira'at majoritè aktif (la yuthiqu). Egzat."
+    },
+    {
+      "ayah_number": 27,
+      "creole": "O ou menm, nanm ki nan lapè a (nanm ki gen kè poze nan lafwa)!",
+      "notes": "'An-nafs al-mutma'inna' = nanm ki an repo, ki sèten, ki an konfyans ak Allah.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'an-nafs al-mutma'inna' = nanm ki nan lapè/an repo. Egzat."
+    },
+    {
+      "ayah_number": 28,
+      "creole": "Retounen bò kote Senyè ou, ou menm ki kontan epi ki fè Li plezi.",
+      "notes": "'Radiya mardiyya' = nanm nan kontan ak Allah, e Allah kontan ak li.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Mwen klarifye 'ki fè plezi [Li]' an 'ki fè Li plezi' pou mardiyya a (Allah satisfè ak nanm nan) li pi klè ann kreyòl; sans lan menm jan."
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Antre nan mitan sèvitè M yo,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fadkhuli fi 'ibadi' = antre nan mitan sèvitè M yo. Egzat."
+    },
+    {
+      "ayah_number": 30,
+      "creole": "epi antre nan Paradi M (Janna)!",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wadkhuli jannati' = antre nan Paradi M. Egzat; tèm Paradi konsistan ak estanda a."
+    }
+  ]
+}

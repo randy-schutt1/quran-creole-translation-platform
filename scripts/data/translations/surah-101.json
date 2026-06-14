@@ -1,0 +1,93 @@
+{
+  "surah_number": 101,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "ٱلْقَارِعَةُ",
+      "creole": "Gwo Frap la!",
+      "notes": "'Al-Qaari'a' = yon non pou Jou Rezirèksyon an, ki frape kè yo ak gwo laperèz. Mwen kenbe imaj 'frap' la epi eksplike li nan ayah 3.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "مَا ٱلْقَارِعَةُ",
+      "creole": "Kisa Gwo Frap la ye?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+      "creole": "Epi kisa ki fè ou konnen kisa Gwo Frap la ye?",
+      "notes": "Gwo Frap la se Jou Jijman an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+      "creole": "Se jou kote moun yo ap tankou ti papiyon ki gaye toupatou,",
+      "notes": "'Al-farash al-mabthuth' = ti bèt ailé (mit/papiyon) ki vole an dezòd toupatou.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+      "creole": "epi mòn yo ap tankou lenn moutón ki kòde, ki vole nan van.",
+      "notes": "'Al-'ihn al-manfush' = lenn ki kade/dechèpiye, lejè.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+      "creole": "Konsa, pou moun ki balans bon zèv li yo lou,",
+      "notes": "'Mawazin' = balans kote bon zèv yo peze nan Jou Jijman an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ",
+      "creole": "li menm l ap nan yon vi ki fè kè kontan.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+      "creole": "Men pou moun ki balans li yo lejè,",
+      "notes": "Balans bon zèv li yo lejè (zèv li yo pa konte anpil).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "فَأُمُّهُۥ هَاوِيَةٌۭ",
+      "creole": "kay li ap se yon twou san fon [nan Lanfè].",
+      "notes": "'Ummuhu hawiya' literalman 'manman li se Hawiya'; egzejèt yo eksplike sa kòm: kote l ap rete se Hawiya, yon non pou Lanfè (twou pwofon kote y ap voye l tonbe). Mwen flage paske imaj la difisil pou rann.",
+      "confidence": 0.72,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
+      "creole": "Epi kisa ki fè ou konnen kisa li ye?",
+      "notes": "'Hiyah' = li menm (Hawiya, kote sa a).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "نَارٌ حَامِيَةٌۢ",
+      "creole": "Se yon dife k ap boule cho anpil.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

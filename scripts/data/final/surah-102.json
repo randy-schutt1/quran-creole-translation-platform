@@ -1,0 +1,77 @@
+{
+  "surah_number": 102,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Anvi pou nou genyen plis pase lòt moun detounen nou [pou nou bliye Allah],",
+      "notes": "'At-takathur' = konpetisyon pou ranmase plis byen ak plis moun (richès, pitit) epi vante tèt sou sa.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Alhakum at-takathur' = competition for more diverts you. Accurate; bracketed clarification is conventional."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "jiskaske nou rive vizite tonm yo [nou mouri].",
+      "notes": "'Zurtum al-maqabir' = nou ale nan simityè a, sa vle di jiskaske lanmò pran nou.",
+      "confidence": 0.87,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Hatta zurtum al-maqabir' = until you visit the graves (i.e. die). Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Non! Talè nou pral konnen.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Kalla sawfa ta'lamun' = No! You are going to know. Accurate."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Ankò, non! Talè nou pral konnen.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Thumma kalla sawfa ta'lamun' = Then, no! You are going to know. Accurate."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Non! Si sèlman nou te konnen ak yon konesans ki sèten [nou pa t ap aji konsa].",
+      "notes": "'Ilm al-yaqin' = konesans ki sèten, san dout.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Kalla law ta'lamuna 'ilma al-yaqin' = if you knew with knowledge of certainty. Accurate; bracketed apodosis is conventional."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Asireman nou pral wè Dife Lanfè a.",
+      "notes": "'Al-jahim' = yon non pou Lanfè, dife ki boule rèd.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Latarawunna al-jahim' = you will surely see the Hellfire. Accurate."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Apre sa, asireman nou pral wè li ak je nou, yon vizyon ki sèten nèt.",
+      "notes": "'Ayn al-yaqin' = wè ak pwòp je ou, sètitid total.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Latarawunnaha 'ayna al-yaqin' = you will see it with the eye of certainty. Accurate."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Apre sa, jou sa a, asireman y ap mande nou kont sou tout favè ak jwisans [nou te genyen yo].",
+      "notes": "'An-na'im' = tout favè Allah te ban nou (sante, manje, dlo, sekirite, elatriye).",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Changed 'tout byen ak jwisans' to 'tout favè ak jwisans': 'an-na'im' is the blessings/favors of Allah, not material goods (byen) specifically. Minor precision fix."
+    }
+  ]
+}

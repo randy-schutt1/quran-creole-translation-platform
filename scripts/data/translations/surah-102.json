@@ -1,0 +1,69 @@
+{
+  "surah_number": 102,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
+      "creole": "Anvi pou nou genyen plis pase lòt moun detounen nou [pou nou bliye Allah],",
+      "notes": "'At-takathur' = konpetisyon pou ranmase plis byen ak plis moun (richès, pitit, fanmi) epi vante tèt sou sa.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+      "creole": "jiskaske nou rive vizite tonm yo [nou mouri].",
+      "notes": "'Zurtum al-maqabir' = nou ale nan simityè a, sa vle di jiskaske lanmò pran nou. Egzejèt yo eksplike sa kòm jiska lanmò.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "كَلَّا سَوْفَ تَعْلَمُونَ",
+      "creole": "Non! Talè nou pral konnen.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "creole": "Ankò, non! Talè nou pral konnen.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ",
+      "creole": "Non! Si sèlman nou te konnen ak yon konesans ki sèten [nou pa t ap aji konsa].",
+      "notes": "'Ilm al-yaqin' = konesans ki sèten, san dout.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "لَتَرَوُنَّ ٱلْجَحِيمَ",
+      "creole": "Asireman nou pral wè Dife Lanfè a.",
+      "notes": "'Al-jahim' = yon non pou Lanfè, dife ki boule rèd.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
+      "creole": "Apre sa, asireman nou pral wè li ak je nou, yon vizyon ki sèten nèt.",
+      "notes": "'Ayn al-yaqin' = wè ak pwòp je ou, sètitid total.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+      "creole": "Apre sa, jou sa a, asireman y ap mande nou kont sou tout byen ak jwisans [nou te genyen yo].",
+      "notes": "'An-na'im' = tout favè ak byen Allah te ban nou (sante, manje, dlo, sekirite, elatriye).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    }
+  ]
+}

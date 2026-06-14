@@ -1,0 +1,77 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowLeft, ArrowRight, BookOpen } from "lucide-react";
+import { PageHeader } from "@/components/shared/page-header";
+import { Button } from "@/components/ui/button";
+import { getSurahReader } from "@/lib/db/reader";
+import { getBismillahTranslation, surahHasBismillahHeader, BISMILLAH_ARABIC } from "@/lib/db/bismillah";
+import { QuranReader, type ReaderGroupView } from "@/components/shared/quran-reader";
+import type { Status } from "@/components/shared/status-badge";
+
+export const dynamic = "force-dynamic";
+
+export default async function SurahReaderPage({ params }: { params: Promise<{ surahId: string }> }) {
+  const { surahId } = await params;
+  const surahNumber = Number(surahId);
+  if (!Number.isInteger(surahNumber) || surahNumber < 1 || surahNumber > 114) notFound();
+
+  const [group, bismillahCreole] = await Promise.all([
+    getSurahReader(surahNumber),
+    getBismillahTranslation(),
+  ]);
+  if (!group) notFound();
+
+  const groupView: ReaderGroupView = {
+    surahNumber: group.surahNumber,
+    nameArabic: group.nameArabic,
+    nameTransliteration: group.nameTransliteration,
+    nameEnglish: group.nameEnglish,
+    revelationPlace: group.revelationPlace,
+    ayahCount: group.ayahCount,
+    showBismillah: surahHasBismillahHeader(group.surahNumber),
+    ayahs: group.ayahs.map((a) => ({ ...a, status: a.status as Status })),
+  };
+
+  const prev = surahNumber > 1 ? surahNumber - 1 : null;
+  const next = surahNumber < 114 ? surahNumber + 1 : null;
+  const revelation = group.revelationPlace === "Meccan" ? "Lamèk" : group.revelationPlace === "Medinan" ? "Lamedin" : group.revelationPlace;
+
+  return (
+    <div className="space-y-5">
+      <div className="flex flex-wrap items-center gap-3">
+        <Button asChild variant="ghost" size="sm" className="text-muted">
+          <Link href="/read"><ArrowLeft className="h-4 w-4" /> Tout Koran an</Link>
+        </Button>
+        <span className="arabic ml-auto text-[26px] text-ink/80">{group.nameArabic}</span>
+      </div>
+
+      <PageHeader
+        title={`${group.surahNumber}. ${group.nameTransliteration}`}
+        subtitle={`${group.nameEnglish}${revelation ? ` · ${revelation}` : ""} · ${group.ayahCount} vèsè`}
+      />
+
+      <QuranReader
+        groups={[groupView]}
+        bismillahArabic={BISMILLAH_ARABIC}
+        bismillahCreole={bismillahCreole}
+      />
+
+      {/* Prev / next surah */}
+      <nav className="flex items-center justify-between gap-3 pt-1">
+        {prev ? (
+          <Button asChild variant="outline" size="sm">
+            <Link href={`/read/surah/${prev}`}><ArrowLeft className="h-4 w-4" /> Sourat {prev}</Link>
+          </Button>
+        ) : <span />}
+        <Button asChild variant="ghost" size="sm" className="text-muted">
+          <Link href="/read"><BookOpen className="h-4 w-4" /> Endèks</Link>
+        </Button>
+        {next ? (
+          <Button asChild variant="outline" size="sm">
+            <Link href={`/read/surah/${next}`}>Sourat {next} <ArrowRight className="h-4 w-4" /></Link>
+          </Button>
+        ) : <span />}
+      </nav>
+    </div>
+  );
+}

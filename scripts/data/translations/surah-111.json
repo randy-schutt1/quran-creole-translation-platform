@@ -1,0 +1,45 @@
+{
+  "surah_number": 111,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+      "creole": "Se pou de men Abou Lahab peri, epi se pou li menm peri tou.",
+      "notes": "'Tabbat' = may they perish / be ruined; some translate the second 'tabb' as a statement 'and he has perished'. Abu Lahab kept as proper noun 'Abou Lahab'.",
+      "confidence": 0.92,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+      "creole": "Richès li ak sa li te genyen pa t sèvi l anyen.",
+      "notes": "'Ma kasab' = what he earned/acquired; some include his children in 'what he earned' per tafsir, but the plain reading is his earnings/gains.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "سَيَصْلَىٰ نَارًۭا ذَاتَ لَهَبٍۢ",
+      "creole": "Li pral antre nan yon dife k ap flanbe.",
+      "notes": "'Nar dhat lahab' = a fire full of flame; wordplay with the name Lahab ('flame').",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+      "creole": "Ansanm ak madanm li, ki te konn pote bwa dife a.",
+      "notes": "'Hammalat al-hatab' = carrier of firewood; tafsir notes she spread thorns in the Prophet's path and/or carried slander ('hatab' figuratively = gossip). Plain literal sense rendered.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "فِى جِيدِهَا حَبْلٌۭ مِّن مَّسَدٍۭ",
+      "creole": "Nan kou li va gen yon kòd ki fèt ak fib palmis byen tòde.",
+      "notes": "'Masad' = twisted palm-fiber rope (also read as a rope of iron/Hellfire per some tafsir). Plain meaning: a rope of twisted fiber.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    }
+  ]
+}

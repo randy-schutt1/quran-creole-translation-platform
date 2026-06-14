@@ -1,0 +1,293 @@
+{
+  "surah_number": 83,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَيْلٌۭ لِّلْمُطَفِّفِينَ",
+      "creole": "Malè pou moun k ap twonpe nan mezi yo,",
+      "notes": "\"Al-mutaffifin\" = moun ki bay mwens nan mezi/pèz lè y ap vann. \"Wayl\" = malè/destriksyon.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "ٱلَّذِينَ إِذَا ٱكْتَالُوا۟ عَلَى ٱلنَّاسِ يَسْتَوْفُونَ",
+      "creole": "moun ki, lè y ap pran mezi nan men lòt moun, yo egzije tout sa ki dwe yo nèt,",
+      "notes": "Lè se yo k ap resevwa, yo mande mezi konplèt.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ",
+      "creole": "men lè se yo menm k ap bay mezi oswa peze pou lòt moun, yo bay mwens.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "أَلَا يَظُنُّ أُو۟لَٰٓئِكَ أَنَّهُم مَّبْعُوثُونَ",
+      "creole": "Èske moun sa yo pa panse y ap leve vivan ankò,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "لِيَوْمٍ عَظِيمٍۢ",
+      "creole": "pou yon Jou ki gwo anpil,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "يَوْمَ يَقُومُ ٱلنَّاسُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "creole": "jou tout moun ap kanpe devan Senyè tout lemonn?",
+      "notes": "\"Rabb al-'alamin\" → Senyè tout lemonn, dapre estanda a.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "كَلَّآ إِنَّ كِتَٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍۢ",
+      "creole": "Non! Anverite, rejis malfektè yo nan Sijjin.",
+      "notes": "\"Sijjin\" se yon non pwòp—kite l transliterasyon. Tafsir: yon rejis/kote ki ba kote zèv mechan yo anrejistre.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا سِجِّينٌۭ",
+      "creole": "Men ki sa ki fè ou konnen sa Sijjin ye?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "كِتَٰبٌۭ مَّرْقُومٌۭ",
+      "creole": "Se yon rejis ki ekri klè.",
+      "notes": "\"Marqum\" = ekri/make byen klè.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "creole": "Malè, jou sa a, pou moun k ap demanti yo,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "ٱلَّذِينَ يُكَذِّبُونَ بِيَوْمِ ٱلدِّينِ",
+      "creole": "moun k ap demanti Jou Jijman an.",
+      "notes": "\"Yawm ad-Din\" → Jou Jijman an.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "وَمَا يُكَذِّبُ بِهِۦٓ إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ",
+      "creole": "Se sèlman tout moun ki depase limit, ki plen peche, ki demanti l.",
+      "notes": "\"Mu'tad\" = transgresè; \"athim\" = pechè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلْأَوَّلِينَ",
+      "creole": "Lè yo resite siy nou yo ba li, li di: \"Se istwa ansyen moun yo.\"",
+      "notes": "\"Asatir al-awwalin\" = kont/fab ansyen moun yo.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+      "creole": "Non! Okontrè, sa yo te konn fè a vin tankou yon kal sou kè yo.",
+      "notes": "\"Rana\" = kouvri ak wouy/kras; peche yo vin kouvri kè yo. Imaj la enpòtan; verifye ton an.",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "كَلَّآ إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍۢ لَّمَحْجُوبُونَ",
+      "creole": "Non! Anverite, jou sa a, y ap separe ak [vizyon] Senyè yo, y ap bare deyò.",
+      "notes": "\"Mahjubun\" = bare/kache—yo p ap gen privilèj wè Allah. Sa se yon pwen teyolojik enpòtan (prèv vizyon Allah pou kwayan yo). Mwen mete \"[vizyon]\" pou klè.",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "ثُمَّ إِنَّهُمْ لَصَالُوا۟ ٱلْجَحِيمِ",
+      "creole": "Apre sa, anverite, y ap antre boule nan Dife a (Lanfè).",
+      "notes": "\"Al-Jahim\" = Dife a/Lanfè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "ثُمَّ يُقَالُ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "creole": "Apre sa, y ap di yo: \"Men sa nou te konn demanti a.\"",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "كَلَّآ إِنَّ كِتَٰبَ ٱلْأَبْرَارِ لَفِى عِلِّيِّينَ",
+      "creole": "Non! Anverite, rejis moun ki vètye yo nan Illiyin.",
+      "notes": "\"Al-abrar\" = moun jis/vètye yo. \"Illiyyin\" se yon non pwòp—kite l transliterasyon. Verifye ak imam.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا عِلِّيُّونَ",
+      "creole": "Men ki sa ki fè ou konnen sa Illiyin ye?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "كِتَٰبٌۭ مَّرْقُومٌۭ",
+      "creole": "Se yon rejis ki ekri klè,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "arabic": "يَشْهَدُهُ ٱلْمُقَرَّبُونَ",
+      "creole": "moun ki pi pre [Allah] yo wè l.",
+      "notes": "\"Al-muqarrabun\" = sa yo ki rapwoche/pi pre Allah (zanj yo oswa kwayan ki pi wo yo).",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "arabic": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+      "creole": "Anverite, moun vètye yo ap nan delis,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "arabic": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "creole": "sou bèl divan, y ap gade.",
+      "notes": "\"Al-ara'ik\" = divan/kabann dekore; y ap kontanple bèlte sa Allah ba yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "arabic": "تَعْرِفُ فِى وُجُوهِهِمْ نَضْرَةَ ٱلنَّعِيمِ",
+      "creole": "Ou ka rekonèt sou figi yo eklasi delis la.",
+      "notes": "\"Nadra\" = klète/freskè/eklasi byennèt la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "arabic": "يُسْقَوْنَ مِن رَّحِيقٍۢ مَّخْتُومٍ",
+      "creole": "Y ap bay yo bwè yon diven pi ki sele,",
+      "notes": "\"Rahiq makhtum\" = bwason/diven pi (san entoksikasyon) ki gen so sou li. Diven Paradi a pa tankou diven mond sa a—li pa fè sou.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 26,
+      "arabic": "خِتَٰمُهُۥ مِسْكٌۭ ۚ وَفِى ذَٰلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَٰفِسُونَ",
+      "creole": "so li se mis (mòn). Se pou sa, se pou moun k ap konpetisyone konpetisyone.",
+      "notes": "\"Misk\" = mòn (musk), yon pafen. Sans: se pou sa moun ta dwe lite youn ak lòt pou genyen.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "arabic": "وَمِزَاجُهُۥ مِن تَسْنِيمٍ",
+      "creole": "Melanj li soti nan Tasnim,",
+      "notes": "\"Tasnim\" se yon non pwòp pou yon sous nan Paradi—kite l transliterasyon.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "arabic": "عَيْنًۭا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ",
+      "creole": "yon sous moun ki pi pre [Allah] yo ap bwè ladan l.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "arabic": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟ كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ",
+      "creole": "Anverite, moun ki te fè krim yo te konn ri sou moun ki te kwè yo,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "arabic": "وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ",
+      "creole": "epi lè yo te pase bò kote yo, yo te konn fè siy youn ak lòt pou pase yo nan rizib.",
+      "notes": "\"Yataghamazun\" = fè siy ak je/zye pou moke.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "arabic": "وَإِذَا ٱنقَلَبُوٓا۟ إِلَىٰٓ أَهْلِهِمُ ٱنقَلَبُوا۟ فَكِهِينَ",
+      "creole": "Epi lè yo te tounen lakay fanmi yo, yo te tounen ap pran plezi [nan moke yo].",
+      "notes": "\"Fakihin\" = ap amize/pran plezi (sou do kwayan yo).",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "arabic": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟ إِنَّ هَٰٓؤُلَآءِ لَضَآلُّونَ",
+      "creole": "Epi lè yo te wè yo, yo te di: \"Vrèman, moun sa yo egare.\"",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "arabic": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَٰفِظِينَ",
+      "creole": "Poutan yo pa t voye yo kòm gadyen sou kwayan yo.",
+      "notes": "Sans: enkredil yo pa t gen okenn otorite pou siveye oswa jije kwayan yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 34,
+      "arabic": "فَٱلْيَوْمَ ٱلَّذِينَ ءَامَنُوا۟ مِنَ ٱلْكُفَّارِ يَضْحَكُونَ",
+      "creole": "Konsa, jodi a, se moun ki te kwè yo k ap ri sou moun ki pa t kwè yo,",
+      "notes": "\"Al-yawm\" = jou sa a (Jou Jijman an).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "arabic": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "creole": "sou bèl divan, y ap gade.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "arabic": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
+      "creole": "Èske moun ki pa kwè yo resevwa rekonpans pou sa yo te konn fè a?",
+      "notes": "Kesyon ironik: enkredil yo ap jwenn sa yo merite. \"Thuwwiba\" anjeneral = rekonpanse, men isit la nan sans rebò/pinisyon.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    }
+  ]
+}

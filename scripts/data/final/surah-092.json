@@ -1,0 +1,194 @@
+{
+  "surah_number": 92,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou lannwit lè li kouvri tout bagay,",
+      "notes": "'Yaghsha' = kouvri ak fènwa.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa al-layli idha yaghsha' = lannwit lè li kouvri. Egzat."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "ak sou jounen an lè li klere,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa an-nahari idha tajalla' = jounen an lè li klere. Egzat."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "ak sou Sila a ki kreye gason an ak fanm nan,",
+      "notes": "'Ma' la pifò konprann kòm 'Sila a ki' (Allah). Gen yon lekti minoritè kòm 'kreyasyon gason ak fanm'.",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "'wa ma khalaqa adh-dhakara wal-untha' rann selon lekti majoritè (ma = Allah). Kenbe flag: gen yon lekti 'kreyasyon gason ak fanm'."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "anverite, efò nou yo divès e diferan (gen sa ki bon, gen sa ki mal).",
+      "notes": "'Sa'yakum la-shatta' = efò/zèv nou yo diferan youn ak lòt nan rezilta yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'inna sa'yakum la-shatta' = efò nou yo divès. Egzat."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Konsa, pou sa ki bay (nan chemen Allah) epi ki gen krentif Allah,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fa-amma man a'ta wattaqa' = sa ki bay epi ki gen krentif. Egzat."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "epi ki kwè nan pi bèl rekonpans lan,",
+      "notes": "'Al-husna' = sa ki pi bèl la; pifò tafsir: rekonpans Paradi a oswa konfime verite/lafwa. Mwen kenbe 'pi bèl rekonpans lan'.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'saddaqa bil-husna' = kwè nan pi bèl la. Rann apwopriye; nòt la kouvri ranj sans yo. Egzat."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Nou pral fasilite pou li chemen ki fasil la (chemen byen an).",
+      "notes": "'Al-yusra' = chemen ki fasil la, sa vle di chemen byen ak fasilite.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fa-sanuyassiruhu lil-yusra' = Nou pral fasilite chemen fasil la. Egzat."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Men pou sa ki kenbe lajan li (peng) epi ki konsidere li pa bezwen Allah,",
+      "notes": "'Istaghna' = wè tèt li kòm endepandan, pa bezwen Allah ni rekonpans Li.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa amma man bakhila wastaghna' = sa ki peng epi ki wè tèt li endepandan. Egzat."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "epi ki demanti pi bèl rekonpans lan,",
+      "notes": "Menm tèm 'al-husna' ak vèsè 6, men isit la nan sans demanti li.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa kadhdhaba bil-husna' = demanti pi bèl la. Egzat, paralèl ak v.6."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Nou pral fasilite pou li chemen ki difisil la (chemen mizè a).",
+      "notes": "'Al-'usra' = chemen difisil la, kontrè 'al-yusra'; sa vle di chemen mal ak mizè.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fa-sanuyassiruhu lil-'usra' = Nou pral fasilite chemen difisil la. Egzat."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Epi lajan li p ap sèvi li anyen lè l tonbe (nan destriksyon).",
+      "notes": "'Taradda' = tonbe nan twou/destriksyon, sa vle di lè l mouri oswa tonbe nan Lanfè.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa ma yughni 'anhu maluhu idha taradda' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Anverite, se sou Nou li ye pou Nou montre chemen dwat la (bay gid).",
+      "notes": "Allah te pran sou Li pou L klarifye chemen dwat la pou lèzòm.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'inna 'alayna lal-huda' = se sou Nou pou bay gid. Egzat."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Epi anverite, se pou Nou lòt monn nan ak monn sa a ye.",
+      "notes": "'Al-akhira wal-ula' = lòt vi a ak premye vi a (monn sa a). Tou de pou Allah.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa inna lana lal-akhirata wal-ula' = lòt monn nan ak premye a se pou Nou. Egzat."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Konsa, Mwen avèti nou kont yon Dife k ap flanbe rèd.",
+      "notes": "'Talazza' = anflame, boule ak gwo flanm.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fa-andhartukum nar-an talazza' = avèti nou kont yon dife k ap flanbe. Egzat."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Se sèlman moun ki pi mizerab la (pi mechan an) k ap antre boule ladan l,",
+      "notes": "'Al-ashqa' = moun ki pi malere/mechan an; isit la moun ki rejte lafwa nèt la. (Wè vèsè 16 pou definisyon an.)",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'la yaslaha illa al-ashqa' = se sèlman pi mizerab la k ap boule ladan l. Egzat."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "moun ki te demanti (verite a) epi ki te vire do bay [li].",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'alladhi kadhdhaba wa tawalla' = ki demanti epi vire do. Egzat."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Men moun ki gen plis krentif Allah la ap rete byen lwen l (Dife a),",
+      "notes": "'Al-atqa' = moun ki pi pyetan an, ki gen plis krentif Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa sayujannabuhal-atqa' = pi pyetan an ap rete lwen dife a. Egzat."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "moun ki bay nan byen li pou l pirifye tèt li,",
+      "notes": "'Yatazakka' = pou l pirifye tèt li, grandi nan byen ak devan Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'alladhi yu'ti malahu yatazakka' = bay nan byen li pou pirifye tèt li. Egzat."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "san pèsonn pa t fè li okenn favè li ta dwe remèt,",
+      "notes": "Li pa bay pou remèt yon dèt favè bay yon moun; li bay sèlman pou Allah.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa ma li-ahad-in 'indahu min ni'mat-in tujza' byen rann (li pa bay pou remèt yon favè). Egzat."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "men sèlman pou l chèche figi (kontantman) Senyè li a, Sila a ki Pi Wo a.",
+      "notes": "'Wajh Rabbihi' = figi Senyè li; ahl as-sunnah kenbe atribi 'figi' la jan li ye, e sans lan se chèche agreman/kontantman Allah.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'illa-btigha'a wajhi Rabbihil-a'la' = chèche figi Senyè li ki pi wo a. Atribi 'figi' kenbe ak nòt akida apwopriye. Egzat."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Epi anverite, byento l ap byen satisfè.",
+      "notes": "Allah ap ba li sa k ap fè l satisfè nèt (nan Paradi a).",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa la-sawfa yarda' = byento l ap satisfè. Egzat."
+    }
+  ]
+}

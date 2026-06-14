@@ -1,0 +1,67 @@
+{
+  "surah_number": 95,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَٱلتِّينِ وَٱلزَّيْتُونِ",
+      "creole": "Mwen sèmante sou fig frans lan ak oliv la,",
+      "notes": "at-tin = fig (frwi a); az-zaytun = oliv. Yo se sèman; gen tafsir ki wè yo kòm referans a kote, men sans literal frwi yo se opinyon ki pi laj.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَطُورِ سِينِينَ",
+      "creole": "epi sou Mòn Sinai a,",
+      "notes": "Tur Sinin = Mòn Sinai (kote Allah te pale ak Mouza).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+      "creole": "epi sou vil sa a ki an sekirite a,",
+      "notes": "\"al-balad al-amin\" = vil ki an sekirite a, ki vle di Lamèk (Makkah).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍۢ",
+      "creole": "Vrèman, Nou kreye lèzòm nan pi bèl fòm.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "ثُمَّ رَدَدْنَٰهُ أَسْفَلَ سَٰفِلِينَ",
+      "creole": "Apre sa, Nou desann li nan pi ba pami sa ki ba yo.",
+      "notes": "Tafsir varye: (a) tounen nan vyeyès/feblès, (b) tonbe nan Lanfè pou enkredil yo. Sans jeneral 'pi ba a' kenbe toulède posibilite.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۢ",
+      "creole": "Eksepte sa ki kwè e ki fè bon zèv yo: pou yo gen yon rekonpans ki pa janm fini.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ",
+      "creole": "Donk apre sa, kisa ki fè ou demanti Jou Jijman an?",
+      "notes": "ad-din isit la = Jou Jijman / rekonpans la. \"yukadhdhibuka\" ka adrese lèzòm an jeneral.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+      "creole": "Èske Allah se pa Jij ki pi jis pami tout jij yo?",
+      "notes": "\"ahkam al-hakimin\" = pi saj/pi jis nan tout jij yo.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

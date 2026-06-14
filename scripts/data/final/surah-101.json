@@ -1,0 +1,104 @@
+{
+  "surah_number": 101,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Gwo Frap la!",
+      "notes": "'Al-Qaari'a' = yon non pou Jou Rezirèksyon an, ki frape kè yo ak gwo laperèz.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Meaning is standard (the Striking Calamity = Day of Resurrection), not contested; removed the draft flag. 'Gwo Frap la' is an acceptable rendering."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Kisa Gwo Frap la ye?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Ma al-qaari'a' = What is the Striking Calamity. Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Epi kisa ki fè ou konnen kisa Gwo Frap la ye?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Wa ma adraka ma al-qaari'a' = And what can make you know... Accurate."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Se jou kote moun yo ap tankou ti papiyon ki gaye toupatou,",
+      "notes": "'Al-farash al-mabthuth' = ti bèt zèl (mit/papiyon) ki vole an dezòd toupatou.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Simile of scattered moths. Accurate."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "epi mòn yo ap tankou lenn mouton ki dechèpiye, ki vole nan van.",
+      "notes": "'Al-'ihn al-manfush' = lenn ki dechèpiye, lejè.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Fixed typo 'moutón'->'mouton' and replaced 'kòde' (carding) with the clearer 'dechèpiye' (fluffed/teased apart), which is what 'manfush' means."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Konsa, pou moun ki balans bon zèv li yo lou,",
+      "notes": "'Mawazin' = balans kote zèv yo peze nan Jou Jijman an.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Man thaqulat mawazinuhu' = whose scales are heavy. Accurate."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "li menm l ap nan yon vi ki fè kè kontan.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Fi 'ishatin radiya' = a pleasing life. Accurate."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Men pou moun ki balans bon zèv li yo lejè,",
+      "notes": "Balans bon zèv li yo lejè (zèv li yo pa konte anpil).",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Added 'bon zèv' to parallel ayah 6 ('whose scales are light'), making the contrast explicit and consistent."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "kote l ap rete se yon twou san fon [nan Lanfè].",
+      "notes": "'Ummuhu hawiya' literalman 'manman li se Hawiya'; egzejèt yo eksplike: kote l ap rete se Hawiya, yon non pou Lanfè (twou pwofon kote y ap voye l tonbe).",
+      "confidence": 0.78,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Changed 'kay li' to 'kote l ap rete' (clearer for the metaphor). Idiom 'his mother is Hawiya' is hard to render literally; kept the established interpretive sense and preserved the flag for the imam."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Epi kisa ki fè ou konnen kisa li ye?",
+      "notes": "'Hiyah' = li menm (Hawiya, kote sa a).",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Wa ma adraka ma hiyah' = And what can make you know what it is. Accurate."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Se yon dife k ap boule cho anpil.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Narun hamiya' = an intensely hot Fire. Accurate."
+    }
+  ]
+}

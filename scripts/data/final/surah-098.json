@@ -1,0 +1,77 @@
+{
+  "surah_number": 98,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Moun ki pa kwè yo, ni pami Moun Liv la (Jwif ak Kretyen) ni pami moun k ap asosye lòt bagay ak Allah yo, pa t ap kite (move chemen yo) toutotan prèv klè a pa t rive jwenn yo,",
+      "notes": "Ahl al-Kitab = Moun Liv la (Jwif/Kretyen). al-mushrikin = moun k ap fè chirik. al-bayyina = prèv klè a (Pwofèt la / Koran an).",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "munfakkin = pa t ap separe/kite (eta yo). Rann byen ak glòs. Konsève."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "yon Mesaje ki soti nan Allah k ap resite paj ki pwòp (pirifye),",
+      "notes": "suhuf mutahhara = paj/ekriti ki pirifye, ki vle di vèsè Koran an.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Te chanje \"(san fòt)\" an \"(pirifye)\" — mutahhara = pirifye/pwòp espirityèlman, pa egzakteman \"san fòt\". Pi fidèl."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "kote ki gen ekriti dwat e jis.",
+      "notes": "kutub qayyima = lòd/ekriti ki dwat, kòrèk e fèm.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "fiha kutubun qayyima. Rann byen. Konsève."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Epi sa ki te resevwa Liv la pa t divize ant yo eksepte apre prèv klè a te fin rive jwenn yo.",
+      "notes": "Divizyon an te vini apre prèv la rive — se pa yon eskiz.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "wa ma tafarraqa... illa min ba'di ma ja'at-hum al-bayyina. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Epi yo pa t resevwa lòt lòd pase pou yo adore Allah ak tout senserite, dedye relijyon an sèlman pou Li, kòm moun ki dwat (hunafa), epi pou yo etabli lapriyè (Salat) e bay zakat (charite obligatwa). Se sa ki relijyon ki dwat la.",
+      "notes": "hunafa = moun ki vire kite chirik pou monoteyis pi; din al-qayyima = relijyon dwat/kòrèk la.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Tout eleman prezan: ikhlas, hunafa, salat, zakat, din al-qayyima. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Vrèman, moun ki pa kwè yo, pami Moun Liv la ak moun k ap fè chirik yo, ap nan Dife Lanfè a, y ap rete la pou toutan. Se yo menm ki pi move nan tout kreyati yo.",
+      "notes": "sharr al-bariyya = pi move nan tout kreyati yo.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "khalidina fiha = rete la pou toutan. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Vrèman, sa ki kwè e ki fè bon zèv yo, se yo menm ki pi bon nan tout kreyati yo.",
+      "notes": "khayr al-bariyya = pi bon nan tout kreyati yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Rekonpans yo bò kote Senyè yo se Jaden Edèn kote dlo larivyè ap koule anba yo; y ap rete la pou tout tan, pou tout letènite. Allah kontan ak yo, e yo kontan ak Li. Sa se pou moun ki gen lakrentif pou Senyè li.",
+      "notes": "Jannat 'Adn = Jaden Edèn (Paradi pèmanan). khashiya = gen lakrentif/respè pwofon.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Tout eleman: jannat 'adn, larivyè, khalidina abada, rida mityèl, khashiya rabbah. Egzat. Konsève."
+    }
+  ]
+}

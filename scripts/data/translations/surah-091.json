@@ -1,0 +1,125 @@
+{
+  "surah_number": 91,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+      "creole": "Mwen sèmante sou solèy la ak sou klète maten li a,",
+      "notes": "'Duhaha' = limyè/chalè solèy la nan kòmansman jounen an.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَٱلْقَمَرِ إِذَا تَلَىٰهَا",
+      "creole": "ak sou lalin lè li swiv li (apre solèy la),",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَٱلنَّهَارِ إِذَا جَلَّىٰهَا",
+      "creole": "ak sou jounen an lè li fè li parèt klè,",
+      "notes": "Pwonon 'ha' la ka refere ak solèy la oswa ak tè a; pifò konprann li kòm jounen an ki fè solèy la (oswa lemonn) parèt aklè.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَٱلَّيْلِ إِذَا يَغْشَىٰهَا",
+      "creole": "ak sou lannwit lè li kouvri li (ak fènwa),",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَٱلسَّمَآءِ وَمَا بَنَىٰهَا",
+      "creole": "ak sou syèl la ak Sila a ki bati li,",
+      "notes": "'Wa ma banaha': 'ma' la pifò konprann kòm 'Sila a ki' (vle di Allah), pa 'sa ki'; gen kèk ki pran l kòm 'ak fason li bati'.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "وَٱلْأَرْضِ وَمَا طَحَىٰهَا",
+      "creole": "ak sou tè a ak Sila a ki ouvri li byen laj,",
+      "notes": "'Tahaha' = louvri/etann li. Menm jan ak vèsè 5, 'ma' refere a Allah ki etann tè a.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "وَنَفْسٍۢ وَمَا سَوَّىٰهَا",
+      "creole": "ak sou yon nanm ak Sila a ki fòme li byen fòme,",
+      "notes": "'Sawwaha' = bay li fòm pafè, ekilibre fakilte li yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا",
+      "creole": "epi Li enspire li (fè li konprann) ni sa ki mal pou li ni sa ki bon pou li (krentif Allah).",
+      "notes": "'Fujur' = dezobeyisans/pechè; 'taqwa' = pyete, krentif Allah. Allah bay nanm nan konesans pou l konnen byen ak mal.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "قَدْ أَفْلَحَ مَن زَكَّىٰهَا",
+      "creole": "Anverite, moun ki pirifye nanm li an reyisi,",
+      "notes": "'Zakkaha' = pirifye/fè l grandi nan byen.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَقَدْ خَابَ مَن دَسَّىٰهَا",
+      "creole": "epi moun ki kòwonpi nanm li an pèdi.",
+      "notes": "'Dassaha' = kache l, fè l rabougri/sal nan peche.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ",
+      "creole": "Pèp Tamoud la te demanti [mesaje a] akoz rebelyon yo,",
+      "notes": "'Bi-taghwaha' = akoz depasman/rebelyon yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا",
+      "creole": "lè pi mechan pami yo te leve (pou touye chamo a).",
+      "notes": "'Ashqaha' = moun ki pi malere/mechan nan yo; se moun ki te koupe jarèt chamo a.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَٰهَا",
+      "creole": "Lè sa a, Mesaje Allah la (Saalih) te di yo: \"Pa manyen chamo Allah la, ni dwa li genyen pou l bwè dlo!\"",
+      "notes": "Mesaje a se Pwofèt Saalih. 'Naqat Allah' = chamèl Allah la, yon siy; 'suqyaha' = pòsyon dlo li dwe genyen.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا",
+      "creole": "Men yo te demanti li epi yo te koupe jarèt chamo a (touye l). Konsa Senyè yo a te kraze yo nèt akoz peche yo, epi Li te fè (pinisyon an) tonbe egal sou yo tout.",
+      "notes": "'Damdama' = kraze/detwi yo nèt. 'Sawwaha' isit la = Li nivle/menm pinisyon an sou yo tout san eksepsyon.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "وَلَا يَخَافُ عُقْبَٰهَا",
+      "creole": "Epi Li [Allah] pa pè okenn konsekans sou sa.",
+      "notes": "Pwonon sijè a pifò konprann kòm Allah: Li pa pè okenn rezilta paske Li jis nan tout sa Li fè. Kèk konprann pwonon an kòm 'moun ki te fè krim nan'.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import {
   LayoutDashboard,
   BookOpen,
+  BookText,
   ListChecks,
   Sparkles,
   CheckCircle2,
@@ -27,6 +28,7 @@ type NavItem = {
 
 const items: NavItem[] = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
+  { href: "/read", label: "Read Qur'an", icon: BookText },
   { href: "/import", label: "Imam Import", icon: Upload },
   { href: "/surahs", label: "Surahs", icon: BookOpen },
   { href: "/review-queue", label: "Review Queue", icon: ListChecks },

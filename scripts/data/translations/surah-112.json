@@ -1,0 +1,37 @@
+{
+  "surah_number": 112,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "creole": "Di: \"Li menm, Allah, se Youn sèl (Inik).",
+      "notes": "'Ahad' = One, absolutely unique, indivisible.",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+      "creole": "Allah, Sila a tout bagay depann de Li, men ki pa bezwen anyen (As-Samad).",
+      "notes": "'As-Samad' is hard to render in one word: the Eternal, Self-Sufficient Master whom all need and who needs none. Kept Arabic term with gloss; imam may refine the phrasing.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "creole": "Li pa fè pitit, epi yo pa t fè L tou.",
+      "notes": "Affirms Allah neither begets nor is begotten.",
+      "confidence": 0.97,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "creole": "Epi pa gen anyen ni pèsonn ki egal ak Li.\"",
+      "notes": "'Kufuwan ahad' = none is comparable/equal to Him.",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    }
+  ]
+}

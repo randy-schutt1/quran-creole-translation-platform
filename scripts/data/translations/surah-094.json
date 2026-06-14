@@ -1,0 +1,63 @@
+{
+  "surah_number": 94,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+      "creole": "Èske Nou pa t ouvri lestomak ou (kè ou) pou ou?",
+      "notes": "\"sharh as-sadr\" = ouvri/elaji pwatrin lan, sa vle di bay rasireman, paye ak limyè lafwa. Adrese bay Pwofèt la.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+      "creole": "Epi Nou retire chay ou sou ou,",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+      "creole": "chay ki te peze do ou anpil la?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+      "creole": "Epi Nou leve repitasyon ou (fè non ou wo)?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "creole": "Donk vrèman, ansanm ak difikilte a gen fasilite.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا",
+      "creole": "Vrèman, ansanm ak difikilte a gen fasilite.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+      "creole": "Donk lè ou fin (ak yon travay), travay di (nan adorasyon).",
+      "notes": "Tafsir: lè ou fin ak obligasyon ou yo (oswa ak lapriyè), fè efò nan adorasyon ak dwa (du'a). Sans la jeneral.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+      "creole": "Epi se nan Senyè ou pou ou dirije anvi ou (espwa ou).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

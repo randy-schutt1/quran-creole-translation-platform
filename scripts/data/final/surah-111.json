@@ -1,0 +1,50 @@
+{
+  "surah_number": 111,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Se pou de men Abou Lahab peri, epi li menm peri tou.",
+      "notes": "'Tabbat' = se pou yo peri / ferenase; dezyèm 'tabba' a deklare reyalite a: li deja kondane.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Retire flag la: sans la fè inanimite nan tafsir (malediksyon + deklarasyon). Tou redui 'se pou li menm peri tou' an 'epi li menm peri tou' pou rann valè deklaratif dezyèm 'tabba' a. Abou Lahab kenbe kòm non pwòp."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Richès li ak sa li te genyen pa t sèvi l anyen.",
+      "notes": "'Ma kasab' = sa li te genyen/akeri.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Sans plat 'richès li ak sa li akeri pa t ede l' byen rann."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Li pral antre nan yon dife k ap flanbe.",
+      "notes": "'Nar dhat lahab' = yon dife ki gen flanm; gen yon jwèt mo ak non 'Lahab' (flanm).",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Ansanm ak madanm li, ki te konn pote bwa dife a.",
+      "notes": "'Hammalat al-hatab' = sila ki pote bwa; tafsir note li te gaye pikan nan chemen Pwofèt la e/oswa li te pote tripotay ('hatab' nan sans figire = medizans). Sans literal rann isit la.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Retire flag la: sans literal 'sila ki pote bwa' a se rann estanda a (Saheeh Intl, Ibn Kathir). Note tafsir la rete pou enfòmasyon imam an, men pa gen kontestasyon sou tradiksyon literal la."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Nan kou li va gen yon kòd ki fèt ak fib palmis byen tòde.",
+      "notes": "'Masad' = kòd an fib palmis byen tòde (kèk tafsir li li kòm yon chenn an fè nan Lanfè). Sans plat: yon kòd an fib tòde.",
+      "confidence": 0.9,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Kenbe flag: 'masad' gen de lekti otantik (kòd fib palmis tòde / chenn an fè nan dife Lanfè). Tradiksyon literal la korèk; imam an ka chwazi mansyone dezyèm sans la."
+    }
+  ]
+}

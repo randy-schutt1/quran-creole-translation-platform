@@ -1,0 +1,32 @@
+{
+  "surah_number": 103,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou tan an,",
+      "notes": "'Al-'asr' = tan/laj. Gen egzejèt ki di se tan an jeneral, gen lòt ki di se moman apremidi a (lapriyè 'Asr). Sans jeneral 'tan an' pran isit.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Genuine scholarly difference on the referent of 'al-'asr' (time/age in general vs. the late-afternoon period). Mainstream 'time' sense kept; flag preserved for the imam."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "anverite, lèzòm nan pèt,",
+      "notes": "'Khusr' = pèt, ruin.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Inna al-insana la-fi khusr' = mankind is in loss. Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "eksepte moun ki kwè yo, ki fè bon zèv, ki konseye youn lòt pou verite a, epi ki konseye youn lòt pou pasyans.",
+      "notes": "'Tawasaw bil-haqq' = ankouraje youn lòt nan verite; 'tawasaw bis-sabr' = ankouraje youn lòt nan pasyans/andirans.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "All four clauses (believe, do righteous deeds, enjoin truth, enjoin patience) present and accurate."
+    }
+  ]
+}

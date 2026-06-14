@@ -1,0 +1,373 @@
+{
+  "surah_number": 79,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَٱلنَّٰزِعَٰتِ غَرْقًۭا",
+      "creole": "Mwen sèmante sou [zanj] ki rache [nanm yo] avèk fòs,",
+      "notes": "\"An-nazi'at gharqa\" — pifò mufasir (Ibn Kathir) wè li kòm zanj k ap rache nanm moun ki pa kwè yo avèk vyolans. Mwen flage paske premye senk vèsè yo gen plizyè entèpretasyon (zanj, zetwal, elatriye).",
+      "confidence": 0.75,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَٱلنَّٰشِطَٰتِ نَشْطًۭا",
+      "creole": "ak [zanj] ki retire [nanm kwayan yo] avèk dousè,",
+      "notes": "\"An-nashitat nashta\" = ki retire avèk fasilite/dousè (nanm kwayan yo). Menm seri sèman an, entèpretasyon diskite — gade flag vèsè 1.",
+      "confidence": 0.75,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَٱلسَّٰبِحَٰتِ سَبْحًۭا",
+      "creole": "ak [zanj] k ap glise [nan syèl la] avèk vitès,",
+      "notes": "\"As-sabihat sabha\" = k ap naje/glise avèk vitès. Entèpretasyon diskite — gade flag vèsè 1.",
+      "confidence": 0.75,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "فَٱلسَّٰبِقَٰتِ سَبْقًۭا",
+      "creole": "epi [zanj] ki kouri pi devan [pou egzekite lòd Allah],",
+      "notes": "\"As-sabiqat sabqa\" = ki devanse/kouri pi vit. Entèpretasyon diskite — gade flag vèsè 1.",
+      "confidence": 0.75,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "فَٱلْمُدَبِّرَٰتِ أَمْرًۭا",
+      "creole": "epi [zanj] k ap egzekite lòd [Allah ba yo].",
+      "notes": "\"Al-mudabbirat amra\" = ki ranje/jere zafè dapre lòd Allah. Entèpretasyon diskite — gade flag vèsè 1.",
+      "confidence": 0.76,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "يَوْمَ تَرْجُفُ ٱلرَّاجِفَةُ",
+      "creole": "Jou premye souf twonpèt la ap fè tè a tranble,",
+      "notes": "\"Ar-rajifa\" = premye soufle twonpèt la ki sekwe tout bagay.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "تَتْبَعُهَا ٱلرَّادِفَةُ",
+      "creole": "epi dezyèm souf la ap swiv li,",
+      "notes": "\"Ar-radifa\" = dezyèm soufle a (rezirèksyon an).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "قُلُوبٌۭ يَوْمَئِذٍۢ وَاجِفَةٌ",
+      "creole": "kè yo, jou sa a, ap bat ak gwo laperèz,",
+      "notes": "\"Wajifa\" = k ap tranble/palpite ak laperèz.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "أَبْصَٰرُهَا خَٰشِعَةٌۭ",
+      "creole": "je yo ap bese, plen imilyasyon.",
+      "notes": "\"Khashi'a\" = bese, imilye, ki gen krentif.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "يَقُولُونَ أَءِنَّا لَمَرْدُودُونَ فِى ٱلْحَافِرَةِ",
+      "creole": "Y ap di: \"Èske vrèman y ap remete nou nan eta nou te ye anvan an?\"",
+      "notes": "\"Al-hafira\" = eta orijinal la / lavi anvan lanmò; kèk wè li kòm tonm lan. Mwen flage paske \"hafira\" gen plizyè sans nan tafsir.",
+      "confidence": 0.79,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "أَءِذَا كُنَّا عِظَٰمًۭا نَّخِرَةًۭ",
+      "creole": "\"Menm lè nou fin tounen zo ki pouri kraze?\"",
+      "notes": "\"Izaman nakhira\" = zo ki vye, pouri, kraze.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "قَالُوا۟ تِلْكَ إِذًۭا كَرَّةٌ خَاسِرَةٌۭ",
+      "creole": "Yo di: \"Si se konsa, retou sa a t ap yon retou pèdan!\"",
+      "notes": "\"Karratun khasira\" = yon retou ki nan pèt (yo di sa avèk moke).",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "فَإِنَّمَا هِىَ زَجْرَةٌۭ وَٰحِدَةٌۭ",
+      "creole": "An reyalite, se yon sèl gwo kriye [souf twonpèt la],",
+      "notes": "\"Zajratun wahida\" = yon sèl rèl/kòmandman (dezyèm souf twonpèt la).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "فَإِذَا هُم بِٱلسَّاهِرَةِ",
+      "creole": "epi vwala, yo tout ap kanpe sou sifas tè a [vivan].",
+      "notes": "\"As-sahira\" = sifas tè a (kote moun yo ap leve apre rezirèksyon).",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "هَلْ أَتَىٰكَ حَدِيثُ مُوسَىٰٓ",
+      "creole": "Èske istwa Mouza rive jwenn ou?",
+      "notes": "Mouza = Pwofèt Moyiz.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "إِذْ نَادَىٰهُ رَبُّهُۥ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًى",
+      "creole": "Lè Senyè li te rele l nan vale sakre Towa a:",
+      "notes": "\"Tuwa\" = non vale sakre a (Towa).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "ٱذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ",
+      "creole": "\"Ale jwenn Farawon, paske li depase tout limit.\"",
+      "notes": "Farawon = Fir'awn; \"tagha\" = li te rebèl, li te pase tout limit.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "فَقُلْ هَل لَّكَ إِلَىٰٓ أَن تَزَكَّىٰ",
+      "creole": "\"Epi di l: Èske ou ta renmen pirifye tèt ou [soti nan move chemen]?",
+      "notes": "\"Tazakka\" = pirifye/netwaye tèt ou (espirityèlman).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "وَأَهْدِيَكَ إِلَىٰ رَبِّكَ فَتَخْشَىٰ",
+      "creole": "Epi mwen va gide ou vè Senyè ou, pou ou ka gen krentif pou Li?\"",
+      "notes": "\"Takhsha\" = ou va gen krentif/respè pou Allah.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "فَأَرَىٰهُ ٱلْءَايَةَ ٱلْكُبْرَىٰ",
+      "creole": "Epi li te montre l gwo siy la.",
+      "notes": "\"Al-ayat al-kubra\" = pi gwo siy la (mirak Mouza yo, tankou baton an).",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "arabic": "فَكَذَّبَ وَعَصَىٰ",
+      "creole": "Men li te demanti epi li te dezobeyi.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "arabic": "ثُمَّ أَدْبَرَ يَسْعَىٰ",
+      "creole": "Apre sa li te vire do l, l ap fè jefò [pou konbat laverite].",
+      "notes": "\"Adbara yas'a\" = li vire do li epi li t ap travay/konplote kont Mouza.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "arabic": "فَحَشَرَ فَنَادَىٰ",
+      "creole": "Li te rasanble [pèp li], epi li te rele [byen fò],",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "arabic": "فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ",
+      "creole": "epi li te di: \"Se mwen menm ki Senyè nou ki pi wo a!\"",
+      "notes": "Farawon te pretann li te dye pi wo a — yon blasfèm.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "arabic": "فَأَخَذَهُ ٱللَّهُ نَكَالَ ٱلْءَاخِرَةِ وَٱلْأُولَىٰٓ",
+      "creole": "Konsa Allah te sezi l ak yon pinisyon egzanplè, ni nan lavi k ap vini an ni nan lavi sa a.",
+      "notes": "\"Nakal al-akhira wal-ula\" = pinisyon egzanplè nan ladelà ak nan mond sa a.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "arabic": "إِنَّ فِى ذَٰلِكَ لَعِبْرَةًۭ لِّمَن يَخْشَىٰٓ",
+      "creole": "Anverite, nan sa gen yon leson pou moun ki gen krentif [pou Allah].",
+      "notes": "\"Ibra\" = leson/avètisman.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "arabic": "ءَأَنتُمْ أَشَدُّ خَلْقًا أَمِ ٱلسَّمَآءُ ۚ بَنَىٰهَا",
+      "creole": "Èske se nou ki pi difisil pou kreye, oswa syèl la? Se Li menm ki bati l.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "arabic": "رَفَعَ سَمْكَهَا فَسَوَّىٰهَا",
+      "creole": "Li te leve wotè li byen wo, epi li te ranje l byen kòrèk.",
+      "notes": "\"Samk\" = wotè/twati; \"sawwaha\" = li te fè l pafè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "arabic": "وَأَغْطَشَ لَيْلَهَا وَأَخْرَجَ ضُحَىٰهَا",
+      "creole": "Li te fè lannwit li fè nwa, epi li te fè limyè lajounen li parèt.",
+      "notes": "\"Aghtasha\" = li fè fènwa; \"duha\" = klète maten/lajounen.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "arabic": "وَٱلْأَرْضَ بَعْدَ ذَٰلِكَ دَحَىٰهَآ",
+      "creole": "Epi tè a, apre sa, Li te etann li [pou fè l bon pou viv].",
+      "notes": "\"Dahaha\" = li etann/ranje tè a (pou li ka pwodui).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "arabic": "أَخْرَجَ مِنْهَا مَآءَهَا وَمَرْعَىٰهَا",
+      "creole": "Li te fè soti ladan l dlo li ak patiraj li.",
+      "notes": "\"Mar'a\" = patiraj/zèb pou bèt yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "arabic": "وَٱلْجِبَالَ أَرْسَىٰهَا",
+      "creole": "Epi mòn yo, Li te plante yo fèm [nan plas yo].",
+      "notes": "\"Arsaha\" = li fikse/plante yo solid.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "arabic": "مَتَٰعًۭا لَّكُمْ وَلِأَنْعَٰمِكُمْ",
+      "creole": "Tou sa kòm yon pwovizyon pou nou ak pou bèt nou yo.",
+      "notes": "\"Mata\" = pwovizyon/sa ki itil; \"an'am\" = bèt domestik (mouton, bèf, kabrit, chamo).",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 34,
+      "arabic": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلْكُبْرَىٰ",
+      "creole": "Donk, lè Gwo Katastwòf la ap rive,",
+      "notes": "\"At-tammat al-kubra\" = pi gwo malè a / katastwòf ki kouvri tout bagay (Jou Rezirèksyon an).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "arabic": "يَوْمَ يَتَذَكَّرُ ٱلْإِنسَٰنُ مَا سَعَىٰ",
+      "creole": "jou lòm ap sonje tout sa l te fè,",
+      "notes": "\"Ma sa'a\" = sa li te travay/fè (aksyon l yo).",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "arabic": "وَبُرِّزَتِ ٱلْجَحِيمُ لِمَن يَرَىٰ",
+      "creole": "epi Dife Lanfè a ap parèt aklè pou tout moun ki ka wè.",
+      "notes": "\"Al-jahim\" = Dife Lanfè a ki byen anflame.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "arabic": "فَأَمَّا مَن طَغَىٰ",
+      "creole": "Konsa, pou sila a ki te depase tout limit,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 38,
+      "arabic": "وَءَاثَرَ ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+      "creole": "epi ki te pito lavi sou tè sa a,",
+      "notes": "\"Al-hayat ad-dunya\" = lavi mondèn / lavi sou tè sa a.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "arabic": "فَإِنَّ ٱلْجَحِيمَ هِىَ ٱلْمَأْوَىٰ",
+      "creole": "anverite, se Dife Lanfè a k ap kote l rete a.",
+      "notes": "\"Al-ma'wa\" = kote pou rete/refij.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 40,
+      "arabic": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِۦ وَنَهَى ٱلنَّفْسَ عَنِ ٱلْهَوَىٰ",
+      "creole": "Men pou sila a ki te gen krentif lè l ap kanpe devan Senyè li, epi ki te anpeche tèt li swiv move dezi,",
+      "notes": "\"Maqam Rabbih\" = kanpe devan Senyè a (pou jijman); \"al-hawa\" = move dezi/pasyon.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 41,
+      "arabic": "فَإِنَّ ٱلْجَنَّةَ هِىَ ٱلْمَأْوَىٰ",
+      "creole": "anverite, se Paradi a k ap kote l rete a.",
+      "notes": "Janna = Paradi.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 42,
+      "arabic": "يَسْـَٔلُونَكَ عَنِ ٱلسَّاعَةِ أَيَّانَ مُرْسَىٰهَا",
+      "creole": "Y ap mande ou sou Lè a [Jou Jijman an]: kilè l ap rive?",
+      "notes": "\"As-sa'a\" = Lè a (Jou Rezirèksyon an / Lè dènye).",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 43,
+      "arabic": "فِيمَ أَنتَ مِن ذِكْرَىٰهَآ",
+      "creole": "Ki jan ou menm [O Pwofèt] ta ka konnen lè pou pale sou li?",
+      "notes": "Sans lan: konesans Lè a se pa nan men Pwofèt la; sèlman Allah konnen. Tradiksyon literal la mande yon ti klèsisman; mwen flage pou imam verifye fòmilasyon an.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 44,
+      "arabic": "إِلَىٰ رَبِّكَ مُنتَهَىٰهَآ",
+      "creole": "Se nan men Senyè ou sèlman konesans final li ye.",
+      "notes": "\"Muntahaha\" = limit/destinasyon final konesans li — sèlman Allah konnen kilè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "arabic": "إِنَّمَآ أَنتَ مُنذِرُ مَن يَخْشَىٰهَا",
+      "creole": "Ou se sèlman yon moun k ap avèti sila yo ki gen krentif pou li.",
+      "notes": "\"Munzir\" = sila k ap bay avètisman.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 46,
+      "arabic": "كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوٓا۟ إِلَّا عَشِيَّةً أَوْ ضُحَىٰهَا",
+      "creole": "Jou y ap wè l la, l ap sanble pou yo te rete [sou tè a] sèlman yon aswè oswa yon maten.",
+      "notes": "Sans lan: lavi mond sa a ap sanble byen kout jou sa a — sèlman yon apremidi oswa yon maten.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    }
+  ]
+}

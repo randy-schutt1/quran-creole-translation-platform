@@ -1,0 +1,157 @@
+{
+  "surah_number": 87,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى",
+      "creole": "Glorifye non Senyè ou a, Sila ki Pi Wo a,",
+      "notes": "\"Al-A'la\" = Sila ki Pi Wo a (atribi Allah).",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "ٱلَّذِى خَلَقَ فَسَوَّىٰ",
+      "creole": "Sila ki kreye epi ki bay fòm pafè,",
+      "notes": "\"Sawwa\" = bay yon fòm konplè, byen pwopòsyone.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَٱلَّذِى قَدَّرَ فَهَدَىٰ",
+      "creole": "Sila ki fikse mezi (destine) tout bagay epi ki gide,",
+      "notes": "\"Qaddara fa-hada\" = Li detèmine/mezire chak bagay epi Li gide l nan wòl li.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ",
+      "creole": "Sila ki fè zèb (patiraj) la pouse,",
+      "notes": "\"Al-mar'a\" = patiraj / zèb bèt yo manje.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "فَجَعَلَهُۥ غُثَآءً أَحْوَىٰ",
+      "creole": "epi ki fè l tounen fatra sèk ki nwasi.",
+      "notes": "\"Ghutha' ahwa\" = rès plant sèk, nwa/fonse apre li fin fennen.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "سَنُقْرِئُكَ فَلَا تَنسَىٰٓ",
+      "creole": "N ap fè ou li (Kowran an), epi ou p ap bliye l,",
+      "notes": "Adrese a Pwofèt la: Allah ap fè l resite Kowran an pou l pa bliye l.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "إِلَّا مَا شَآءَ ٱللَّهُ ۚ إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَىٰ",
+      "creole": "sof sa Allah vle. Vrèman, Li konnen sa ki di aklè ak sa ki kache.",
+      "notes": "Esepsyon an montre se volonte Allah ki kontwole tout bagay; gen diskisyon sou si gen anyen ki te abwoje, men sans literal la klè.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَنُيَسِّرُكَ لِلْيُسْرَىٰ",
+      "creole": "Epi N ap fè chemen ki pi fasil la fasil pou ou.",
+      "notes": "Allah ap fasilite pou Pwofèt la chemen byen an / relijyon ki fasil la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "فَذَكِّرْ إِن نَّفَعَتِ ٱلذِّكْرَىٰ",
+      "creole": "Donk bay rapèl la, si rapèl la ap itil.",
+      "notes": "\"In nafa'at\" gen diskisyon: kèk di li vle di \"piske rapèl la itil\" (li toujou itil pou kwayan). Mwen flage l pou imam an.",
+      "confidence": 0.78,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "سَيَذَّكَّرُ مَن يَخْشَىٰ",
+      "creole": "Moun ki gen lakrentif pou Allah ap pran konsèy la.",
+      "notes": "\"Yakhsha\" = gen lakrentif/respè pou Allah.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "وَيَتَجَنَّبُهَا ٱلْأَشْقَى",
+      "creole": "Men, moun ki pi malere a ap evite l (rapèl la),",
+      "notes": "\"Al-ashqa\" = moun ki pi malere/malsen, sa ki pi rebèl.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "ٱلَّذِى يَصْلَى ٱلنَّارَ ٱلْكُبْرَىٰ",
+      "creole": "sila k ap antre boule nan pi gwo Dife a.",
+      "notes": "\"An-Nar al-kubra\" = pi gwo Dife a (Lanfè).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ",
+      "creole": "Apre sa, li p ap mouri ladan l, ni li p ap viv (yon bon vi).",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ",
+      "creole": "Vrèman, moun ki pirifye tèt li (nanm li) reyisi,",
+      "notes": "\"Tazakka\" = pirifye tèt ou (ak lafwa ak bon zèv); gen tafsir ki gen ladan l peye zakat.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "وَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ",
+      "creole": "epi ki sonje non Senyè li a, e ki fè lapriyè (Salat).",
+      "notes": "\"Salla\" = fè lapriyè (Salat). Premye glòz pou tèm nan nan sourat sa a.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "بَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+      "creole": "Men, nou pito (chwazi) lavi sou latè a,",
+      "notes": "\"Ad-dunya\" = lavi sou latè/lavi ki la kounye a.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "وَٱلْءَاخِرَةُ خَيْرٌۭ وَأَبْقَىٰٓ",
+      "creole": "alòske lòt monn nan (Lakhira) pi bon e li dire pou tout tan.",
+      "notes": "\"Al-Akhira\" = lavi nan lòt monn / lapre lanmò.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "إِنَّ هَٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ",
+      "creole": "Vrèman, sa (mesaj sa a) te deja nan premye liv yo,",
+      "notes": "\"As-suhuf al-ula\" = premye liv revelasyon yo (revelasyon ki te vini anvan).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ",
+      "creole": "liv Ibrahim ak Mouza yo.",
+      "notes": "Pwòp non: Ibrahim → Ibrahim; Musa → Mouza (jan gid la mande).",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    }
+  ]
+}
