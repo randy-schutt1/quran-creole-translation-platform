@@ -25,7 +25,7 @@ export default async function SurahsPage({
         subtitle="Browse all 114 surahs of the Holy Qur'an."
       />
 
-      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-[repeat(auto-fit,minmax(160px,1fr))] gap-3">
         <KpiCard label="Surahs"          value={totals.surahs}         icon={BookOpen}      tone="blue" />
         <KpiCard label="Completed"       value={totals.approved}        icon={CheckCircle2}  tone="green" hint="Surahs" />
         <KpiCard label="In Progress"     value={totals.inReview}        icon={Loader2}       tone="blue"  hint="Surahs" />

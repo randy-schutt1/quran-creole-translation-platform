@@ -91,7 +91,7 @@ export default async function DashboardPage() {
       </div>
 
       {/* KPI strip */}
-      <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-8 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-[repeat(auto-fit,minmax(160px,1fr))] gap-3">
         <KpiCard label="Surahs"           value={totals.surahs}         icon={BookOpen}      tone="blue"   hint="Total" />
         <KpiCard label="Approved"         value={totals.approved}        icon={CheckCircle2}  tone="green"  hint="Surahs" />
         <KpiCard label="In Progress"      value={totals.inReview}        icon={Loader2}       tone="blue"   hint="Surahs" />
