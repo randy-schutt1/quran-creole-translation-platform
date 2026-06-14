@@ -1,0 +1,104 @@
+{
+  "surah_number": 93,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou klète maten an,",
+      "notes": "Ad-Duhaa = limyè plen jounen an, fen maten lè solèy la fin leve. \"Mwen sèmante sou\" rann sèman an (waw al-qasam).",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont arab la: ad-duha = klète maten / mitan-maten. Sèman kòrèk. Konsève."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi sou lannwit lan lè li vin trankil e fè nwa,",
+      "notes": "saja = lè lannwit lan vin pòze, kal e fonse.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"saja\" = lè lannwit la vin kal/kouvri ak fènwa. Rann byen. Konsève."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Senyè ou pa abandone ou, ni Li pa rayi ou.",
+      "notes": "Adrese bay Pwofèt la (paix soit sur lui).",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "ma wadda'aka = pa di ou orevwa/pa abandone; ma qala = pa rayi. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Epi vrèman, lavi k ap vini an pi bon pou ou pase lavi sa a.",
+      "notes": "al-akhira = lòt mond lan; al-ula = premye lavi a (lavi terès).",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "al-akhira > al-ula byen rann. Konsève."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Epi byento Senyè ou ap ba ou (anpil) jiskaske ou kontan nèt.",
+      "notes": "al-akhira = lòt mond lan; al-ula = premye lavi a (lavi terès).",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Te ajoute \"(anpil)\" pou klè objè a (yu'tika = Li va ba ou anpil), jan tradiksyon estanda yo fè; sans la pa chanje."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Èske Li pa t jwenn ou òfelen, epi Li ba ou yon kote pou rete (Li pwoteje ou)?",
+      "notes": "fa-awa = bay abri/refij.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Te ajoute glòs \"(Li pwoteje ou)\" pou awa = bay refij/abri; sans pi konplè."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Epi Li jwenn ou pèdi (san konesans gid la), epi Li gide ou?",
+      "notes": "\"daall\" isit la vle di pa t konnen detay revelasyon an / wout la anvan revelasyon; PA peche ni egareman. Tradiksyon byen etabli.",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Konsève flag la: \"daall\" se yon mo sansib teyolojik — li PA vle di Pwofèt la te nan egareman/peche, men li pa t gen konesans detay revelasyon an anvan li te rive. Te ajoute glòs nan tèks la pou evite move konpreyansyon. Imam dwe konfime fòmilasyon final la."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Epi Li jwenn ou nan bezwen, epi Li fè ou gen kont ou.",
+      "notes": "'a'il = pòv/nan bezwen; aghna = anrichi, fè soufi.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Donk, pou òfelen an, pa maltrete l.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Senplifye \"pou sa ki gen rapò ak òfelen an\" an \"pou òfelen an\" — pi natirèl an kreyòl, menm sans."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Epi pou moun k ap mande a, pa rebite l.",
+      "notes": "as-sa'il = moun k ap mande (èd oswa konesans).",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "la tanhar = pa repouse/rele sou li. \"pa rebite l\" kòrèk. Konsève."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Epi pou benediksyon Senyè ou yo, fè konnen yo (pale sou yo).",
+      "notes": "haddith = pale sou, pwoklame.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Reòganize pou klète: \"fè konnen yo (pale sou yo)\" rann haddith pi natirèl. Sans menm."
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "surah_number": 88,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ",
+      "creole": "Èske istwa Sa K ap Anvlope Tout Bagay la (Jou Jijman an) rive jwenn ou?",
+      "notes": "\"Al-Ghashiya\" = katastwòf ki anvlope/kouvri tout moun — yon non pou Jou Jijman an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وُجُوهٌۭ يَوْمَئِذٍ خَٰشِعَةٌ",
+      "creole": "Jou sa a, gen figi k ap bese ak imilyasyon,",
+      "notes": "\"Khashi'a\" isit la = imilye/bese (figi moun ki pa kwè yo).",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "عَامِلَةٌۭ نَّاصِبَةٌۭ",
+      "creole": "k ap travay di e k ap fatige,",
+      "notes": "Yo te travay/peni nan dife a (oswa, dapre kèk tafsir, yo te travay di sou latè san benefis). Mwen bay sans \"travay e fatige nan chatiman an,\" ki se lekti pi kouran an.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "تَصْلَىٰ نَارًا حَامِيَةًۭ",
+      "creole": "y ap boule nan yon dife k ap flanbe cho,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "تُسْقَىٰ مِنْ عَيْنٍ ءَانِيَةٍۢ",
+      "creole": "y ap ba yo bwè nan yon sous dlo k ap bouyi cho anpil.",
+      "notes": "\"'Ayn aniya\" = sous dlo ki rive nan pi gwo chalè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍۢ",
+      "creole": "Yo p ap gen lòt manje pase yon pikan zèb (dari', yon plant ki gen pikan ak anmè).",
+      "notes": "\"Dari'\" = yon kalite plant pikan ki anmè ak pwazon; mwen transliteré l ak yon glòz.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍۢ",
+      "creole": "ki pa angrese yo ni ki pa retire grangou.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وُجُوهٌۭ يَوْمَئِذٍۢ نَّاعِمَةٌۭ",
+      "creole": "Jou sa a, gen lòt figi k ap kontan e nan jwisans,",
+      "notes": "\"Na'ima\" = figi nan kè kontan, byennèt (kwayan yo).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "لِّسَعْيِهَا رَاضِيَةٌۭ",
+      "creole": "ki satisfè ak efò (bon zèv) yo te fè a,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "فِى جَنَّةٍ عَالِيَةٍۢ",
+      "creole": "nan yon Jaden ki wo (Paradi),",
+      "notes": "\"Janna 'aliya\" = Jaden ki wo an pozisyon ak an onè.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "لَّا تَسْمَعُ فِيهَا لَٰغِيَةًۭ",
+      "creole": "kote yo p ap tande okenn pawòl vid (san sans).",
+      "notes": "\"Laghiya\" = pawòl vid, betiz, pawòl ki san valè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "فِيهَا عَيْنٌۭ جَارِيَةٌۭ",
+      "creole": "Ladan l gen yon sous dlo k ap koule,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "فِيهَا سُرُرٌۭ مَّرْفُوعَةٌۭ",
+      "creole": "ladan l gen kabann (chèz long) ki wo,",
+      "notes": "\"Surur marfu'a\" = divan/kabann ki leve wo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "وَأَكْوَابٌۭ مَّوْضُوعَةٌۭ",
+      "creole": "ak gode ki byen ranje (pare pou yo bwè),",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "وَنَمَارِقُ مَصْفُوفَةٌۭ",
+      "creole": "ak zòrye ki aliyen youn bò kote lòt,",
+      "notes": "\"Namariq masfufa\" = kousen/zòrye ranje an liy.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "وَزَرَابِىُّ مَبْثُوثَةٌ",
+      "creole": "ak bèl tapi ki gaye toupatou.",
+      "notes": "\"Zarabiyy mabthutha\" = tapi/kabann ki etann toupatou.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ",
+      "creole": "Èske yo pa gade chamo yo, kijan yo te kreye yo?",
+      "notes": "\"Al-ibil\" = chamo (yo). Gen yon entèpretasyon minoritè ki di \"nyaj,\" men sans \"chamo\" a se sa ki etabli.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ",
+      "creole": "ak syèl la, kijan yo te leve l wo?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ",
+      "creole": "ak mòn yo, kijan yo te plante yo fèm?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ",
+      "creole": "ak tè a, kijan yo te tann li plat?",
+      "notes": "\"Sutihat\" = etann/ranje pou moun ka viv sou li.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "arabic": "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌۭ",
+      "creole": "Donk bay rapèl la; ou se yon moun k ap bay rapèl sèlman.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "arabic": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+      "creole": "Ou pa yon mèt sou yo ki ka fòse yo.",
+      "notes": "\"Musaytir\" = sila ki gen kontwòl/otorite pou kontrenn. Pwofèt la pa la pou fòse moun kwè.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "arabic": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ",
+      "creole": "Men, sila ki vire do epi ki refize kwè,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "arabic": "فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ",
+      "creole": "Allah ap pini l ak pi gwo chatiman an.",
+      "notes": "\"Al-'adhab al-akbar\" = pi gwo chatiman an (chatiman lòt monn nan).",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "arabic": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
+      "creole": "Vrèman, se nan men Nou y ap tounen,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "arabic": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم",
+      "creole": "epi se Nou menm k ap fè kont yo (jije yo).",
+      "notes": "\"Hisab\" = règleman kont / jijman zèv yo.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    }
+  ]
+}

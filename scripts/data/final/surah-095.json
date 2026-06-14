@@ -1,0 +1,77 @@
+{
+  "surah_number": 95,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou fig la (frwi fig la) ak oliv la,",
+      "notes": "at-tin = fig (frwi Mediterane a, PA bannann); az-zaytun = oliv. Yo se sèman.",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "ENPÒTAN: bouyon an te di \"fig frans\" — men an Kreyòl Ayisyen \"fig\"/\"fig frans\" vle di BANNANN, pa frwi fig la (at-tin). Te korije pou \"fig la (frwi fig la)\" pou evite konfizyon ak bannann. Flage pou imam an konfime ki mo lokal ki pi klè pou frwi fig la (petèt \"fig mediterane\" oswa yon glòs)."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi sou Mòn Sinai a,",
+      "notes": "Tur Sinin = Mòn Sinai (kote Allah te pale ak Mouza).",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Tur Sinin = Mòn Sinai. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi sou vil sa a ki an sekirite a,",
+      "notes": "\"al-balad al-amin\" = vil ki an sekirite a, ki vle di Lamèk (Makkah).",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "al-balad al-amin = vil ki an sekirite (Makkah). Egzat. Konsève."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Vrèman, Nou kreye lèzòm nan pi bèl fòm.",
+      "notes": "ahsani taqwim = pi bon fòm/estrikti.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "fi ahsani taqwim = nan pi bèl fòm. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Apre sa, Nou desann li nan pi ba pami sa ki ba yo.",
+      "notes": "Tafsir varye: (a) tounen nan vyeyès/feblès, (b) tonbe nan Lanfè pou enkredil yo. Sans jeneral 'pi ba a' kenbe toulède posibilite.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Konsève flag la: \"asfala safilin\" gen de entèpretasyon prensipal (retounen nan vyeyès feblès, OSWA pi ba nan Lanfè). Tradiksyon jeneral byen chwazi pou kenbe toulède. Imam dwe deside si li vle presize."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Eksepte sa ki kwè e ki fè bon zèv yo: pou yo gen yon rekonpans ki pa janm fini.",
+      "notes": "ajr ghayr mamnun = rekonpans san fen, san repwòch.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Donk apre sa, kisa ki fè ou demanti Jou Jijman an?",
+      "notes": "ad-din isit la = Jou Jijman / rekonpans la.",
+      "confidence": 0.87,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "fama yukadhdhibuka ba'du bid-din = kisa ki fè ou kontinye demanti Jijman/rekonpans la. Rann byen. Konsève."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Èske Allah se pa Jij ki pi jis pami tout jij yo?",
+      "notes": "\"ahkam al-hakimin\" = pi saj/pi jis nan tout jij yo.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    }
+  ]
+}

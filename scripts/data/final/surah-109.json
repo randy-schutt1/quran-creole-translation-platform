@@ -1,0 +1,59 @@
+{
+  "surah_number": 109,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Di: \"O nou menm moun ki pa kwè yo,",
+      "notes": "Lòd \"Qul\" (Di) byen rann. Adrès dirèk bay enkredil yo.",
+      "confidence": 0.97,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la: \"Qul ya ayyuhal-kafirun\" — egzak."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Mwen pa adore sa nou adore a,",
+      "notes": "'Adore' = fè ibada.",
+      "confidence": 0.97,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi nou menm, nou pa adore sa mwen adore a,",
+      "notes": "",
+      "confidence": 0.96,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "epi mwen menm, mwen p ap janm adore sa nou te konn adore a,",
+      "notes": "Vèb 'abadtum' nan tan pase; 'te konn adore' kenbe sans pase a.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Bon: rann 'wala ana 'abidun ma 'abadtum' avèk nyans pase a. Konfòm ak tafsir."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "epi nou menm, nou pa adore sa mwen adore a.",
+      "notes": "Repetisyon pou ranfòsman selon tafsir tradisyonèl.",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Pou nou, relijyon (din) pa nou; epi pou mwen, relijyon pa mwen.\"",
+      "notes": "'Din' la = relijyon / chemen lavi; glose yon fwa kòm 'relijyon (din)'.",
+      "confidence": 0.96,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    }
+  ]
+}

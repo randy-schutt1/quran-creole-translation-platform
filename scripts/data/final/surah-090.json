@@ -1,0 +1,185 @@
+{
+  "surah_number": 90,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou vil sa a (Lameka),",
+      "notes": "'La uqsimu' isit la se yon fason ranfòse sèman an, pa yon negasyon; pifò tradiksyon rann li kòm 'Mwen sèmante'. Vil la se Lameka.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'la uqsimu' byen rann kòm sèman ranfòse (pa negasyon), konsistan ak entèpretasyon majoritè. Egzat."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi ou menm [Pwofèt la] ou abite tout bon nan vil sa a —",
+      "notes": "'Hill' gen plizyè sans: ou rete la lib, oswa (selon tafsir) gen yon moman vil sakre a t ap pèmèt pou ou. Mwen kenbe sans 'ou abite/ou lib ladan l'.",
+      "confidence": 0.8,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "'wa anta hillun' gen plizyè sans (ou rete lib la / vil la pral pèmèt pou ou). Kenbe flag pou imam an deside."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "ak sou yon paran ak sa li fè pitit,",
+      "notes": "'Walid wa ma walad' = yon paran ak sa li bay nesans. Kèk konprann li espesyalman kòm Adan ak desandans li; sans jeneral la sifi.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'walid wa ma walad' = paran ak sa li fè pitit. Egzat; sans jeneral apwopriye."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Anverite, Nou kreye lèzòm nan mitan fatig ak difikilte.",
+      "notes": "'Kabad' = traka, soufrans, lit. Lavi lèzòm plen ak eprèv depi nan vant.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'khalaqna al-insana fi kabad' = kreye lèzòm nan difikilte. Egzat."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Èske li panse pèsonn p ap janm gen pouvwa sou li?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'a-yahsabu an lan yaqdira 'alayhi ahad' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "L ap di: \"Mwen depanse yon gwo pakèt lajan.\"",
+      "notes": "'Mal-an lubad-an' = anpil lajan anpile. Vante tèt sou sa l depanse (souvan nan move chemen).",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'ahlaktu mal-an lubada' = depanse yon gwo pakèt lajan. Egzat."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Èske li panse pèsonn pa t wè li?",
+      "notes": "Vle di Allah wè tout sa l fè ak tout sa l depanse.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'a-yahsabu an lam yarahu ahad' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Èske Nou pa ba li de je,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'alam naj'al lahu 'aynayn' = de je. Egzat."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "yon lang ak de po bouch?",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'lisan-an wa shafatayn' = yon lang ak de po bouch (lèv). Egzat."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Epi Nou montre li de chemen yo (chemen byen an ak chemen mal la)?",
+      "notes": "'An-najdayn' = de wout ki klè; tafsir esplike yo kòm chemen byen ak chemen mal.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'hadaynahu an-najdayn' = montre de chemen yo. Egzat."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Men li pa t pase sou wout ki difisil la (li pa t monte gwo pant lan).",
+      "notes": "'Al-'aqaba' = yon pant rèd/baryè; isit la yon imaj pou efò difisil bon zèv yo mande. Vèsè 12-16 esplike sa l ye.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fala iqtahama al-'aqaba' = li pa t monte pant rèd la. Egzat; imaj byen klarifye."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Epi kisa ki fè ou konnen sa wout difisil la ye?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'wa ma adraka mal-'aqaba' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Se libere yon esklav (delivre yon moun ki nan chenn),",
+      "notes": "'Fakku raqaba' = afranchi/libere yon esklav.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'fakku raqaba' = libere yon esklav. Egzat."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "oswa bay manje nan yon jou grangou,",
+      "notes": "'Yawm dhi masghaba' = jou ki gen grangou rèd/fanmin.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'it'am-un fi yawm-in dhi masghaba' = bay manje nan jou grangou. Egzat."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "yon òfelen ki gen lyen fanmi avè ou,",
+      "notes": "'Dha maqraba' = ki pre nan fanmi, yon òfelen ki fanmi ou.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'yatim-an dha maqraba' = yon òfelen ki fanmi. Egzat."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "oswa yon malere ki kouche atè nan mizè.",
+      "notes": "'Dha matraba' = ki kole atè ak pousyè akoz gwo povrete.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'miskin-an dha matraba' = malere kole atè nan pousyè/mizè. Egzat."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Epitou, li te pami kwayan yo ki konseye youn lòt pou yo pran pasyans, e ki konseye youn lòt pou yo gen mizèrikòd.",
+      "notes": "'Tawasaw bi-s-sabr ... bi-l-marhama' = ankouraje youn lòt nan pasyans ak nan konpasyon.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Tout twa eleman yo (kwè, konseye nan pasyans, konseye nan mizèrikòd) prezan. Egzat."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Se moun sa yo ki se konpayon men dwat la (moun ki beni yo).",
+      "notes": "'Ashab al-maymana' = moun bò dwat la, sa vle di moun ki sove yo, moun benediksyon an.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'ashab al-maymana' = konpayon bò dwat la. Egzat."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Men moun ki pa kwè nan siy Nou yo, se yo menm ki konpayon men gòch la (moun malè a).",
+      "notes": "'Ashab al-mash'ama' = moun bò gòch la, sa vle di moun ki kondane yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'kafaru bi-ayatina ... ashab al-mash'ama' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Sou yo va gen yon Dife ki fèmen sou yo nèt.",
+      "notes": "'Nar-un mu'sada' = yon dife ki fèmen/kadnase sou moun yo, san sòti.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'alayhim nar-un mu'sada' = yon dife fèmen sou yo. Egzat."
+    }
+  ]
+}

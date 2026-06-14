@@ -1,0 +1,183 @@
+"use client";
+
+import { useState } from "react";
+import { cn } from "@/lib/utils";
+import { StatusBadge, type Status } from "@/components/shared/status-badge";
+
+export type ReaderMode = "both" | "arabic" | "creole";
+
+export interface ReaderAyahView {
+  surahNumber: number;
+  ayahNumber: number;
+  arabic: string;
+  creole: string;
+  status: Status;
+}
+
+export interface ReaderGroupView {
+  surahNumber: number;
+  nameArabic: string;
+  nameTransliteration: string;
+  nameEnglish: string;
+  revelationPlace: string | null;
+  ayahCount: number;
+  /** Whether to render a bismillah line above ayah 1 (false for Al-Fatihah & At-Tawbah). */
+  showBismillah: boolean;
+  ayahs: ReaderAyahView[];
+}
+
+const MODES: { value: ReaderMode; label: string }[] = [
+  { value: "both", label: "Toulède" },
+  { value: "arabic", label: "Arab" },
+  { value: "creole", label: "Kreyòl" },
+];
+
+const SIZES: { value: "normal" | "large"; label: string }[] = [
+  { value: "normal", label: "A" },
+  { value: "large", label: "A+" },
+];
+
+export function QuranReader({
+  groups,
+  bismillahArabic,
+  bismillahCreole,
+  showGroupHeaders = false,
+  initialMode = "both",
+}: {
+  groups: ReaderGroupView[];
+  bismillahArabic: string;
+  bismillahCreole: string;
+  /** Show a surah header card before each group (used by the juz / continuous readers). */
+  showGroupHeaders?: boolean;
+  initialMode?: ReaderMode;
+}) {
+  const [mode, setMode] = useState<ReaderMode>(initialMode);
+  const [size, setSize] = useState<"normal" | "large">("normal");
+
+  const showArabic = mode !== "creole";
+  const showCreole = mode !== "arabic";
+
+  return (
+    <div className="space-y-5">
+      {/* Sticky control bar */}
+      <div className="sticky top-0 z-10 -mx-1 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line/70 bg-white/90 px-4 py-2.5 backdrop-blur">
+        <div className="inline-flex items-center gap-1 rounded-lg bg-slate-100 p-1">
+          {MODES.map((m) => (
+            <button
+              key={m.value}
+              onClick={() => setMode(m.value)}
+              className={cn(
+                "rounded-md px-3 py-1.5 text-[13px] font-medium transition-colors",
+                mode === m.value ? "bg-white text-haiti-navy shadow-sm ring-1 ring-line" : "text-muted hover:text-ink",
+              )}
+            >
+              {m.label}
+            </button>
+          ))}
+        </div>
+        <div className="inline-flex items-center gap-1 rounded-lg bg-slate-100 p-1">
+          {SIZES.map((s) => (
+            <button
+              key={s.value}
+              onClick={() => setSize(s.value)}
+              className={cn(
+                "rounded-md px-3 py-1.5 font-medium transition-colors",
+                s.value === "large" ? "text-[15px]" : "text-[12px]",
+                size === s.value ? "bg-white text-haiti-navy shadow-sm ring-1 ring-line" : "text-muted hover:text-ink",
+              )}
+              aria-label={s.value === "large" ? "Larger text" : "Normal text"}
+            >
+              {s.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {groups.map((g) => (
+        <div key={g.surahNumber} className="space-y-3">
+          {showGroupHeaders ? (
+            <div
+              id={`surah-${g.surahNumber}`}
+              className="scroll-mt-20 rounded-xl bg-gradient-to-b from-haiti-blue to-haiti-navy px-5 py-4 text-white shadow-sm"
+            >
+              <div className="flex items-center justify-between gap-3">
+                <div>
+                  <div className="text-[11px] uppercase tracking-wider text-white/60">Sourat {g.surahNumber}</div>
+                  <div className="text-[17px] font-semibold leading-tight">{g.nameTransliteration}</div>
+                  <div className="text-[12px] text-white/70">
+                    {g.nameEnglish}
+                    {g.revelationPlace ? ` · ${g.revelationPlace === "Meccan" ? "Lamèk" : "Lamedin"}` : ""} · {g.ayahCount} vèsè
+                  </div>
+                </div>
+                <div className="arabic text-[28px] leading-none text-gold-soft">{g.nameArabic}</div>
+              </div>
+            </div>
+          ) : null}
+
+          {/* Bismillah line */}
+          {g.showBismillah ? (
+            <div className="rounded-xl border border-line/70 bg-white px-6 py-4 text-center">
+              {showArabic ? (
+                <div className={cn("arabic leading-[2] text-ink", size === "large" ? "text-[30px]" : "text-[24px]")}>
+                  {bismillahArabic}
+                </div>
+              ) : null}
+              {showCreole ? (
+                <div className="mt-1 text-[14px] italic text-muted">
+                  {bismillahCreole || "Nan non Allah, Ki Gen Anpil Mizèrikòd, Ki Plen Mizèrikòd."}
+                </div>
+              ) : null}
+            </div>
+          ) : null}
+
+          {/* Ayahs */}
+          <div className="overflow-hidden rounded-xl border border-line/70 bg-white">
+            {g.ayahs.map((a, i) => {
+              const pending = !a.creole || !a.creole.trim();
+              return (
+                <div
+                  key={a.ayahNumber}
+                  id={`ayah-${a.surahNumber}-${a.ayahNumber}`}
+                  className={cn("scroll-mt-20 px-5 py-4 sm:px-6", i > 0 && "border-t border-line/60")}
+                >
+                  <div className="mb-2 flex items-center justify-between gap-2">
+                    <span className="inline-grid h-7 min-w-7 place-items-center rounded-full bg-gold-soft px-2 text-[12px] font-semibold text-gold-ink ring-1 ring-amber-200">
+                      {a.surahNumber}:{a.ayahNumber}
+                    </span>
+                    <StatusBadge status={a.status} />
+                  </div>
+
+                  {showArabic ? (
+                    <p
+                      dir="rtl"
+                      lang="ar"
+                      className={cn("arabic text-right leading-[2.1] text-ink", size === "large" ? "text-[32px]" : "text-[26px]")}
+                    >
+                      {a.arabic}
+                    </p>
+                  ) : null}
+
+                  {showCreole ? (
+                    pending ? (
+                      <p className={cn("italic text-muted", showArabic && "mt-2")}>Tradiksyon ap vini…</p>
+                    ) : (
+                      <p
+                        className={cn(
+                          "text-ink leading-relaxed",
+                          showArabic && "mt-2",
+                          size === "large" ? "text-[18px]" : "text-[15.5px]",
+                        )}
+                      >
+                        {a.creole}
+                      </p>
+                    )
+                  ) : null}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}

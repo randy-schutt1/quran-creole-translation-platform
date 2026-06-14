@@ -1,0 +1,77 @@
+{
+  "surah_number": 99,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Lè tè a va tranble ak gwo tranbleman pa l la,",
+      "notes": "zilzalaha = tranbleman ki pwòp pa l, terib.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "idha zulzilat al-ardu zilzalaha. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi tè a va jete deyò gwo chay li yo,",
+      "notes": "athqal = chay lou yo, sa vle di mò yo ak trezò ki anba tè a.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "akhrajat al-ardu athqalaha. Rann byen. Konsève."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi lèzòm va di: \"Kisa ki rive l?\"",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "wa qala al-insanu ma laha. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Jou sa a, l ap rakonte nouvèl pa l yo,",
+      "notes": "Tè a temwaye sou tout sa ki te fèt sou li.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "yawma'idhin tuhaddithu akhbaraha. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "paske Senyè ou va enspire l (kòmande l) fè sa.",
+      "notes": "awha laha = revele/enspire/kòmande tè a.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "bi-anna rabbaka awha laha. Rann byen ak glòs. Konsève."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Jou sa a, moun yo va sòti an gwoup separe pou yo ka wè zèv yo (montre yo zèv yo).",
+      "notes": "ashtatan = an gwoup divize/separe. li-yuraw = pou yo montre yo zèv yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "li-yuraw a'malahum se pasif (\"pou yo montre yo zèv yo\"). Te ajoute glòs pou kaptire vwa pasif la; sans pi presi."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Donk, nenpòt moun ki fè menm valè yon ti grenn pousyè byen, l ap wè l.",
+      "notes": "mithqal dharra = pwa yon atòm / pi piti grenn ki genyen.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "fa-man ya'mal mithqala dharratin khayran yarah. Rann idyomatik byen. Konsève."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Epi nenpòt moun ki fè menm valè yon ti grenn pousyè mal, l ap wè l.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "wa man ya'mal mithqala dharratin sharran yarah. Egzat. Konsève."
+    }
+  ]
+}

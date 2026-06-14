@@ -1,0 +1,203 @@
+{
+  "surah_number": 85,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou syèl la ki gen gwo zetwal yo (konstelasyon yo),",
+      "notes": "\"Al-Burooj\" la refere a gwo gwoup zetwal yo (konstelasyon) nan syèl la, jan tafsir tradisyonèl yo eksplike l.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont Arab la. Tradiksyon sèman an egzat; sans \"buruj\" konfòm ak tafsir."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "ak Jou yo te pwomèt la (Jou Jijman an),",
+      "notes": "\"Jou yo te pwomèt la\" se Jou Rezirèksyon/Jijman an.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Al-yawm al-maw'ud = Jou yo te pwomèt la."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "ak yon temwen ak sa ki temwaye sou li,",
+      "notes": "Gen plizyè entèpretasyon sou kiyès \"temwen an\" ak \"sa ki temwaye\" ye (egzanp: Jou Vandredi/Jou Arafa, oswa Pwofèt la ak kominote a). Sans literal jeneral bay; flage pou imam an chwazi.",
+      "confidence": 0.7,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Sans literal \"temwen / sa ki temwaye\" kòrèk. Idantite presi a konteste nan tafsir (shahid/mashhud). Flag draft la kenbe."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Madichon sou mèt twou dife yo (moun ki te fouye gwo twou dife a),",
+      "notes": "\"Qutila\" isit la se yon malediksyon: \"ke yo madichonnen/detwi.\" \"Al-Ukhdood\" se gwo tranche oswa twou yo te fouye epi plen ak dife pou pèsekite kwayan yo.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Qutila\" kòm malediksyon konfòm ak tafsir (Ibn Kathir, al-Tabari). \"Ashab al-ukhdud\" byen rann."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "dife ki te chaje ak bwa pou boule a,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "An-nar dhat al-waqud = Dife ki gen konbistib. Egzat."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "lè yo te chita bò kote l,",
+      "notes": "Yo te chita bò dife a ap gade pèsekisyon an.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. 'alayha = bò/sou kote dife a."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "epi yo te temwen sou sa yo t ap fè kwayan yo.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Yo te asiste/temwaye sa yo t ap fè kwayan yo."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Epi yo pa t rayi yo pou anyen, sof paske yo te kwè nan Allah, Sila ki Pwisan an, Sila ki Diy pou Tout Lwanj la,",
+      "notes": "\"Al-'Aziz al-Hamid\" = Pwisan e Diy pou tout lwanj.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Ma naqamu... illa an yu'minu\" byen rann: sèl rezon yo te pèsekite yo se lafwa yo. Non Allah kenbe."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Sila ki gen pouvwa sou syèl yo ak tè a. Epi Allah temwen sou tout bagay.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Mulk = pouvwa/souverènte; shahid = temwen."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Vrèman, moun ki te pèsekite kwayan gason yo ak kwayan fanm yo, epi ki pa t repanti, y ap gen chatiman Lanfè a, e y ap gen chatiman dife ki boule a.",
+      "notes": "\"Fatanu\" isit la vle di pèsekite/toumante (pou eseye detounen yo nan lafwa). Repanti (tawba) = vire bay Allah.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat e konplè: Jahannam (Lanfè) + al-harik (dife ki boule). Tèm konfòm."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Vrèman, moun ki kwè epi ki fè bon zèv yo, y ap gen Jaden kote dlo larivyè ap koule anba yo. Sa se gwo viktwa a.",
+      "notes": "",
+      "confidence": 0.96,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Jannat / al-anhar / al-fawz al-kabir tout byen rann."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Vrèman, fòs pinisyon Senyè ou a rèd anpil.",
+      "notes": "\"Batsh\" = sezi/frape ak fòs; pinisyon sevè Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Batsh Rabbika la-shadid\" byen rann. Rabb = Senyè konfòm."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Vrèman, se Li menm ki kòmanse kreyasyon an epi ki repete l (fè l tounen ankò).",
+      "notes": "Refere a kreyasyon premye fwa a ak rezirèksyon (refè) a.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Yubdi'u wa yu'id = kòmanse epi refè. Egzat."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Epi se Li menm ki Padon Anpil la, Sila ki Plen Lanmou an.",
+      "notes": "\"Al-Wadud\" = Sila ki renmen sèvitè L yo / plen afeksyon.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Al-Ghafur al-Wadud byen rann."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Mèt Twòn nan, Sila ki Glorye a.",
+      "notes": "\"Al-Majid\" (sou lekti rafa) kalifye Allah: Sila ki Glorye/Onorab. Genyen yon lòt lekti (jarr) ki kalifye Twòn nan.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Lekti rafʿ (al-Majidu kalifye Allah) se sa ki pi kouran; nòt la byen note lòt qira'a a. Kòrèk."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Li fè tout sa Li vle.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fa''al lima yurid = Li fè tout sa Li vle. Egzat."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Èske istwa lame yo rive jwenn ou?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Hadith al-junud = istwa lame yo. Egzat."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Farawon ak Tamoud?",
+      "notes": "Pwòp non transliteré: Fir'awn → Farawon; Thamud → Tamoud.",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Transliterasyon konfòm ak gid la (Farawon, Tamoud)."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Men, moun ki pa kwè yo kontinye ap demanti (laverite).",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Bal alladhina kafaru fi takdhib = yo plonje nan demanti. Egzat; tèm \"moun ki pa kwè\" konfòm."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Epi Allah, dèyè yo, anvlope yo nèt (li gen yo nan men L).",
+      "notes": "\"Muhit\" = Allah antoure/anvlope yo konplètman; yo pa ka chape.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Min wara'ihim muhit byen rann. Egzat."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Okontrè, sa se yon Kowran ki glorye,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Qur'an majid = Kowran glorye. Egzat."
+    },
+    {
+      "ayah_number": 22,
+      "creole": "ki nan yon Tablo byen pwoteje (Lawh al-Mahfuz).",
+      "notes": "\"Lawh al-Mahfuz\" = Tablo Pwoteje a, kote tout bagay ekri.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fi lawh mahfuz byen rann ak glòz transliteré. Egzat."
+    }
+  ]
+}

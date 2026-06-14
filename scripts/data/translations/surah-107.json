@@ -1,0 +1,61 @@
+{
+  "surah_number": 107,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+      "creole": "Èske ou wè moun ki demanti Jou Jijman an?",
+      "notes": "'Ad-din' isit la = relijyon/Jou Jijman/rekonpans. Pifò egzejèt di se Jou Jijman/rekonpans la. Mwen swiv sans sa a.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+      "creole": "Enben, se moun sa a ki repouse timoun òfelen an ak mechanste,",
+      "notes": "'Yadu'u al-yatim' = pouse/rejte òfelen an ak brital.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+      "creole": "epi ki pa ankouraje [moun] bay malere a manje.",
+      "notes": "'Al-miskin' = moun pòv ki nan gwo bezwen.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "فَوَيْلٌۭ لِّلْمُصَلِّينَ",
+      "creole": "Konsa, malè pou moun k ap fè lapriyè (Salat) yo,",
+      "notes": "Atansyon: malè a vize moun ki fè lapriyè ak negliyans/ipokrizi, jan ayah 5-7 yo eksplike — pa lapriyè an jeneral.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+      "creole": "sa yo ki neglije lapriyè yo [yo pa pran l oserye],",
+      "notes": "'Sahun 'an salatihim' = moun ki neglije lapriyè yo, ki kite l pase oswa ki pa pran l oserye — pa senpleman distraksyon pasajè.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+      "creole": "sa yo k ap fè parad pou moun wè yo [san sinserite],",
+      "notes": "'Yura'un' = fè zèv pou moun wè (ipokrizi, riya).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+      "creole": "epi ki refize bay ti èd ak ti zouti chak jou yo.",
+      "notes": "'Al-ma'un' = ti bagay itil moun pataje nòmalman (zouti, asistans, dlo, sèl); kèk egzejèt enkli zakat ladan. Sans ki pi laj nan tafsir la.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    }
+  ]
+}

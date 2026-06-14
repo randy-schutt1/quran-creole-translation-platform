@@ -1,0 +1,50 @@
+{
+  "surah_number": 97,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Vrèman, Nou fè l (Koran an) desann nan Nwit Pouvwa a (Laylat al-Qadr).",
+      "notes": "Laylat al-Qadr = Nwit Desten/Pouvwa a. Kenbe non an ak yon glòs.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "inna anzalnahu fi laylati al-qadr. Pwonon \"hu\" = Koran an, byen klere. Konsève."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Epi kisa ki fè ou konnen sa Nwit Pouvwa a ye?",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "wa ma adraka ma laylatu al-qadr. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Nwit Pouvwa a pi bon pase mil mwa.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "khayrun min alfi shahr. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Zanj yo ak Lespri a (Jibril) desann ladan l, ak pèmisyon Senyè yo, pou chak afè ki dekrete.",
+      "notes": "ar-Ruh = Jibril selon majorite tafsir. \"min kulli amr\" = pou chak afè dekrete.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Klarifye \"min kulli amr\": chanje \"ak chak lòd\" an \"pou chak afè ki dekrete\" — pi pre sans tafsir la (chak desizyon/afè ki fikse pou ane a)."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Li se lapè nèt, jiska leve bajou a.",
+      "notes": "matla' al-fajr = lè bajou a kase / leve granmaten.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "salamun hiya hatta matla'i al-fajr. Egzat. Konsève."
+    }
+  ]
+}

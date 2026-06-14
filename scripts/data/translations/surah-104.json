@@ -1,0 +1,77 @@
+{
+  "surah_number": 104,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَيْلٌۭ لِّكُلِّ هُمَزَةٍۢ لُّمَزَةٍ",
+      "creole": "Malè pou tout moun ki renmen pale moun mal epi ki renmen joure ak meprize lòt yo,",
+      "notes": "'Humaza' = moun ki bay kout lang/ kalomnye; 'lumaza' = moun ki meprize ak fè jès derespektan. De mo yo pwòch; egzejèt yo varye sou nuans yo.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "ٱلَّذِى جَمَعَ مَالًۭا وَعَدَّدَهُۥ",
+      "creole": "ki ranmase richès epi ki kontinye konte li [ankò e ankò].",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+      "creole": "Li panse richès li ap fè l viv pou tout tan.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+      "creole": "Non! Asireman y ap voye l jete nan Houtama a.",
+      "notes": "'Al-Hutama' = yon non pou Lanfè, dife ki kraze epi devore tout sa yo voye ladan l. Mwen kenbe non Arab la epi eksplike l nan ayah ki vin apre yo.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْحُطَمَةُ",
+      "creole": "Epi kisa ki fè ou konnen kisa Houtama a ye?",
+      "notes": "",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ",
+      "creole": "Se dife Allah la ki limen rèd,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ",
+      "creole": "ki monte rive jouk nan kè yo.",
+      "notes": "'Al-af'ida' = kè yo. Dife a penetre jiska kè moun yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌۭ",
+      "creole": "Anverite, l ap fèmen sou yo [san chape],",
+      "notes": "'Mu'sada' = fèmen byen sere sou yo (yo pa ka soti).",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "فِى عَمَدٍۢ مُّمَدَّدَةٍۭ",
+      "creole": "nan kolòn ki long byen lonje [k ap kenbe yo].",
+      "notes": "'Amad mumaddada' = poto/kolòn byen long. Egzejèt yo divize: kolòn dife ki lonje, oswa poto ki sere pòt Lanfè a sou yo. Sans literal kenbe.",
+      "confidence": 0.74,
+      "flag_for_imam": true
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "surah_number": 107,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Èske ou wè moun ki demanti Jou Jijman an?",
+      "notes": "'Ad-din' isit la = Jou Jijman/rekonpans. Pifò egzejèt di se Jou Jijman/rekonpans la.",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "'Ad-din' can mean the Recompense/Judgment or the religion/faith; the verse is read both ways. Majority 'Day of Judgment' sense kept; flag preserved."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Enben, se moun sa a ki repouse timoun òfelen an ak mechanste,",
+      "notes": "'Yadu'u al-yatim' = pouse/rejte òfelen an ak brital.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Fadhalika alladhi yadu''u al-yatim' = the one who repulses the orphan. Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi ki pa ankouraje [moun] bay malere a manje.",
+      "notes": "'Al-miskin' = moun pòv ki nan gwo bezwen.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Wa la yahuddu 'ala ta'ami al-miskin' = does not urge feeding the poor. Accurate."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Konsa, malè pou moun k ap fè lapriyè (Salat) yo,",
+      "notes": "Atansyon: malè a vize moun ki fè lapriyè ak negliyans/ipokrizi, jan ayah 5-7 yo eksplike — pa lapriyè an jeneral.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Fawaylun lil-musallin' = woe to those who pray. Accurate; note correctly cautions the qualification comes in 5-7."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "sa yo ki neglije lapriyè yo [yo pa pran l oserye],",
+      "notes": "'Sahun 'an salatihim' = moun ki neglije lapriyè yo, ki kite l pase oswa ki pa pran l oserye.",
+      "confidence": 0.87,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Alladhina hum 'an salatihim sahun' = heedless of their prayer. Accurate; the 'an (about/away from) nuance correctly handled, not mere distraction within prayer."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "sa yo k ap fè parad pou moun wè yo [san sinserite],",
+      "notes": "'Yura'un' = fè zèv pou moun wè (ipokrizi, riya).",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Alladhina hum yura'un' = those who make show. Accurate (riya')."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "epi ki refize bay ti èd ak ti zouti chak jou yo.",
+      "notes": "'Al-ma'un' = ti bagay itil moun pataje nòmalman (zouti, asistans, dlo, sèl); kèk egzejèt enkli zakat ladan.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "'Al-ma'un' ranges across tafsir from everyday small assistance/utensils to zakat. Broad 'small kindnesses' sense kept; flag preserved."
+    }
+  ]
+}

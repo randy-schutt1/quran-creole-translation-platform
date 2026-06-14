@@ -1,0 +1,53 @@
+{
+  "surah_number": 109,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "قُلْ يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ",
+      "creole": "Di: \"O nou menm moun ki pa kwè yo,",
+      "notes": "Direct address to the disbelievers; opening of the surah continues into the next ayahs.",
+      "confidence": 0.97,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "لَآ أَعْبُدُ مَا تَعْبُدُونَ",
+      "creole": "Mwen pa adore sa nou adore a,",
+      "notes": "'Adore' = to worship.",
+      "confidence": 0.97,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ",
+      "creole": "epi nou menm, nou pa adore sa mwen adore a,",
+      "notes": "",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَلَآ أَنَا۠ عَابِدٌۭ مَّا عَبَدتُّمْ",
+      "creole": "epi mwen menm, mwen p ap janm adore sa nou te konn adore a,",
+      "notes": "Tafsir tradition reads ayahs 3-5 partly as emphasis (repetition) and partly as covering past and future worship; rendered to convey 'never will I worship'.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ",
+      "creole": "epi nou menm, nou pa adore sa mwen adore a.",
+      "notes": "Repetition for emphasis per mainstream tafsir.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "لَكُمْ دِينُكُمْ وَلِىَ دِينِ",
+      "creole": "Pou nou, relijyon (din) pa nou; epi pou mwen, relijyon pa mwen.\"",
+      "notes": "'Din' here = religion/way of life; glossed once as 'relijyon (din)'.",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    }
+  ]
+}

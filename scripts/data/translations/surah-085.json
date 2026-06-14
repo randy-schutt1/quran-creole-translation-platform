@@ -1,0 +1,181 @@
+{
+  "surah_number": 85,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ",
+      "creole": "Mwen sèmante sou syèl la ki gen gwo zetwal yo (konstelasyon yo),",
+      "notes": "\"Al-Burooj\" la refere a gwo gwoup zetwal yo (konstelasyon) nan syèl la, jan tafsir tradisyonèl yo eksplike l.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَٱلْيَوْمِ ٱلْمَوْعُودِ",
+      "creole": "ak Jou yo te pwomèt la (Jou Jijman an),",
+      "notes": "\"Jou yo te pwomèt la\" se Jou Rezirèksyon/Jijman an.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "وَشَاهِدٍۢ وَمَشْهُودٍۢ",
+      "creole": "ak yon temwen ak sa ki temwaye sou li,",
+      "notes": "Gen plizyè entèpretasyon sou kiyès \"temwen an\" ak \"sa ki temwaye\" ye (egzanp: Jou Vandredi/Jou Arafa, oswa Pwofèt la ak kominote a). Mwen bay sans literal jeneral la; mwen flage l pou imam an chwazi.",
+      "confidence": 0.7,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "قُتِلَ أَصْحَٰبُ ٱلْأُخْدُودِ",
+      "creole": "Madichon sou mèt twou dife yo (moun ki te fouye gwo twou dife a),",
+      "notes": "\"Qutila\" isit la se yon malediksyon: \"ke yo madichonnen/detwi.\" \"Al-Ukhdood\" se gwo tranche oswa twou yo te fouye epi plen ak dife pou pèsekite kwayan yo.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "ٱلنَّارِ ذَاتِ ٱلْوَقُودِ",
+      "creole": "dife ki te chaje ak bwa pou boule a,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "إِذْ هُمْ عَلَيْهَا قُعُودٌۭ",
+      "creole": "lè yo te chita bò kote l,",
+      "notes": "Yo te chita bò dife a ap gade pèsekisyon an.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِٱلْمُؤْمِنِينَ شُهُودٌۭ",
+      "creole": "epi yo te temwen sou sa yo t ap fè kwayan yo.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ",
+      "creole": "Epi yo pa t rayi yo pou anyen, sof paske yo te kwè nan Allah, Sila ki Pwisan an, Sila ki Diy pou Tout Lwanj la,",
+      "notes": "\"Al-'Aziz al-Hamid\" = Pwisan e Diy pou tout lwanj.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌ",
+      "creole": "Sila ki gen pouvwa sou syèl yo ak tè a. Epi Allah temwen sou tout bagay.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ ثُمَّ لَمْ يَتُوبُوا۟ فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ",
+      "creole": "Vrèman, moun ki te pèsekite kwayan gason yo ak kwayan fanm yo, epi ki pa t repanti, y ap gen chatiman Lanfè a, e y ap gen chatiman dife ki boule a.",
+      "notes": "\"Fatanu\" isit la vle di pèsekite/toumante (pou eseye detounen yo nan lafwa). Repanti (tawba) = vire bay Allah.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ جَنَّٰتٌۭ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْكَبِيرُ",
+      "creole": "Vrèman, moun ki kwè epi ki fè bon zèv yo, y ap gen Jaden kote dlo larivyè ap koule anba yo. Sa se gwo viktwa a.",
+      "notes": "",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ",
+      "creole": "Vrèman, fòs pinisyon Senyè ou a rèd anpil.",
+      "notes": "\"Batsh\" = sezi/frape ak fòs; pinisyon sevè Allah.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "إِنَّهُۥ هُوَ يُبْدِئُ وَيُعِيدُ",
+      "creole": "Vrèman, se Li menm ki kòmanse kreyasyon an epi ki repete l (fè l tounen ankò).",
+      "notes": "Refere a kreyasyon premye fwa a ak rezirèksyon (refè) a.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ",
+      "creole": "Epi se Li menm ki Padon Anpil la, Sila ki Plen Lanmou an.",
+      "notes": "\"Al-Wadud\" = Sila ki renmen sèvitè L yo / plen afeksyon.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "ذُو ٱلْعَرْشِ ٱلْمَجِيدُ",
+      "creole": "Mèt Twòn nan, Sila ki Glorye a.",
+      "notes": "\"Al-Majid\" (sou lekti rafa) kalifye Allah: Sila ki Glorye/Onorab. Genyen yon lòt lekti (jarr) ki kalifye Twòn nan.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "فَعَّالٌۭ لِّمَا يُرِيدُ",
+      "creole": "Li fè tout sa Li vle.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ",
+      "creole": "Èske istwa lame yo rive jwenn ou?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "فِرْعَوْنَ وَثَمُودَ",
+      "creole": "Farawon ak Tamoud?",
+      "notes": "Pwòp non transliteré: Fir'awn → Farawon; Thamud → Tamoud.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍۢ",
+      "creole": "Men, moun ki pa kwè yo kontinye ap demanti (laverite).",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "وَٱللَّهُ مِن وَرَآئِهِم مُّحِيطٌۢ",
+      "creole": "Epi Allah, dèyè yo, anvlope yo nèt (li gen yo nan men L).",
+      "notes": "\"Muhit\" = Allah antoure/anvlope yo konplètman; yo pa ka chape.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "arabic": "بَلْ هُوَ قُرْءَانٌۭ مَّجِيدٌۭ",
+      "creole": "Okontrè, sa se yon Kowran ki glorye,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "arabic": "فِى لَوْحٍۢ مَّحْفُوظٍۭ",
+      "creole": "ki nan yon Tablo byen pwoteje (Lawh al-Mahfuz).",
+      "notes": "\"Lawh al-Mahfuz\" = Tablo Pwoteje a, kote tout bagay ekri.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    }
+  ]
+}

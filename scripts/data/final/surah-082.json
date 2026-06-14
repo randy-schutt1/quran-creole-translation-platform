@@ -1,0 +1,176 @@
+{
+  "surah_number": 82,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Lè syèl la fann (kraze nèt),",
+      "notes": "\"Infatarat\" — fann/kraze. Se tit sourat la (Al-Infitaar).",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (cleft asunder)."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi lè zetwal yo gaye (tonbe toupatou),",
+      "notes": "\"Al-kawakib\" — zetwal/planèt; \"intatharat\" — gaye/dispèse.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (scattered)."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi lè lanmè yo eklate (epi yo melanje ansanm),",
+      "notes": "\"Fujjirat\" — kreve/fè debòde; tafsir di lanmè yo melanje epi pèdi baryè yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (burst forth / poured forth and joined)."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "epi lè tonm yo chavire (epi sa ki anndan yo soti),",
+      "notes": "\"Bu'thirat\" — chavire/devire, ki vle di mò yo leve soti nan tonm yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (overturned / scattered)."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "chak nanm ap konnen sa li te voye devan l (zèv li fè) ak sa li te kite dèyè (sa li pa fè).",
+      "notes": "\"Ma qaddamat wa akhkharat\" — sa li te fè anvan ak sa li te neglije/kite dèyè.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Sans prensipal (deeds sent forth vs left behind) byen rann."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "O moun! Kisa ki twonpe ou (ki fè ou neglije) sou Senyè ou ki Jenere a,",
+      "notes": "\"Al-Karim\" — Jenere/Nòb (atribi Allah). \"Ma gharraka\" — kisa ki twonpe/dekonsantre ou.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. 'Senyè' pou Rabb respekte estanda."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Li menm ki kreye ou, ki ranje ou byen fòme, epi ki mete ou nan bon balans?",
+      "notes": "\"Sawwaka\" — fòme ou byen pwòp; \"'adalaka\" — mete ou nan bon pwopòsyon/balans.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (created, proportioned, balanced)."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Nan nenpòt fòm Li te vle, Li monte (asanble) ou.",
+      "notes": "\"Rakkabaka\" — Li asanble/konpoze ou.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (assembled you in whatever form He willed)."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Non! Okontrè, nou demanti Jou Jijman an (Jou Rekonpans lan).",
+      "notes": "\"Ad-din\" isit la — Jou Jijman/Rekonpans, pa relijyon. \"Tukadhdhibun\" — nou trete l kòm manti.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Bon chwa: 'din' = jijman/rekonpans isit, pa relijyon. Term standard respekte."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Epi vrèman, gen gadyen (zanj) sou nou,",
+      "notes": "Zanj ki anrejistre zèv chak moun.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (guardians over you)."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "ki nòb, ki ekri (tout sa nou fè),",
+      "notes": "\"Kiram katibin\" — zanj nòb ki ekri/anrejistre zèv yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (noble, recording)."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "yo konnen tout sa n ap fè.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Vrèman, moun ki dwat yo (vèti) ap nan delis (Paradi),",
+      "notes": "\"Al-abrar\" — moun ki fè byen, ki dwat. \"Na'im\" — delis/benediksyon Paradi.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (the righteous in pleasure/bliss)."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "epi vrèman, moun ki mechan yo (peche) ap nan Dife a (Lanfè),",
+      "notes": "\"Al-fujjar\" — moun mechan, lib nan peche. \"Jahim\" — Lanfè.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (the wicked in Hellfire)."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "y a antre boule ladan l nan Jou Jijman an,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Yaslawnaha yawm ad-din\" — egzak (they will burn therein on the Day of Recompense)."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "epi yo p ap janm absan ladan l (yo p ap ka chape).",
+      "notes": "Literalman: yo p ap absan de li — yo p ap manke ladan l/yo p ap echape.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Edite: draft te di 'yo p ap janm ka soti (sove)' ki te ka sijere yo ta ka eseye soti; sans literal la se 'they will not be absent from it' (yo ap toujou la, san repi). Mete 'yo p ap janm absan ladan l' ki pi fidèl, ak gloss 'pa ka chape'."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Epi kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Ankò, kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+      "notes": "Repetisyon pou mete anfaz sou gwosè Jou a.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (thumma = repetisyon pou anfaz)."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Se Jou kote okenn nanm p ap ka fè anyen pou yon lòt nanm, epi komandman an jou sa a se pou Allah sèl.",
+      "notes": "Ayah enpòtan: pèsòn pa ka ede yon lòt jou sa a; tout otorite se pou Allah.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. 'Allah' kenbe (term standard). 'Sèl' implisit men jis (al-amr ... lillah)."
+    }
+  ]
+}

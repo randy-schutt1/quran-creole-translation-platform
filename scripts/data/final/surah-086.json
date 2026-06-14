@@ -1,0 +1,158 @@
+{
+  "surah_number": 86,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou syèl la ak sou At-Taariq (zetwal ki vini lannwit lan),",
+      "notes": "\"At-Taariq\" se sa ki vini/frape lannwit; ayah 3 esplike se yon zetwal klere. Non an kenbe ak yon ti glòz.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. At-Tariq = sila ki vini lannwit; glòz konfòm ak tafsir."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Epi ki sa ki fè ou konnen kisa At-Taariq la ye?",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa ma adraka = ekspresyon majeste/mistè; byen rann."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Se zetwal ki klere byen fò a (ki pèse fènwa a ak limyè l).",
+      "notes": "\"Ath-Thaqib\" = ki klere fò / ki pèse fènwa a.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "An-najm ath-thaqib byen rann (zetwal pèsan/klere fò). Egzat."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Pa gen okenn nanm ki pa gen yon gadyen sou li.",
+      "notes": "Gadyen an = zanj ki ekri zèv yo / ki pwoteje moun nan, dapre tafsir.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Konstriksyon \"in...lamma\" byen jere: chak nanm GEN yon gadyen. Egzat e enpòtan."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Se pou moun nan reflechi sou kisa yo te kreye l.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fal-yanzur al-insan mimma khuliqa = se pou moun konsidere de kisa yo kreye l. Egzat."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Yo te kreye l ak yon dlo k ap jayi (likid ki soti ak fòs).",
+      "notes": "\"Ma' dafiq\" = likid (espèm) k ap jayi/soti ak fòs. Glòz dijne san vilgarite.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Ma' dafiq byen rann ak dignite. Egzat."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "ki soti ant zo do a ak zo lestonmak yo.",
+      "notes": "\"As-sulb\" = zo do/ren; \"at-tara'ib\" = zo pwatrin/lestonmak. Gen kèk diferans nan tafsir sou detay anatomik la; sans literal jeneral la byen etabli.",
+      "confidence": 0.82,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Sulb / tara'ib byen rann. Detay anatomik diskite men sans literal kòrèk."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Vrèman, Li gen pouvwa pou fè l tounen (resisite l) ankò.",
+      "notes": "\"Raj'ihi\" = fè moun nan tounen / resisite l. (Gen yon entèpretasyon minoritè ki di retounen dlo a, men sans rezirèksyon an se sa ki pi byen etabli.)",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'ala raj'ihi la-qadir byen rann; sans rezirèksyon an se sa ki pi etabli (Ibn Kathir)."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Jou sekrè yo (sa ki kache nan kè a) ap parèt aklè.",
+      "notes": "\"As-sara'ir\" = sekrè/sa ki kache nan kè; y ap egzamine epi devwale.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Yawma tubla as-sara'ir = jou sekrè yo pral teste/devwale. Egzat."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Lè sa a, li p ap gen ni fòs ni okenn moun pou ede l.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fama lahu min quwwatin wa la nasir byen rann. Egzat."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Mwen sèmante sou syèl la ki bay lapli ankò e ankò,",
+      "notes": "\"Dhat ar-raj'\" = syèl ki retounen/bay lapli detanzantan, dapre tafsir.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "As-sama' dhat ar-raj' byen rann (syèl ki bay lapli ankò). Konfòm ak tafsir."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "ak tè a ki fann pou plant yo soti,",
+      "notes": "\"Dhat as-sad'\" = tè a ki fann lè plant yo ap pouse.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Al-ard dhat as-sad' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Vrèman, sa (Kowran an) se yon pawòl k ap separe verite ak fo a.",
+      "notes": "\"Qawl fasl\" = pawòl desizif ki distenge verite ak manti.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Qawl fasl byen rann (pawòl desizif). Egzat."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Epi li pa yon blag (li serye).",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa ma huwa bil-hazl = li pa amizman/blag. Egzat."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Vrèman, yo (moun ki pa kwè yo) ap fè konplo (kont laverite),",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Innahum yakiduna kayda byen rann. Egzat."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "epi Mwen menm tou m ap fè plan Mwen (kont yo).",
+      "notes": "Allah ap deja plan L kont konplo yo a; sans la se Allah pral defèt riz yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa akidu kayda byen rann; sans teyolojik (Allah defèt riz yo) kòrèk."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Donk bay moun ki pa kwè yo yon ti tan; kite yo trankil pou yon ti moman.",
+      "notes": "Repetisyon an mete aksan: bay yo delè/pasyans pou yon ti tan kout.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Mahhil... amhilhum ruwayda byen rann (bay delè pou yon ti tan). Egzat."
+    }
+  ]
+}

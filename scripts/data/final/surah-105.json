@@ -1,0 +1,50 @@
+{
+  "surah_number": 105,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Èske ou pa wè kijan Senyè ou te trete moun ki te gen elefan yo?",
+      "notes": "'Ashab al-fil' = lame Abraha ki te vin ak elefan pou detwi Kaaba a. Referans istorik byen koni.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Alam tara kayfa fa'ala rabbuka bi-ashabi al-fil' = how your Lord dealt with the companions of the elephant. Accurate; Rabb = Senyè."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Èske li pa fè konplo yo a vire an gwo echèk?",
+      "notes": "'Tadlil' = pèdi, echwe, vin pou granmesi.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Alam yaj'al kaydahum fi tadlil' = did He not bring their plot to nothing. Accurate."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Epi li voye sou yo gwoup zwazo an bann,",
+      "notes": "'Tayran ababil' = bann zwazo ki vini youn dèyè lòt, an gwoup.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Wa arsala 'alayhim tayran ababil' = flocks of birds. Accurate."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "ki t ap voye sou yo wòch ki te fèt ak ajil kwit di.",
+      "notes": "'Sijjil' = wòch nan ajil/labou ki vin di tankou brik kwit.",
+      "confidence": 0.86,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "'Tarmihim bi-hijaratin min sijjil' = stones of baked clay. Accurate, mainstream rendering."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Konsa li fè yo tounen tankou pay rekòt ki fin manje.",
+      "notes": "'Asf ma'kul' = fèy/pay rekòt ki fin manje epi kraze. Imaj destriksyon total.",
+      "confidence": 0.87,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Removed the bracketed '[pa bèt]' (not in the Arabic and unnecessary) and made it 'pay rekòt ki fin manje', matching 'asf ma'kul' = eaten-up chaff/straw. Conveys total destruction."
+    }
+  ]
+}

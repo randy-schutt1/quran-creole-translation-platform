@@ -1,0 +1,239 @@
+{
+  "surah_number": 88,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Èske istwa Sa K ap Anvlope Tout Bagay la (Jou Jijman an) rive jwenn ou?",
+      "notes": "\"Al-Ghashiya\" = katastwòf ki anvlope/kouvri tout moun — yon non pou Jou Jijman an.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Hal ataka hadith al-ghashiya byen rann. Al-Ghashiya kòm non Jou Jijman konfòm ak tafsir."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Jou sa a, gen figi k ap bese ak imilyasyon,",
+      "notes": "\"Khashi'a\" isit la = imilye/bese (figi moun ki pa kwè yo).",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wujuh yawma'idhin khashi'a byen rann. Egzat."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "k ap travay di e k ap fatige,",
+      "notes": "Yo te travay/peni nan dife a (oswa, dapre kèk tafsir, yo te travay di sou latè san benefis). Sans \"travay e fatige nan chatiman an\" bay, ki se lekti pi kouran an.",
+      "confidence": 0.8,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "'Amila nasiba: lekti konteste (travay/peni nan Lanfè vs. travay vire (adorasyon fo) sou latè san rekonpans). Tradiksyon literal kenbe; flag draft la kenbe."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "y ap boule nan yon dife k ap flanbe cho,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Tasla naran hamiya byen rann (boule nan dife byen cho). Egzat."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "y ap ba yo bwè nan yon sous dlo k ap bouyi cho anpil.",
+      "notes": "\"'Ayn aniya\" = sous dlo ki rive nan pi gwo chalè.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Tusqa min 'ayn aniya byen rann. Egzat."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Yo p ap gen lòt manje pase yon pikan zèb (dari', yon plant ki gen pikan ak anmè).",
+      "notes": "\"Dari'\" = yon kalite plant pikan ki anmè ak pwazon; transliteré ak yon glòz.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Laysa lahum ta'am illa min dari' byen rann ak glòz. Egzat."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "ki pa angrese yo ni ki pa retire grangou.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "La yusminu wa la yughni min ju' byen rann. Egzat."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Jou sa a, gen lòt figi k ap kontan e nan jwisans,",
+      "notes": "\"Na'ima\" = figi nan kè kontan, byennèt (kwayan yo).",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wujuh yawma'idhin na'ima byen rann. Kontras ak ayah 2 byen mentni."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "ki satisfè ak efò (bon zèv) yo te fè a,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Lisa'yiha radiya byen rann (satisfè ak efò yo). Egzat."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "nan yon Jaden ki wo (Paradi),",
+      "notes": "\"Janna 'aliya\" = Jaden ki wo an pozisyon ak an onè.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fi jannatin 'aliya byen rann; Janna = Paradi/Jaden konfòm."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "kote yo p ap tande okenn pawòl vid (san sans).",
+      "notes": "\"Laghiya\" = pawòl vid, betiz, pawòl ki san valè.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "La tasma'u fiha laghiya byen rann. Egzat."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Ladan l gen yon sous dlo k ap koule,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fiha 'ayn jariya byen rann. Egzat."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "ladan l gen kabann (chèz long) ki wo,",
+      "notes": "\"Surur marfu'a\" = divan/kabann ki leve wo.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fiha surur marfu'a byen rann. Egzat."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "ak gode ki byen ranje (pare pou yo bwè),",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa akwab mawdu'a byen rann (gode mete an plas). Egzat."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "ak zòrye ki aliyen youn bò kote lòt,",
+      "notes": "\"Namariq masfufa\" = kousen/zòrye ranje an liy.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa namariq masfufa byen rann. Egzat."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "ak bèl tapi ki gaye toupatou.",
+      "notes": "\"Zarabiyy mabthutha\" = tapi/kabann ki etann toupatou.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa zarabiyy mabthutha byen rann. Egzat."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Èske yo pa gade chamo yo, kijan yo te kreye yo?",
+      "notes": "\"Al-ibil\" = chamo (yo). Gen yon entèpretasyon minoritè ki di \"nyaj,\" men sans \"chamo\" a se sa ki etabli.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Afala yanzuruna ila al-ibil byen rann; sans \"chamo\" se sa ki etabli."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "ak syèl la, kijan yo te leve l wo?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa ila as-sama' kayfa rufi'at byen rann. Egzat."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "ak mòn yo, kijan yo te plante yo fèm?",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa ila al-jibal kayfa nusibat byen rann. Egzat."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "ak tè a, kijan yo te tann li plat?",
+      "notes": "\"Sutihat\" = etann/ranje pou moun ka viv sou li.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Wa ila al-ard kayfa sutihat byen rann (etann pou abite). Egzat."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Donk bay rapèl la; ou se yon moun k ap bay rapèl sèlman.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fadhakkir innama anta mudhakkir byen rann. Egzat."
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Ou pa yon mèt sou yo ki ka fòse yo.",
+      "notes": "\"Musaytir\" = sila ki gen kontwòl/otorite pou kontrenn. Pwofèt la pa la pou fòse moun kwè.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Lasta 'alayhim bimusaytir byen rann. Egzat."
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Men, sila ki vire do epi ki refize kwè,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Illa man tawalla wa kafara byen rann. Egzat."
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Allah ap pini l ak pi gwo chatiman an.",
+      "notes": "\"Al-'adhab al-akbar\" = pi gwo chatiman an (chatiman lòt monn nan).",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Fayu'adhdhibuhu Allah al-'adhab al-akbar byen rann. Non Allah kenbe. Egzat."
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Vrèman, se nan men Nou y ap tounen,",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Inna ilayna iyabahum byen rann. Egzat."
+    },
+    {
+      "ayah_number": 26,
+      "creole": "epi se Nou menm k ap fè kont yo (jije yo).",
+      "notes": "\"Hisab\" = règleman kont / jijman zèv yo.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Thumma inna 'alayna hisabahum byen rann. Egzat."
+    }
+  ]
+}

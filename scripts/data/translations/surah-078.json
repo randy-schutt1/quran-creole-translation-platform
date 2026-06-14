@@ -1,0 +1,325 @@
+{
+  "surah_number": 78,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "عَمَّ يَتَسَآءَلُونَ",
+      "creole": "Sou ki bagay y ap poze kesyon youn lòt konsa?",
+      "notes": "Yo menm (moun ki pa kwè yo) ap diskite ant yo sou Jou Rezirèksyon an.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "عَنِ ٱلنَّبَإِ ٱلْعَظِيمِ",
+      "creole": "Sou gwo nouvèl la,",
+      "notes": "\"An-Naba al-azim\" = gwo nouvèl la — pifò mufasir wè li kòm Jou Rezirèksyon an oswa Koran an.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "ٱلَّذِى هُمْ فِيهِ مُخْتَلِفُونَ",
+      "creole": "kote yo pa dakò youn ak lòt.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "كَلَّا سَيَعْلَمُونَ",
+      "creole": "Non! Talè konsa y ap konnen.",
+      "notes": "\"Kalla\" se yon mo ki di non / sispann — bay yon avètisman.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "ثُمَّ كَلَّا سَيَعْلَمُونَ",
+      "creole": "Ankò, non! Talè konsa y ap konnen.",
+      "notes": "Repetisyon an ranfòse avètisman an.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ مِهَٰدًۭا",
+      "creole": "Èske nou pa t fè tè a tankou yon kabann byen ouvè [pou nou]?",
+      "notes": "\"Mihad\" = yon kote etann, kòmòd, tankou yon ble/kabann.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "وَٱلْجِبَالَ أَوْتَادًۭا",
+      "creole": "epi mòn yo tankou pikèt [pou kenbe tè a fèm]?",
+      "notes": "\"Awtad\" = pikèt (tankou pikèt tant lan).",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَخَلَقْنَٰكُمْ أَزْوَٰجًۭا",
+      "creole": "Nou kreye nou an pè [gason ak fanm].",
+      "notes": "\"Azwaj\" = an pè / an koup (gason ak fanm).",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "وَجَعَلْنَا نَوْمَكُمْ سُبَاتًۭا",
+      "creole": "Nou fè dòmi nou an yon repo.",
+      "notes": "\"Subat\" = repo, sispansyon aktivite.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًۭا",
+      "creole": "Nou fè lannwit la tankou yon rad [ki kouvri nou].",
+      "notes": "\"Libas\" = rad/kouvèti — lannwit la kouvri tankou yon manto.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "وَجَعَلْنَا ٱلنَّهَارَ مَعَاشًۭا",
+      "creole": "Nou fè lajounen an pou n chèche lavi nou.",
+      "notes": "\"Ma'ash\" = lè pou travay, chèche lavi/sibzistans.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "arabic": "وَبَنَيْنَا فَوْقَكُمْ سَبْعًۭا شِدَادًۭا",
+      "creole": "Nou bati anlè tèt nou sèt syèl ki solid.",
+      "notes": "\"Sab'an shidada\" = sèt [syèl] ki fò/solid.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "arabic": "وَجَعَلْنَا سِرَاجًۭا وَهَّاجًۭا",
+      "creole": "Nou mete yon lanp k ap klere byen cho [solèy la].",
+      "notes": "\"Siraj wahhaj\" = yon lanp k ap boule cho e klere — se solèy la.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "arabic": "وَأَنزَلْنَا مِنَ ٱلْمُعْصِرَٰتِ مَآءًۭ ثَجَّاجًۭا",
+      "creole": "Nou fè desann soti nan nyaj k ap peze yo yon dlo k ap koule an kantite.",
+      "notes": "\"Al-mu'sirat\" — pifò mufasir wè li kòm nyaj k ap prèt pou bay lapli; \"thajjaj\" = k ap vide an gwo kantite.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "arabic": "لِّنُخْرِجَ بِهِۦ حَبًّۭا وَنَبَاتًۭا",
+      "creole": "pou nou fè soti avè l grenn ak plant,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "arabic": "وَجَنَّٰتٍ أَلْفَافًا",
+      "creole": "ak jaden ki gen pyebwa byen pwès.",
+      "notes": "\"Alfaf\" = byen sere/pwès, branch yo antrelase.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "arabic": "إِنَّ يَوْمَ ٱلْفَصْلِ كَانَ مِيقَٰتًۭا",
+      "creole": "Anverite, Jou Desizyon an se yon randevou ki fikse deja.",
+      "notes": "\"Yawm al-fasl\" = Jou Desizyon/Separasyon an (Jou Jijman an).",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "arabic": "يَوْمَ يُنفَخُ فِى ٱلصُّورِ فَتَأْتُونَ أَفْوَاجًۭا",
+      "creole": "Jou y ap soufle nan twonpèt la, epi n ap vini an gwoup an gwoup.",
+      "notes": "\"As-sur\" = twonpèt la; \"afwaja\" = an gwoup.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "arabic": "وَفُتِحَتِ ٱلسَّمَآءُ فَكَانَتْ أَبْوَٰبًۭا",
+      "creole": "Syèl la ap ouvri, l ap tounen [tankou] yon pakèt pòt.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "arabic": "وَسُيِّرَتِ ٱلْجِبَالُ فَكَانَتْ سَرَابًا",
+      "creole": "Mòn yo ap deplase, y ap tounen tankou yon miraj.",
+      "notes": "\"Sarab\" = miraj (sa ou wè nan dezè a ki sanble dlo men ki pa la).",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "arabic": "إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًۭا",
+      "creole": "Anverite, Lanfè ap rete kanpe ap veye [tann moun yo].",
+      "notes": "\"Mirsad\" = yon kote pou veye/anbiskad.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "arabic": "لِّلطَّٰغِينَ مَـَٔابًۭا",
+      "creole": "Yon kote pou moun ki te depase limit yo retounen,",
+      "notes": "\"At-taghin\" = moun ki te rebèl, ki te pase tout limit (kont Allah).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "arabic": "لَّٰبِثِينَ فِيهَآ أَحْقَابًۭا",
+      "creole": "y ap rete ladan l pou peryòd ki long anpil, youn apre lòt.",
+      "notes": "\"Ahqab\" = laj/peryòd ki long; mufasir yo eksplike sa kòm peryòd ki kontinye san rete pou moun ki pa kwè yo. Mwen flage paske kantite a ak entèpretasyon \"ahqab\" diskite.",
+      "confidence": 0.78,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 24,
+      "arabic": "لَّا يَذُوقُونَ فِيهَا بَرْدًۭا وَلَا شَرَابًا",
+      "creole": "Yo p ap goute ladan l ni frechè ni anyen pou yo bwè,",
+      "notes": "\"Bard\" = fre/fredi (soulajman); \"sharab\" = bwason.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "arabic": "إِلَّا حَمِيمًۭا وَغَسَّاقًۭا",
+      "creole": "eksepte yon dlo byen cho k ap bouyi ak yon likid pouri ki soti nan blesi [moun nan Lanfè yo].",
+      "notes": "\"Hamim\" = dlo cho k ap bouyi; \"ghassaq\" = pi/likid pouri ki soti nan blesi moun nan Lanfè. Mwen flage pou imam verifye fason pou prezante \"ghassaq\".",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 26,
+      "arabic": "جَزَآءًۭ وِفَاقًا",
+      "creole": "Yon rekonpans ki kòresponn [ak sa yo te fè a].",
+      "notes": "\"Jaza wifaq\" = yon pinisyon ki egal/koresponn ak peche yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "arabic": "إِنَّهُمْ كَانُوا۟ لَا يَرْجُونَ حِسَابًۭا",
+      "creole": "Anverite, yo pa t ap tann okenn jijman [kont].",
+      "notes": "\"Hisab\" = kont/jijman. Yo pa t kwè y ap rann kont.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "arabic": "وَكَذَّبُوا۟ بِـَٔايَٰتِنَا كِذَّابًۭا",
+      "creole": "Yo te demanti siy nou yo nèt.",
+      "notes": "\"Ayatina\" = siy nou yo / vèsè nou yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "arabic": "وَكُلَّ شَىْءٍ أَحْصَيْنَٰهُ كِتَٰبًۭا",
+      "creole": "Tout bagay, nou te kenbe kont li nan yon liv.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "arabic": "فَذُوقُوا۟ فَلَن نَّزِيدَكُمْ إِلَّا عَذَابًا",
+      "creole": "Donk, goute [pinisyon an]! Nou p ap fè nou anyen pase ogmante soufrans nou.",
+      "notes": "\"Azab\" = pinisyon/soufrans.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "arabic": "إِنَّ لِلْمُتَّقِينَ مَفَازًا",
+      "creole": "Anverite, pou moun ki gen krentif pou Allah yo gen yon gwo siksè [ki tann yo],",
+      "notes": "\"Al-muttaqin\" = moun ki gen krentif/takwa pou Allah; \"mafaz\" = siksè, viktwa, kote sove.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "arabic": "حَدَآئِقَ وَأَعْنَٰبًۭا",
+      "creole": "jaden ki gen miray ak chan rezen,",
+      "notes": "\"Hada'iq\" = jaden ki antoure; \"a'nab\" = rezen.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "arabic": "وَكَوَاعِبَ أَتْرَابًۭا",
+      "creole": "ak konpayèn fi ki gen menm laj [ant yo],",
+      "notes": "\"Kawa'ib atrab\" — tradiksyon yo varye; mwen kenbe yon fòm sòb/diskrè. Mwen flage paske se yon vèsè ki gen sansiblite tradiksyon.",
+      "confidence": 0.72,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 34,
+      "arabic": "وَكَأْسًۭا دِهَاقًۭا",
+      "creole": "ak gode ki plen ra bouch.",
+      "notes": "\"Ka's dihaq\" = yon koup/gode ki byen plen.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "arabic": "لَّا يَسْمَعُونَ فِيهَا لَغْوًۭا وَلَا كِذَّٰبًۭا",
+      "creole": "Yo p ap tande ladan l ni pawòl vid ni manti.",
+      "notes": "\"Laghw\" = pawòl initil/vid; \"kizzab\" = manti.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "arabic": "جَزَآءًۭ مِّن رَّبِّكَ عَطَآءً حِسَابًۭا",
+      "creole": "Sa se yon rekonpans ki soti nan men Senyè ou, yon kado ki sifizan nèt.",
+      "notes": "\"Ata hisaba\" = yon don/kado byen kalkile, ase, ki kont nèt.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "arabic": "رَّبِّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا ٱلرَّحْمَٰنِ ۖ لَا يَمْلِكُونَ مِنْهُ خِطَابًۭا",
+      "creole": "Senyè syèl yo ak tè a ak tou sa ki nan mitan yo, Sila a Ki Gen Anpil Mizèrikòd; pèsonn p ap gen pouvwa pou pale avè L [san pèmisyon].",
+      "notes": "\"Ar-Rahman\" = Sila a Ki Gen Anpil Mizèrikòd.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 38,
+      "arabic": "يَوْمَ يَقُومُ ٱلرُّوحُ وَٱلْمَلَٰٓئِكَةُ صَفًّۭا ۖ لَّا يَتَكَلَّمُونَ إِلَّا مَنْ أَذِنَ لَهُ ٱلرَّحْمَٰنُ وَقَالَ صَوَابًۭا",
+      "creole": "Jou Lespri a [Anj Jibril] ak zanj yo ap kanpe an ranje, pèsonn p ap pale eksepte sila a Ki Gen Anpil Mizèrikòd la bay pèmisyon, e ki di sa ki kòrèk.",
+      "notes": "\"Ar-Ruh\" — pifò mufasir (Ibn Kathir) wè li kòm Anj Jibril; gen lòt opinyon. Mwen flage pou imam konfime entèpretasyon \"Ar-Ruh\".",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 39,
+      "arabic": "ذَٰلِكَ ٱلْيَوْمُ ٱلْحَقُّ ۖ فَمَن شَآءَ ٱتَّخَذَ إِلَىٰ رَبِّهِۦ مَـَٔابًا",
+      "creole": "Sa se Jou laverite a. Donk, nenpòt moun ki vle, se pou l pran yon chemen ki mennen l tounen bò kote Senyè li.",
+      "notes": "\"Ma'ab\" = kote pou retounen / refij.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 40,
+      "arabic": "إِنَّآ أَنذَرْنَٰكُمْ عَذَابًۭا قَرِيبًۭا يَوْمَ يَنظُرُ ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ ٱلْكَافِرُ يَٰلَيْتَنِى كُنتُ تُرَٰبًۢا",
+      "creole": "Anverite, nou avèti nou kont yon pinisyon ki pre, jou chak moun ap gade sa men l te voye devan [aksyon l yo], epi moun ki pa kwè a ap di: \"Anmwe! Si sèlman mwen te [rete sèlman] pousyè tè!\"",
+      "notes": "\"Ma qaddamat yadah\" = sa men l te fè davans (aksyon l yo). \"Turaba\" = pousyè/tè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

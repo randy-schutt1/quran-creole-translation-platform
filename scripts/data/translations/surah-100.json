@@ -1,0 +1,93 @@
+{
+  "surah_number": 100,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَٱلْعَٰدِيَٰتِ ضَبْحًۭا",
+      "creole": "Mwen sèmante sou chwal yo k ap galope ak souf yo k ap rèl,",
+      "notes": "'Al-'aadiyaat dabhan' = chwal lagè k ap kouri rèd jiskaske yo ap pran souf ak bri. Se sans ki pi rann nan tradisyon an (Ibn Kathir).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "فَٱلْمُورِيَٰتِ قَدْحًۭا",
+      "creole": "epi sou sa ki fè etensèl dife pete lè zago yo frape wòch yo,",
+      "notes": "Sou pye chwal yo k ap frape wòch epi fè etensèl.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "فَٱلْمُغِيرَٰتِ صُبْحًۭا",
+      "creole": "epi sou sa k ap atake lènmi an granmaten,",
+      "notes": "",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "فَأَثَرْنَ بِهِۦ نَقْعًۭا",
+      "creole": "epi yo leve yon nyaj pousyè avèk sa,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "فَوَسَطْنَ بِهِۦ جَمْعًا",
+      "creole": "epi yo antre nan mitan twoup [lènmi] an,",
+      "notes": "'Jam'an' = rasanbleman/twoup lènmi an.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "إِنَّ ٱلْإِنسَٰنَ لِرَبِّهِۦ لَكَنُودٌۭ",
+      "creole": "Anverite, lèzòm engra anpil anvè Senyè li.",
+      "notes": "'Kanud' = engra, ki refize rekonèt byenfè Allah yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌۭ",
+      "creole": "Epi anverite, li menm li temwen sou sa.",
+      "notes": "Pifò egzejèt di pwonon 'li' a vize lèzòm ki temwen pwòp engratitid li; gen kèk ki di se Allah. Mwen swiv sans majoritè a.",
+      "confidence": 0.78,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ",
+      "creole": "Epi anverite, li renmen byen materyèl la ak yon fòs ki rèd.",
+      "notes": "'Al-khayr' isit la vle di richès/byen materyèl.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ",
+      "creole": "Èske li pa konnen ki sa k ap rive lè sa ki nan tonm yo va vide deyò,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَحُصِّلَ مَا فِى ٱلصُّدُورِ",
+      "creole": "epi sa ki nan kè yo va parèt aklè?",
+      "notes": "'Ma fi as-sudur' = sa ki kache nan lestonmak/kè yo (sekrè ak entansyon).",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍۢ لَّخَبِيرٌۢ",
+      "creole": "Anverite, jou sa a Senyè yo a konnen tout bagay sou yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

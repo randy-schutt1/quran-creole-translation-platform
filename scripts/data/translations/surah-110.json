@@ -1,0 +1,29 @@
+{
+  "surah_number": 110,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "creole": "Lè èd Allah ak viktwa a rive,",
+      "notes": "'Al-fath' understood by mainstream tafsir as the conquest of Mecca; rendered as the general 'victory'.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًۭا",
+      "creole": "epi ou wè moun yo ap antre nan relijyon (din) Allah an an gwoup gwoup,",
+      "notes": "'Afwajan' = in crowds/throngs.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+      "creole": "lè sa a, fè glwa Senyè ou la ak louwanj, epi mande l padon. Anverite, Li toujou aksepte repantans (Li se Tawwab).",
+      "notes": "'Sabbih bihamdi' = glorify with praise. 'Tawwab' = the One who constantly accepts repentance / turns to the servant in mercy.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    }
+  ]
+}

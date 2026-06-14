@@ -1,0 +1,87 @@
+{
+  "surah_number": 93,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "وَٱلضُّحَىٰ",
+      "creole": "Mwen sèmante sou klète maten an,",
+      "notes": "Ad-Duhaa = limyè plen jounen an, fen maten lè solèy la fin leve. \"Mwen sèmante sou\" rann sèman an (waw al-qasam).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+      "creole": "epi sou lannwit lan lè li vin trankil e fè nwa,",
+      "notes": "saja = lè lannwit lan vin pòze, kal e fonse.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "creole": "Senyè ou pa abandone ou, ni Li pa rayi ou.",
+      "notes": "Adrese bay Pwofèt la (paix soit sur lui).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ",
+      "creole": "Epi vrèman, lavi k ap vini an pi bon pou ou pase lavi sa a.",
+      "notes": "al-akhira = lòt mond lan; al-ula = premye lavi a (lavi terès).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+      "creole": "Epi byento Senyè ou ap ba ou jiskaske ou kontan nèt.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "أَلَمْ يَجِدْكَ يَتِيمًۭا فَـَٔاوَىٰ",
+      "creole": "Èske Li pa t jwenn ou òfelen, epi Li ba ou yon kote pou rete?",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "arabic": "وَوَجَدَكَ ضَآلًّۭا فَهَدَىٰ",
+      "creole": "Epi Li jwenn ou pèdi, epi Li gide ou?",
+      "notes": "\"daall\" isit la vle di pa t konnen wout revelasyon an / pa t gen konesans gid la; pa peche. Tradiksyon byen etabli: 'pèdi (san konesans gid la) epi Li gide ou'. Te ka flage men sans la byen aksepte.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 8,
+      "arabic": "وَوَجَدَكَ عَآئِلًۭا فَأَغْنَىٰ",
+      "creole": "Epi Li jwenn ou nan bezwen, epi Li fè ou gen kont ou.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "arabic": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+      "creole": "Donk, pou sa ki gen rapò ak òfelen an, pa maltrete l.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "arabic": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ",
+      "creole": "Epi pou moun k ap mande a, pa rebite l.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "arabic": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ",
+      "creole": "Epi pou benediksyon Senyè ou yo, pale sou yo (deklare yo).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

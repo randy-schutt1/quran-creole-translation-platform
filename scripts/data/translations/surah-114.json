@@ -1,0 +1,53 @@
+{
+  "surah_number": 114,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "creole": "Di: \"Mwen chèche pwoteksyon nan men Senyè moun yo,",
+      "notes": "'Rabb an-nas' = Lord of mankind.",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "arabic": "مَلِكِ ٱلنَّاسِ",
+      "creole": "Wa moun yo,",
+      "notes": "'Malik an-nas' = Sovereign/King of mankind.",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "arabic": "إِلَٰهِ ٱلنَّاسِ",
+      "creole": "Bondye moun yo (sèl Divinite ki merite adore a),",
+      "notes": "'Ilah an-nas' = God/deity of mankind. 'Ilah' here is the common noun 'deity' (the only one worthy of worship), distinct from the proper name Allah; rendered 'Bondye' with gloss. Imam may prefer another rendering.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+      "creole": "kont mal sila a k ap soufle move panse epi ki kache kò l (Chetan an),",
+      "notes": "'Al-waswas al-khannas' = the whisperer who withdraws/retreats (the devil who whispers then slinks away when Allah is remembered).",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "arabic": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+      "creole": "sila a k ap soufle move panse nan kè moun yo,",
+      "notes": "'Yuwaswisu fi sudur an-nas' = who whispers in the breasts/hearts of people.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "arabic": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+      "creole": "kit li sòti nan mitan djinn yo, kit li sòti nan mitan moun yo.\"",
+      "notes": "'Min al-jinnah wan-nas' = from among jinn and mankind. 'Djinn' kept transliterated.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

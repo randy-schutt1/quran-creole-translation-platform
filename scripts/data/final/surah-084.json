@@ -1,0 +1,230 @@
+{
+  "surah_number": 84,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Lè syèl la fann (ouvri),",
+      "notes": "\"Inshaqqat\" — fann/dechire. Se tit sourat la (Al-Inshiqaaq).",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (split asunder)."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "epi li koute (obeyi) Senyè li, jan li dwe fè a,",
+      "notes": "\"Adhinat\" — koute/obeyi; \"huqqat\" — li te jis pou l fè sa (li oblije obeyi).",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (listens/obeys its Lord, as it must). 'Senyè' pou Rabb respekte."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "epi lè tè a etann (vin plat),",
+      "notes": "\"Muddat\" — etann/lonje, tè a vin plat.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (stretched/spread out)."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "epi li jete sa ki anndan l (mò yo ak trezò yo) epi li vin vid,",
+      "notes": "Tè a jete tout sa ki anndan l (mò, mineral) epi li vide tèt li.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (casts out what is in it and becomes empty)."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "epi li koute (obeyi) Senyè li, jan li dwe fè a.",
+      "notes": "Repetisyon paralèl ak ayah 2, men pou tè a.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Paralèl ak v.2."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "O moun! Vrèman, w ap travay di pou rive jwenn Senyè ou, epi w ap rankontre L (pou L jije ou).",
+      "notes": "\"Kadih\" — travay di/peine; lavi a se yon efò difisil k ap mennen nan rankont ak Allah. Sans prensipal: rankontre Senyè ou.",
+      "confidence": 0.85,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Konsève flag draft la. Sans byen rann (laboring toward your Lord and will meet Him). 'Mulaqih' ka vle di rankontre Allah oswa rankontre rezilta efò ou — imam ka deside. Te retire repetisyon 'fè efò' redondan; sans menm jan."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Konsa, pou moun yo bay liv (dosye zèv) li nan men dwat li,",
+      "notes": "Resevwa liv la nan men dwat se siy moun ki sove yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "l ap gen yon jijman ki fasil,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "\"Hisaban yasiran\" — yon kont fasil. Egzak."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "epi l ap retounen jwenn fanmi li (nan Paradi) ak kè kontan.",
+      "notes": "\"Ahlihi\" — fanmi li/moun pa li nan Paradi.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (return to his people in joy)."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Men pou moun yo bay liv li dèyè do li,",
+      "notes": "Resevwa liv la dèyè do se siy moun ki kondane yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (given his record behind his back)."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "l ap rele pou destriksyon (l ap mande pou l mouri/peri),",
+      "notes": "\"Thubur\" — destriksyon/ruine; li pral kriye pou disparèt akoz soufrans la.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (will call for destruction)."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "epi l ap antre boule nan yon dife k ap flanbe (Lanfè).",
+      "notes": "\"Sa'ir\" — dife k ap boule fò, youn nan non Lanfè.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (enter to burn in a Blaze)."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Vrèman, li te konn kontan (san sousi) pami fanmi li (nan lavi sa a),",
+      "notes": "Kontan nan move sans — fyè ak neglijan, san panse a lavi k ap vini an.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (he was joyful among his people)."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Li te kwè li pa t ap janm retounen (bay Allah pou jijman).",
+      "notes": "\"Yahur\" — retounen; li te kwè pa t ap gen rezirèksyon ni retou.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (he thought he would never return)."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Wi, okontrè! Vrèman, Senyè li te toujou ap wè l (konnen tout zèv li).",
+      "notes": "\"Bala\" — repons ki demanti yo (\"Wi, l ap retounen!\"). \"Basir\" — Allah wè tout bagay.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (Yes! His Lord was ever Seeing of him). 'Senyè' respekte."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Mwen sèmante sou wouj solèy kouche a (limyè apre solèy kouche),",
+      "notes": "\"Ash-shafaq\" — wouj nan syèl la apre solèy kouche (selon majorite). Gen lekti li ka vle di klète blan ki rete tou. \"La uqsimu\" se yon fòm sèman ki ranfòse.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Mwen mete flag (draft pa t flage l): 'shafaq' se yon term konteste — majorite (incl. Hanafi pou kèk) di wouj la apre solèy kouche, men gen opinyon ki di klète blan ki swiv. Tradiksyon (wouj) bon, men imam dwe konnen diferans lan paske li gen enplikasyon fiqh (lè Isha kòmanse). Lonje konfyans desann."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "epi sou lannwit ak tout sa li ranmase (kouvri),",
+      "notes": "\"Wasaqa\" — ranmase/rasanble; lannwit rasanble tout bagay anba fènwa li.",
+      "confidence": 0.85,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (the night and what it enshrouds/gathers)."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "epi sou lalin lè li vin plen (konplè),",
+      "notes": "\"Ittasaqa\" — vin konplè/plen (lalin plen).",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (the moon when it becomes full)."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "vrèman n ap pase nan yon etap apre yon lòt (eta apre eta).",
+      "notes": "Sans varye nan tafsir: nou pase etap pa etap (anvan nesans, lavi, lanmò, rezirèksyon) — sans pi kouran. Adrès la ka 'ou menm' (Pwofèt la) oswa 'nou tout'.",
+      "confidence": 0.8,
+      "flag_for_imam": true,
+      "review_action": "kept",
+      "review_note": "Konsève flag. De lekti (sijè + sans 'stage by stage') byen prezante. 'Latarkabunna' pliryèl byen rann ak 'nou tout'."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Alò, kisa ki rive yo (moun yo) ki fè yo pa kwè?",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (what is with them that they do not believe)."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "epi lè yo li Koran an ba yo, yo pa pwostène (bese tèt yo)?",
+      "notes": "Sa a se yon ayah pwostènasyon (sajda). Itil pou imam la note l pou resitasyon.",
+      "confidence": 0.92,
+      "flag_for_imam": true,
+      "review_action": "kept",
+      "review_note": "Konsève flag: se yon vèsè sajdat at-tilawa (pwostènasyon resitasyon). Tradiksyon egzak."
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Okontrè, moun ki pa kwè yo ap demanti (verite a).",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. 'Moun ki pa kwè yo' pou kafaru respekte term standard."
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Epi Allah konnen pi byen sa yo kenbe (kache) nan kè yo.",
+      "notes": "\"Yu'un\" — sa yo ranmase/kache anndan kè yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (Allah knows best what they keep within). 'Allah' kenbe."
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Konsa, anonse yo yon pinisyon ki fè mal anpil,",
+      "notes": "\"Bashshirhum\" — literalman \"bay yo bòn nouvèl\", men isit la se ironik: anonse yon chatiman.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (give them tidings of a painful punishment — ton ironik)."
+    },
+    {
+      "ayah_number": 25,
+      "creole": "eksepte moun ki kwè epi ki fè bon zèv yo: pou yo gen yon rekonpans ki p ap janm fini.",
+      "notes": "\"Ajr ghayr mamnun\" — rekonpans san fen/san koupe.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (uninterrupted/unending reward). Term standard respekte."
+    }
+  ]
+}

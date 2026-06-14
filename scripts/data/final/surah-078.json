@@ -1,0 +1,365 @@
+{
+  "surah_number": 78,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Sou ki bagay y ap poze kesyon youn lòt konsa?",
+      "notes": "Moun ki pa kwè yo ap diskite ant yo sou Jou Rezirèksyon an.",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Verifye kont arab la (ʿamma yatasāʾalūn). Sans la egzak."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Sou gwo nouvèl la,",
+      "notes": "\"An-Nabaʾ al-ʿaẓīm\" = gwo nouvèl la — pifò mufasir wè li kòm Jou Rezirèksyon an.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Note senplifye."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "kote yo pa dakò youn ak lòt.",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (alladhī hum fīhi mukhtalifūn)."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Non! Talè konsa y ap konnen.",
+      "notes": "\"Kallā\" se yon mo refi/avètisman.",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Ankò yon fwa, non! Talè konsa y ap konnen.",
+      "notes": "Repetisyon an ranfòse avètisman an (thumma kallā).",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "\"Thumma\" (apre sa / ankò yon fwa) pa t parèt klè nan \"Ankò, non\". Ranfòse fòmilasyon an pou montre repetisyon an."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Èske nou pa t fè tè a tankou yon kabann byen ouvè [pou nou]?",
+      "notes": "\"Mihād\" = yon kote etann e kòmòd, tankou yon kabann.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "epi mòn yo tankou pikèt [pou kenbe tè a fèm]?",
+      "notes": "\"Awtād\" = pikèt (tankou pikèt tant lan).",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Nou kreye nou an pè [gason ak fanm].",
+      "notes": "\"Azwāj\" = an pè / an koup.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Nou fè dòmi nou an yon repo.",
+      "notes": "\"Subāt\" = repo, sispansyon aktivite.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Nou fè lannwit la tankou yon rad [ki kouvri nou].",
+      "notes": "\"Libās\" = rad/kouvèti — lannwit la kouvri tankou yon manto.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Nou fè lajounen an pou n chèche lavi nou.",
+      "notes": "\"Maʿāsh\" = tan pou travay e chèche sibzistans.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Nou bati anlè tèt nou sèt syèl ki solid.",
+      "notes": "\"Sabʿan shidāda\" = sèt [syèl] ki fò/solid.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Nou mete yon lanp k ap klere byen cho [solèy la].",
+      "notes": "\"Sirāj wahhāj\" = yon lanp k ap boule cho e klere — se solèy la.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Nou fè desann soti nan nyaj k ap peze yo yon dlo k ap koule an kantite,",
+      "notes": "\"Al-muʿsirāt\" — pifò mufasir wè li kòm nyaj ki prèt pou bay lapli; \"thajjāj\" = k ap vide an gwo kantite.",
+      "confidence": 0.88,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Vire pwen final la an vigil paske fraz la kontinye nan vèsè 15."
+    },
+    {
+      "ayah_number": 15,
+      "creole": "pou nou fè soti avè l grenn ak plant,",
+      "notes": "",
+      "confidence": 0.95,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 16,
+      "creole": "ak jaden ki gen pyebwa byen pwès.",
+      "notes": "\"Alfāf\" = byen sere/pwès, branch yo antrelase.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Anverite, Jou Desizyon an se yon randevou ki fikse deja.",
+      "notes": "\"Yawm al-faṣl\" = Jou Desizyon/Separasyon an (Jou Jijman an).",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Jou y ap soufle nan twonpèt la, epi n ap vini an gwoup an gwoup,",
+      "notes": "\"Aṣ-ṣūr\" = twonpèt la; \"afwāja\" = an gwoup.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 19,
+      "creole": "epi syèl la pral ouvri, l ap tounen [tankou] yon pakèt pòt,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Mete \"epi\" pou konekte ak seri vèsè 18 la; pa gen chanjman sans."
+    },
+    {
+      "ayah_number": 20,
+      "creole": "epi mòn yo pral deplase, y ap tounen tankou yon miraj.",
+      "notes": "\"Sarāb\" = miraj.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Ajoute \"epi\" pou kontinwite seri a; sans la rete menm."
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Anverite, Lanfè ap rete kanpe ap veye [tann moun yo].",
+      "notes": "\"Mirṣād\" = yon kote pou veye/anbiskad.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 22,
+      "creole": "yon kote pou moun ki te depase tout limit yo retounen,",
+      "notes": "\"Aṭ-ṭāghīn\" = moun ki te rebèl, ki te pase tout limit kont Allah.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 23,
+      "creole": "y ap rete ladan l pou laj ki long anpil, youn apre lòt.",
+      "notes": "\"Aḥqāb\" = peryòd/laj ki long youn apre lòt; mufasir yo eksplike sa kòm pinisyon ki san fen pou moun ki pa kwè yo.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Flag draft la kenbe: sans egzak \"aḥqāb\" (laj/peryòd) ak relasyon ak eternite Lanfè se yon pwen tafsir. Tradiksyon an bon; imam dwe konfime fason pou prezante l."
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Yo p ap goute ladan l ni frechè ni anyen pou yo bwè,",
+      "notes": "\"Bard\" = fre/soulajman; \"sharāb\" = bwason.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 25,
+      "creole": "eksepte yon dlo k ap bouyi byen cho ak yon likid pouri ki soti nan blesi yo,",
+      "notes": "\"Ḥamīm\" = dlo cho k ap bouyi; \"ghassāq\" = pi/likid pouri ki soti nan blesi moun nan Lanfè.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Flag draft la kenbe pou \"ghassāq\". Senplifye fraz la yon ti kras. Sans la fidèl ak tafsir (Ibn Kathir / Saheeh)."
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Yon rekonpans ki kòresponn [ak sa yo te fè a].",
+      "notes": "\"Jazāʾan wifāqā\" = yon pinisyon ki egal/koresponn ak peche yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Anverite, yo pa t ap tann okenn jijman.",
+      "notes": "\"Ḥisāb\" = kont/jijman. Yo pa t kwè y ap rann kont.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Retire kwochè initil la."
+    },
+    {
+      "ayah_number": 28,
+      "creole": "Yo te demanti siy nou yo nèt.",
+      "notes": "\"Āyātinā\" = siy nou yo / vèsè nou yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Men tout bagay, nou te kenbe kont li nan yon liv.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak (wa kulla shayʾin aḥṣaynāhu kitāba)."
+    },
+    {
+      "ayah_number": 30,
+      "creole": "Donk, goute [pinisyon an]! Nou p ap fè nou anyen pase ogmante soufrans nou.",
+      "notes": "\"ʿAdhāb\" = pinisyon/soufrans.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Anverite, pou moun ki gen krentif pou Allah yo gen yon gwo siksè [ki tann yo],",
+      "notes": "\"Al-muttaqīn\" = moun ki gen takwa; \"mafāz\" = siksè/viktwa/kote sove.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 32,
+      "creole": "jaden ki antoure ak chan rezen,",
+      "notes": "\"Ḥadāʾiq\" = jaden ki antoure ak miray; \"aʿnāb\" = rezen.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "\"jaden ki gen miray\" te yon ti jan dwòl an kreyòl; ranplase ak \"jaden ki antoure\" ki pi natirèl epi ki kenbe sans \"ḥadāʾiq\" (jaden ki gen baryè/miray)."
+    },
+    {
+      "ayah_number": 33,
+      "creole": "ak konpayèn fi ki gen menm laj,",
+      "notes": "\"Kawāʿib atrāb\" — Saheeh International tradui sa kòm fi jèn ki gen menm laj. Tradiksyon an kenbe yon fòm sòb/diskrè.",
+      "confidence": 0.78,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Flag draft la kenbe. \"Kawāʿib\" gen yon sans fizik (jèn fi ki rive nan matirite) ke draft la chwazi pa eksprime esplisitman pou diyite; imam dwe deside nivo detay la. Sans jeneral (konpayèn ki gen menm laj) kòrèk."
+    },
+    {
+      "ayah_number": 34,
+      "creole": "ak gode ki plen ra bouch.",
+      "notes": "\"Kaʾsan dihāqā\" = yon koup/gode ki byen plen.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 35,
+      "creole": "Yo p ap tande ladan l ni pawòl vid ni manti.",
+      "notes": "\"Laghw\" = pawòl initil/vid; \"kidhdhāb\" = manti.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 36,
+      "creole": "Sa se yon rekonpans ki soti nan men Senyè ou, yon kado ki kalkile e ki sifizan nèt.",
+      "notes": "\"ʿAṭāʾan ḥisābā\" = yon don/kado byen kalkile, ase, ki kont nèt.",
+      "confidence": 0.89,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak. Senyè = Rabb dapre estanda a."
+    },
+    {
+      "ayah_number": 37,
+      "creole": "Senyè syèl yo ak tè a ak tou sa ki nan mitan yo, Sila a Ki Gen Anpil Mizèrikòd; pèsonn p ap gen pouvwa pou pale avè L [san pèmisyon].",
+      "notes": "\"Ar-Raḥmān\" = Sila a Ki Gen Anpil Mizèrikòd.",
+      "confidence": 0.91,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 38,
+      "creole": "Jou Lespri a [Anj Jibril] ak zanj yo ap kanpe an ranje, pèsonn p ap pale eksepte sila a Ki Gen Anpil Mizèrikòd la bay pèmisyon, e ki di sa ki kòrèk.",
+      "notes": "\"Ar-Rūḥ\" — pifò mufasir (Ibn Kathir) wè li kòm Anj Jibril; gen lòt opinyon.",
+      "confidence": 0.82,
+      "flag_for_imam": true,
+      "review_action": "flagged",
+      "review_note": "Flag draft la kenbe: idantite \"Ar-Rūḥ\" se yon pwen tafsir (Jibril, oswa yon kategori zanj, oswa yon kreyati apa). Tradiksyon an bon."
+    },
+    {
+      "ayah_number": 39,
+      "creole": "Sa se Jou laverite a. Donk, nenpòt moun ki vle, se pou l pran yon chemen ki mennen l tounen bò kote Senyè li.",
+      "notes": "\"Maʾāb\" = kote pou retounen / refij.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    },
+    {
+      "ayah_number": 40,
+      "creole": "Anverite, nou avèti nou kont yon pinisyon ki pre, jou chak moun ap gade sa men l te voye devan [aksyon l yo], epi moun ki pa kwè a ap di: \"Anmwe! Si sèlman mwen te [rete] pousyè tè!\"",
+      "notes": "\"Mā qaddamat yadāh\" = sa men l te fè davans. \"Turāba\" = pousyè/tè.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzak."
+    }
+  ]
+}

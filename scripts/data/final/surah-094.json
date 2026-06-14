@@ -1,0 +1,77 @@
+{
+  "surah_number": 94,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Èske Nou pa t ouvri lestomak ou (kè ou) pou ou?",
+      "notes": "\"sharh as-sadr\" = ouvri/elaji pwatrin lan, sa vle di bay rasireman ak limyè lafwa. Adrese bay Pwofèt la.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "nashrah laka sadrak = ouvri/elaji pwatrin ou. Glòs \"(kè ou)\" itil. Konsève."
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Epi Nou retire chay ou sou ou,",
+      "notes": "wizr = chay (fado) ki t ap peze sou li.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "wada'na 'anka wizrak = retire chay ou. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 3,
+      "creole": "chay ki te peze do ou anpil la?",
+      "notes": "anqada = fè do a kase/plenyen anba pwa a.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "alladhi anqada zahrak = ki te peze/kase do ou. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Epi Nou leve repitasyon ou (fè non ou wo)?",
+      "notes": "rafa'na laka dhikrak = leve mansyon/non ou byen wo.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Donk vrèman, ansanm ak difikilte a gen fasilite.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "ma'a al-'usri yusra = avèk difikilte gen fasilite. Egzat. Konsève."
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Vrèman, ansanm ak difikilte a gen fasilite.",
+      "notes": "Repetisyon pou ranfòse pwomès la.",
+      "confidence": 0.94,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "Egzat. Konsève."
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Donk, lè ou fin (ak yon travay), kanpe pou travay di (nan adorasyon).",
+      "notes": "Tafsir: lè ou fin ak obligasyon ou yo (oswa ak lapriyè), fè efò nan adorasyon ak du'a. Sans jeneral byen aksepte.",
+      "confidence": 0.9,
+      "flag_for_imam": false,
+      "review_action": "edited",
+      "review_note": "Rezoud flag la: sans \"fa-nsab\" (kanpe/fè efò nan adorasyon apre ou fini ak yon afè) byen etabli pami mufassirin yo — se pa yon kontwovèsyon ki mande desizyon imam. Te ajoute \"kanpe\" pou pi pre vèb la. Konsève kòm edited."
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Epi se nan Senyè ou pou ou dirije anvi ou (espwa ou).",
+      "notes": "irghab = vire ak dezi/espwa nan direksyon Allah sèlman.",
+      "confidence": 0.92,
+      "flag_for_imam": false,
+      "review_action": "kept",
+      "review_note": "ila rabbika fa-rghab = vire dezi/espwa ou nan Senyè ou. Egzat. Konsève."
+    }
+  ]
+}
