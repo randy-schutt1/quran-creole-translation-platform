@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { Filter, Search } from "lucide-react";
+import { Filter, Search, ArrowUp, ArrowDown, ChevronsUpDown } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { StatusBadge, type Status } from "@/components/shared/status-badge";
@@ -12,6 +12,7 @@ import { useT } from "@/components/i18n/i18n-provider";
 
 const priTone = { High: "red", Medium: "amber", Low: "gray" } as const;
 const priKey = { High: "rq.priority.high", Medium: "rq.priority.medium", Low: "rq.priority.low" } as const;
+const priRank = { High: 3, Medium: 2, Low: 1 } as const;
 
 const tabs: { id: "all" | Status | "approved_pending_lock"; labelKey: string }[] = [
   { id: "all", labelKey: "rq.tab.all" },
@@ -21,10 +22,39 @@ const tabs: { id: "all" | Status | "approved_pending_lock"; labelKey: string }[]
   { id: "approved_pending_lock", labelKey: "rq.tab.pendingLock" },
 ];
 
+// Columns that can be sorted by clicking their header.
+type SortKey = "priority" | "surah" | "alpha" | "segment" | "status" | "updated" | null;
+type SortDir = "asc" | "desc";
+
 function matchesTab(row: ReviewQueueRow, tab: (typeof tabs)[number]["id"]) {
   if (tab === "all") return true;
   if (tab === "awaiting_review") return row.status === "awaiting_review" || row.status === "in_review";
   return row.status === tab;
+}
+
+function surahName(row: ReviewQueueRow): string {
+  return row.surah.replace(/\s+\d+:\d+.*$/, "").trim();
+}
+function segmentNum(row: ReviewQueueRow): number {
+  const m = row.segment.match(/\d+/);
+  return m ? Number(m[0]) : 0;
+}
+
+function compare(a: ReviewQueueRow, b: ReviewQueueRow, key: Exclude<SortKey, null>): number {
+  switch (key) {
+    case "priority":
+      return priRank[a.priority] - priRank[b.priority];
+    case "surah":
+      return a.surahNumber - b.surahNumber || a.ayahNumber - b.ayahNumber;
+    case "alpha":
+      return surahName(a).localeCompare(surahName(b)) || a.surahNumber - b.surahNumber || a.ayahNumber - b.ayahNumber;
+    case "segment":
+      return segmentNum(a) - segmentNum(b);
+    case "status":
+      return a.status.localeCompare(b.status);
+    case "updated":
+      return String(a.lastUpdated).localeCompare(String(b.lastUpdated));
+  }
 }
 
 export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
@@ -32,24 +62,95 @@ export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
   const [activeTab, setActiveTab] = useState<(typeof tabs)[number]["id"]>("all");
   const [query, setQuery] = useState("");
   const [priority, setPriority] = useState<"all" | ReviewQueueRow["priority"]>("all");
+  const [surahFilter, setSurahFilter] = useState<"all" | number>("all");
+  const [sortKey, setSortKey] = useState<SortKey>(null);
+  const [sortDir, setSortDir] = useState<SortDir>("asc");
 
   const counts = useMemo(
     () => Object.fromEntries(tabs.map((tab) => [tab.id, rows.filter((row) => matchesTab(row, tab.id)).length])),
     [rows],
   ) as Record<(typeof tabs)[number]["id"], number>;
 
+  // Distinct surahs present in the queue, for the surah filter dropdown.
+  const surahOptions = useMemo(() => {
+    const map = new Map<number, string>();
+    for (const r of rows) if (r.surahNumber) map.set(r.surahNumber, surahName(r));
+    return [...map.entries()].sort((a, b) => a[0] - b[0]).map(([num, name]) => ({ num, name }));
+  }, [rows]);
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return rows.filter((row) => {
+    const result = rows.filter((row) => {
       const matchesQuery =
         q.length === 0 ||
         row.surah.toLowerCase().includes(q) ||
         row.segment.toLowerCase().includes(q) ||
         row.preview.toLowerCase().includes(q);
       const matchesPriority = priority === "all" || row.priority === priority;
-      return matchesTab(row, activeTab) && matchesQuery && matchesPriority;
+      const matchesSurah = surahFilter === "all" || row.surahNumber === surahFilter;
+      return matchesTab(row, activeTab) && matchesQuery && matchesPriority && matchesSurah;
     });
-  }, [activeTab, priority, query, rows]);
+    if (sortKey) {
+      result.sort((a, b) => {
+        const c = compare(a, b, sortKey);
+        return sortDir === "asc" ? c : -c;
+      });
+    }
+    return result;
+  }, [activeTab, priority, surahFilter, query, rows, sortKey, sortDir]);
+
+  // Click a header to sort by it; click again to flip direction.
+  function toggleSort(key: Exclude<SortKey, null>) {
+    if (sortKey === key) {
+      setSortDir((d) => (d === "asc" ? "desc" : "asc"));
+    } else {
+      setSortKey(key);
+      setSortDir("asc");
+    }
+  }
+
+  function SortableTh({
+    label,
+    sortAs,
+    className,
+  }: {
+    label: string;
+    sortAs: Exclude<SortKey, null>;
+    className?: string;
+  }) {
+    const active = sortKey === sortAs;
+    return (
+      <th className={cn("font-medium px-2 py-2.5", className)}>
+        <button
+          type="button"
+          onClick={() => toggleSort(sortAs)}
+          className={cn(
+            "inline-flex items-center gap-1 uppercase tracking-wider transition-colors hover:text-ink",
+            active ? "text-ink" : "text-slate-600",
+          )}
+        >
+          {label}
+          {active ? (
+            sortDir === "asc" ? <ArrowUp className="h-3 w-3" /> : <ArrowDown className="h-3 w-3" />
+          ) : (
+            <ChevronsUpDown className="h-3 w-3 opacity-40" />
+          )}
+        </button>
+      </th>
+    );
+  }
+
+  // Map the sort dropdown presets onto (key, dir).
+  const sortValue = sortKey ? `${sortKey}:${sortDir}` : "default";
+  function applySortPreset(value: string) {
+    if (value === "default") {
+      setSortKey(null);
+      return;
+    }
+    const [key, dir] = value.split(":") as [Exclude<SortKey, null>, SortDir];
+    setSortKey(key);
+    setSortDir(dir);
+  }
 
   return (
     <div className="bg-card rounded-xl border border-line shadow-card overflow-hidden">
@@ -88,10 +189,39 @@ export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t("rq.searchPlaceholder")}
-              className="h-8 w-48 rounded-md border border-line bg-white pl-8 pr-2 text-[12.5px] text-ink focus:outline-none focus:ring-2 focus:ring-ring/40"
+              className="h-8 w-44 rounded-md border border-line bg-white pl-8 pr-2 text-[12.5px] text-ink focus:outline-none focus:ring-2 focus:ring-ring/40"
             />
           </div>
-          <label className="sr-only" htmlFor="queue-priority">Filter priority</label>
+          {/* Filter by surah */}
+          <label className="sr-only" htmlFor="queue-surah">{t("rq.allSurahs")}</label>
+          <select
+            id="queue-surah"
+            value={surahFilter}
+            onChange={(e) => setSurahFilter(e.target.value === "all" ? "all" : Number(e.target.value))}
+            className="h-8 max-w-[180px] rounded-md border border-line bg-white px-2 text-[12.5px] text-ink focus:outline-none focus:ring-2 focus:ring-ring/40"
+          >
+            <option value="all">{t("rq.allSurahs")}</option>
+            {surahOptions.map((s) => (
+              <option key={s.num} value={s.num}>
+                {s.num}. {s.name}
+              </option>
+            ))}
+          </select>
+          {/* Sort preset */}
+          <label className="sr-only" htmlFor="queue-sort">{t("rq.sortBy")}</label>
+          <select
+            id="queue-sort"
+            value={sortValue}
+            onChange={(e) => applySortPreset(e.target.value)}
+            className="h-8 rounded-md border border-line bg-white px-2 text-[12.5px] text-ink focus:outline-none focus:ring-2 focus:ring-ring/40"
+          >
+            <option value="default">{t("rq.sort.default")}</option>
+            <option value="surah:asc">{t("rq.sort.surah")}</option>
+            <option value="alpha:asc">{t("rq.sort.alpha")}</option>
+            <option value="priority:desc">{t("rq.sort.priority")}</option>
+            <option value="updated:desc">{t("rq.sort.recent")}</option>
+          </select>
+          <label className="sr-only" htmlFor="queue-priority">{t("rq.allPriorities")}</label>
           <select
             id="queue-priority"
             value={priority}
@@ -111,6 +241,9 @@ export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
               setActiveTab("all");
               setQuery("");
               setPriority("all");
+              setSurahFilter("all");
+              setSortKey(null);
+              setSortDir("asc");
             }}
           >
             <Filter className="h-3.5 w-3.5" /> {t("rq.reset")}
@@ -123,12 +256,12 @@ export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
           <thead className="bg-slate-100 text-[11.5px] uppercase tracking-wider text-slate-600">
             <tr>
               <th className="text-left font-medium px-5 py-2.5">{t("rq.col.action")}</th>
-              <th className="text-left font-medium px-2 py-2.5">{t("rq.col.priority")}</th>
-              <th className="text-left font-medium px-2 py-2.5">{t("rq.col.surahAyah")}</th>
-              <th className="text-left font-medium px-2 py-2.5">{t("rq.col.segment")}</th>
+              <SortableTh className="text-left" label={t("rq.col.priority")} sortAs="priority" />
+              <SortableTh className="text-left" label={t("rq.col.surahAyah")} sortAs="surah" />
+              <SortableTh className="text-left" label={t("rq.col.segment")} sortAs="segment" />
               <th className="text-left font-medium px-2 py-2.5">{t("rq.col.preview")}</th>
-              <th className="text-left font-medium px-2 py-2.5">{t("rq.col.status")}</th>
-              <th className="text-right font-medium px-5 py-2.5">{t("rq.col.lastUpdated")}</th>
+              <SortableTh className="text-left" label={t("rq.col.status")} sortAs="status" />
+              <SortableTh className="text-right" label={t("rq.col.lastUpdated")} sortAs="updated" />
             </tr>
           </thead>
           <tbody className="divide-y divide-line/80">

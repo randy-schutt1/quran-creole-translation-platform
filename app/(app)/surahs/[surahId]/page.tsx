@@ -154,6 +154,7 @@ export default async function SurahReviewWorkspace({
         surahNumber={surah.number}
         currentAyah={ayah.id}
         from={from ?? "surahs"}
+        defaultOpen={false}
         cells={ayahs.map((a) => ({
           ayahNumber: a.id,
           status: (a.status ?? "not_started") as AyahCellStatus,
