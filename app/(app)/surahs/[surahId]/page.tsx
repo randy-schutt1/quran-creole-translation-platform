@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { TrendingUp, ArrowLeft } from "lucide-react";
+import { TrendingUp, ArrowLeft, ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
@@ -69,12 +69,41 @@ export default async function SurahReviewWorkspace({
 
   const showBismillah = surahHasBismillahHeader(surah.number) && ayah.id === 1;
 
+  const prevSurah = surah.number > 1 ? surah.number - 1 : null;
+  const nextSurah = surah.number < 114 ? surah.number + 1 : null;
+
   return (
     <div className="max-w-3xl mx-auto space-y-6">
-      {/* Back to surah list */}
-      <Button asChild variant="ghost" size="sm" className="-ml-2 text-muted">
-        <Link href="/surahs"><ArrowLeft className="h-4 w-4" /> Back to Surahs</Link>
-      </Button>
+      {/* Back to surah list + surah-to-surah navigation */}
+      <div className="flex items-center justify-between gap-2">
+        <Button asChild variant="ghost" size="sm" className="-ml-2 text-muted">
+          <Link href="/surahs"><ArrowLeft className="h-4 w-4" /> Back to Surahs</Link>
+        </Button>
+        <div className="inline-flex items-center gap-2">
+          {prevSurah ? (
+            <Button asChild variant="outline" size="sm">
+              <Link href={`/surahs/${prevSurah}`} title={`Surah ${prevSurah}`}>
+                <ArrowLeft className="h-4 w-4" /> <span className="hidden sm:inline">Previous</span> Surah
+              </Link>
+            </Button>
+          ) : (
+            <Button variant="outline" size="sm" disabled>
+              <ArrowLeft className="h-4 w-4" /> <span className="hidden sm:inline">Previous</span> Surah
+            </Button>
+          )}
+          {nextSurah ? (
+            <Button asChild variant="outline" size="sm">
+              <Link href={`/surahs/${nextSurah}`} title={`Surah ${nextSurah}`}>
+                <span className="hidden sm:inline">Next</span> Surah <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
+          ) : (
+            <Button variant="outline" size="sm" disabled>
+              <span className="hidden sm:inline">Next</span> Surah <ArrowRight className="h-4 w-4" />
+            </Button>
+          )}
+        </div>
+      </div>
 
       {/* Surah header */}
       <PageHeader
@@ -140,6 +169,23 @@ export default async function SurahReviewWorkspace({
         aiEnabled={aiEnabled}
         defaultModel={aiConfig.model}
       />
+
+      {/* Surah-to-surah navigation (bottom) */}
+      <nav className="flex items-center justify-between gap-2 border-t border-line/70 pt-4">
+        {prevSurah ? (
+          <Button asChild variant="outline" size="sm">
+            <Link href={`/surahs/${prevSurah}`}><ArrowLeft className="h-4 w-4" /> Previous Surah</Link>
+          </Button>
+        ) : <span />}
+        <Button asChild variant="ghost" size="sm" className="text-muted">
+          <Link href="/surahs">All Surahs</Link>
+        </Button>
+        {nextSurah ? (
+          <Button asChild variant="outline" size="sm">
+            <Link href={`/surahs/${nextSurah}`}>Next Surah <ArrowRight className="h-4 w-4" /></Link>
+          </Button>
+        ) : <span />}
+      </nav>
     </div>
   );
 }
