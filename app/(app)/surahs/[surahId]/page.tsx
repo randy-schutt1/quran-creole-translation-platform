@@ -1,6 +1,8 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { TrendingUp } from "lucide-react";
+import { TrendingUp, ArrowLeft } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
+import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { Badge } from "@/components/ui/badge";
 import { StatusBadge } from "@/components/shared/status-badge";
@@ -69,6 +71,11 @@ export default async function SurahReviewWorkspace({
 
   return (
     <div className="max-w-3xl mx-auto space-y-6">
+      {/* Back to surah list */}
+      <Button asChild variant="ghost" size="sm" className="-ml-2 text-muted">
+        <Link href="/surahs"><ArrowLeft className="h-4 w-4" /> Back to Surahs</Link>
+      </Button>
+
       {/* Surah header */}
       <PageHeader
         title={
