@@ -1,6 +1,6 @@
 "use client";
 
-import { Bell, HelpCircle, LogOut, Search } from "lucide-react";
+import { Bell, HelpCircle, LogOut, Menu, Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { logoutAction } from "@/lib/actions/auth";
 
@@ -14,9 +14,11 @@ function initialsFor(name: string): string {
 export function TopHeader({
   actorLabel,
   isAdmin = false,
+  onOpenMenu,
 }: {
   actorLabel: string | null;
   isAdmin?: boolean;
+  onOpenMenu?: () => void;
 }) {
   const router = useRouter();
   const displayName = actorLabel?.trim() || "Reviewer";
@@ -28,7 +30,16 @@ export function TopHeader({
   }
 
   return (
-    <header className="h-16 bg-white border-b border-line flex items-center px-6 gap-4 sticky top-0 z-20">
+    <header className="h-16 bg-white border-b border-line flex items-center px-4 sm:px-6 gap-3 sm:gap-4 sticky top-0 z-20">
+      {/* Mobile / tablet menu button */}
+      <button
+        type="button"
+        aria-label="Open menu"
+        onClick={onOpenMenu}
+        className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-line bg-white text-slate-600 hover:bg-slate-50 lg:hidden"
+      >
+        <Menu className="h-5 w-5" />
+      </button>
       <form
         data-tour="search"
         className="flex-1 max-w-2xl relative"

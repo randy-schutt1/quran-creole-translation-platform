@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { cn } from "@/lib/utils";
 import type { LucideIcon } from "lucide-react";
 
@@ -30,6 +31,7 @@ export function KpiCard({
   icon: Icon,
   tone = "blue",
   className,
+  href,
 }: {
   label: string;
   value: React.ReactNode;
@@ -37,14 +39,18 @@ export function KpiCard({
   icon?: LucideIcon;
   tone?: Tone;
   className?: string;
+  /** When set, the whole card becomes a link with a hover affordance. */
+  href?: string;
 }) {
-  return (
-    <div
-      className={cn(
-        "bg-card rounded-xl border border-line shadow-card px-5 py-4 flex items-start gap-4 min-w-0",
-        className,
-      )}
-    >
+  const classes = cn(
+    "bg-card rounded-xl border border-line shadow-card px-5 py-4 flex items-start gap-4 min-w-0",
+    href &&
+      "transition-colors hover:border-haiti-blue/40 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40",
+    className,
+  );
+
+  const inner = (
+    <>
       {Icon ? (
         <div className={cn("h-10 w-10 rounded-lg grid place-items-center shrink-0", toneRing[tone])}>
           <Icon className="h-5 w-5" />
@@ -59,6 +65,15 @@ export function KpiCard({
         </div>
         {hint ? <div className="text-[11px] text-muted mt-0.5">{hint}</div> : null}
       </div>
-    </div>
+    </>
   );
+
+  if (href) {
+    return (
+      <Link href={href} className={classes}>
+        {inner}
+      </Link>
+    );
+  }
+  return <div className={classes}>{inner}</div>;
 }
