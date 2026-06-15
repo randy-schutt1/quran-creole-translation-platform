@@ -38,6 +38,9 @@ const en: Dict = {
   "nav.discussion": "Discussion Notes",
   "nav.calendar": "Calendar",
   "nav.versionHistory": "Version History",
+  "nav.book": "Book Builder",
+  "nav.sectionEditor": "Section Editor",
+  "nav.introEditor": "Intro Editor",
   "nav.exports": "Exports",
   "nav.admin": "Admin",
 
@@ -182,6 +185,9 @@ const ht: Dict = {
   "nav.discussion": "Nòt Diskisyon",
   "nav.calendar": "Kalandriye",
   "nav.versionHistory": "Istorik Vèsyon",
+  "nav.book": "Konstwi Liv",
+  "nav.sectionEditor": "Editè Seksyon",
+  "nav.introEditor": "Editè Entwodiksyon",
   "nav.exports": "Ekspòtasyon",
   "nav.admin": "Administrasyon",
 

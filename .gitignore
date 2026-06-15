@@ -42,8 +42,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# project-specific
+# project-specific — large/copyrighted source PDFs (kept local; generated data is committed)
 standard1-quran.pdf
+Clear Quran.pdf
 
 # Playwright
 test-results/
