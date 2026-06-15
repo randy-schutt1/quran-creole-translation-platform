@@ -119,31 +119,35 @@ export function ReviewQueueClient({ rows }: { rows: ReviewQueueRow[] }) {
         <table className="w-full text-sm">
           <thead className="bg-slate-100 text-[11.5px] uppercase tracking-wider text-slate-600">
             <tr>
-              <th className="text-left font-medium px-5 py-2.5">Priority</th>
+              <th className="text-left font-medium px-5 py-2.5">Action</th>
+              <th className="text-left font-medium px-2 py-2.5">Priority</th>
               <th className="text-left font-medium px-2 py-2.5">Surah / Ayah</th>
               <th className="text-left font-medium px-2 py-2.5">Segment</th>
               <th className="text-left font-medium px-2 py-2.5">Preview (Haitian Creole)</th>
               <th className="text-left font-medium px-2 py-2.5">Status</th>
-              <th className="text-left font-medium px-2 py-2.5">Last Updated</th>
-              <th className="text-right font-medium px-5 py-2.5">Action</th>
+              <th className="text-right font-medium px-5 py-2.5">Last Updated</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-line/80">
             {filtered.map((r) => (
               <tr key={r.id} className="hover:bg-slate-50/60">
                 <td className="px-5 py-3">
+                  <Button asChild size="sm">
+                    <Link
+                      href={`/surahs/${r.surahNumber || 1}${r.ayahNumber ? `?ayah=${r.ayahNumber}&from=queue` : "?from=queue"}`}
+                    >
+                      Review Now
+                    </Link>
+                  </Button>
+                </td>
+                <td className="px-2 py-3">
                   <Badge tone={priTone[r.priority]} variant="solid">{r.priority}</Badge>
                 </td>
                 <td className="px-2 py-3 font-medium text-ink">{r.surah}</td>
                 <td className="px-2 py-3 text-muted">{r.segment}</td>
                 <td className="px-2 py-3 text-ink/90 max-w-[360px] truncate">{r.preview}</td>
                 <td className="px-2 py-3"><StatusBadge status={r.status} /></td>
-                <td className="px-2 py-3 text-[12px] text-muted">{r.lastUpdated}</td>
-                <td className="px-5 py-3 text-right">
-                  <Button asChild size="sm">
-                    <Link href={`/surahs/${r.surahNumber || 1}`}>Review Now</Link>
-                  </Button>
-                </td>
+                <td className="px-5 py-3 text-right text-[12px] text-muted">{r.lastUpdated}</td>
               </tr>
             ))}
             {filtered.length === 0 ? (

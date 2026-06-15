@@ -33,10 +33,10 @@ export default async function SurahReviewWorkspace({
   searchParams,
 }: {
   params: Promise<{ surahId: string }>;
-  searchParams?: Promise<{ ayah?: string }>;
+  searchParams?: Promise<{ ayah?: string; from?: string }>;
 }) {
   const { surahId } = await params;
-  const { ayah: ayahParam } = (await searchParams) ?? {};
+  const { ayah: ayahParam, from } = (await searchParams) ?? {};
 
   const surahs = await getSurahs();
   const surah =
@@ -72,12 +72,20 @@ export default async function SurahReviewWorkspace({
   const prevSurah = surah.number > 1 ? surah.number - 1 : null;
   const nextSurah = surah.number < 114 ? surah.number + 1 : null;
 
+  // Contextual back target — depends on where the reviewer arrived from.
+  const back =
+    from === "queue"
+      ? { href: "/review-queue", label: "Back to Review Queue" }
+      : from === "read"
+        ? { href: `/read/surah/${surah.number}`, label: "Back to reading" }
+        : { href: "/surahs", label: "Back to Surahs" };
+
   return (
     <div className="max-w-3xl mx-auto space-y-6">
       {/* Back to surah list + surah-to-surah navigation */}
       <div className="flex items-center justify-between gap-2">
         <Button asChild variant="ghost" size="sm" className="-ml-2 text-muted">
-          <Link href="/surahs"><ArrowLeft className="h-4 w-4" /> Back to Surahs</Link>
+          <Link href={back.href}><ArrowLeft className="h-4 w-4" /> {back.label}</Link>
         </Button>
         <div className="inline-flex items-center gap-2">
           {prevSurah ? (
@@ -178,7 +186,7 @@ export default async function SurahReviewWorkspace({
           </Button>
         ) : <span />}
         <Button asChild variant="ghost" size="sm" className="text-muted">
-          <Link href="/surahs">All Surahs</Link>
+          <Link href={back.href}>{back.label}</Link>
         </Button>
         {nextSurah ? (
           <Button asChild variant="outline" size="sm">

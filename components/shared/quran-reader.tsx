@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { SquarePen } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { StatusBadge, type Status } from "@/components/shared/status-badge";
 
@@ -135,16 +137,26 @@ export function QuranReader({
             {g.ayahs.map((a, i) => {
               const pending = !a.creole || !a.creole.trim();
               return (
-                <div
+                <Link
                   key={a.ayahNumber}
                   id={`ayah-${a.surahNumber}-${a.ayahNumber}`}
-                  className={cn("scroll-mt-20 px-5 py-4 sm:px-6", i > 0 && "border-t border-line/60")}
+                  href={`/surahs/${a.surahNumber}?ayah=${a.ayahNumber}&from=read`}
+                  title={`Review ${a.surahNumber}:${a.ayahNumber}`}
+                  className={cn(
+                    "group block scroll-mt-20 px-5 py-4 sm:px-6 transition-colors hover:bg-slate-50/70 focus-visible:outline-none focus-visible:bg-slate-50",
+                    i > 0 && "border-t border-line/60",
+                  )}
                 >
                   <div className="mb-2 flex items-center justify-between gap-2">
                     <span className="inline-grid h-7 min-w-7 place-items-center rounded-full bg-gold-soft px-2 text-[12px] font-semibold text-gold-ink ring-1 ring-amber-200">
                       {a.surahNumber}:{a.ayahNumber}
                     </span>
-                    <StatusBadge status={a.status} />
+                    <span className="flex items-center gap-2">
+                      <span className="hidden items-center gap-1 text-[11px] font-medium text-haiti-blue group-hover:inline-flex">
+                        <SquarePen className="h-3.5 w-3.5" /> Review
+                      </span>
+                      <StatusBadge status={a.status} />
+                    </span>
                   </div>
 
                   {showArabic ? (
@@ -172,7 +184,7 @@ export function QuranReader({
                       </p>
                     )
                   ) : null}
-                </div>
+                </Link>
               );
             })}
           </div>
