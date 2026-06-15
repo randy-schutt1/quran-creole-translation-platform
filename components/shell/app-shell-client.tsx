@@ -4,16 +4,20 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Sidebar } from "./sidebar";
 import { TopHeader } from "./top-header";
+import { I18nProvider } from "@/components/i18n/i18n-provider";
+import type { Locale } from "@/lib/i18n/config";
 
 const COLLAPSE_KEY = "qctp_sidebar_collapsed";
 
 export function AppShellClient({
   actorLabel,
   isAdmin,
+  initialLocale,
   children,
 }: {
   actorLabel: string | null;
   isAdmin: boolean;
+  initialLocale?: Locale;
   children: React.ReactNode;
 }) {
   // Desktop: collapsed (icon-only) sidebar, persisted across sessions.
@@ -48,22 +52,24 @@ export function AppShellClient({
   }
 
   return (
-    <div className="flex min-h-screen">
-      <Sidebar
-        isAdmin={isAdmin}
-        collapsed={collapsed}
-        mobileOpen={mobileOpen}
-        onCloseMobile={() => setMobileOpen(false)}
-        onToggleCollapse={toggleCollapse}
-      />
-      <div className="flex flex-1 flex-col min-w-0">
-        <TopHeader
-          actorLabel={actorLabel}
+    <I18nProvider initialLocale={initialLocale}>
+      <div className="flex min-h-screen">
+        <Sidebar
           isAdmin={isAdmin}
-          onOpenMenu={() => setMobileOpen(true)}
+          collapsed={collapsed}
+          mobileOpen={mobileOpen}
+          onCloseMobile={() => setMobileOpen(false)}
+          onToggleCollapse={toggleCollapse}
         />
-        <main className="flex-1 p-4 sm:p-6">{children}</main>
+        <div className="flex flex-1 flex-col min-w-0">
+          <TopHeader
+            actorLabel={actorLabel}
+            isAdmin={isAdmin}
+            onOpenMenu={() => setMobileOpen(true)}
+          />
+          <main className="flex-1 p-4 sm:p-6">{children}</main>
+        </div>
       </div>
-    </div>
+    </I18nProvider>
   );
 }

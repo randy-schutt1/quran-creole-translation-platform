@@ -21,28 +21,29 @@ import {
   PanelLeftOpen,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useT } from "@/components/i18n/i18n-provider";
 
 type NavItem = {
   href: string;
-  label: string;
+  labelKey: string;
   icon: React.ComponentType<{ className?: string }>;
   adminOnly?: boolean;
 };
 
 const items: NavItem[] = [
-  { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/read", label: "Read Qur'an", icon: BookText },
-  { href: "/import", label: "Imam Import", icon: Upload },
-  { href: "/surahs", label: "Surahs", icon: BookOpen },
-  { href: "/review-queue", label: "Review Queue", icon: ListChecks },
-  { href: "/ai-drafts", label: "AI Drafts", icon: Sparkles },
-  { href: "/approved", label: "Approved Sections", icon: CheckCircle2 },
-  { href: "/glossary", label: "Glossary", icon: BookMarked },
-  { href: "/discussion-notes", label: "Discussion Notes", icon: MessagesSquare },
-  { href: "/calendar", label: "Calendar", icon: CalendarDays },
-  { href: "/version-history", label: "Version History", icon: History },
-  { href: "/exports", label: "Exports", icon: Download },
-  { href: "/admin", label: "Admin", icon: Settings, adminOnly: true },
+  { href: "/dashboard", labelKey: "nav.dashboard", icon: LayoutDashboard },
+  { href: "/read", labelKey: "nav.read", icon: BookText },
+  { href: "/import", labelKey: "nav.import", icon: Upload },
+  { href: "/surahs", labelKey: "nav.surahs", icon: BookOpen },
+  { href: "/review-queue", labelKey: "nav.reviewQueue", icon: ListChecks },
+  { href: "/ai-drafts", labelKey: "nav.aiDrafts", icon: Sparkles },
+  { href: "/approved", labelKey: "nav.approved", icon: CheckCircle2 },
+  { href: "/glossary", labelKey: "nav.glossary", icon: BookMarked },
+  { href: "/discussion-notes", labelKey: "nav.discussion", icon: MessagesSquare },
+  { href: "/calendar", labelKey: "nav.calendar", icon: CalendarDays },
+  { href: "/version-history", labelKey: "nav.versionHistory", icon: History },
+  { href: "/exports", labelKey: "nav.exports", icon: Download },
+  { href: "/admin", labelKey: "nav.admin", icon: Settings, adminOnly: true },
 ];
 
 export function Sidebar({
@@ -59,6 +60,7 @@ export function Sidebar({
   onToggleCollapse?: () => void;
 }) {
   const pathname = usePathname();
+  const t = useT();
   const visibleItems = items.filter((i) => !i.adminOnly || isAdmin);
 
   return (
@@ -116,7 +118,8 @@ export function Sidebar({
 
         {/* Nav */}
         <nav className="flex-1 space-y-0.5 overflow-y-auto px-3 py-4">
-          {visibleItems.map(({ href, label, icon: Icon }) => {
+          {visibleItems.map(({ href, labelKey, icon: Icon }) => {
+            const label = t(labelKey);
             const active =
               href === "/dashboard"
                 ? pathname === "/dashboard" || pathname === "/"
@@ -158,7 +161,7 @@ export function Sidebar({
             ) : (
               <PanelLeftClose className="h-4 w-4 shrink-0" />
             )}
-            <span className={cn(collapsed && "hidden")}>Collapse</span>
+            <span className={cn(collapsed && "hidden")}>{t("common.collapse")}</span>
           </button>
         </div>
 

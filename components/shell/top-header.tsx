@@ -3,6 +3,8 @@
 import { Bell, HelpCircle, LogOut, Menu, Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { logoutAction } from "@/lib/actions/auth";
+import { useT } from "@/components/i18n/i18n-provider";
+import { LocaleToggle } from "@/components/i18n/locale-toggle";
 
 function initialsFor(name: string): string {
   const parts = name.trim().split(/\s+/).filter(Boolean);
@@ -21,9 +23,10 @@ export function TopHeader({
   onOpenMenu?: () => void;
 }) {
   const router = useRouter();
-  const displayName = actorLabel?.trim() || "Reviewer";
+  const t = useT();
+  const displayName = actorLabel?.trim() || t("common.reviewer");
   const initials = initialsFor(displayName);
-  const roleLabel = isAdmin ? "Project Admin" : "Reviewer";
+  const roleLabel = isAdmin ? t("common.projectAdmin") : t("common.reviewer");
   function goToSearch(query: string) {
     const clean = query.trim();
     router.push(clean ? `/surahs?query=${encodeURIComponent(clean)}` : "/surahs");
@@ -34,7 +37,7 @@ export function TopHeader({
       {/* Mobile / tablet menu button */}
       <button
         type="button"
-        aria-label="Open menu"
+        aria-label={t("common.openMenu")}
         onClick={onOpenMenu}
         className="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-line bg-white text-slate-600 hover:bg-slate-50 lg:hidden"
       >
@@ -53,7 +56,7 @@ export function TopHeader({
         <input
           type="search"
           name="q"
-          placeholder="Search surah, ayah, or term..."
+          placeholder={t("common.search")}
           onKeyDown={(event) => {
             if (event.key === "Enter") {
               event.preventDefault();
@@ -63,7 +66,8 @@ export function TopHeader({
           className="h-9 w-full rounded-md border border-line bg-slate-50/60 pl-9 pr-3 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-ring/40"
         />
       </form>
-      <div className="ml-auto flex items-center gap-3">
+      <div className="ml-auto flex items-center gap-2 sm:gap-3">
+        <LocaleToggle />
         <button
           type="button"
           data-tour="help"
@@ -71,7 +75,7 @@ export function TopHeader({
           className="inline-flex items-center gap-1.5 h-9 px-3 rounded-md border border-line bg-white text-[12.5px] font-medium text-haiti-blue hover:bg-blue-50 hover:border-blue-200 transition-colors"
         >
           <HelpCircle className="h-4 w-4" />
-          <span className="hidden sm:inline">Gid</span>
+          <span className="hidden sm:inline">{t("common.guide")}</span>
         </button>
         <button
           type="button"
@@ -98,8 +102,8 @@ export function TopHeader({
           <form action={logoutAction}>
             <button
               type="submit"
-              aria-label="Sign out"
-              title="Sign out"
+              aria-label={t("common.signOut")}
+              title={t("common.signOut")}
               className="h-7 w-7 grid place-items-center rounded-full text-slate-500 hover:text-haiti-red hover:bg-white transition-colors"
             >
               <LogOut className="h-3.5 w-3.5" />

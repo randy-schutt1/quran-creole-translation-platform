@@ -7,6 +7,7 @@ import { getSurahReader } from "@/lib/db/reader";
 import { getBismillahTranslation, surahHasBismillahHeader, BISMILLAH_ARABIC } from "@/lib/db/bismillah";
 import { QuranReader, type ReaderGroupView } from "@/components/shared/quran-reader";
 import type { Status } from "@/components/shared/status-badge";
+import { getT } from "@/lib/i18n/server";
 
 export const dynamic = "force-dynamic";
 
@@ -15,9 +16,10 @@ export default async function SurahReaderPage({ params }: { params: Promise<{ su
   const surahNumber = Number(surahId);
   if (!Number.isInteger(surahNumber) || surahNumber < 1 || surahNumber > 114) notFound();
 
-  const [group, bismillahCreole] = await Promise.all([
+  const [group, bismillahCreole, t] = await Promise.all([
     getSurahReader(surahNumber),
     getBismillahTranslation(),
+    getT(),
   ]);
   if (!group) notFound();
 
@@ -34,20 +36,20 @@ export default async function SurahReaderPage({ params }: { params: Promise<{ su
 
   const prev = surahNumber > 1 ? surahNumber - 1 : null;
   const next = surahNumber < 114 ? surahNumber + 1 : null;
-  const revelation = group.revelationPlace === "Meccan" ? "Lamèk" : group.revelationPlace === "Medinan" ? "Lamedin" : group.revelationPlace;
+  const revelation = group.revelationPlace ?? null;
 
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center gap-3">
         <Button asChild variant="ghost" size="sm" className="text-muted">
-          <Link href="/read"><ArrowLeft className="h-4 w-4" /> Tout Koran an</Link>
+          <Link href="/read"><ArrowLeft className="h-4 w-4" /> {t("reader.allQuran")}</Link>
         </Button>
         <span className="arabic ml-auto text-[26px] text-ink/80">{group.nameArabic}</span>
       </div>
 
       <PageHeader
         title={`${group.surahNumber}. ${group.nameTransliteration}`}
-        subtitle={`${group.nameEnglish}${revelation ? ` · ${revelation}` : ""} · ${group.ayahCount} vèsè`}
+        subtitle={`${group.nameEnglish}${revelation ? ` · ${revelation}` : ""} · ${group.ayahCount} ${t("common.ayahs")}`}
       />
 
       <QuranReader
@@ -60,15 +62,15 @@ export default async function SurahReaderPage({ params }: { params: Promise<{ su
       <nav className="flex items-center justify-between gap-3 pt-1">
         {prev ? (
           <Button asChild variant="outline" size="sm">
-            <Link href={`/read/surah/${prev}`}><ArrowLeft className="h-4 w-4" /> Sourat {prev}</Link>
+            <Link href={`/read/surah/${prev}`}><ArrowLeft className="h-4 w-4" /> {t("ws.surah")} {prev}</Link>
           </Button>
         ) : <span />}
         <Button asChild variant="ghost" size="sm" className="text-muted">
-          <Link href="/read"><BookOpen className="h-4 w-4" /> Endèks</Link>
+          <Link href="/read"><BookOpen className="h-4 w-4" /> {t("reader.index")}</Link>
         </Button>
         {next ? (
           <Button asChild variant="outline" size="sm">
-            <Link href={`/read/surah/${next}`}>Sourat {next} <ArrowRight className="h-4 w-4" /></Link>
+            <Link href={`/read/surah/${next}`}>{t("ws.surah")} {next} <ArrowRight className="h-4 w-4" /></Link>
           </Button>
         ) : <span />}
       </nav>

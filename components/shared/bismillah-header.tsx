@@ -33,15 +33,7 @@ export function BismillahHeader({ surahNumber, translation }: Props) {
         </div>
         {hasTranslation ? (
           <div className="mt-2 text-[15px] text-ink/85 italic">{translation}</div>
-        ) : (
-          <div className="mt-2 text-[12.5px] text-muted italic">
-            (Translation not yet set — an admin can fill it in from{" "}
-            <a className="text-haiti-blue underline" href="/admin#settings">
-              Admin → Settings
-            </a>
-            .)
-          </div>
-        )}
+        ) : null}
       </div>
     </div>
   );

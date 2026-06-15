@@ -33,6 +33,7 @@ import {
   formatCompletedAyahs,
   formatProgressPercent,
 } from "@/lib/progress";
+import { getT } from "@/lib/i18n/server";
 
 const activityIcon = {
   approved: { Icon: CheckCircle2, tone: "text-approval bg-approval-soft" },
@@ -55,6 +56,7 @@ export default async function DashboardPage() {
     getQueueSnapshot(),
     getActorLabel(),
   ]);
+  const t = await getT();
   const firstName = (actorLabel ?? "").trim().split(/\s+/)[0];
   const greetingName = firstName || "friend";
   const overallProgress = calculateOverallAyahProgress({
@@ -66,40 +68,40 @@ export default async function DashboardPage() {
       {/* Greeting */}
       <div className="rounded-xl border border-line bg-white shadow-card overflow-hidden">
         <div className="bg-haiti-navy px-6 py-5 text-white">
-          <div className="text-[12px] uppercase tracking-wider text-white/60">Command Center</div>
+          <div className="text-[12px] uppercase tracking-wider text-white/60">{t("dash.commandCenter")}</div>
           <h1 className="text-[24px] font-semibold tracking-tight text-white">
-            Assalamu alaikum, {greetingName}
+            {t("dash.greeting", { name: greetingName })}
           </h1>
           <p className="text-sm text-white/70 mt-1">
-            Here&apos;s what&apos;s happening with the translation project.
+            {t("dash.subtitle")}
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-line/70">
           <div className="px-6 py-4">
-            <div className="text-[11.5px] uppercase tracking-wider text-muted">Today&apos;s Focus</div>
+            <div className="text-[11.5px] uppercase tracking-wider text-muted">{t("dash.todaysFocus")}</div>
             <div className="mt-1 text-[15px] font-semibold text-ink">Surah Al-Fatihah</div>
           </div>
           <div className="px-6 py-4">
-            <div className="text-[11.5px] uppercase tracking-wider text-muted">Human Review</div>
-            <div className="mt-1 text-[15px] font-semibold text-ink">{totals.awaitingReview} awaiting segments</div>
+            <div className="text-[11.5px] uppercase tracking-wider text-muted">{t("dash.humanReview")}</div>
+            <div className="mt-1 text-[15px] font-semibold text-ink">{t("dash.awaitingSegments", { n: totals.awaitingReview })}</div>
           </div>
           <div className="px-6 py-4">
-            <div className="text-[11.5px] uppercase tracking-wider text-muted">Governance</div>
-            <div className="mt-1 text-[15px] font-semibold text-ink">Versioned and audit-ready</div>
+            <div className="text-[11.5px] uppercase tracking-wider text-muted">{t("dash.governance")}</div>
+            <div className="mt-1 text-[15px] font-semibold text-ink">{t("dash.governanceValue")}</div>
           </div>
         </div>
       </div>
 
       {/* KPI strip */}
       <div className="grid grid-cols-2 sm:grid-cols-[repeat(auto-fit,minmax(160px,1fr))] gap-3">
-        <KpiCard label="Surahs"           value={totals.surahs}         icon={BookOpen}      tone="blue"   hint="View all →" href="/surahs" />
-        <KpiCard label="Approved"         value={totals.approved}        icon={CheckCircle2}  tone="green"  hint="Surahs" />
-        <KpiCard label="In Progress"      value={totals.inReview}        icon={Loader2}       tone="blue"   hint="Surahs" />
-        <KpiCard label="Awaiting Review"  value={totals.awaitingReview}  icon={Clock}         tone="amber"  hint="Segments" />
-        <KpiCard label="Needs Revision"   value={totals.needsRevision}   icon={AlertTriangle} tone="red"    hint="Segments" />
-        <KpiCard label="AI Drafted"       value={totals.aiDrafted}       icon={Sparkles}      tone="purple" hint="Segments" />
-        <KpiCard label="Completed Ayahs"  value={formatCompletedAyahs(overallProgress)} icon={CheckCircle2} tone="green" hint="Approved / Total" />
-        <KpiCard label="Total Ayahs"      value={totals.totalAyahs.toLocaleString()} icon={Hash} tone="gold" hint="Across 114 Surahs" />
+        <KpiCard label={t("kpi.surahs")}          value={totals.surahs}         icon={BookOpen}      tone="blue"   hint={t("common.viewAll")} href="/surahs" />
+        <KpiCard label={t("kpi.approved")}        value={totals.approved}        icon={CheckCircle2}  tone="green"  hint={t("kpi.approved.hint")} />
+        <KpiCard label={t("kpi.inProgress")}      value={totals.inReview}        icon={Loader2}       tone="blue"   hint={t("kpi.approved.hint")} />
+        <KpiCard label={t("kpi.awaitingReview")}  value={totals.awaitingReview}  icon={Clock}         tone="amber"  hint={t("kpi.segments")} />
+        <KpiCard label={t("kpi.needsRevision")}   value={totals.needsRevision}   icon={AlertTriangle} tone="red"    hint={t("kpi.segments")} />
+        <KpiCard label={t("kpi.aiDrafted")}       value={totals.aiDrafted}       icon={Sparkles}      tone="purple" hint={t("kpi.segments")} />
+        <KpiCard label={t("kpi.completedAyahs")}  value={formatCompletedAyahs(overallProgress)} icon={CheckCircle2} tone="green" hint={t("kpi.completedAyahs.hint")} />
+        <KpiCard label={t("kpi.totalAyahs")}      value={totals.totalAyahs.toLocaleString()} icon={Hash} tone="gold" hint={t("kpi.totalAyahs.hint")} />
       </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">

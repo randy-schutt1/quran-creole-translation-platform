@@ -4,18 +4,22 @@ import { PageHeader } from "@/components/shared/page-header";
 import { SectionCard } from "@/components/shared/section-card";
 import { Button } from "@/components/ui/button";
 import { getReaderSurahIndex, JUZ_NAMES, type ReaderSurahIndexEntry } from "@/lib/db/reader";
+import { getT } from "@/lib/i18n/server";
 
 export const dynamic = "force-dynamic";
 
-function translationTone(e: ReaderSurahIndexEntry): { label: string; cls: string } | null {
-  if (e.ayahCount > 0 && e.approvedCount >= e.ayahCount) return { label: "Apwouve", cls: "bg-green-100 text-green-800 ring-green-200" };
-  if (e.translatedCount >= e.ayahCount && e.ayahCount > 0) return { label: "An revizyon", cls: "bg-amber-100 text-amber-800 ring-amber-200" };
+function translationTone(
+  e: ReaderSurahIndexEntry,
+  t: (key: string) => string,
+): { label: string; cls: string } | null {
+  if (e.ayahCount > 0 && e.approvedCount >= e.ayahCount) return { label: t("reader.tone.approved"), cls: "bg-green-100 text-green-800 ring-green-200" };
+  if (e.translatedCount >= e.ayahCount && e.ayahCount > 0) return { label: t("reader.tone.review"), cls: "bg-amber-100 text-amber-800 ring-amber-200" };
   if (e.translatedCount > 0) return { label: `${e.translatedCount}/${e.ayahCount}`, cls: "bg-blue-100 text-blue-800 ring-blue-200" };
   return null;
 }
 
 export default async function ReaderIndexPage() {
-  const surahs = await getReaderSurahIndex();
+  const [surahs, t] = await Promise.all([getReaderSurahIndex(), getT()]);
 
   // Build juz → overlapping surahs from each surah's juz range.
   const juzList = Array.from({ length: 30 }, (_, i) => i + 1).map((juz) => {
@@ -34,8 +38,8 @@ export default async function ReaderIndexPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        title="Li Koran an"
-        subtitle="Read the Qur'an — by surah, by juz, or straight through from the beginning. Arabic, Haitian Creole, or both."
+        title={t("reader.title")}
+        subtitle={t("reader.subtitle")}
       />
 
       {/* Start from the beginning */}
@@ -49,23 +53,22 @@ export default async function ReaderIndexPage() {
               <BookOpen className="h-6 w-6 text-haiti-navy" strokeWidth={2.25} />
             </div>
             <div>
-              <h2 className="text-[18px] font-semibold">Start from the beginning</h2>
+              <h2 className="text-[18px] font-semibold">{t("reader.startTitle")}</h2>
               <p className="mt-1 max-w-prose text-[13.5px] text-white/75">
-                Begin at Sourat Al-Fatiha and read forward, surah by surah. Use the page controls to show Arabic,
-                Creole, or both.
+                {t("reader.startBody")}
               </p>
             </div>
           </div>
           <Button asChild size="lg" className="shrink-0 bg-white text-haiti-navy hover:bg-white/90">
             <Link href="/read/surah/1">
-              Open Al-Fatiha <ArrowRight className="h-4 w-4" />
+              {t("reader.openFatiha")} <ArrowRight className="h-4 w-4" />
             </Link>
           </Button>
         </div>
       </div>
 
       {/* By Juz */}
-      <SectionCard title="Read by Juz" subtitle="The Qur'an in 30 parts. Juz 30 (Juz ʿAmma) is fully drafted.">
+      <SectionCard title={t("reader.byJuz")} subtitle={t("reader.byJuzSub")}>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {juzList.map((j) => (
             <Link
@@ -96,10 +99,10 @@ export default async function ReaderIndexPage() {
       </SectionCard>
 
       {/* By Surah */}
-      <SectionCard title="Read by Surah" subtitle="All 114 surahs.">
+      <SectionCard title={t("reader.bySurah")} subtitle={t("reader.bySurahSub")}>
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {surahs.map((s) => {
-            const tone = translationTone(s);
+            const tone = translationTone(s, t);
             return (
               <Link
                 key={s.surahNumber}
@@ -112,7 +115,7 @@ export default async function ReaderIndexPage() {
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-[13.5px] font-semibold text-ink">{s.nameTransliteration}</span>
                   <span className="block truncate text-[11.5px] text-muted">
-                    {s.nameEnglish} · {s.ayahCount} vèsè
+                    {s.nameEnglish} · {s.ayahCount} {t("common.ayahs")}
                   </span>
                 </span>
                 <span className="arabic shrink-0 text-[18px] text-ink/80">{s.nameArabic}</span>

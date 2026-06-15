@@ -9,6 +9,7 @@ import { StatusBadge } from "@/components/shared/status-badge";
 import { BismillahHeader } from "@/components/shared/bismillah-header";
 import { AyahPicker } from "@/components/shared/ayah-picker";
 import { AyahWorkbench } from "@/components/shared/ayah-workbench";
+import { AyahStatusGrid, type AyahCellStatus } from "@/components/shared/ayah-status-grid";
 import { getSurahs, getSurahAyahs } from "@/lib/db";
 import { resolveSegmentForAyah } from "@/lib/db/segment";
 import { getBismillahTranslation, surahHasBismillahHeader } from "@/lib/db/bismillah";
@@ -16,6 +17,7 @@ import {
   isAIConfigured,
   resolveAITextGenerationConfig,
 } from "@/lib/ai/provider";
+import { getT } from "@/lib/i18n/server";
 
 export const dynamic = "force-dynamic";
 
@@ -72,13 +74,15 @@ export default async function SurahReviewWorkspace({
   const prevSurah = surah.number > 1 ? surah.number - 1 : null;
   const nextSurah = surah.number < 114 ? surah.number + 1 : null;
 
+  const t = await getT();
+
   // Contextual back target — depends on where the reviewer arrived from.
   const back =
     from === "queue"
-      ? { href: "/review-queue", label: "Back to Review Queue" }
+      ? { href: "/review-queue", label: t("ws.backToQueue") }
       : from === "read"
-        ? { href: `/read/surah/${surah.number}`, label: "Back to reading" }
-        : { href: "/surahs", label: "Back to Surahs" };
+        ? { href: `/read/surah/${surah.number}`, label: t("ws.backToReading") }
+        : { href: "/surahs", label: t("ws.back") };
 
   return (
     <div className="max-w-3xl mx-auto space-y-6">
@@ -90,24 +94,24 @@ export default async function SurahReviewWorkspace({
         <div className="inline-flex items-center gap-2">
           {prevSurah ? (
             <Button asChild variant="outline" size="sm">
-              <Link href={`/surahs/${prevSurah}`} title={`Surah ${prevSurah}`}>
-                <ArrowLeft className="h-4 w-4" /> <span className="hidden sm:inline">Previous</span> Surah
+              <Link href={`/surahs/${prevSurah}`} title={`${t("ws.surah")} ${prevSurah}`}>
+                <ArrowLeft className="h-4 w-4" /> <span className="hidden sm:inline">{t("ws.previous")}</span> {t("ws.surah")}
               </Link>
             </Button>
           ) : (
             <Button variant="outline" size="sm" disabled>
-              <ArrowLeft className="h-4 w-4" /> <span className="hidden sm:inline">Previous</span> Surah
+              <ArrowLeft className="h-4 w-4" /> <span className="hidden sm:inline">{t("ws.previous")}</span> {t("ws.surah")}
             </Button>
           )}
           {nextSurah ? (
             <Button asChild variant="outline" size="sm">
-              <Link href={`/surahs/${nextSurah}`} title={`Surah ${nextSurah}`}>
-                <span className="hidden sm:inline">Next</span> Surah <ArrowRight className="h-4 w-4" />
+              <Link href={`/surahs/${nextSurah}`} title={`${t("ws.surah")} ${nextSurah}`}>
+                <span className="hidden sm:inline">{t("ws.next")}</span> {t("ws.surah")} <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>
           ) : (
             <Button variant="outline" size="sm" disabled>
-              <span className="hidden sm:inline">Next</span> Surah <ArrowRight className="h-4 w-4" />
+              <span className="hidden sm:inline">{t("ws.next")}</span> {t("ws.surah")} <ArrowRight className="h-4 w-4" />
             </Button>
           )}
         </div>
@@ -124,12 +128,12 @@ export default async function SurahReviewWorkspace({
             </span>
           </span>
         }
-        subtitle={`${surah.english} · ${surah.ayahs} ayahs`}
+        subtitle={`${surah.english} · ${surah.ayahs} ${t("common.ayahs")}`}
         actions={
           <div className="inline-flex items-center gap-2">
             <Badge tone="blue">
               <TrendingUp className="h-3 w-3 mr-1" />
-              {surah.progress}% complete
+              {t("ws.complete", { n: surah.progress })}
             </Badge>
             <StatusBadge status={status} />
           </div>
@@ -139,11 +143,22 @@ export default async function SurahReviewWorkspace({
       {/* Surah progress bar */}
       <div className="rounded-xl border border-line bg-white px-5 py-3.5 shadow-card">
         <div className="flex items-center justify-between text-[12px] mb-1.5">
-          <span className="text-muted">Surah progress</span>
+          <span className="text-muted">{t("ws.surahProgress")}</span>
           <span className="font-semibold tabular-nums">{surah.progress}%</span>
         </div>
         <Progress value={surah.progress} className="h-2" />
       </div>
+
+      {/* Ayah completion grid — see at a glance which ayahs are still incomplete */}
+      <AyahStatusGrid
+        surahNumber={surah.number}
+        currentAyah={ayah.id}
+        from={from ?? "surahs"}
+        cells={ayahs.map((a) => ({
+          ayahNumber: a.id,
+          status: (a.status ?? "not_started") as AyahCellStatus,
+        }))}
+      />
 
       {/* Ayah picker */}
       <div className="flex items-center justify-between flex-wrap gap-3">
@@ -153,7 +168,7 @@ export default async function SurahReviewWorkspace({
           totalAyahs={ayahs.length}
         />
         <div className="text-[12px] text-muted">
-          Translating ayah {ayah.id} of {ayahs.length}
+          {t("ws.translatingAyah", { n: ayah.id, total: ayahs.length })}
         </div>
       </div>
 
@@ -182,7 +197,7 @@ export default async function SurahReviewWorkspace({
       <nav className="flex items-center justify-between gap-2 border-t border-line/70 pt-4">
         {prevSurah ? (
           <Button asChild variant="outline" size="sm">
-            <Link href={`/surahs/${prevSurah}`}><ArrowLeft className="h-4 w-4" /> Previous Surah</Link>
+            <Link href={`/surahs/${prevSurah}`}><ArrowLeft className="h-4 w-4" /> {t("ws.prevSurah")}</Link>
           </Button>
         ) : <span />}
         <Button asChild variant="ghost" size="sm" className="text-muted">
@@ -190,7 +205,7 @@ export default async function SurahReviewWorkspace({
         </Button>
         {nextSurah ? (
           <Button asChild variant="outline" size="sm">
-            <Link href={`/surahs/${nextSurah}`}>Next Surah <ArrowRight className="h-4 w-4" /></Link>
+            <Link href={`/surahs/${nextSurah}`}>{t("ws.nextSurah")} <ArrowRight className="h-4 w-4" /></Link>
           </Button>
         ) : <span />}
       </nav>

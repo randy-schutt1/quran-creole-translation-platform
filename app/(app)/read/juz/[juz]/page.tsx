@@ -7,6 +7,7 @@ import { getJuzReader, JUZ_NAMES } from "@/lib/db/reader";
 import { getBismillahTranslation, surahHasBismillahHeader, BISMILLAH_ARABIC } from "@/lib/db/bismillah";
 import { QuranReader, type ReaderGroupView } from "@/components/shared/quran-reader";
 import type { Status } from "@/components/shared/status-badge";
+import { getT } from "@/lib/i18n/server";
 
 export const dynamic = "force-dynamic";
 
@@ -15,9 +16,10 @@ export default async function JuzReaderPage({ params }: { params: Promise<{ juz:
   const juz = Number(juzParam);
   if (!Number.isInteger(juz) || juz < 1 || juz > 30) notFound();
 
-  const [groups, bismillahCreole] = await Promise.all([
+  const [groups, bismillahCreole, t] = await Promise.all([
     getJuzReader(juz),
     getBismillahTranslation(),
+    getT(),
   ]);
 
   // A juz can begin mid-surah; only show a bismillah for a surah when this juz
@@ -44,7 +46,7 @@ export default async function JuzReaderPage({ params }: { params: Promise<{ juz:
     <div className="space-y-5">
       <div className="flex flex-wrap items-center gap-3">
         <Button asChild variant="ghost" size="sm" className="text-muted">
-          <Link href="/read"><ArrowLeft className="h-4 w-4" /> Tout Koran an</Link>
+          <Link href="/read"><ArrowLeft className="h-4 w-4" /> {t("reader.allQuran")}</Link>
         </Button>
       </div>
 
@@ -52,8 +54,8 @@ export default async function JuzReaderPage({ params }: { params: Promise<{ juz:
         title={`Juz ${juz} · ${JUZ_NAMES[juz]}`}
         subtitle={
           groups.length
-            ? `${groups.length} sourat · ${totalAyahs} vèsè — Sourat ${groups[0]!.surahNumber} (${groups[0]!.nameTransliteration}) → ${groups[groups.length - 1]!.surahNumber} (${groups[groups.length - 1]!.nameTransliteration})`
-            : "No ayahs found for this juz."
+            ? `${groups.length} ${t("nav.surahs")} · ${totalAyahs} ${t("common.ayahs")} — ${groups[0]!.nameTransliteration} → ${groups[groups.length - 1]!.nameTransliteration}`
+            : t("reader.noAyahs")
         }
       />
 
@@ -66,7 +68,7 @@ export default async function JuzReaderPage({ params }: { params: Promise<{ juz:
         />
       ) : (
         <p className="rounded-xl border border-line bg-white p-6 text-center text-muted">
-          Pa gen done pou juz sa a poukounye a.
+          {t("reader.noData")}
         </p>
       )}
 
@@ -77,7 +79,7 @@ export default async function JuzReaderPage({ params }: { params: Promise<{ juz:
           </Button>
         ) : <span />}
         <Button asChild variant="ghost" size="sm" className="text-muted">
-          <Link href="/read"><BookOpen className="h-4 w-4" /> Endèks</Link>
+          <Link href="/read"><BookOpen className="h-4 w-4" /> {t("reader.index")}</Link>
         </Button>
         {next ? (
           <Button asChild variant="outline" size="sm">

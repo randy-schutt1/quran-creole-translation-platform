@@ -5,6 +5,7 @@ import Link from "next/link";
 import { SquarePen } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { StatusBadge, type Status } from "@/components/shared/status-badge";
+import { useT } from "@/components/i18n/i18n-provider";
 
 export type ReaderMode = "both" | "arabic" | "creole";
 
@@ -28,10 +29,10 @@ export interface ReaderGroupView {
   ayahs: ReaderAyahView[];
 }
 
-const MODES: { value: ReaderMode; label: string }[] = [
-  { value: "both", label: "Toulède" },
-  { value: "arabic", label: "Arab" },
-  { value: "creole", label: "Kreyòl" },
+const MODES: { value: ReaderMode; labelKey: string }[] = [
+  { value: "both", labelKey: "reader.mode.both" },
+  { value: "arabic", labelKey: "reader.mode.arabic" },
+  { value: "creole", labelKey: "reader.mode.creole" },
 ];
 
 const SIZES: { value: "normal" | "large"; label: string }[] = [
@@ -53,6 +54,7 @@ export function QuranReader({
   showGroupHeaders?: boolean;
   initialMode?: ReaderMode;
 }) {
+  const t = useT();
   const [mode, setMode] = useState<ReaderMode>(initialMode);
   const [size, setSize] = useState<"normal" | "large">("normal");
 
@@ -73,7 +75,7 @@ export function QuranReader({
                 mode === m.value ? "bg-white text-haiti-navy shadow-sm ring-1 ring-line" : "text-muted hover:text-ink",
               )}
             >
-              {m.label}
+              {t(m.labelKey)}
             </button>
           ))}
         </div>
@@ -104,11 +106,11 @@ export function QuranReader({
             >
               <div className="flex items-center justify-between gap-3">
                 <div>
-                  <div className="text-[11px] uppercase tracking-wider text-white/60">Sourat {g.surahNumber}</div>
+                  <div className="text-[11px] uppercase tracking-wider text-white/60">{t("ws.surah")} {g.surahNumber}</div>
                   <div className="text-[17px] font-semibold leading-tight">{g.nameTransliteration}</div>
                   <div className="text-[12px] text-white/70">
                     {g.nameEnglish}
-                    {g.revelationPlace ? ` · ${g.revelationPlace === "Meccan" ? "Lamèk" : "Lamedin"}` : ""} · {g.ayahCount} vèsè
+                    {g.revelationPlace ? ` · ${g.revelationPlace}` : ""} · {g.ayahCount} {t("common.ayahs")}
                   </div>
                 </div>
                 <div className="arabic text-[28px] leading-none text-gold-soft">{g.nameArabic}</div>
@@ -153,7 +155,7 @@ export function QuranReader({
                     </span>
                     <span className="flex items-center gap-2">
                       <span className="hidden items-center gap-1 text-[11px] font-medium text-haiti-blue group-hover:inline-flex">
-                        <SquarePen className="h-3.5 w-3.5" /> Review
+                        <SquarePen className="h-3.5 w-3.5" /> {t("reader.review")}
                       </span>
                       <StatusBadge status={a.status} />
                     </span>
@@ -171,7 +173,7 @@ export function QuranReader({
 
                   {showCreole ? (
                     pending ? (
-                      <p className={cn("italic text-muted", showArabic && "mt-2")}>Tradiksyon ap vini…</p>
+                      <p className={cn("italic text-muted", showArabic && "mt-2")}>{t("reader.pending")}</p>
                     ) : (
                       <p
                         className={cn(
