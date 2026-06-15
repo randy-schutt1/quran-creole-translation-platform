@@ -1,4 +1,5 @@
 import "server-only";
+import { nodeRequire } from "@/lib/server/node-require";
 import type { ExportBundle } from "./data";
 
 // ---------- CSV ----------
@@ -160,8 +161,12 @@ export async function renderDocx(bundle: ExportBundle): Promise<Buffer> {
 
 // ---------- PDF ----------
 export async function renderPdf(bundle: ExportBundle): Promise<Buffer> {
-  const React = await import("react");
-  const { Document, Page, Text, View, StyleSheet, pdf } = await import("@react-pdf/renderer");
+  // Load via the real Node module system so react-pdf's reconciler and the
+  // React used to create elements are the same React 18 copy — see
+  // lib/server/node-require.ts for why Next's vendored React 19 breaks this.
+  const React = nodeRequire<typeof import("react")>("react");
+  const { Document, Page, Text, View, StyleSheet, pdf } =
+    nodeRequire<typeof import("@react-pdf/renderer")>("@react-pdf/renderer");
 
   const styles = StyleSheet.create({
     page: { padding: 40, fontSize: 11, fontFamily: "Helvetica", lineHeight: 1.4 },

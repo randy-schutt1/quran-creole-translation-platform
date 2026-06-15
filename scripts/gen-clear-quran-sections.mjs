@@ -1,0 +1,147 @@
+// scripts/gen-clear-quran-sections.mjs
+//
+// Regenerates lib/book/clear-quran-sections.ts from "Clear Quran.pdf" at the
+// repo root. Extracts every surah's passage headings (title + ayah range) by
+// parsing the pdftotext -layout dump.
+//
+// Haitian Creole titles live in scripts/data/section-titles-ht.json, keyed by
+// surah number -> start ayah -> HT title. Keying by start ayah (not position)
+// means re-extraction never misaligns translations. Surahs/sections without an
+// HT entry fall back to the English title in the UI.
+//
+// Requires the `pdftotext` CLI (poppler).
+//   node scripts/gen-clear-quran-sections.mjs
+
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+
+const PDF = "Clear Quran.pdf";
+const HT_PATH = "scripts/data/section-titles-ht.json";
+
+// Standard Ḥafṣ ayah counts, surah 1..114 (index 1-based).
+const AYAH_COUNTS = [0,
+7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,
+112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,
+54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,
+14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,
+29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,
+11,8,3,9,5,4,7,3,6,3,5,4,5,6];
+
+const HT = JSON.parse(readFileSync(HT_PATH, "utf8"));
+
+// --- extract text ---
+const dir = mkdtempSync(join(tmpdir(), "cq-"));
+const txtPath = join(dir, "cq.txt");
+execFileSync("pdftotext", ["-layout", PDF, txtPath]);
+const lines = readFileSync(txtPath, "utf8").split("\n").map((l) => l.replace(/[\f\r]/g, " "));
+
+const indentOf = (s) => (s.match(/^\s*/)?.[0].length ?? 0);
+const stripLead = (s) => s.replace(/^[^\p{L}\p{N}(]+/u, "").trimEnd();
+const clean = (s) => s.replace(/\[\d+\]/g, "").replace(/\s{2,}/g, " ").trim();
+
+// surah title boundaries: a centered "N. Name" line followed by a "(translit)" line.
+const titles = [];
+for (let i = 0; i < lines.length; i++) {
+  const t = lines[i].trim();
+  const m = t.match(/^(\d{1,3})\.\s+\S/);
+  if (!m) continue;
+  let j = i + 1;
+  while (j < lines.length && !lines[j].trim()) j++;
+  if (/^\(.+\)$/.test(lines[j]?.trim() ?? "") && indentOf(lines[i]) >= 15) {
+    titles.push({ num: parseInt(m[1], 10), line: i });
+  }
+}
+if (titles.length !== 114) throw new Error(`Expected 114 surah titles, found ${titles.length}`);
+
+// A heading is a centered, short line that isn't a verse, the basmala, or the
+// transliteration. Headings may end with "?" or "!" (Clear Quran uses question
+// titles); only a trailing "." marks prose, which we exclude.
+const isHeading = (raw) => {
+  const s = stripLead(raw).trim();
+  if (!s || /^\d/.test(s) || /^\(/.test(s)) return false;
+  if (/in the name of allah/i.test(s)) return false;
+  if (s.length > 75 || /\.$/.test(s)) return false;
+  if (indentOf(raw) < 20) return false;
+  return true;
+};
+const firstVerseAfter = (region, idx) => {
+  for (let i = idx + 1; i < region.length; i++) {
+    const t = stripLead(region[i]).trim();
+    const m = t.match(/^(\d+)\.\s/);
+    if (m) return parseInt(m[1], 10);
+    if (isHeading(region[i])) return null;
+  }
+  return null;
+};
+
+const result = {};
+let totalSections = 0;
+let translatedSections = 0;
+for (let s = 0; s < titles.length; s++) {
+  const num = titles[s].num;
+  const start = titles[s].line;
+  // Bound the last surah so the appendix/footnotes after An-Nâs can't leak in.
+  const rawEnd = s + 1 < titles.length ? titles[s + 1].line : lines.length;
+  const end = num === 114 ? Math.min(rawEnd, start + 90) : rawEnd;
+  const region = lines.slice(start, end);
+
+  const found = [];
+  region.forEach((raw, i) => {
+    if (!isHeading(raw)) return;
+    const v = firstVerseAfter(region, i);
+    if (v == null || v > AYAH_COUNTS[num]) return;
+    const title = clean(stripLead(raw).trim());
+    if (!title) return;
+    if (found.length && found[found.length - 1].start === v) return; // wrapped heading
+    found.push({ start: v, en: title });
+  });
+
+  for (let i = 0; i < found.length; i++) {
+    found[i].end = found[i + 1] ? found[i + 1].start - 1 : AYAH_COUNTS[num];
+  }
+
+  if (found.length) {
+    const htMap = HT[num] ?? HT[String(num)] ?? {};
+    result[num] = found.map((f) => {
+      const ht = htMap[f.start] ?? htMap[String(f.start)] ?? "";
+      if (ht) translatedSections += 1;
+      return { start: f.start, end: f.end, en: f.en, ht };
+    });
+    totalSections += found.length;
+  }
+}
+
+const body = Object.keys(result)
+  .map((n) => `  ${n}: ${JSON.stringify(result[n])},`)
+  .join("\n");
+
+const file = `// lib/book/clear-quran-sections.ts
+//
+// Section (passage) headings extracted from "The Clear Quran" by Dr. Mustafa
+// Khattab, with Haitian Creole titles (ht) where translated; English (en) is the
+// source reference and the fallback shown until a surah is translated.
+//
+// GENERATED by scripts/gen-clear-quran-sections.mjs — do not edit by hand.
+// Add Haitian Creole titles to scripts/data/section-titles-ht.json (keyed by
+// surah -> start ayah) and re-run the script.
+//
+// Keyed by surah number. ${totalSections} sections across ${Object.keys(result).length} surahs (${translatedSections} translated).
+
+export interface SeedSection {
+  start: number;
+  end: number;
+  en: string;
+  ht: string;
+}
+
+export const CLEAR_QURAN_SECTIONS: Record<number, SeedSection[]> = {
+${body}
+};
+`;
+
+writeFileSync("lib/book/clear-quran-sections.ts", file);
+console.log(
+  `wrote lib/book/clear-quran-sections.ts: ${Object.keys(result).length} surahs, ${totalSections} sections, ${translatedSections} translated`,
+);
