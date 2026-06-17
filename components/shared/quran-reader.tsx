@@ -6,6 +6,10 @@ import { SquarePen } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { StatusBadge, type Status } from "@/components/shared/status-badge";
 import { useT } from "@/components/i18n/i18n-provider";
+import {
+  FrenchReferenceToggle,
+  useFrenchReference,
+} from "@/components/shared/french-reference-provider";
 
 export type ReaderMode = "both" | "arabic" | "creole";
 
@@ -14,6 +18,7 @@ export interface ReaderAyahView {
   ayahNumber: number;
   arabic: string;
   creole: string;
+  french: string;
   status: Status;
 }
 
@@ -55,6 +60,7 @@ export function QuranReader({
   initialMode?: ReaderMode;
 }) {
   const t = useT();
+  const { show: showFrench } = useFrenchReference();
   const [mode, setMode] = useState<ReaderMode>(initialMode);
   const [size, setSize] = useState<"normal" | "large">("normal");
 
@@ -79,21 +85,24 @@ export function QuranReader({
             </button>
           ))}
         </div>
-        <div className="inline-flex items-center gap-1 rounded-lg bg-slate-100 p-1">
-          {SIZES.map((s) => (
-            <button
-              key={s.value}
-              onClick={() => setSize(s.value)}
-              className={cn(
-                "rounded-md px-3 py-1.5 font-medium transition-colors",
-                s.value === "large" ? "text-[15px]" : "text-[12px]",
-                size === s.value ? "bg-white text-haiti-navy shadow-sm ring-1 ring-line" : "text-muted hover:text-ink",
-              )}
-              aria-label={s.value === "large" ? "Larger text" : "Normal text"}
-            >
-              {s.label}
-            </button>
-          ))}
+        <div className="inline-flex items-center gap-2">
+          <FrenchReferenceToggle />
+          <div className="inline-flex items-center gap-1 rounded-lg bg-slate-100 p-1">
+            {SIZES.map((s) => (
+              <button
+                key={s.value}
+                onClick={() => setSize(s.value)}
+                className={cn(
+                  "rounded-md px-3 py-1.5 font-medium transition-colors",
+                  s.value === "large" ? "text-[15px]" : "text-[12px]",
+                  size === s.value ? "bg-white text-haiti-navy shadow-sm ring-1 ring-line" : "text-muted hover:text-ink",
+                )}
+                aria-label={s.value === "large" ? "Larger text" : "Normal text"}
+              >
+                {s.label}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
 
@@ -185,6 +194,23 @@ export function QuranReader({
                         {a.creole}
                       </p>
                     )
+                  ) : null}
+
+                  {showFrench && a.french ? (
+                    <div className="mt-2.5 border-l-2 border-haiti-blue/30 pl-3">
+                      <div className="text-[10px] font-semibold uppercase tracking-wider text-haiti-blue/70">
+                        Français · réf.
+                      </div>
+                      <p
+                        lang="fr"
+                        className={cn(
+                          "mt-0.5 italic text-muted leading-relaxed",
+                          size === "large" ? "text-[16px]" : "text-[14px]",
+                        )}
+                      >
+                        {a.french}
+                      </p>
+                    </div>
                   ) : null}
                 </Link>
               );
