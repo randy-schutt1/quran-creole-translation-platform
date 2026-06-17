@@ -45,6 +45,7 @@ function SettingInput({ row, candidateModels }: RowProps) {
   if (
     row.key === "public_reader_enabled" ||
     row.key === "french_reference_enabled" ||
+    row.key === "english_reference_enabled" ||
     row.key === "ai_provider"
   ) {
     return (
@@ -58,7 +59,9 @@ function SettingInput({ row, candidateModels }: RowProps) {
           value={value}
           onChange={(e) => setValue(e.target.value)}
         >
-          {row.key === "public_reader_enabled" || row.key === "french_reference_enabled" ? (
+          {row.key === "public_reader_enabled" ||
+          row.key === "french_reference_enabled" ||
+          row.key === "english_reference_enabled" ? (
             <>
               <option value="false">false</option>
               <option value="true">true</option>

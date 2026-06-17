@@ -13,7 +13,7 @@ import { AyahStatusGrid, type AyahCellStatus } from "@/components/shared/ayah-st
 import { getSurahs, getSurahAyahs } from "@/lib/db";
 import { resolveSegmentForAyah } from "@/lib/db/segment";
 import { getBismillahTranslation, surahHasBismillahHeader } from "@/lib/db/bismillah";
-import { getFrenchAyah } from "@/lib/reference/french";
+import { getRefAyah } from "@/lib/reference";
 import {
   isAIConfigured,
   resolveAITextGenerationConfig,
@@ -187,7 +187,8 @@ export default async function SurahReviewWorkspace({
         surahNumber={surah.number}
         ayahNumber={ayah.id}
         arabic={ayah.arabic}
-        frenchReference={getFrenchAyah(surah.number, ayah.id)}
+        frenchReference={getRefAyah("fr", surah.number, ayah.id)}
+        englishReference={getRefAyah("en", surah.number, ayah.id)}
         status={String(status)}
         latestAIText={resolved?.latestAIText ?? null}
         currentText={resolved?.currentText ?? null}

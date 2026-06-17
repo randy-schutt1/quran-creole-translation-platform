@@ -17,9 +17,9 @@ import { Textarea } from "@/components/ui/textarea";
 import { requestAIDraft, promoteAIDraftToReview } from "@/lib/actions/ai";
 import { saveTranslationDraft } from "@/lib/actions/import";
 import {
-  FrenchReferenceToggle,
-  useFrenchReference,
-} from "@/components/shared/french-reference-provider";
+  ReferenceToggles,
+  useReference,
+} from "@/components/shared/reference-provider";
 
 interface Props {
   surahNumber: number;
@@ -27,6 +27,8 @@ interface Props {
   arabic: string;
   /** French reference (Hamidullah) for this ayah, or null if absent. */
   frenchReference?: string | null;
+  /** English reference (Saheeh International) for this ayah, or null if absent. */
+  englishReference?: string | null;
   status: string;
   latestAIText: string | null;
   currentText: string | null;
@@ -49,6 +51,7 @@ export function AyahWorkbench({
   ayahNumber,
   arabic,
   frenchReference,
+  englishReference,
   status,
   latestAIText,
   currentText,
@@ -57,7 +60,7 @@ export function AyahWorkbench({
   defaultModel,
 }: Props) {
   const router = useRouter();
-  const { show: showFrench } = useFrenchReference();
+  const { shown } = useReference();
   const [pending, startTransition] = useTransition();
   const [busy, setBusy] = useState<"generate" | "retry" | "accept" | "save" | null>(null);
   const [message, setMessage] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
@@ -182,14 +185,24 @@ export function AyahWorkbench({
               Ayah {surahNumber}:{ayahNumber} · {status.replace(/_/g, " ")}
             </h2>
           </div>
-          {frenchReference ? <FrenchReferenceToggle /> : null}
+          {frenchReference || englishReference ? <ReferenceToggles /> : null}
         </div>
         <div className="py-9 px-6 text-center">
           <div className="arabic text-[34px] leading-[2.15] text-ink" lang="ar">
             {arabic}
           </div>
         </div>
-        {showFrench && frenchReference ? (
+        {shown.en && englishReference ? (
+          <div className="border-t border-line bg-emerald-50/50 px-6 py-4">
+            <div className="text-[10px] font-semibold uppercase tracking-wider text-emerald-700/70">
+              English reference · Saheeh International
+            </div>
+            <p lang="en" className="mt-1 text-[15px] italic leading-relaxed text-ink/80">
+              {englishReference}
+            </p>
+          </div>
+        ) : null}
+        {shown.fr && frenchReference ? (
           <div className="border-t border-line bg-blue-50/40 px-6 py-4">
             <div className="text-[10px] font-semibold uppercase tracking-wider text-haiti-blue/70">
               Référence française · Hamidullah

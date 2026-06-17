@@ -4,9 +4,9 @@ import { memo, useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
 import { JUZ_NAMES } from "@/lib/book/juz";
 import {
-  FrenchReferenceToggle,
-  useFrenchReference,
-} from "@/components/shared/french-reference-provider";
+  ReferenceToggles,
+  useReference,
+} from "@/components/shared/reference-provider";
 import {
   APPROVED_STATUSES,
   effectiveSections,
@@ -125,7 +125,7 @@ const SurahBlock = memo(function SurahBlock({
   includeBismillah: boolean;
   contentSource: BookConfig["contentSource"];
 }) {
-  const { show: showFrench } = useFrenchReference();
+  const { shown } = useReference();
   const showBismillah = includeBismillah && !NO_BISMILLAH.has(surah.number);
   const passageByStart = new Map(passages.map((p) => [p.start, p]));
   return (
@@ -222,7 +222,19 @@ const SurahBlock = memo(function SurahBlock({
                     a.creole
                   )}
                 </p>
-                {showFrench && a.french ? (
+                {shown.en && a.english ? (
+                  <p
+                    lang="en"
+                    className="mt-1 border-l-2 border-[#5a8f6f]/50 pl-3 text-[13.5px] italic leading-[1.7] text-[#7a7264] print:hidden"
+                    style={{ textAlign: "justify" }}
+                  >
+                    <span className="mr-1 align-super text-[9px] font-semibold not-italic text-[#5a8f6f]">
+                      EN
+                    </span>
+                    {a.english}
+                  </p>
+                ) : null}
+                {shown.fr && a.french ? (
                   <p
                     lang="fr"
                     className="mt-1 border-l-2 border-[#c9a24b]/50 pl-3 text-[13.5px] italic leading-[1.7] text-[#7a7264] print:hidden"
@@ -287,7 +299,7 @@ export function BookPreview({ config, content }: { config: BookConfig; content: 
       {/* Preview toolbar */}
       <div className="flex flex-wrap items-center gap-2 border-b border-line bg-white/60 px-4 py-2.5">
         <span className="text-[12px] font-semibold uppercase tracking-wider text-muted">Preview</span>
-        <FrenchReferenceToggle className="ml-auto" />
+        <ReferenceToggles className="ml-auto" />
         <select
           value={scope}
           onChange={(e) => setScope(e.target.value as PreviewScope)}

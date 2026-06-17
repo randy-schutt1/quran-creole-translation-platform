@@ -45,12 +45,17 @@ export interface SettingResult {
 }
 
 /**
- * Persist the "show French reference" preference. This is a frequently-flipped
- * view toggle, so unlike updateSetting it skips the audit log and path
- * revalidation — the UI shows/hides instantly client-side; this call only makes
- * the choice stick across reloads and devices.
+ * Persist a "show reference translation" preference (French or English). These
+ * are frequently-flipped view toggles, so unlike updateSetting they skip the
+ * audit log and path revalidation — the UI shows/hides instantly client-side;
+ * this call only makes the choice stick across reloads and devices.
  */
-export async function setFrenchReferenceEnabled(value: boolean): Promise<SettingResult> {
+export async function setReferenceEnabled(
+  source: "fr" | "en",
+  value: boolean,
+): Promise<SettingResult> {
+  const key =
+    source === "fr" ? "french_reference_enabled" : "english_reference_enabled";
   if (!SUPABASE_ENABLED) return { ok: true, message: "Saved (mock mode)." };
   let svc;
   try {
@@ -60,9 +65,9 @@ export async function setFrenchReferenceEnabled(value: boolean): Promise<Setting
   }
   const { error } = await svc.from("settings").upsert(
     {
-      key: "french_reference_enabled",
+      key,
       value,
-      description: SETTING_DESCRIPTIONS.french_reference_enabled,
+      description: SETTING_DESCRIPTIONS[key],
       updated_at: new Date().toISOString(),
     },
     { onConflict: "key" },
@@ -100,7 +105,11 @@ export async function updateSetting(
   }
 
   let stored: unknown = value.trim();
-  if (key === "public_reader_enabled" || key === "french_reference_enabled") {
+  if (
+    key === "public_reader_enabled" ||
+    key === "french_reference_enabled" ||
+    key === "english_reference_enabled"
+  ) {
     stored = value === "true";
   }
   if (key === "ai_temperature") {

@@ -11,7 +11,7 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
-import { getFrenchMap } from "@/lib/reference/french";
+import { getRefMap } from "@/lib/reference";
 import type { SegmentStatus } from "@/types/database";
 import {
   APPROVED_STATUSES,
@@ -88,7 +88,8 @@ export async function getBookContent(): Promise<BookContent> {
     if (page.length < PAGE) break;
   }
 
-  const french = getFrenchMap();
+  const french = getRefMap("fr");
+  const english = getRefMap("en");
   const bySurah = new Map<number, BookAyah[]>();
   let translatedCount = 0;
   let approvedCount = 0;
@@ -97,12 +98,14 @@ export async function getBookContent(): Promise<BookContent> {
     if (creole.trim()) translatedCount += 1;
     if (APPROVED_STATUSES.includes(status)) approvedCount += 1;
     const list = bySurah.get(r.surah_number) ?? [];
+    const key = `${r.surah_number}:${r.ayah_number}`;
     list.push({
       number: r.ayah_number,
       juz: r.juz_number,
       arabic: r.arabic_text,
       creole,
-      french: french[`${r.surah_number}:${r.ayah_number}`] ?? "",
+      french: french[key] ?? "",
+      english: english[key] ?? "",
       status,
     });
     bySurah.set(r.surah_number, list);
