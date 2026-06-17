@@ -7,9 +7,9 @@ import { cn } from "@/lib/utils";
 import { StatusBadge, type Status } from "@/components/shared/status-badge";
 import { useT } from "@/components/i18n/i18n-provider";
 import {
-  FrenchReferenceToggle,
-  useFrenchReference,
-} from "@/components/shared/french-reference-provider";
+  ReferenceToggles,
+  useReference,
+} from "@/components/shared/reference-provider";
 
 export type ReaderMode = "both" | "arabic" | "creole";
 
@@ -19,6 +19,7 @@ export interface ReaderAyahView {
   arabic: string;
   creole: string;
   french: string;
+  english: string;
   status: Status;
 }
 
@@ -60,7 +61,7 @@ export function QuranReader({
   initialMode?: ReaderMode;
 }) {
   const t = useT();
-  const { show: showFrench } = useFrenchReference();
+  const { shown } = useReference();
   const [mode, setMode] = useState<ReaderMode>(initialMode);
   const [size, setSize] = useState<"normal" | "large">("normal");
 
@@ -86,7 +87,7 @@ export function QuranReader({
           ))}
         </div>
         <div className="inline-flex items-center gap-2">
-          <FrenchReferenceToggle />
+          <ReferenceToggles />
           <div className="inline-flex items-center gap-1 rounded-lg bg-slate-100 p-1">
             {SIZES.map((s) => (
               <button
@@ -196,10 +197,27 @@ export function QuranReader({
                     )
                   ) : null}
 
-                  {showFrench && a.french ? (
+                  {shown.en && a.english ? (
+                    <div className="mt-2.5 border-l-2 border-emerald-500/30 pl-3">
+                      <div className="text-[10px] font-semibold uppercase tracking-wider text-emerald-700/70">
+                        English · réf. (Saheeh Int’l)
+                      </div>
+                      <p
+                        lang="en"
+                        className={cn(
+                          "mt-0.5 italic text-muted leading-relaxed",
+                          size === "large" ? "text-[16px]" : "text-[14px]",
+                        )}
+                      >
+                        {a.english}
+                      </p>
+                    </div>
+                  ) : null}
+
+                  {shown.fr && a.french ? (
                     <div className="mt-2.5 border-l-2 border-haiti-blue/30 pl-3">
                       <div className="text-[10px] font-semibold uppercase tracking-wider text-haiti-blue/70">
-                        Français · réf.
+                        Français · réf. (Hamidullah)
                       </div>
                       <p
                         lang="fr"

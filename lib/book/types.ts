@@ -122,6 +122,8 @@ export interface BookAyah {
   creole: string;
   /** French reference (Hamidullah) — shown on screen only, never exported. */
   french: string;
+  /** English reference (Saheeh International) — shown on screen only, never exported. */
+  english: string;
   status: BookAyahStatus;
 }
 

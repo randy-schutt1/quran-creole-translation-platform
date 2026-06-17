@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { Sidebar } from "./sidebar";
 import { TopHeader } from "./top-header";
 import { I18nProvider } from "@/components/i18n/i18n-provider";
-import { FrenchReferenceProvider } from "@/components/shared/french-reference-provider";
+import { ReferenceProvider } from "@/components/shared/reference-provider";
 import type { Locale } from "@/lib/i18n/config";
 
 const COLLAPSE_KEY = "qctp_sidebar_collapsed";
@@ -14,13 +14,13 @@ export function AppShellClient({
   actorLabel,
   isAdmin,
   initialLocale,
-  initialFrenchReference = false,
+  initialReferences,
   children,
 }: {
   actorLabel: string | null;
   isAdmin: boolean;
   initialLocale?: Locale;
-  initialFrenchReference?: boolean;
+  initialReferences?: { fr: boolean; en: boolean };
   children: React.ReactNode;
 }) {
   // Desktop: collapsed (icon-only) sidebar, persisted across sessions.
@@ -56,7 +56,7 @@ export function AppShellClient({
 
   return (
     <I18nProvider initialLocale={initialLocale}>
-      <FrenchReferenceProvider initialShow={initialFrenchReference}>
+      <ReferenceProvider initial={initialReferences}>
       <div className="flex min-h-screen">
         <Sidebar
           isAdmin={isAdmin}
@@ -74,7 +74,7 @@ export function AppShellClient({
           <main className="flex-1 p-4 sm:p-6">{children}</main>
         </div>
       </div>
-      </FrenchReferenceProvider>
+      </ReferenceProvider>
     </I18nProvider>
   );
 }

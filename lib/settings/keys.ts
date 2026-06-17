@@ -9,6 +9,7 @@ export const EDITABLE_SETTING_KEYS = [
   "bismillah_translation_ht",
   "public_reader_enabled",
   "french_reference_enabled",
+  "english_reference_enabled",
 ] as const;
 
 export type EditableSettingKey = (typeof EDITABLE_SETTING_KEYS)[number];
@@ -30,6 +31,7 @@ export const SETTING_DEFAULTS: Record<EditableSettingKey, string> = {
   bismillah_translation_ht: "",
   public_reader_enabled: "false",
   french_reference_enabled: "false",
+  english_reference_enabled: "false",
 };
 
 export const SETTING_DESCRIPTIONS: Record<EditableSettingKey, string> = {
@@ -44,4 +46,6 @@ export const SETTING_DESCRIPTIONS: Record<EditableSettingKey, string> = {
   public_reader_enabled: "Expose /approved publicly (true/false).",
   french_reference_enabled:
     "Show the French reference translation (Hamidullah) alongside ayahs in the reader, workspace, and book builder (true/false). Saved here so it persists across devices.",
+  english_reference_enabled:
+    "Show the English reference translation (Saheeh International) alongside ayahs in the reader, workspace, and book builder (true/false). Saved here so it persists across devices.",
 };

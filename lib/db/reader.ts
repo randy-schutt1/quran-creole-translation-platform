@@ -9,7 +9,7 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
-import { getFrenchMap } from "@/lib/reference/french";
+import { getRefMap } from "@/lib/reference";
 import type { SurahStatus, SegmentStatus } from "@/types/database";
 
 export type ReaderStatus = SegmentStatus | "not_started";
@@ -20,6 +20,7 @@ export interface ReaderAyah {
   arabic: string;
   creole: string;
   french: string;
+  english: string;
   status: ReaderStatus;
 }
 
@@ -151,7 +152,8 @@ export async function getSurahReader(surahNumber: number): Promise<ReaderSurahGr
     .order("ayah_number");
 
   const rows = (ayahData ?? []) as unknown as AyahJoinRow[];
-  const french = getFrenchMap();
+  const french = getRefMap("fr");
+  const english = getRefMap("en");
   return {
     surahNumber: sd.surah_number,
     nameArabic: sd.name_arabic,
@@ -161,12 +163,14 @@ export async function getSurahReader(surahNumber: number): Promise<ReaderSurahGr
     ayahCount: sd.ayah_count,
     ayahs: rows.map((r) => {
       const { creole, status } = readSegment(r);
+      const key = `${r.surah_number}:${r.ayah_number}`;
       return {
         surahNumber: r.surah_number,
         ayahNumber: r.ayah_number,
         arabic: r.arabic_text,
         creole,
-        french: french[`${r.surah_number}:${r.ayah_number}`] ?? "",
+        french: french[key] ?? "",
+        english: english[key] ?? "",
         status,
       };
     }),
@@ -204,7 +208,8 @@ export async function getJuzReader(juz: number): Promise<ReaderSurahGroup[]> {
     ((surahData ?? []) as unknown as SurahMetaRow[]).map((s) => [s.surah_number, s]),
   );
 
-  const french = getFrenchMap();
+  const french = getRefMap("fr");
+  const english = getRefMap("en");
   const groups = new Map<number, ReaderSurahGroup>();
   for (const r of rows) {
     let g = groups.get(r.surah_number);
@@ -222,12 +227,14 @@ export async function getJuzReader(juz: number): Promise<ReaderSurahGroup[]> {
       groups.set(r.surah_number, g);
     }
     const { creole, status } = readSegment(r);
+    const key = `${r.surah_number}:${r.ayah_number}`;
     g.ayahs.push({
       surahNumber: r.surah_number,
       ayahNumber: r.ayah_number,
       arabic: r.arabic_text,
       creole,
-      french: french[`${r.surah_number}:${r.ayah_number}`] ?? "",
+      french: french[key] ?? "",
+      english: english[key] ?? "",
       status,
     });
   }

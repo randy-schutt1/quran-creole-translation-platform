@@ -7,25 +7,39 @@ import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 
+function toBool(raw: unknown): boolean {
+  if (typeof raw === "boolean") return raw;
+  if (typeof raw === "string") return raw === "true";
+  return false;
+}
+
+export interface ReferenceSettings {
+  fr: boolean;
+  en: boolean;
+}
+
 /**
- * Whether the French reference (Hamidullah) is shown by default across the
- * reader, ayah workspace, and book builder. Stored in Supabase so the choice
- * persists across reloads and devices (not in localStorage). Defaults to false.
+ * Whether each reference translation (French / English) is shown by default
+ * across the reader, ayah workspace, and book builder. Stored in Supabase so
+ * the choice persists across reloads and devices (not in localStorage). Both
+ * default to false.
  */
-export async function getFrenchReferenceEnabled(): Promise<boolean> {
-  if (!SUPABASE_ENABLED) return false;
+export async function getReferenceSettings(): Promise<ReferenceSettings> {
+  if (!SUPABASE_ENABLED) return { fr: false, en: false };
   try {
     const svc = createServiceRoleClient();
     const { data } = await svc
       .from("settings")
-      .select("value")
-      .eq("key", "french_reference_enabled")
-      .maybeSingle();
-    const raw = (data as { value: unknown } | null)?.value;
-    if (typeof raw === "boolean") return raw;
-    if (typeof raw === "string") return raw === "true";
-    return false;
+      .select("key, value")
+      .in("key", ["french_reference_enabled", "english_reference_enabled"]);
+    const byKey = new Map(
+      ((data ?? []) as { key: string; value: unknown }[]).map((r) => [r.key, r.value]),
+    );
+    return {
+      fr: toBool(byKey.get("french_reference_enabled")),
+      en: toBool(byKey.get("english_reference_enabled")),
+    };
   } catch {
-    return false;
+    return { fr: false, en: false };
   }
 }
