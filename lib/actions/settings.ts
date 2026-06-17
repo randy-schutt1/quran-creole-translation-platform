@@ -44,6 +44,33 @@ export interface SettingResult {
   message: string;
 }
 
+/**
+ * Persist the "show French reference" preference. This is a frequently-flipped
+ * view toggle, so unlike updateSetting it skips the audit log and path
+ * revalidation — the UI shows/hides instantly client-side; this call only makes
+ * the choice stick across reloads and devices.
+ */
+export async function setFrenchReferenceEnabled(value: boolean): Promise<SettingResult> {
+  if (!SUPABASE_ENABLED) return { ok: true, message: "Saved (mock mode)." };
+  let svc;
+  try {
+    svc = createServiceRoleClient();
+  } catch (e) {
+    return { ok: false, message: e instanceof Error ? e.message : "Supabase unavailable." };
+  }
+  const { error } = await svc.from("settings").upsert(
+    {
+      key: "french_reference_enabled",
+      value,
+      description: SETTING_DESCRIPTIONS.french_reference_enabled,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: "key" },
+  );
+  if (error) return { ok: false, message: error.message };
+  return { ok: true, message: "Saved." };
+}
+
 export async function updateSetting(
   key: EditableSettingKey,
   value: string,
@@ -73,7 +100,9 @@ export async function updateSetting(
   }
 
   let stored: unknown = value.trim();
-  if (key === "public_reader_enabled") stored = value === "true";
+  if (key === "public_reader_enabled" || key === "french_reference_enabled") {
+    stored = value === "true";
+  }
   if (key === "ai_temperature") {
     const n = Number(value);
     if (!Number.isFinite(n) || n < 0 || n > 2) {

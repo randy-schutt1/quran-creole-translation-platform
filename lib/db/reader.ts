@@ -9,6 +9,7 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
+import { getFrenchMap } from "@/lib/reference/french";
 import type { SurahStatus, SegmentStatus } from "@/types/database";
 
 export type ReaderStatus = SegmentStatus | "not_started";
@@ -18,6 +19,7 @@ export interface ReaderAyah {
   ayahNumber: number;
   arabic: string;
   creole: string;
+  french: string;
   status: ReaderStatus;
 }
 
@@ -149,6 +151,7 @@ export async function getSurahReader(surahNumber: number): Promise<ReaderSurahGr
     .order("ayah_number");
 
   const rows = (ayahData ?? []) as unknown as AyahJoinRow[];
+  const french = getFrenchMap();
   return {
     surahNumber: sd.surah_number,
     nameArabic: sd.name_arabic,
@@ -158,7 +161,14 @@ export async function getSurahReader(surahNumber: number): Promise<ReaderSurahGr
     ayahCount: sd.ayah_count,
     ayahs: rows.map((r) => {
       const { creole, status } = readSegment(r);
-      return { surahNumber: r.surah_number, ayahNumber: r.ayah_number, arabic: r.arabic_text, creole, status };
+      return {
+        surahNumber: r.surah_number,
+        ayahNumber: r.ayah_number,
+        arabic: r.arabic_text,
+        creole,
+        french: french[`${r.surah_number}:${r.ayah_number}`] ?? "",
+        status,
+      };
     }),
   };
 }
@@ -194,6 +204,7 @@ export async function getJuzReader(juz: number): Promise<ReaderSurahGroup[]> {
     ((surahData ?? []) as unknown as SurahMetaRow[]).map((s) => [s.surah_number, s]),
   );
 
+  const french = getFrenchMap();
   const groups = new Map<number, ReaderSurahGroup>();
   for (const r of rows) {
     let g = groups.get(r.surah_number);
@@ -211,7 +222,14 @@ export async function getJuzReader(juz: number): Promise<ReaderSurahGroup[]> {
       groups.set(r.surah_number, g);
     }
     const { creole, status } = readSegment(r);
-    g.ayahs.push({ surahNumber: r.surah_number, ayahNumber: r.ayah_number, arabic: r.arabic_text, creole, status });
+    g.ayahs.push({
+      surahNumber: r.surah_number,
+      ayahNumber: r.ayah_number,
+      arabic: r.arabic_text,
+      creole,
+      french: french[`${r.surah_number}:${r.ayah_number}`] ?? "",
+      status,
+    });
   }
   return [...groups.values()].sort((a, b) => a.surahNumber - b.surahNumber);
 }

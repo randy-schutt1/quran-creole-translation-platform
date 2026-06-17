@@ -8,6 +8,7 @@ export const EDITABLE_SETTING_KEYS = [
   "ai_temperature",
   "bismillah_translation_ht",
   "public_reader_enabled",
+  "french_reference_enabled",
 ] as const;
 
 export type EditableSettingKey = (typeof EDITABLE_SETTING_KEYS)[number];
@@ -28,6 +29,7 @@ export const SETTING_DEFAULTS: Record<EditableSettingKey, string> = {
   ai_temperature: "0.3",
   bismillah_translation_ht: "",
   public_reader_enabled: "false",
+  french_reference_enabled: "false",
 };
 
 export const SETTING_DESCRIPTIONS: Record<EditableSettingKey, string> = {
@@ -40,4 +42,6 @@ export const SETTING_DESCRIPTIONS: Record<EditableSettingKey, string> = {
   ai_temperature: "AI draft sampling temperature from 0 to 2. Lower is more conservative.",
   bismillah_translation_ht: "Fixed Haitian Creole translation of \"Bismillah ar-Rahman ar-Rahim\". Shown above ayah 1 of every surah except Al-Fatihah (1) and At-Tawbah (9). Decide once; applied everywhere.",
   public_reader_enabled: "Expose /approved publicly (true/false).",
+  french_reference_enabled:
+    "Show the French reference translation (Hamidullah) alongside ayahs in the reader, workspace, and book builder (true/false). Saved here so it persists across devices.",
 };

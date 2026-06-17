@@ -42,7 +42,11 @@ function SettingInput({ row, candidateModels }: RowProps) {
   );
 
   // Boolean / provider dropdowns
-  if (row.key === "public_reader_enabled" || row.key === "ai_provider") {
+  if (
+    row.key === "public_reader_enabled" ||
+    row.key === "french_reference_enabled" ||
+    row.key === "ai_provider"
+  ) {
     return (
       <div className="flex items-start gap-3 py-2">
         <div className="flex-1 min-w-0">
@@ -54,7 +58,7 @@ function SettingInput({ row, candidateModels }: RowProps) {
           value={value}
           onChange={(e) => setValue(e.target.value)}
         >
-          {row.key === "public_reader_enabled" ? (
+          {row.key === "public_reader_enabled" || row.key === "french_reference_enabled" ? (
             <>
               <option value="false">false</option>
               <option value="true">true</option>

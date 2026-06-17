@@ -45,6 +45,7 @@ next-env.d.ts
 # project-specific — large/copyrighted source PDFs (kept local; generated data is committed)
 standard1-quran.pdf
 Clear Quran.pdf
+fr_Noble_Coran_et_la_traduction_en_langue_francaise.pdf
 
 # Playwright
 test-results/

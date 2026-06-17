@@ -4,6 +4,10 @@ import { memo, useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
 import { JUZ_NAMES } from "@/lib/book/juz";
 import {
+  FrenchReferenceToggle,
+  useFrenchReference,
+} from "@/components/shared/french-reference-provider";
+import {
   APPROVED_STATUSES,
   effectiveSections,
   effectiveIntro,
@@ -121,6 +125,7 @@ const SurahBlock = memo(function SurahBlock({
   includeBismillah: boolean;
   contentSource: BookConfig["contentSource"];
 }) {
+  const { show: showFrench } = useFrenchReference();
   const showBismillah = includeBismillah && !NO_BISMILLAH.has(surah.number);
   const passageByStart = new Map(passages.map((p) => [p.start, p]));
   return (
@@ -217,6 +222,18 @@ const SurahBlock = memo(function SurahBlock({
                     a.creole
                   )}
                 </p>
+                {showFrench && a.french ? (
+                  <p
+                    lang="fr"
+                    className="mt-1 border-l-2 border-[#c9a24b]/50 pl-3 text-[13.5px] italic leading-[1.7] text-[#7a7264] print:hidden"
+                    style={{ textAlign: "justify" }}
+                  >
+                    <span className="mr-1 align-super text-[9px] font-semibold not-italic text-[#9a7b2f]">
+                      FR
+                    </span>
+                    {a.french}
+                  </p>
+                ) : null}
               </div>
             );
           })}
@@ -270,10 +287,11 @@ export function BookPreview({ config, content }: { config: BookConfig; content: 
       {/* Preview toolbar */}
       <div className="flex flex-wrap items-center gap-2 border-b border-line bg-white/60 px-4 py-2.5">
         <span className="text-[12px] font-semibold uppercase tracking-wider text-muted">Preview</span>
+        <FrenchReferenceToggle className="ml-auto" />
         <select
           value={scope}
           onChange={(e) => setScope(e.target.value as PreviewScope)}
-          className="ml-auto h-8 rounded-md border border-line bg-white px-2 text-[13px]"
+          className="h-8 rounded-md border border-line bg-white px-2 text-[13px]"
         >
           <option value="cover">Front matter &amp; TOC</option>
           <option value="full">Entire book ({includedSurahs.length} surahs)</option>

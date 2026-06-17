@@ -120,6 +120,8 @@ export interface BookAyah {
   juz: number | null;
   arabic: string;
   creole: string;
+  /** French reference (Hamidullah) — shown on screen only, never exported. */
+  french: string;
   status: BookAyahStatus;
 }
 

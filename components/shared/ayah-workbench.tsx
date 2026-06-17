@@ -16,11 +16,17 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { requestAIDraft, promoteAIDraftToReview } from "@/lib/actions/ai";
 import { saveTranslationDraft } from "@/lib/actions/import";
+import {
+  FrenchReferenceToggle,
+  useFrenchReference,
+} from "@/components/shared/french-reference-provider";
 
 interface Props {
   surahNumber: number;
   ayahNumber: number;
   arabic: string;
+  /** French reference (Hamidullah) for this ayah, or null if absent. */
+  frenchReference?: string | null;
   status: string;
   latestAIText: string | null;
   currentText: string | null;
@@ -42,6 +48,7 @@ export function AyahWorkbench({
   surahNumber,
   ayahNumber,
   arabic,
+  frenchReference,
   status,
   latestAIText,
   currentText,
@@ -50,6 +57,7 @@ export function AyahWorkbench({
   defaultModel,
 }: Props) {
   const router = useRouter();
+  const { show: showFrench } = useFrenchReference();
   const [pending, startTransition] = useTransition();
   const [busy, setBusy] = useState<"generate" | "retry" | "accept" | "save" | null>(null);
   const [message, setMessage] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
@@ -167,19 +175,30 @@ export function AyahWorkbench({
     <div className="space-y-5">
       {/* Arabic source */}
       <div className="rounded-xl border border-line bg-white shadow-card">
-        <div className="bg-haiti-navy rounded-t-xl px-5 py-3 text-white flex items-center justify-between">
+        <div className="bg-haiti-navy rounded-t-xl px-5 py-3 text-white flex items-center justify-between gap-2">
           <div>
             <div className="text-[11px] uppercase tracking-wider text-white/65">Arabic Source</div>
             <h2 className="text-[16px] font-semibold mt-0.5">
               Ayah {surahNumber}:{ayahNumber} · {status.replace(/_/g, " ")}
             </h2>
           </div>
+          {frenchReference ? <FrenchReferenceToggle /> : null}
         </div>
         <div className="py-9 px-6 text-center">
           <div className="arabic text-[34px] leading-[2.15] text-ink" lang="ar">
             {arabic}
           </div>
         </div>
+        {showFrench && frenchReference ? (
+          <div className="border-t border-line bg-blue-50/40 px-6 py-4">
+            <div className="text-[10px] font-semibold uppercase tracking-wider text-haiti-blue/70">
+              Référence française · Hamidullah
+            </div>
+            <p lang="fr" className="mt-1 text-[15px] italic leading-relaxed text-ink/80">
+              {frenchReference}
+            </p>
+          </div>
+        ) : null}
       </div>
 
       {/* Translation panel */}
