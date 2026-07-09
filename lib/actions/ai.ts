@@ -262,6 +262,25 @@ export async function promoteAIDraftToReview(input: {
 
   const targetStatus = input.approve ? "approved" : "in_review";
 
+  // Set the is_current flag explicitly (demote the old current, promote this
+  // version) rather than relying on the RPC to do it. The saveTranslationDraft
+  // path already sets is_current on its INSERT; doing the same here keeps all
+  // write paths consistent and immune to any drift between the flag and the
+  // translation_current denorm — accepting an AI draft used to leave is_current
+  // unset, which made already-approved ayat look "reverted" in the workbench.
+  await svc
+    .from("translation_versions")
+    .update({ is_current: false })
+    .eq("segment_id", segmentId)
+    .eq("is_current", true)
+    .neq("id", v.id);
+  const { error: flagErr } = await svc
+    .from("translation_versions")
+    .update({ is_current: true })
+    .eq("id", v.id);
+  if (flagErr) return { ok: false, message: `Current flag update failed: ${flagErr.message}` };
+
+  // The RPC maintains the translation_current denorm + segment status atomically.
   const { error: currentErr } = await svc.rpc("set_current_translation_version", {
     p_segment_id: segmentId,
     p_version_id: v.id,
