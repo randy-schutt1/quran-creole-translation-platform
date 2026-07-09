@@ -8,6 +8,7 @@ import {
   IS_ADMIN_HINT_COOKIE_NAME,
 } from "@/lib/auth/actor";
 import { recordAudit } from "@/lib/audit";
+import { checkRateLimit } from "@/lib/rate-limit";
 
 const THIRTY_DAYS = 60 * 60 * 24 * 30;
 
@@ -27,6 +28,24 @@ async function captureRequestMeta() {
 export async function loginAction(formData: FormData) {
   const password = String(formData.get("password") ?? "");
   const displayName = String(formData.get("displayName") ?? "").trim();
+
+  // Throttle guessing on the shared password: 10 attempts per IP per
+  // 15 minutes. Successful logins also consume a slot, which is fine —
+  // a real user signs in once.
+  const meta0 = await captureRequestMeta();
+  const rl = checkRateLimit(`login:${meta0.ipAddress ?? "anon"}`, 10, 900);
+  if (!rl.ok) {
+    await recordAudit({
+      actorId: null,
+      action: "signin_rate_limited",
+      objectType: "auth",
+      metadata: { actor_label: displayName || null, retryAfterSec: rl.retryAfterSec },
+      ipAddress: meta0.ipAddress,
+      userAgent: meta0.userAgent,
+    });
+    redirect("/login?error=rate");
+  }
+
   const role = rolePasswordMatches(password);
 
   if (!role) {

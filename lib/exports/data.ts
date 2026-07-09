@@ -1,6 +1,7 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
+import { fetchAllRows } from "@/lib/db/fetch-all";
 import { calculateSurahProgress } from "@/lib/progress";
 import type { SegmentStatus, SurahStatus } from "@/types/database";
 
@@ -95,12 +96,19 @@ export async function buildExportBundle(type: ExportType): Promise<ExportBundle>
   }
 
   if (type === "surah_summary") {
-    const [{ data }, { data: segmentData }] = await Promise.all([
+    const [{ data }, { rows: segmentData }] = await Promise.all([
       svc
         .from("surahs")
         .select("id, surah_number, name_english, ayah_count, status")
         .order("surah_number"),
-      svc.from("segments").select("surah_id, ayah_id, status"),
+      // Full-corpus segment scan — page past the 1000-row cap (see fetch-all.ts).
+      fetchAllRows((from, to) =>
+        svc
+          .from("segments")
+          .select("surah_id, ayah_id, status")
+          .order("id")
+          .range(from, to),
+      ),
     ]);
     const rows = (data ?? []) as unknown as {
       id: string;
@@ -110,7 +118,7 @@ export async function buildExportBundle(type: ExportType): Promise<ExportBundle>
       status: SurahStatus;
     }[];
     const segmentsBySurah = new Map<string, Array<{ ayah_id: string; status: SegmentStatus }>>();
-    for (const segment of (segmentData ?? []) as unknown as Array<{
+    for (const segment of segmentData as unknown as Array<{
       surah_id: string;
       ayah_id: string;
       status: SegmentStatus;
@@ -204,16 +212,26 @@ export async function buildExportBundle(type: ExportType): Promise<ExportBundle>
 }
 
 async function fetchApprovedContent(svc: ReturnType<typeof createServiceRoleClient>): Promise<AyahRow[]> {
-  const { data } = await svc
-    .from("segments")
-    .select(`
-      status,
-      ayahs ( surah_number, ayah_number, arabic_text, surahs ( name_english ) ),
-      translation_current ( current_text )
-    `)
-    .in("status", APPROVED_STATUSES)
-    .order("status");
-  const rows = (data ?? []) as unknown as {
+  // This feeds the approved-content export (the book of the imam's approved
+  // work). It MUST page past the 1000-row cap — an unbounded select would
+  // silently drop approved ayat from the export once the corpus grows.
+  const { rows: data, error } = await fetchAllRows((from, to) =>
+    svc
+      .from("segments")
+      .select(`
+        status,
+        ayahs ( surah_number, ayah_number, arabic_text, surahs ( name_english ) ),
+        translation_current ( current_text )
+      `)
+      .in("status", APPROVED_STATUSES)
+      .order("id")
+      .range(from, to),
+  );
+  if (error) {
+    // Surface the failure instead of exporting a silently partial book.
+    throw new Error(`approved content query failed: ${error.message}`);
+  }
+  const rows = data as unknown as {
     status: string;
     ayahs: {
       surah_number: number;

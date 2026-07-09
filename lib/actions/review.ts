@@ -56,6 +56,17 @@ async function transition(
       .update({ status: nextSegmentStatus })
       .eq("id", input.segmentId);
     if (segErr) throw new Error(`segments update failed: ${segErr.message}`);
+
+    // Keep the denorm's status column in lockstep. Nothing in the app reads
+    // it, but reconcile tooling preserves it when repairing flag drift — a
+    // stale value here can silently un-approve a verse later.
+    const { error: denormErr } = await supabase
+      .from("translation_current")
+      .update({ status: nextSegmentStatus, updated_at: new Date().toISOString() })
+      .eq("segment_id", input.segmentId);
+    if (denormErr) {
+      console.warn("[review.transition] translation_current status sync failed:", denormErr.message);
+    }
   }
 
   await recordAudit({
@@ -104,6 +115,14 @@ export async function unlockSegment(input: ReviewActionInput & { reason: string 
       .update({ status: "approved" satisfies SegmentStatus })
       .eq("id", input.segmentId);
     if (error) throw new Error(`segments unlock failed: ${error.message}`);
+
+    const { error: denormErr } = await supabase
+      .from("translation_current")
+      .update({ status: "approved", updated_at: new Date().toISOString() })
+      .eq("segment_id", input.segmentId);
+    if (denormErr) {
+      console.warn("[review.unlockSegment] translation_current status sync failed:", denormErr.message);
+    }
   }
 
   await recordAudit({

@@ -163,47 +163,67 @@ async function writeTranslationVersion(
     segmentId = (newSeg as { id: string }).id;
   }
 
-  // 3) Compute next version number for the segment.
-  const { data: maxRow } = await svc
-    .from("translation_versions")
-    .select("version_number")
-    .eq("segment_id", segmentId)
-    .order("version_number", { ascending: false })
-    .limit(1)
-    .maybeSingle();
-  const versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
-
-  // 4) If this version should become current, demote the previous current.
+  // 3) Insert the new version with is_current=false FIRST. Ordering matters:
+  //    the old flow demoted the previous current before inserting, so a failed
+  //    insert (e.g. a version-number race) left the segment with NO current
+  //    version while the reader's denorm still pointed at the old one — the
+  //    exact flag-drift pattern from log.md. Inserting first means a failure
+  //    here changes nothing. The version number is read-then-insert, so retry
+  //    once on unique-violation.
   const markCurrent = input.markCurrent !== false;
+  let versionNumber = 0;
+  let versionId: string | null = null;
+  let insErr: { code?: string; message: string } | null = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const { data: maxRow } = await svc
+      .from("translation_versions")
+      .select("version_number")
+      .eq("segment_id", segmentId)
+      .order("version_number", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
+
+    const { data: insertedVersion, error } = await svc.from("translation_versions").insert({
+      segment_id: segmentId,
+      version_number: versionNumber,
+      source_type: input.sourceType,
+      haitian_creole_text: text,
+      translator_notes: input.translatorNotes ?? null,
+      change_reason: input.changeReason,
+      is_current: false,
+    }).select("id").single();
+    insErr = error;
+    if (!error && insertedVersion) {
+      versionId = (insertedVersion as { id: string }).id;
+      break;
+    }
+    if (error?.code !== "23505") break; // only retry the version-number race
+  }
+  if (!versionId) {
+    return { ok: false, message: `Version insert failed: ${insErr?.message ?? "missing inserted version id."}` };
+  }
+
+  // 4) Promote it to current: set the is_current flag explicitly (demote old,
+  //    promote new — same pattern as promoteAIDraftToReview, immune to RPC
+  //    drift), then let the RPC maintain the translation_current denorm +
+  //    segment status.
+  const targetStatus = input.approve ? "approved" : "in_review";
   if (markCurrent) {
     await svc
       .from("translation_versions")
       .update({ is_current: false })
       .eq("segment_id", segmentId)
-      .eq("is_current", true);
-  }
+      .eq("is_current", true)
+      .neq("id", versionId);
+    const { error: flagErr } = await svc
+      .from("translation_versions")
+      .update({ is_current: true })
+      .eq("id", versionId);
+    if (flagErr) {
+      return { ok: false, message: `Current flag update failed: ${flagErr.message}` };
+    }
 
-  // 5) Insert the new version.
-  const { data: insertedVersion, error: insErr } = await svc.from("translation_versions").insert({
-    segment_id: segmentId,
-    version_number: versionNumber,
-    source_type: input.sourceType,
-    haitian_creole_text: text,
-    translator_notes: input.translatorNotes ?? null,
-    change_reason: input.changeReason,
-    is_current: markCurrent,
-  }).select("id").single();
-  if (insErr) {
-    return { ok: false, message: `Version insert failed: ${insErr.message}` };
-  }
-  if (!insertedVersion) {
-    return { ok: false, message: "Version insert failed: missing inserted version id." };
-  }
-  const versionId = (insertedVersion as { id: string }).id;
-
-  // 6) Maintain translation_current denorm atomically.
-  const targetStatus = input.approve ? "approved" : "in_review";
-  if (markCurrent) {
     const { error: currentErr } = await svc.rpc("set_current_translation_version", {
       p_segment_id: segmentId,
       p_version_id: versionId,

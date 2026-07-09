@@ -9,6 +9,7 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
+import { fetchAllRows } from "@/lib/db/fetch-all";
 import { getRefMap } from "@/lib/reference";
 import type { SurahStatus, SegmentStatus } from "@/types/database";
 
@@ -52,12 +53,18 @@ type AyahJoinRow = {
   ayah_number: number;
   arabic_text: string;
   segments:
-    | { status: SegmentStatus; translation_current: { current_text: string } | { current_text: string }[] | null }[]
+    | { segment_number: number; status: SegmentStatus; translation_current: { current_text: string } | { current_text: string }[] | null }[]
     | null;
 };
 
 function readSegment(row: AyahJoinRow): { creole: string; status: ReaderStatus } {
-  const seg = row.segments?.[0];
+  // The embed returns ALL segments of the ayah in unspecified order. The
+  // whole-ayah default is segment_number 1 — pick it explicitly (fall back
+  // to the lowest) rather than trusting element 0.
+  const segs = row.segments ?? [];
+  const seg =
+    segs.find((s) => s.segment_number === 1) ??
+    [...segs].sort((a, b) => a.segment_number - b.segment_number)[0];
   if (!seg) return { creole: "", status: "not_started" };
   const tc = Array.isArray(seg.translation_current) ? seg.translation_current[0] : seg.translation_current;
   return { creole: tc?.current_text ?? "", status: (seg.status ?? "not_started") as ReaderStatus };
@@ -71,16 +78,23 @@ export async function getReaderSurahIndex(): Promise<ReaderSurahIndexEntry[]> {
   if (!SUPABASE_ENABLED) return [];
   const supabase = createServiceRoleClient();
 
-  const [{ data: surahData, error: surahErr }, { data: segData }] = await Promise.all([
+  const [{ data: surahData, error: surahErr }, { rows: segRows, error: segErr }] = await Promise.all([
     supabase
       .from("surahs")
       .select("id, surah_number, name_arabic, name_english, name_transliteration, revelation_place, ayah_count, juz_start, juz_end")
       .order("surah_number"),
-    supabase
-      .from("segments")
-      .select("surah_id, status, translation_current ( current_text )"),
+    // Full-corpus segment scan: MUST page past the 1000-row cap or the
+    // progress counts silently freeze once the corpus passes 1000 segments.
+    fetchAllRows((from, to) =>
+      supabase
+        .from("segments")
+        .select("surah_id, status, translation_current ( current_text )")
+        .order("id")
+        .range(from, to),
+    ),
   ]);
   if (surahErr || !surahData) return [];
+  if (segErr) console.warn("[db.getReaderSurahIndex] segment scan failed", segErr.message);
 
   type SRow = {
     id: string;
@@ -101,7 +115,7 @@ export async function getReaderSurahIndex(): Promise<ReaderSurahIndexEntry[]> {
 
   const translated = new Map<string, number>();
   const approved = new Map<string, number>();
-  for (const seg of (segData ?? []) as unknown as SegRow[]) {
+  for (const seg of segRows as unknown as SegRow[]) {
     const tc = Array.isArray(seg.translation_current) ? seg.translation_current[0] : seg.translation_current;
     if (tc?.current_text && tc.current_text.trim()) {
       translated.set(seg.surah_id, (translated.get(seg.surah_id) ?? 0) + 1);
@@ -147,7 +161,7 @@ export async function getSurahReader(surahNumber: number): Promise<ReaderSurahGr
 
   const { data: ayahData } = await supabase
     .from("ayahs")
-    .select(`surah_number, ayah_number, arabic_text, segments ( status, translation_current ( current_text ) )`)
+    .select(`surah_number, ayah_number, arabic_text, segments ( segment_number, status, translation_current ( current_text ) )`)
     .eq("surah_number", surahNumber)
     .order("ayah_number");
 
@@ -184,7 +198,7 @@ export async function getJuzReader(juz: number): Promise<ReaderSurahGroup[]> {
 
   const { data: ayahData } = await supabase
     .from("ayahs")
-    .select(`surah_number, ayah_number, arabic_text, segments ( status, translation_current ( current_text ) )`)
+    .select(`surah_number, ayah_number, arabic_text, segments ( segment_number, status, translation_current ( current_text ) )`)
     .eq("juz_number", juz)
     .order("surah_number")
     .order("ayah_number");

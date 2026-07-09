@@ -137,25 +137,39 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
     .single();
   const suggestionId = sug ? (sug as { id: string }).id : null;
 
-  // 5) Create a translation_versions row tagged as ai_generated.
-  const { data: maxRow } = await svc
-    .from("translation_versions")
-    .select("version_number")
-    .eq("segment_id", segmentId)
-    .order("version_number", { ascending: false })
-    .limit(1)
-    .maybeSingle();
-  const versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
+  // 5) Create a translation_versions row tagged as ai_generated. The
+  //    version number is computed read-then-insert, so two concurrent
+  //    generates can collide on unique(segment_id, version_number) —
+  //    recompute and retry once, and NEVER report success if the insert
+  //    failed (the draft the UI announces must actually exist).
+  let versionNumber = 0;
+  let insertError: { code?: string; message: string } | null = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const { data: maxRow } = await svc
+      .from("translation_versions")
+      .select("version_number")
+      .eq("segment_id", segmentId)
+      .order("version_number", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
 
-  await svc.from("translation_versions").insert({
-    segment_id: segmentId,
-    version_number: versionNumber,
-    source_type: "ai_generated",
-    haitian_creole_text: suggestedText,
-    change_reason: `AI draft via ${generated.provider}:${generated.model}`,
-    ai_confidence: generated.confidence,
-    is_current: false,
-  });
+    const { error } = await svc.from("translation_versions").insert({
+      segment_id: segmentId,
+      version_number: versionNumber,
+      source_type: "ai_generated",
+      haitian_creole_text: suggestedText,
+      change_reason: `AI draft via ${generated.provider}:${generated.model}`,
+      ai_confidence: generated.confidence,
+      is_current: false,
+    });
+    insertError = error;
+    if (!error) break;
+    if (error.code !== "23505") break; // only retry the version-number race
+  }
+  if (insertError) {
+    return { ok: false, message: `Draft was generated but could not be saved: ${insertError.message}` };
+  }
 
   await recordAudit({
     actorId: null,

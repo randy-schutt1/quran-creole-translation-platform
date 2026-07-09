@@ -82,7 +82,14 @@ for (const r of rows) {
   const denomVer = vers.find((v) => v.id === r.current_version_id);
   const winner = humanFlagged ?? denomVer ?? flagged[0] ?? null;
   if (!winner) continue; // denorm points at a missing version and nothing flagged — skip, needs a human
-  toFix.push({ segmentId: r.segment_id, winner, status: r.status ?? "in_review", vers, flagged, denorm: r.current_version_id });
+
+  // Status to preserve: segments.status, NOT translation_current.status.
+  // Review-queue approvals historically updated only segments.status, so the
+  // denorm copy can be stale ("in_review") on an approved verse — passing the
+  // stale value to the RPC would overwrite segments.status and UN-APPROVE it.
+  const { data: segRow } = await svc.from("segments").select("status").eq("id", r.segment_id).maybeSingle();
+  const status = segRow?.status ?? r.status ?? "in_review";
+  toFix.push({ segmentId: r.segment_id, winner, status, vers, flagged, denorm: r.current_version_id });
 }
 
 console.log(`translation_current rows scanned: ${rows.length}`);
