@@ -1,0 +1,90 @@
+# CLAUDE.md — Haitian Creole Qur'an Meanings Translation Review Platform
+
+Project-level guide for working in this repo. Read this before touching translation data or the
+review workflow. Workspace-wide rules live in `~/projects/CLAUDE.md` and `~/projects/apps/CLAUDE.md`;
+this file is the app-specific layer.
+
+## What this is
+
+A private, staff-facing **review workbench** for producing a Haitian Creole translation of the
+meanings of the Qur'an. An imam/sheikh (the qualified reviewer) reads the Arabic, an AI draft is
+generated per ayah, and the imam accepts, edits, or rewrites it. Approved ayat compile into a book
+(reader, exports, book-builder). This is **sacred-text governance software** — data integrity and an
+auditable, append-only history matter more than raw speed. Treat every translation row as precious.
+
+- **Stack:** Next.js 15 (App Router, RSC, Server Actions) · Supabase (Postgres, schema `quran_ht`) ·
+  Tailwind + Radix/shadcn UI · Vercel AI SDK + OpenRouter for drafts · `@react-pdf` / `docx` for exports.
+- **Run locally:** `./start.sh` (port **3017**) or `npm run dev`. Forge Portal launches via `start.sh`.
+- **Checks:** `npm run typecheck`, `npm run lint`, `npm run test` (node test runner), `npm run test:e2e` (Playwright).
+
+## Auth & modes
+
+- **Shared-password gate** (`middleware.ts` + `lib/auth/gate.ts`), not per-user Supabase auth. Because the
+  gate doesn't authenticate to Supabase, the data layer reads via the **service-role client** — so
+  `SUPABASE_ENABLED` requires the service-role key, not just the anon key (see `lib/supabase/config.ts`).
+- **Mock mode:** when Supabase env is absent, `lib/db/*` returns mock data and server actions no-op the DB
+  write but still call `recordAudit()`, so flows are exercisable offline. Mock session has all roles.
+- Roles: `admin`, `reviewer`, `translator` (`lib/auth/roles.ts`), mirrored by RLS `auth_has_role()`.
+
+## Data model (the part that bites)
+
+Tables live in schema `quran_ht` (migrations in `supabase/migrations/`). The translation chain:
+
+`surahs → ayahs → segments → translation_versions` (+ denorm `translation_current`).
+
+- **`segments`** — one per ayah (the default "whole-ayah" segment is `segment_number = 1`). Holds `status`.
+- **`translation_versions`** — **append-only** (enforced by trigger `trg_translation_versions_append_only`,
+  which blocks UPDATE of text/version_number/segment_id/source_type/created_by/created_at). Every edit =
+  a new row. `source_type` ∈ `ai_generated | human_edit | restored | imported`. A partial unique index
+  (`translation_versions_one_current_per_segment`) allows **at most one `is_current = true` per segment**.
+- **`translation_current`** — denormalized pointer/cache: `(segment_id, current_version_id, current_text, status)`.
+
+### ⚠️ TWO sources of truth for "the current translation" — keep them in sync
+
+This is the #1 footgun and the root of the "verses reverted" class of bugs:
+
+| View | Reads | Via |
+|---|---|---|
+| Reader / book / surah list / progress | `translation_current.current_text` | `lib/db/reader.ts` |
+| Per-ayah workbench + version history | `translation_versions.is_current` | `lib/db/segment.ts` (`resolveSegmentForAyah`) |
+
+If a write updates one but not the other, the two views **disagree**: a verse the imam approved shows as
+"reverted"/unapproved in the workbench while still showing (possibly stale) text in the reader.
+
+**Rule: every "make this version current" write MUST go through the RPC
+`set_current_translation_version(p_segment_id, p_version_id, p_status, p_updated_by)`**
+(migration `0006`). It atomically demotes the old `is_current`, promotes the new one, upserts
+`translation_current`, and sets `segments.status`. App paths that already do this correctly:
+`lib/actions/import.ts` (`saveTranslationDraft`), `lib/actions/ai.ts` (`promoteAIDraftToReview`),
+`lib/actions/translation.ts`. **Never hand-write `is_current` in a one-off script without also updating
+`translation_current`** — that is exactly what desynced the corpus before (see log.md).
+
+## Where things live
+
+- `app/(app)/…` — authenticated app pages (dashboard, surahs workspace, review-queue, read, book, exports,
+  admin). `app/m/review` — mobile review. `app/api/**` and `app/(app)/**/route.ts` — exports.
+- `lib/actions/*` — server actions (the write side). `lib/db/*` — read side. `lib/ai/*` — draft generation.
+  `lib/book/*` — book compilation. `lib/reference/*` — French (Hamidullah) + English (Saheeh Intl) reference toggles.
+- `components/shared/ayah-workbench.tsx` — the imam's main edit surface. `save-draft-form.tsx`,
+  `review-action-buttons.tsx` — the other write entry points.
+- `scripts/*.mjs` — standalone Node maintenance/seed tools. They use the service-role client via
+  `scripts/_supabase.mjs` (NOT the `server-only` app modules). **Scripts bypass server-action guarantees —
+  audit and dual-table sync are on you.** Always dry-run first; most take `--commit`/`--write`.
+
+## Working conventions
+
+- **Branch** for anything touching the schema, the review workflow, or bulk data. Direct-to-main only for
+  typos/docs/one-line fixes (per `~/projects/apps/CLAUDE.md`).
+- Prefer editing translation data through the **app / RPC**, not ad-hoc SQL, so history + both tables stay right.
+- Any new bulk/maintenance script: **dry-run by default**, print a full before→after diff, write new
+  versions (never mutate text in place — the trigger blocks it anyway), and record `audit_logs`.
+- Reference PDFs (`Clear Quran.pdf`, French/standard Qur'an PDFs) are large and committed; don't add more.
+- Secrets live in `.env.local` (gitignored). `.env.example` is the template.
+- Keep a running work log in `log.md`.
+
+## Sanity / integrity checks
+
+- `node scripts/repair-current-flags.mjs` — dry-run report of `is_current` vs `translation_current` drift.
+  ⚠️ Its `--write` mode trusts `translation_current` as truth and re-flags `is_current` to match; that is
+  **wrong when the imam's `human_edit` is the real current but the denorm still points at an old AI draft**
+  (it would demote the imam's edit). Use the reconciliation approach in log.md instead for that pattern.

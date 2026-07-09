@@ -58,12 +58,26 @@ export async function resolveSegmentForAyah(
   if (!segRow) return null;
   const seg = segRow as { id: string; status: string; updated_at: string };
 
-  const [{ data: curVer }, { data: aiVer }] = await Promise.all([
+  // The workbench must resolve the SAME "current" version the reader shows, even
+  // when the two sources of truth have drifted apart. Two things can point at the
+  // current version and they can disagree:
+  //   - translation_versions.is_current  (the flag; historically read here)
+  //   - translation_current.current_version_id  (the denorm the reader/book read)
+  // A stray script or a partial write can leave the flag pointing at a stale AI
+  // draft while the denorm holds the imam's human_edit, or wipe the flag entirely
+  // while the denorm still holds the approved text. Reading only the flag then
+  // makes an approved ayah look "reverted" in the workbench. Reconcile both.
+  const [{ data: curVer }, { data: curRow }, { data: aiVer }] = await Promise.all([
     svc
       .from("translation_versions")
       .select("id, version_number, haitian_creole_text, source_type, translator_notes")
       .eq("segment_id", seg.id)
       .eq("is_current", true)
+      .maybeSingle(),
+    svc
+      .from("translation_current")
+      .select("current_version_id")
+      .eq("segment_id", seg.id)
       .maybeSingle(),
     svc
       .from("translation_versions")
@@ -74,15 +88,40 @@ export async function resolveSegmentForAyah(
       .limit(1)
       .maybeSingle(),
   ]);
-  const v = curVer as
-    | {
-        id: string;
-        version_number: number;
-        haitian_creole_text: string;
-        source_type: string;
-        translator_notes: string | null;
-      }
-    | null;
+  type VerRow = {
+    id: string;
+    version_number: number;
+    haitian_creole_text: string;
+    source_type: string;
+    translator_notes: string | null;
+  };
+  const flagged = curVer as VerRow | null;
+  const denormVersionId = (curRow as { current_version_id: string } | null)?.current_version_id ?? null;
+
+  // Resolution order (see comment above):
+  //   1. The imam's human_edit that is flagged current always wins — it is the
+  //      most deliberate signal and the denorm may simply not have caught up.
+  //   2. Otherwise trust the denorm pointer (what the reader shows), fetching its
+  //      row when it isn't the flagged one. This recovers approved ayat whose
+  //      is_current flag was wiped.
+  //   3. Otherwise fall back to whatever is flagged (or nothing).
+  let v: VerRow | null = null;
+  if (flagged && flagged.source_type === "human_edit") {
+    v = flagged;
+  } else if (denormVersionId) {
+    if (flagged && flagged.id === denormVersionId) {
+      v = flagged;
+    } else {
+      const { data: denormVer } = await svc
+        .from("translation_versions")
+        .select("id, version_number, haitian_creole_text, source_type, translator_notes")
+        .eq("id", denormVersionId)
+        .maybeSingle();
+      v = (denormVer as VerRow | null) ?? flagged;
+    }
+  } else {
+    v = flagged;
+  }
   const ai = aiVer as
     | { version_number: number; haitian_creole_text: string }
     | null;
