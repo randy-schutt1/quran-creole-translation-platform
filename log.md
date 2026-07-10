@@ -4,6 +4,29 @@ Reverse-chronological. One entry per meaningful session. Keep it short; link com
 
 ---
 
+## 2026-07-10 — "Accept & Approve reverts my edit" (imam triage) — root cause + fix
+
+**Reported:** imam edits a verse, saves ("Save & Approve" works), then the verse reverts
+to the original AI text.
+
+**Root cause (CONFIRMED in prod audit_logs, 3:57 tonight):** after a save, the workbench's
+**Accept & Approve** button re-appeared (its condition was `currentText !== latestAIText`,
+which is true exactly when the imam's edit is current) — but that button promotes the
+**latest AI draft**, not the text on screen. Audit trail: `saved_draft_and_approved v3`
+→ `accepted_and_approved v2 (AI)` → re-saved v4 → `accepted_and_approved v2` again → v5.
+
+**Fixes (branch `fix/audit-hardening`):**
+1. `promoteAIDraftToReview` now refuses to demote a current human_edit / import / restore
+   (audits `promote_ai_draft_blocked`) — protects every caller.
+2. Workbench renders Accept & Approve only when the current version is absent or itself
+   ai_generated (new `currentSourceType` prop). Verified in browser: hidden on 3:57
+   (human edit current), still shown on 3:100 (unpromoted AI draft).
+3. New `scripts/restore-imam-edits.mjs` (dry-run default) finds/reverts AI-over-newer-human
+   promotions. **Prod scan 2026-07-10: 0 verses currently reverted** — the imam re-saved
+   each one, so no data repair needed; his edits are all current.
+
+---
+
 ## 2026-07-09 — Full audit + hardening pass (branch `fix/audit-hardening`)
 
 Deep audit of write paths, read paths, auth, and scripts. Fixes are **code-only** —

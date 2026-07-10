@@ -274,6 +274,56 @@ export async function promoteAIDraftToReview(input: {
   if (!ver) return { ok: false, message: "No AI draft found for this ayah yet." };
   const v = ver as { id: string; version_number: number; haitian_creole_text: string };
 
+  // GUARD: never demote deliberate human work. If the segment's current
+  // version (flag first, else the denorm pointer) is a human_edit / import /
+  // restore, promoting the AI draft over it would silently replace the
+  // imam's text with the original AI verse — the exact "my change reverted
+  // after Accept & Approve" bug. Refuse and change nothing.
+  const [{ data: flaggedCur }, { data: denormCur }] = await Promise.all([
+    svc
+      .from("translation_versions")
+      .select("id, version_number, source_type")
+      .eq("segment_id", segmentId)
+      .eq("is_current", true)
+      .maybeSingle(),
+    svc
+      .from("translation_current")
+      .select("current_version_id")
+      .eq("segment_id", segmentId)
+      .maybeSingle(),
+  ]);
+  type CurRow = { id: string; version_number: number; source_type: string };
+  let cur = flaggedCur as CurRow | null;
+  const denormId = (denormCur as { current_version_id: string } | null)?.current_version_id ?? null;
+  if (!cur && denormId) {
+    const { data: denormVer } = await svc
+      .from("translation_versions")
+      .select("id, version_number, source_type")
+      .eq("id", denormId)
+      .maybeSingle();
+    cur = denormVer as CurRow | null;
+  }
+  if (cur && cur.source_type !== "ai_generated") {
+    await recordAudit({
+      actorId: null,
+      action: "promote_ai_draft_blocked",
+      objectType: "segment",
+      objectId: segmentId,
+      metadata: {
+        surah: input.surahNumber,
+        ayah: input.ayahNumber,
+        reason: "current_version_is_human_work",
+        currentVersionId: cur.id,
+        currentSourceType: cur.source_type,
+        blockedAIVersionId: v.id,
+      },
+    });
+    return {
+      ok: false,
+      message: `This ayah's current translation is a ${cur.source_type.replace("_", " ")} (v${cur.version_number}) — not replacing it with the AI draft. Nothing was changed. Use Edit if you want a different text.`,
+    };
+  }
+
   const targetStatus = input.approve ? "approved" : "in_review";
 
   // Set the is_current flag explicitly (demote the old current, promote this

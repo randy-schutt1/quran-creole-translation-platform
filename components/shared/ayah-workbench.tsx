@@ -32,6 +32,8 @@ interface Props {
   status: string;
   latestAIText: string | null;
   currentText: string | null;
+  /** source_type of the current version (human_edit, ai_generated, …), or null if none. */
+  currentSourceType: string | null;
   currentNotes: string | null;
   aiEnabled: boolean;
   defaultModel: string;
@@ -55,6 +57,7 @@ export function AyahWorkbench({
   status,
   latestAIText,
   currentText,
+  currentSourceType,
   currentNotes,
   aiEnabled,
   defaultModel,
@@ -280,8 +283,17 @@ export function AyahWorkbench({
               </div>
 
               <div className="flex flex-wrap items-center gap-2">
-                {/* Accept — only if an AI draft exists AND it's not already current */}
-                {latestAIText && currentText !== latestAIText && (
+                {/* Accept — only when an AI draft exists, it isn't already
+                    current, AND the current version (if any) is itself an AI
+                    draft. Once the imam's edit (human_edit / import / restore)
+                    is current, this button must NOT render: it promotes the
+                    LATEST AI DRAFT, not the text on screen — showing it here
+                    is what made "Accept & Approve" revert the imam's change
+                    back to the original AI verse. The server action has the
+                    same guard. */}
+                {latestAIText &&
+                  currentText !== latestAIText &&
+                  (!currentSourceType || currentSourceType === "ai_generated") && (
                   <Button onClick={runAccept} disabled={pending}>
                     {busy === "accept" ? (
                       <>

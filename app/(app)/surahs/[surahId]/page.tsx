@@ -192,6 +192,7 @@ export default async function SurahReviewWorkspace({
         status={String(status)}
         latestAIText={resolved?.latestAIText ?? null}
         currentText={resolved?.currentText ?? null}
+        currentSourceType={resolved?.currentSourceType ?? null}
         currentNotes={resolved?.translatorNotes ?? null}
         aiEnabled={aiEnabled}
         defaultModel={aiConfig.model}
