@@ -4,6 +4,21 @@ Reverse-chronological. One entry per meaningful session. Keep it short; link com
 
 ---
 
+## 2026-07-10 — DEPLOYED: audit hardening + Accept & Approve fix (merge bc6d185)
+
+`fix/audit-hardening` merged to main and deployed to production. Deploy checklist done:
+- `AUTH_COOKIE_SECRET` rotated to a fresh random value in Vercel prod (sensitive vars
+  pull as empty via CLI — that's write-only by design, not "missing"). **All sessions
+  invalidated — everyone signs in again once.**
+- Migration `0008_harden_public_read` applied — verified: anon-key PostgREST read of
+  `translation_current` now returns 401 permission denied.
+- Deployed RPC `set_current_translation_version` verified to match 0006/0007 (sets
+  `is_current`) — the log.md 2026-07-09 "redeploy the RPC" follow-up is CLOSED.
+- Prod smoke: `/login` 200, gate redirects work, and a cookie forged with the old dev
+  fallback secret is rejected.
+
+---
+
 ## 2026-07-10 — "Accept & Approve reverts my edit" (imam triage) — root cause + fix
 
 **Reported:** imam edits a verse, saves ("Save & Approve" works), then the verse reverts
