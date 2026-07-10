@@ -18,8 +18,22 @@ export const AUTH_COOKIE_NAME = "qctp_auth";
 /** Cookie role values. "u" = user/reviewer, "a" = admin. */
 export type AuthRole = "u" | "a";
 
+const DEV_FALLBACK_SECRET = "dev-secret-please-change";
+
 function getSecret(): string {
-  return process.env.AUTH_COOKIE_SECRET ?? "dev-secret-please-change";
+  const secret = process.env.AUTH_COOKIE_SECRET;
+  // In production a missing secret would mean every cookie is signed with a
+  // publicly known constant — anyone could forge an admin session. Fail
+  // closed instead of falling back.
+  if (!secret || secret === DEV_FALLBACK_SECRET) {
+    if (process.env.NODE_ENV === "production") {
+      throw new Error(
+        "AUTH_COOKIE_SECRET must be set to a long random value in production — refusing to sign/verify session cookies with the dev fallback.",
+      );
+    }
+    return DEV_FALLBACK_SECRET;
+  }
+  return secret;
 }
 function getAppPassword(): string {
   return process.env.APP_PASSWORD ?? "";

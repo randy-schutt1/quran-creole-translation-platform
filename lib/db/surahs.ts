@@ -2,6 +2,7 @@
 import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
+import { fetchAllRows } from "@/lib/db/fetch-all";
 import {
   surahs as mockSurahs,
   totals as mockTotals,
@@ -28,14 +29,19 @@ const surahStatusMap: Record<SurahStatus, Surah["status"]> = {
 export async function getSurahs(): Promise<Surah[]> {
   if (!SUPABASE_ENABLED) return mockSurahs;
   const supabase = createServiceRoleClient();
-  const [{ data, error }, { data: segmentData, error: segmentError }] = await Promise.all([
+  const [{ data, error }, { rows: segmentData, error: segmentError }] = await Promise.all([
     supabase
     .from("surahs")
       .select("id, surah_number, name_arabic, name_english, name_transliteration, revelation_place, ayah_count, status, updated_at")
       .order("surah_number", { ascending: true }),
-    supabase
-      .from("segments")
-      .select("surah_id, ayah_id, status"),
+    // Full-corpus segment scan — page past the 1000-row cap (see fetch-all.ts).
+    fetchAllRows((from, to) =>
+      supabase
+        .from("segments")
+        .select("surah_id, ayah_id, status")
+        .order("id")
+        .range(from, to),
+    ),
   ]);
   if (error || !data || data.length === 0) {
     if (error) console.warn("[db.getSurahs] supabase error — falling back to mock", error.message);
@@ -61,7 +67,7 @@ export async function getSurahs(): Promise<Surah[]> {
     status: SegmentStatus;
   };
   const segmentsBySurah = new Map<string, SegmentRow[]>();
-  for (const segment of ((segmentError ? [] : segmentData) ?? []) as unknown as SegmentRow[]) {
+  for (const segment of (segmentError ? [] : segmentData) as unknown as SegmentRow[]) {
     const rows = segmentsBySurah.get(segment.surah_id) ?? [];
     rows.push(segment);
     segmentsBySurah.set(segment.surah_id, rows);
@@ -162,9 +168,16 @@ export async function getSurahTotals(): Promise<SurahTotals> {
   const supabase = createServiceRoleClient();
   // Count surahs by status, plus segment-level counts so the dashboard KPIs
   // reflect actual translation progress (not just surah-level status).
-  const [{ data: surahData, error: surahErr }, { data: segData, error: segErr }] = await Promise.all([
+  const [{ data: surahData, error: surahErr }, { rows: segData, error: segErr }] = await Promise.all([
     supabase.from("surahs").select("id, status, ayah_count"),
-    supabase.from("segments").select("surah_id, ayah_id, status"),
+    // Full-corpus segment scan — page past the 1000-row cap (see fetch-all.ts).
+    fetchAllRows((from, to) =>
+      supabase
+        .from("segments")
+        .select("surah_id, ayah_id, status")
+        .order("id")
+        .range(from, to),
+    ),
   ]);
   if (surahErr || !surahData || surahData.length === 0) {
     if (surahErr) console.warn("[db.getSurahTotals] supabase error — falling back to mock", surahErr.message);
@@ -242,14 +255,14 @@ export async function getSurahAyahs(surahNumber: number): Promise<AlFatihahPaylo
     .from("ayahs")
     .select(`
       ayah_number, arabic_text,
-      segments ( id, status, translation_current ( current_text ) )
+      segments ( id, segment_number, status, translation_current ( current_text ) )
     `)
     .eq("surah_number", surahNumber)
     .order("ayah_number");
   type AyahRow = {
     ayah_number: number;
     arabic_text: string;
-    segments: { status: Surah["status"]; translation_current: { current_text: string } | null }[] | null;
+    segments: { segment_number: number; status: Surah["status"]; translation_current: { current_text: string } | null }[] | null;
   };
   const rows = (ayahData ?? []) as unknown as AyahRow[];
 
@@ -266,7 +279,12 @@ export async function getSurahAyahs(surahNumber: number): Promise<AlFatihahPaylo
       status: surahStatusMap[sd?.status ?? "not_started"],
     },
     ayahs: rows.map((r) => {
-      const seg = r.segments?.[0];
+      // Pick the whole-ayah default segment explicitly, not element 0 —
+      // the embed's order is unspecified.
+      const segs = r.segments ?? [];
+      const seg =
+        segs.find((s) => s.segment_number === 1) ??
+        [...segs].sort((a, b) => a.segment_number - b.segment_number)[0];
       return {
         id: r.ayah_number,
         arabic: r.arabic_text,

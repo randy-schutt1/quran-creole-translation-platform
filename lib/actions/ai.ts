@@ -137,25 +137,39 @@ export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftR
     .single();
   const suggestionId = sug ? (sug as { id: string }).id : null;
 
-  // 5) Create a translation_versions row tagged as ai_generated.
-  const { data: maxRow } = await svc
-    .from("translation_versions")
-    .select("version_number")
-    .eq("segment_id", segmentId)
-    .order("version_number", { ascending: false })
-    .limit(1)
-    .maybeSingle();
-  const versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
+  // 5) Create a translation_versions row tagged as ai_generated. The
+  //    version number is computed read-then-insert, so two concurrent
+  //    generates can collide on unique(segment_id, version_number) —
+  //    recompute and retry once, and NEVER report success if the insert
+  //    failed (the draft the UI announces must actually exist).
+  let versionNumber = 0;
+  let insertError: { code?: string; message: string } | null = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const { data: maxRow } = await svc
+      .from("translation_versions")
+      .select("version_number")
+      .eq("segment_id", segmentId)
+      .order("version_number", { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
 
-  await svc.from("translation_versions").insert({
-    segment_id: segmentId,
-    version_number: versionNumber,
-    source_type: "ai_generated",
-    haitian_creole_text: suggestedText,
-    change_reason: `AI draft via ${generated.provider}:${generated.model}`,
-    ai_confidence: generated.confidence,
-    is_current: false,
-  });
+    const { error } = await svc.from("translation_versions").insert({
+      segment_id: segmentId,
+      version_number: versionNumber,
+      source_type: "ai_generated",
+      haitian_creole_text: suggestedText,
+      change_reason: `AI draft via ${generated.provider}:${generated.model}`,
+      ai_confidence: generated.confidence,
+      is_current: false,
+    });
+    insertError = error;
+    if (!error) break;
+    if (error.code !== "23505") break; // only retry the version-number race
+  }
+  if (insertError) {
+    return { ok: false, message: `Draft was generated but could not be saved: ${insertError.message}` };
+  }
 
   await recordAudit({
     actorId: null,
@@ -259,6 +273,56 @@ export async function promoteAIDraftToReview(input: {
     .maybeSingle();
   if (!ver) return { ok: false, message: "No AI draft found for this ayah yet." };
   const v = ver as { id: string; version_number: number; haitian_creole_text: string };
+
+  // GUARD: never demote deliberate human work. If the segment's current
+  // version (flag first, else the denorm pointer) is a human_edit / import /
+  // restore, promoting the AI draft over it would silently replace the
+  // imam's text with the original AI verse — the exact "my change reverted
+  // after Accept & Approve" bug. Refuse and change nothing.
+  const [{ data: flaggedCur }, { data: denormCur }] = await Promise.all([
+    svc
+      .from("translation_versions")
+      .select("id, version_number, source_type")
+      .eq("segment_id", segmentId)
+      .eq("is_current", true)
+      .maybeSingle(),
+    svc
+      .from("translation_current")
+      .select("current_version_id")
+      .eq("segment_id", segmentId)
+      .maybeSingle(),
+  ]);
+  type CurRow = { id: string; version_number: number; source_type: string };
+  let cur = flaggedCur as CurRow | null;
+  const denormId = (denormCur as { current_version_id: string } | null)?.current_version_id ?? null;
+  if (!cur && denormId) {
+    const { data: denormVer } = await svc
+      .from("translation_versions")
+      .select("id, version_number, source_type")
+      .eq("id", denormId)
+      .maybeSingle();
+    cur = denormVer as CurRow | null;
+  }
+  if (cur && cur.source_type !== "ai_generated") {
+    await recordAudit({
+      actorId: null,
+      action: "promote_ai_draft_blocked",
+      objectType: "segment",
+      objectId: segmentId,
+      metadata: {
+        surah: input.surahNumber,
+        ayah: input.ayahNumber,
+        reason: "current_version_is_human_work",
+        currentVersionId: cur.id,
+        currentSourceType: cur.source_type,
+        blockedAIVersionId: v.id,
+      },
+    });
+    return {
+      ok: false,
+      message: `This ayah's current translation is a ${cur.source_type.replace("_", " ")} (v${cur.version_number}) — not replacing it with the AI draft. Nothing was changed. Use Edit if you want a different text.`,
+    };
+  }
 
   const targetStatus = input.approve ? "approved" : "in_review";
 

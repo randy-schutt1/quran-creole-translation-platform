@@ -43,6 +43,11 @@ export async function createTranslationVersion(input: CreateVersionInput) {
       .maybeSingle();
     versionNumber = ((maxRow as { version_number: number } | null)?.version_number ?? 0) + 1;
 
+    // Insert with is_current=false — inserting with the flag set would
+    // violate the one-current-per-segment partial unique index whenever the
+    // segment already has a current version (i.e. every restore). Promotion
+    // happens below: explicit demote/promote (immune to RPC drift), then the
+    // RPC for the translation_current denorm + segment status.
     const { data, error } = await supabase
       .from("translation_versions")
       .insert({
@@ -54,7 +59,7 @@ export async function createTranslationVersion(input: CreateVersionInput) {
         translator_notes: input.translatorNotes ?? null,
         change_reason: input.changeReason ?? null,
         ai_confidence: input.aiConfidence ?? null,
-        is_current: input.setCurrent === true,
+        is_current: false,
       })
       .select("id")
       .single();
@@ -62,6 +67,18 @@ export async function createTranslationVersion(input: CreateVersionInput) {
     newVersionId = (data as { id: string }).id;
 
     if (input.setCurrent) {
+      await supabase
+        .from("translation_versions")
+        .update({ is_current: false })
+        .eq("segment_id", input.segmentId)
+        .eq("is_current", true)
+        .neq("id", newVersionId);
+      const { error: flagErr } = await supabase
+        .from("translation_versions")
+        .update({ is_current: true })
+        .eq("id", newVersionId);
+      if (flagErr) throw new Error(`current flag update failed: ${flagErr.message}`);
+
       const { error: currentErr } = await supabase.rpc("set_current_translation_version", {
         p_segment_id: input.segmentId,
         p_version_id: newVersionId,

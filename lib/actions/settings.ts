@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { isCurrentUserAdmin } from "@/lib/auth/actor";
 import {
   EDITABLE_SETTING_KEYS,
   SETTING_DEFAULTS,
@@ -80,6 +81,18 @@ export async function updateSetting(
   key: EditableSettingKey,
   value: string,
 ): Promise<SettingResult> {
+  // The settings editor lives on /admin (middleware-gated page), but the
+  // server action itself is invokable from anywhere — re-check the signed
+  // admin cookie here.
+  if (!(await isCurrentUserAdmin())) {
+    await recordAudit({
+      actorId: null,
+      action: "setting_update_denied",
+      objectType: "setting",
+      metadata: { key, reason: "not_admin" },
+    });
+    return { ok: false, message: "Forbidden: only the project admin can change settings." };
+  }
   if (!EDITABLE_SETTING_KEYS.includes(key)) {
     return { ok: false, message: "Setting not editable." };
   }

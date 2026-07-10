@@ -40,12 +40,17 @@ type AyahRow = {
   juz_number: number | null;
   arabic_text: string;
   segments:
-    | { status: SegmentStatus; translation_current: { current_text: string } | { current_text: string }[] | null }[]
+    | { segment_number: number; status: SegmentStatus; translation_current: { current_text: string } | { current_text: string }[] | null }[]
     | null;
 };
 
 function readSegment(row: AyahRow): { creole: string; status: BookAyahStatus } {
-  const seg = row.segments?.[0];
+  // Pick the whole-ayah default segment (segment_number 1) explicitly —
+  // the embed's order is unspecified, so element 0 could be any segment.
+  const segs = row.segments ?? [];
+  const seg =
+    segs.find((s) => s.segment_number === 1) ??
+    [...segs].sort((a, b) => a.segment_number - b.segment_number)[0];
   if (!seg) return { creole: "", status: "not_started" };
   const tc = Array.isArray(seg.translation_current) ? seg.translation_current[0] : seg.translation_current;
   return { creole: tc?.current_text ?? "", status: (seg.status ?? "not_started") as BookAyahStatus };
@@ -74,7 +79,7 @@ export async function getBookContent(): Promise<BookContent> {
     const { data, error } = await svc
       .from("ayahs")
       .select(
-        "surah_number, ayah_number, juz_number, arabic_text, segments ( status, translation_current ( current_text ) )",
+        "surah_number, ayah_number, juz_number, arabic_text, segments ( segment_number, status, translation_current ( current_text ) )",
       )
       .order("surah_number")
       .order("ayah_number")

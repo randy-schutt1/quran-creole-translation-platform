@@ -63,7 +63,9 @@ export default async function LoginPage({
             />
             {error && (
               <p className="text-[12.5px] text-red-200 bg-red-500/20 ring-1 ring-red-300/40 rounded-md px-3 py-2">
-                Incorrect password.
+                {error === "rate"
+                  ? "Too many attempts. Wait a few minutes and try again."
+                  : "Incorrect password."}
               </p>
             )}
             <Button type="submit" className="w-full">

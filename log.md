@@ -4,6 +4,88 @@ Reverse-chronological. One entry per meaningful session. Keep it short; link com
 
 ---
 
+## 2026-07-10 — "Accept & Approve reverts my edit" (imam triage) — root cause + fix
+
+**Reported:** imam edits a verse, saves ("Save & Approve" works), then the verse reverts
+to the original AI text.
+
+**Root cause (CONFIRMED in prod audit_logs, 3:57 tonight):** after a save, the workbench's
+**Accept & Approve** button re-appeared (its condition was `currentText !== latestAIText`,
+which is true exactly when the imam's edit is current) — but that button promotes the
+**latest AI draft**, not the text on screen. Audit trail: `saved_draft_and_approved v3`
+→ `accepted_and_approved v2 (AI)` → re-saved v4 → `accepted_and_approved v2` again → v5.
+
+**Fixes (branch `fix/audit-hardening`):**
+1. `promoteAIDraftToReview` now refuses to demote a current human_edit / import / restore
+   (audits `promote_ai_draft_blocked`) — protects every caller.
+2. Workbench renders Accept & Approve only when the current version is absent or itself
+   ai_generated (new `currentSourceType` prop). Verified in browser: hidden on 3:57
+   (human edit current), still shown on 3:100 (unpromoted AI draft).
+3. New `scripts/restore-imam-edits.mjs` (dry-run default) finds/reverts AI-over-newer-human
+   promotions. **Prod scan 2026-07-10: 0 verses currently reverted** — the imam re-saved
+   each one, so no data repair needed; his edits are all current.
+
+---
+
+## 2026-07-09 — Full audit + hardening pass (branch `fix/audit-hardening`)
+
+Deep audit of write paths, read paths, auth, and scripts. Fixes are **code-only** —
+no scripts were run, no DB writes, no migrations applied; approved ayat untouched.
+
+**Security:**
+- `resetSystemAction` / `deleteProjectDataAction` / `clearCacheAction` had **no auth
+  check** — any shared-password holder could wipe the corpus via a direct server-action
+  POST (middleware only gates /admin *pages*). Now require the signed admin cookie
+  (`lib/actions/admin.ts`), same for `updateSetting` (`lib/actions/settings.ts`).
+- Shared-gate sessions granted `admin` role to every APP_PASSWORD holder, making
+  `requireRole("admin")` (final-lock, unlock) a no-op. `lib/auth/roles.ts` now derives
+  roles from the signed cookie role ("a" → admin; "u" → reviewer/translator).
+- `AUTH_COOKIE_SECRET` fell back to a hardcoded dev constant — in production anyone
+  could forge an admin cookie. `lib/auth/gate.ts` now fails closed in production.
+- Login is now rate-limited (10/IP/15min) — the shared password was brute-forceable.
+- **`0008_harden_public_read.sql` (NOT YET APPLIED):** `translation_current` was
+  world-readable via the public anon key (`using (true)` policy + anon grant) — the
+  whole unpublished corpus was dumpable without the password. Apply the migration,
+  and re-run 0007 if the deployed RPC still lacks the is_current fix.
+
+**Correctness / integrity:**
+- **1000-row cap:** unpaginated `segments` selects in `getReaderSurahIndex`,
+  `getSurahs`, `getSurahTotals`, and both export queries silently truncate at 1000
+  rows — at 883 segments we were days from wrong progress counts and **approved ayat
+  silently missing from exports** (Surah 3 import would cross the cap). All now page
+  via `lib/db/fetch-all.ts`; approved-content export throws instead of exporting a
+  partial book.
+- `requestAIDraft` ignored the version-insert error → reported "Draft generated"
+  when nothing persisted (double-click race). Now checked + retried once on the
+  version-number collision; same retry added to `writeTranslationVersion`.
+- `writeTranslationVersion` demoted the old current **before** inserting — a failed
+  insert left the segment with no current version (the log.md Pattern-B shape).
+  Reordered: insert (flag off) → explicit demote/promote → RPC.
+- `createTranslationVersion(setCurrent)` inserted with `is_current=true`, violating
+  the one-current index whenever a current existed — **Restore could never work**.
+  Fixed with the same insert-then-promote pattern.
+- Review-queue approve/reject/lock/unlock updated `segments.status` only, leaving
+  `translation_current.status` stale; `reconcile-current.mjs --write` would then
+  push the stale status back and **un-approve the verse**. Review actions now sync
+  the denorm status, and reconcile prefers `segments.status`.
+- Reader/book/surah views picked `segments[0]` from the embed (unordered) — now
+  explicitly pick `segment_number = 1`.
+
+**Scripts:**
+- `apostrophe-fix-surah003.mjs` UPDATEd version text in place — blocked row-by-row by
+  the append-only trigger while still rewriting the JSON sources (silent divergence).
+  Rewritten: appends new draft versions, skips approved/current, JSON rewritten only
+  after a clean DB pass.
+- `promote-drafts-to-review.mjs` now dry-runs by default and refuses to demote a
+  current `human_edit`.
+- `normalize-approved.mjs` now uses MAX+1 version numbers and sets `is_current`
+  explicitly (RPC-drift immune).
+
+**Deploy checklist:** set `AUTH_COOKIE_SECRET` (required in prod now) · apply
+migration 0008 · verify deployed RPC matches 0007.
+
+---
+
 ## 2026-07-09 — "Fixing one verse reverts the prior verses" (Ali-Imran) — root cause + fix
 
 **Reported:** In Ali-Imran, around the Maryam verses (3:45–49), when the imam made a translation

@@ -9,6 +9,24 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { isCurrentUserAdmin } from "@/lib/auth/actor";
+
+/**
+ * Server actions are directly invokable by any authenticated client —
+ * middleware only gates /admin PAGE navigation, not action POSTs. Every
+ * action in this file must therefore re-verify the signed admin cookie
+ * itself (same pattern as lib/actions/delete.ts).
+ */
+async function requireAdminOrDeny(action: string): Promise<AdminResult | null> {
+  if (await isCurrentUserAdmin()) return null;
+  await recordAudit({
+    actorId: null,
+    action: `${action}_denied`,
+    objectType: "system",
+    metadata: { reason: "not_admin" },
+  });
+  return { ok: false, message: "Forbidden: only the project admin can do this." };
+}
 
 export interface AdminResult {
   ok: boolean;
@@ -39,6 +57,8 @@ const ALL_PATHS = [
 ];
 
 export async function clearCacheAction(): Promise<AdminResult> {
+  const denied = await requireAdminOrDeny("admin_cache_clear");
+  if (denied) return denied;
   for (const p of ALL_PATHS) revalidatePath(p);
   await recordAudit({
     actorId: null,
@@ -55,6 +75,8 @@ export async function clearCacheAction(): Promise<AdminResult> {
  * the roles list, settings, and audit history. Useful when wiping test data.
  */
 export async function resetSystemAction(input: ConfirmedDangerInput): Promise<AdminResult> {
+  const denied = await requireAdminOrDeny("admin_system_reset");
+  if (denied) return denied;
   if (input.confirmation !== RESET_CONFIRMATION || !input.backupAcknowledged) {
     await recordAudit({
       actorId: null,
@@ -118,6 +140,8 @@ export async function resetSystemAction(input: ConfirmedDangerInput): Promise<Ad
  * Audit logs are preserved.
  */
 export async function deleteProjectDataAction(input: ConfirmedDangerInput): Promise<AdminResult> {
+  const denied = await requireAdminOrDeny("admin_project_data_delete");
+  if (denied) return denied;
   if (process.env.ENABLE_HARD_PROJECT_DELETE !== "true") {
     await recordAudit({
       actorId: null,

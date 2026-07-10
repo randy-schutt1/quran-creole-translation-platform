@@ -6,7 +6,7 @@
 import "server-only";
 import { createServerClient } from "@/lib/supabase/server";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
-import { AUTH_COOKIE_NAME, gateEnabled, verifyCookie } from "@/lib/auth/gate";
+import { AUTH_COOKIE_NAME, gateEnabled, verifyCookieDetailed } from "@/lib/auth/gate";
 import { getActorLabel } from "@/lib/auth/actor";
 import type { RoleName } from "@/types/database";
 
@@ -34,14 +34,22 @@ async function getSharedGateSession(): Promise<SessionInfo | null> {
   try {
     const { cookies } = await import("next/headers");
     const cookieStore = await cookies();
-    const ok = await verifyCookie(cookieStore.get(AUTH_COOKIE_NAME)?.value);
+    const { ok, role } = await verifyCookieDetailed(cookieStore.get(AUTH_COOKIE_NAME)?.value);
     if (!ok) return null;
     const actor = await getActorLabel();
+    // The signed cookie carries the real role: "a" (ADMIN_PASSWORD) vs "u"
+    // (APP_PASSWORD). Only "a" gets the admin role — otherwise every
+    // reviewer with the shared password would pass requireRole("admin")
+    // (final-lock, unlock, admin settings).
+    const roles: RoleName[] =
+      role === "a"
+        ? ["admin", "reviewer", "translator"]
+        : ["reviewer", "translator"];
     return {
       userId: null,
       email: "shared-gate@local",
       displayName: actor ?? "Shared Gate Reviewer",
-      roles: ["admin", "reviewer", "translator"],
+      roles,
       isAuthenticated: true,
       isMockMode: false,
     };
