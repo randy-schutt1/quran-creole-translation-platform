@@ -1,0 +1,146 @@
+{
+  "surah_number": 3,
+  "_note": "Al-Imran 41-60, Opus in-session draft v3. French-only names (Mari, Jezi, Adam). Christology-heavy verses flagged.",
+  "ayahs": [
+    {
+      "ayah_number": 41,
+      "creole": "Li di: «Senyè mwen, ban mwen yon siy». Li di: «Siy ou se ke ou p ap ka pale ak moun pandan twa jou, sof pa jès. E sonje Senyè ou anpil, e glorifye Li nan aswè ak nan maten.»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 42,
+      "creole": "E [sonje] lè zanj yo te di: «O Mari, anverite Allah chwazi ou e pirifye ou, e Li chwazi ou pi wo pase tout fanm nan lemonn.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 43,
+      "creole": "O Mari, obeyi Senyè ou ak devosyon, pwostène, e bese tèt ou ansanm ak moun k'ap bese yo (nan lapriyè).»",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 44,
+      "creole": "Sa se pami nouvèl envizib yo Nou revele ba ou. Ou pa t la avèk yo lè yo t'ap jete plim yo (pou tire osò) pou deside kiyès ki t'ap responsab Mari; e ou pa t la avèk yo lè yo t'ap diskite.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "creole": "[Sonje] lè zanj yo te di: «O Mari, anverite Allah ba ou bòn nouvèl de yon pawòl ki soti nan men Li: non li se Masih la (Mesi a), Jezi pitit Mari, onore nan lavi monden an ak nan lavi aprè a, e pami moun ki pwòch Allah yo.",
+      "notes": "«kalima minhu» (yon pawòl ki soti nan Li) = Jezi; «Al-Masih» = Mesi a. Vèsè santral sou idantite Jezi — Imam an ta dwe verifye fòmilasyon an.",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 46,
+      "creole": "L'ap pale ak moun depi nan bèso ak nan laj granmoun li, e l'ap pami moun ki dwat yo.»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 47,
+      "creole": "Li di: «Senyè mwen, kijan m'ap gen yon pitit pandan okenn gason pa janm touche m?» Li di: «Se konsa, Allah kreye sa Li vle. Lè Li deside yon bagay, Li annik di l: ‹Fèt›, epi li fèt.»",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 48,
+      "creole": "E Li va anseye l ekriti a ak sajès, Tora a ak Levanjil la (Injil),",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 49,
+      "creole": "e [fè l] yon mesaje pou pitit Izrayèl yo, [k'ap di]: «Anverite, mwen vin jwenn nou ak yon siy ki soti nan Senyè nou. Mwen fòme pou nou ak labou yon fòm tankou yon zwazo, epi mwen soufle ladan l, e li vin tounen yon zwazo ak pèmisyon Allah. E mwen geri avèg ki fèt avèg la ak moun ki gen lalèp la, e mwen bay moun mouri yo lavi, ak pèmisyon Allah. E mwen enfòme nou de sa nou manje ak sa nou estoke lakay nou. Anverite, nan sa gen yon siy pou nou, si nou se kwayan.",
+      "notes": "Mirak Jezi yo — tout fèt «ak pèmisyon Allah» (bi-izni-llah), pwen enpòtan kont divinizasyon.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 50,
+      "creole": "E [mwen vin] konfime sa ki te anvan m nan Tora a, e pou m rann lisit pou nou yon pati nan sa ki te entèdi pou nou. E mwen vin jwenn nou ak yon siy ki soti nan Senyè nou. Konsa, gen lakrentif pou Allah e obeyi mwen.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 51,
+      "creole": "Anverite, Allah se Senyè mwen ak Senyè nou; konsa adore Li. Sa se chemen dwat la.»",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 52,
+      "creole": "Konsa, lè Jezi te santi enkredilite nan men yo, li di: «Kiyès ki sipòtè mwen pou kòz Allah?» Disip yo (hawariyyun) di: «Se nou ki sipòtè Allah. Nou kwè nan Allah, e temwaye ke nou se Mizilman (moun ki soumèt).»",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 53,
+      "creole": "«Senyè nou! Nou kwè nan sa Ou te revele, e nou swiv Mesaje a; konsa enskri nou pami temwen yo.»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 54,
+      "creole": "E yo te konplote, e Allah te dejwe konplo yo. E Allah se pi bon nan dejwe konplo.",
+      "notes": "«makara-llah» — «plan/repons Allah» se jistis pafè, se pa riz nan move sans. Tradui kòm «dejwe konplo» pou evite move konprann. Imam an ka revize.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 55,
+      "creole": "[Sonje] lè Allah te di: «O Jezi, anverite Mwen pral pran ou e leve ou vè Mwen menm, e pirifye ou de moun ki pa kwè yo, e Mwen pral mete moun ki swiv ou yo pi wo pase moun ki pa kwè yo jiska Jou Rezirèksyon an. Apre sa, se vè Mwen retou nou ye, e M'ap jije ant nou sou sa nou te konn pa dakò a.»",
+      "notes": "«mutawaffika wa rafiuka» — pran/leve Jezi vè Allah. Vèsè santral sou eskanp Jezi; gen plizyè entèpretasyon nan tafsir. Imam an ta dwe verifye.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 56,
+      "creole": "Konsa, pou moun ki pa kwè yo, M'ap pini yo ak yon chatiman sevè nan lavi monden an ak nan lavi aprè a; e yo p ap gen okenn sekourè.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 57,
+      "creole": "Men pou moun ki kwè e ki fè bon zèv yo, L'ap ba yo rekonpans yo konplètman. E Allah pa renmen moun k'ap fè enjistis yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 58,
+      "creole": "Sa se sa Nou resite ba ou nan siy yo ak nan rapèl ki saj la (Kor'an an).",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 59,
+      "creole": "Anverite, egzanp Jezi devan Allah se tankou egzanp Adam: Li kreye l ak pousyè, epi Li di l: «Fèt», epi li fèt.",
+      "notes": "Vèsè kle ki konpare kreyasyon Jezi ak Adam — repons kont divinizasyon Jezi. Imam an ta dwe verifye.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 60,
+      "creole": "Verite a soti nan Senyè ou; konsa pa fè pati moun k'ap doute yo.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "surah_number": 3,
+  "_note": "Al-Imran 21-40, Opus in-session draft v3. French-only names; Imran/Zakariya/Yahya kept Arabic + flagged (pending end-of-Baqarah decision).",
+  "ayahs": [
+    {
+      "ayah_number": 21,
+      "creole": "Anverite, moun ki pa kwè nan siy Allah yo, ki touye pwofèt yo san dwa, e ki touye moun ki kòmande jistis pami lèzòm — bay yo nouvèl de yon chatiman douloure.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Se moun sa yo zèv yo vin pèdi tout valè, ni nan lavi monden an ni nan lavi aprè a; e yo p ap gen okenn sekourè.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Èske ou pa wè moun ki te resevwa yon pòsyon nan Liv la? Yo envite yo vè Liv Allah la pou l jije ant yo, epi yon gwoup nan yo vire do, pandan y'ap refize.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Sa se paske yo di: «Dife a p ap touche nou sof pou kèk jou ki konte». E sa yo te konn envante nan relijyon yo te twonpe yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Ebyen, kijan sa va ye lè Nou rasanble yo pou yon Jou ki pa gen okenn dout ladan l, e chak nanm va resevwa konplètman sa l te akeri, e yo p ap sibi okenn enjistis?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Di: «O Allah, Mèt wayòm nan (otorite absoli a)! Ou bay otorite a nenpòt moun Ou vle, e Ou rache otorite a nan men nenpòt moun Ou vle. Ou onore nenpòt moun Ou vle, e Ou imilye nenpòt moun Ou vle. Nan men Ou tout byen ye. Anverite, Ou gen pouvwa sou tout bagay.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Ou fè lannwit antre nan lajounen, e Ou fè lajounen antre nan lannwit. Ou fè sa ki vivan soti nan sa ki mouri, e Ou fè sa ki mouri soti nan sa ki vivan. E Ou bay pwovizyon a nenpòt moun Ou vle, san konte.»",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "creole": "Se pou kwayan yo pa pran moun ki pa kwè yo kòm alye (pwotektè) nan plas kwayan yo. E nenpòt moun ki fè sa, li pa gen okenn rapò ak Allah — sof si se pou nou pwoteje tèt nou kont yo pa prekosyon. E Allah avèti nou konsènan tèt Li (chatiman Li). E se vè Allah tout bagay ap retounen.",
+      "notes": "«illa an tattaqu minhum tuqatan» — pèmisyon pou kache lafwa anba pèsekisyon (taqiyya). Imam an ka klarifye kondisyon yo.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Di: «Kit nou kache sa ki nan kè nou, kit nou montre l, Allah konnen l. E Li konnen sa ki nan syèl yo ak sa ki sou tè a. E Allah gen pouvwa sou tout bagay.»",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "creole": "Jou a, chak nanm va jwenn devan l sa l te fè ki byen, ak sa l te fè ki mal; l'ap swete genyen ant li menm ak mal sa a yon gran distans. E Allah avèti nou konsènan tèt Li. E Allah Plen Konpasyon pou sèvitè Li yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Di: «Si nou renmen Allah toutbon, swiv mwen; konsa Allah va renmen nou e L'ap padonnen peche nou yo. E Allah Padonè, Plen Mizèrikòd.»",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "creole": "Di: «Obeyi Allah ak Mesaje a». Men si yo vire do, alò anverite Allah pa renmen moun ki pa kwè yo.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "creole": "Anverite, Allah te chwazi Adam, Noe, fanmi Abraham ak fanmi Imran, pi wo pase tout lòt kreyati yo —",
+      "notes": "Non yo an franse: Noe (Nuh). «Imran» kenbe an arab paske se non sourat la (fanmi Imran) — Imam an deside fòm final la.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 34,
+      "creole": "Yo se desandan youn ak lòt. E Allah Tande, Li Konnen.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "creole": "[Sonje] lè madanm Imran te di: «Senyè mwen, anverite mwen fè ve pou Ou sa ki nan vant mwen, konsakre nèt [pou sèvis Ou]. Konsa, aksepte l nan men mwen. Anverite, se Ou menm ki Tande, Ki Konnen.»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "creole": "Konsa, lè li te akouche l, li di: «Senyè mwen, mwen akouche yon fi». E Allah te konnen pi byen sa li te akouche a; e gason an pa tankou fi a. «E mwen rele l Mari, e mwen mete l ansanm ak desandan l anba pwoteksyon Ou, kont Satan (Chaytan) ki modi a.»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "creole": "Konsa, Senyè li te aksepte l ak yon bèl akeyans, e Li fè l grandi yon bèl jan, e Li konfye gad li bay Zakariya. Chak fwa Zakariya te antre kote l nan sanktyè a (mihrab la), li te jwenn pwovizyon bò kote l. Li di: «O Mari, ki kote sa soti pou ou?» Li reponn: «Sa soti nan men Allah. Anverite, Allah bay pwovizyon a nenpòt moun Li vle, san konte.»",
+      "notes": "«Zakariya» (franse: Zacharie) kenbe an arab pou kounye a — Imam an deside fòm final la.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 38,
+      "creole": "Se la a Zakariya te priye Senyè li; li di: «Senyè mwen, akòde mwen, ki soti nan men Ou, yon bon desandans. Anverite, se Ou ki Tande lapriyè.»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "creole": "Konsa, zanj yo te rele l pandan li te kanpe ap priye nan sanktyè a: «Anverite, Allah ba ou bòn nouvèl de Yahya, ki va konfime yon pawòl ki soti nan men Allah (Jezi). L'ap yon chèf, yon moun ki kenbe tèt li pwòp, e yon pwofèt pami moun ki dwat yo.»",
+      "notes": "«Yahya» (franse: Jean) kenbe an arab — fòm franse «Jan» ta konfonn ak mo kreyòl «jan». Imam an deside. «Yon pawòl ki soti nan Allah» = Jezi (Issa).",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 40,
+      "creole": "Li di: «Senyè mwen, kijan m'ap gen yon gason pandan vyeyès deja rive sou mwen e madanm mwen esteril?» Li di: «Se konsa», Allah fè sa Li vle.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    }
+  ]
+}

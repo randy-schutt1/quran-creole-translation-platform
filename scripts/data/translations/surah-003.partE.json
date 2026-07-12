@@ -1,0 +1,146 @@
+{
+  "surah_number": 3,
+  "_note": "Al-Imran 81-100, Opus in-session draft v3. French-only names. Maqam Ibrahim kept + flagged (place-name decision).",
+  "ayahs": [
+    {
+      "ayah_number": 81,
+      "creole": "E [sonje] lè Allah te pran angajman pwofèt yo: «Kèlkeswa Liv ak sajès Mwen ban nou, epi yon Mesaje vin jwenn nou ki konfime sa nou genyen an, se pou nou kwè nan li e se pou nou pote l sekou». Li di: «Èske nou rekonèt sa, e èske nou aksepte angajman Mwen sou kondisyon sa a?» Yo di: «Nou rekonèt li». Li di: «Konsa, temwaye, e Mwen menm Mwen avèk nou pami temwen yo.»",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 82,
+      "creole": "Konsa, nenpòt moun ki vire do aprè sa, se yo menm ki moun dezobeyisan yo (fasik).",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 83,
+      "creole": "Èske se yon lòt relijyon ki pa relijyon Allah y'ap chache, pandan tou sa ki nan syèl yo ak sou tè a soumèt a Li, ak bon kè oswa pa fòs, e se vè Li y'ap retounen?",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 84,
+      "creole": "Di: «Nou kwè nan Allah, nan sa yo fè desann sou nou, nan sa yo fè desann sou Abraham, Ismayèl, Izarak, Jakòb ak desandan yo (al-asbat), e nan sa yo te bay Moyiz ak Jezi ak pwofèt yo ki soti nan Senyè yo. Nou pa fè diferans ant okenn nan yo, e se devan Li nou soumèt (Mizilman).»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 85,
+      "creole": "E nenpòt moun ki chache yon lòt relijyon ki pa Islam, yo p ap janm aksepte l nan men l; e nan lavi aprè a l'ap pami moun ki pèdan yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 86,
+      "creole": "Kijan Allah ta gide yon pèp ki vin pa kwè aprè yo te kwè e yo te temwaye ke Mesaje a se verite, e aprè prèv klè yo te vin jwenn yo? E Allah pa gide pèp k'ap fè enjistis yo.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 87,
+      "creole": "Moun sa yo, rekonpans yo se ke madichon Allah, zanj yo, ak tout moun ansanm ap sou yo,",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 88,
+      "creole": "y'ap rete ladan l pou toutan; chatiman an p ap soulaje pou yo, ni yo p ap jwenn repi.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 89,
+      "creole": "Sof moun ki repanti aprè sa e ki korije tèt yo; paske anverite, Allah Padonè, Plen Mizèrikòd.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 90,
+      "creole": "Anverite, moun ki vin pa kwè aprè yo te kwè, epi yo ogmante nan enkredilite, repantans yo p ap janm aksepte; e se yo menm ki moun egare yo.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 91,
+      "creole": "Anverite, moun ki pa kwè e ki mouri pandan yo enkredil, menm si youn nan yo ta bay tout tè a plen ak lò kòm ranson, yo p ap janm aksepte l nan men l. Moun sa yo, y'ap gen yon chatiman douloure, e yo p ap gen okenn sekourè.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 92,
+      "creole": "Nou p ap janm rive jwenn vrè pyete a (byen an) jiskaske nou depanse nan sa nou renmen. E nenpòt bagay nou depanse, anverite Allah konnen l byen.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 93,
+      "creole": "Tout manje te lisit pou pitit Izrayèl yo, sof sa Izrayèl (Jakòb) te entèdi tèt li anvan Tora a te desann. Di: «Konsa, pote Tora a e li l, si nou se moun ki di verite.»",
+      "notes": "«Israil» isit la = Jakòb (Yaqub), papa douz tribi yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 94,
+      "creole": "Konsa, nenpòt moun ki envante manti sou Allah aprè sa, se yo menm ki moun k'ap fè enjistis yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 95,
+      "creole": "Di: «Allah di verite. Konsa, swiv relijyon Abraham nan, ki te dwat (hanif); e li pa t pami moun k'ap asosye lòt bagay ak Allah yo.»",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 96,
+      "creole": "Anverite, premye Kay (adorasyon) ki te etabli pou lèzòm, se sa ki nan Baka (La Mèk) la, ki beni e ki yon gid pou tout lemonn.",
+      "notes": "«Bakkah» = ansyen non La Mèk.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 97,
+      "creole": "Ladan l gen siy klè yo, [tankou] kote Abraham te kanpe a (Maqam Ibrahim); e nenpòt moun ki antre ladan l an sekirite. E se yon devwa anvè Allah pou lèzòm ki gen mwayen, pou yo fè pèlerinaj (Hajj) nan Kay la. E nenpòt moun ki pa kwè — anverite, Allah pa bezwen anyen nan men lemonn.",
+      "notes": "«Maqam Ibrahim» kenbe kòm non etabli kote sakre a (non franse «Maqam Abraham» ta dwòl) — Imam an deside si non plas yo egzante de règ franse-sèlman an.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 98,
+      "creole": "Di: «O Moun Liv la, poukisa nou pa kwè nan siy Allah yo, pandan Allah se temwen sou sa n'ap fè?»",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 99,
+      "creole": "Di: «O Moun Liv la, poukisa nou bloke chemen Allah la pou moun ki kwè, pandan n'ap chache fè l parèt kwochi, alòske se nou menm ki temwen [verite a]? E Allah pa neglije sa n'ap fè.»",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 100,
+      "creole": "O nou menm ki kwè, si nou obeyi yon gwoup nan moun ki te resevwa Liv la, y'ap fè nou tounen pa kwayan aprè nou te kwè.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

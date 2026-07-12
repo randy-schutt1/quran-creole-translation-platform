@@ -1,0 +1,146 @@
+{
+  "surah_number": 3,
+  "_note": "Al-Imran 61-80, Opus in-session draft v3. French-only names (Abraham). nou-ambiguity flagged on 3:61.",
+  "ayahs": [
+    {
+      "ayah_number": 61,
+      "creole": "Konsa, nenpòt moun ki diskite avè ou sou li (Jezi) aprè konesans fin rive jwenn ou, di: «Vini, an nou rele pitit nou yo ak pitit pa nou yo, fanm nou yo ak fanm pa nou yo, tèt nou ak tèt pa nou; epi an nou priye ak tout kè nou, e an nou mande madichon Allah tonbe sou moun k'ap manti yo.»",
+      "notes": "Vèsè Mubahala a (defi priyè mityèl ak delegasyon Najran an). An Kreyòl «nou» / «pa nou» pa klè ant «nou menm (kwayan)» ak «nou menm (zòt la)» — Imam an ta dwe klarifye de pati yo.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 62,
+      "creole": "Anverite, sa se vrè istwa a. E pa gen okenn divinite apa de Allah. E anverite, se Allah ki Pwisan, Saj.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 63,
+      "creole": "Men si yo vire do, alò anverite Allah konnen byen moun k'ap simen koripsyon yo.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 64,
+      "creole": "Di: «O Moun Liv la, vini sou yon pawòl ki komen ant nou ak nou tou: ke nou p ap adore anyen sof Allah, ke nou p ap asosye anyen avè L, e ke youn nan nou p ap pran lòt kòm senyè nan plas Allah». Konsa, si yo vire do, di: «Temwaye ke nou se Mizilman (moun ki soumèt a Allah).»",
+      "notes": "Vèsè «pawòl komen an» (kelimatin sawa) — apèl bay Moun Liv la. «Arbab» = senyè/mèt.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 65,
+      "creole": "O Moun Liv la, poukisa n'ap diskite sou Abraham, pandan Tora a ak Levanjil la pa t desann sof aprè li? Èske nou p ap rezone?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 66,
+      "creole": "Men gade, se nou menm ki te diskite sou bagay nou gen konesans sou li; konsa poukisa n'ap diskite sou bagay nou pa gen okenn konesans sou li? E Allah konnen, pandan nou menm nou pa konnen.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 67,
+      "creole": "Abraham pa t ni Jwif ni Kretyen, men li te yon moun ki dwat (hanif), soumèt a Allah (Mizilman); e li pa t pami moun k'ap asosye lòt bagay ak Allah yo.",
+      "notes": "«hanif» = moun ki vire nèt soti nan fo dye pou monoteyis pi.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 68,
+      "creole": "Anverite, moun ki pi diy pou reklame Abraham, se moun ki te swiv li yo, ak Pwofèt sa a (Mouhammad), ak moun ki kwè yo. E Allah se alye kwayan yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 69,
+      "creole": "Yon gwoup nan Moun Liv la ta renmen egare nou. Men yo pa egare anyen sof tèt yo, e yo pa wè sa.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 70,
+      "creole": "O Moun Liv la, poukisa nou pa kwè nan siy Allah yo, pandan se nou menm ki temwen yo?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 71,
+      "creole": "O Moun Liv la, poukisa nou melanje verite ak fo, e nou kache verite a, pandan nou konnen l?",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 72,
+      "creole": "E yon gwoup nan Moun Liv la di: «Kwè nan sa yo te revele bay kwayan yo nan kòmansman jounen an, e rejte l nan fen jounen an, pou yo ka retounen (kite relijyon yo),",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 73,
+      "creole": "e pa fè konfyans sof nan moun ki swiv relijyon nou». Di: «Anverite, vrè gid la se gid Allah la». [Yo di tou:] «Pa rekonèt ke yon lòt ka resevwa menm sa nou te resevwa a, oswa ke yo ta ka diskite avè nou devan Senyè nou». Di: «Anverite, tout favè nan men Allah; Li bay li a nenpòt moun Li vle. E Allah Vas, Li Konnen.»",
+      "notes": "Vèsè ki gen estrikti konplèks (pawòl andedan pawòl). Imam an ka revize fason de vwa yo separe.",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 74,
+      "creole": "Li chwazi pou mizèrikòd Li nenpòt moun Li vle. E Allah se Mèt gran favè a.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 75,
+      "creole": "E pami Moun Liv la, gen moun ki, si ou konfye l yon gwo kantite [lò], l'ap remèt ou l; e pami yo, gen moun ki, si ou konfye l yon sèl pyès lajan (dinar), li p ap remèt ou l sof si ou kanpe sou li san rete. Sa se paske yo di: «Nou pa gen okenn obligasyon anvè moun ki pa gen Liv yo (iletre yo)». E yo di manti sou Allah pandan yo konnen.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 76,
+      "creole": "Okontrè, nenpòt moun ki ranpli pwomès li e ki gen lakrentif pou Allah — anverite, Allah renmen moun ki gen lakrentif (pyete) yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 77,
+      "creole": "Anverite, moun ki vann angajman yo ak Allah ansanm ak sèman yo pou yon ti pri, se moun sa yo ki p ap gen okenn pòsyon nan lavi aprè a; Allah p ap pale ak yo, ni L'ap gade yo nan Jou Rezirèksyon an, ni L'ap pirifye yo; e y'ap gen yon chatiman douloure.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 78,
+      "creole": "E anverite, gen yon gwoup pami yo ki tòde lang yo lè y'ap li Liv la, pou nou ka panse sa soti nan Liv la, pandan li pa soti nan Liv la; e yo di: «Sa soti nan men Allah», pandan li pa soti nan men Allah; e yo di manti sou Allah pandan yo konnen.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 79,
+      "creole": "Li pa posib pou yon moun Allah bay Liv la, konprann ak pwofesi, apre sa li di lèzòm: «Vin sèvitè mwen nan plas Allah»; men pito [l'ap di]: «Vin moun save ki konsakre a Senyè a, paske nou anseye Liv la e paske nou etidye l».",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 80,
+      "creole": "E li p ap kòmande nou pran zanj yo ak pwofèt yo kòm senyè. Èske l ta kòmande nou enkredilite aprè nou fin vin Mizilman?",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    }
+  ]
+}
