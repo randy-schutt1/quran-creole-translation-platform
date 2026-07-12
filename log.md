@@ -4,6 +4,39 @@ Reverse-chronological. One entry per meaningful session. Keep it short; link com
 
 ---
 
+## 2026-07-12 — Normalized approved surahs 1–2 to locked conventions (D1/D2)
+
+Approved Baqarah predated the sheikh's 2026-06-28 locks and was inconsistent — both
+internally (103 ayat `n'ap` vs 34 `n ap` vs 37 `tè-a` hyphens) and against approved
+surah 3 (drafted post-lock, already clean). Reworked `scripts/normalize-approved.mjs`
+(its D2 direction was **inverted** — it applied all-spaced elisions from before the
+apostrophe lock; now applies apostrophes, parameterized `--surah N`) and committed:
+
+- **Surah 2: 161 ayat, surah 1: 1 ayah** — new append-only `human_edit` versions,
+  status stays `approved`, audit-logged (`normalized_approved`). Changes: curly→straight
+  apostrophes (pinned `'` — the whole pipeline emits straight); `n ap`→`n'ap` etc.;
+  `p'ap`→`p ap`; `tè-a`→`tè a`; D1 French-only names (Mousa/Moïse→Moyiz, Ibrahim→Abraham,
+  Issa→Jezi, Yakoub/Yakòb/Ya'qoub→Jakòb, Maryam→Mari, Dawoud→David, Ishak→Izarak,
+  Soulaymàn→Salomon); English “”→«guillemets» (2:93, 2:98); typo fixes (obeyisana,
+  mange→manje, jetel→jete l, "Pat' dakò"→"pa t dakò", injected "burn" dropped in 2:95,
+  vi-n→vin, fi-n→fin, double spaces, paren/punct spacing).
+- **Surah 3 NOT touched** (user call — 120 ayat still ai_drafted; its 80 approved ayat
+  need only ~10 cosmetic glyph fixes; run `node scripts/normalize-approved.mjs --surah 3
+  --commit` after the imam finishes it).
+- **Verified:** `reconcile-current.mjs` → 0 desynced (937 rows); re-run of normalize
+  → Changed: 0 (idempotent); pattern re-scan of approved 1–2 → clean.
+- **Left for the sheikh (report-only):** 2:57 `lama-n` (manna spelling?), 2:86 "moun as
+  yo" + 2:91 "opera an" (garbled autocorrect), 2:125 "Maqam Ibrahim" (place-name
+  exemption open), Talout/Jalout kept (2:246–251), Gabriel/Michel angel names tentative.
+- **Blocking the Fatihah+Baqarah production draft:** 23 Baqarah ayat still `in_review`
+  (73, 106, 131, 146, 154, 157, 168, 174, 180, 181, 188, 189, 192, 198, 204, 205, 212,
+  223, 225, 234, 238, 248, 266). Imam must approve these; then compile via the book
+  builder (`contentSource: "approved"`).
+- Doc sync: `AI_PROMPTS.md` now documents v4 (was stale at v2 with the reversed name
+  rule); `lib/ai/prompts.ts` header comment fixed (said v3, constant is v4).
+
+---
+
 ## 2026-07-10 — DEPLOYED: audit hardening + Accept & Approve fix (merge bc6d185)
 
 `fix/audit-hardening` merged to main and deployed to production. Deploy checklist done:
