@@ -1,0 +1,146 @@
+{
+  "surah_number": 3,
+  "_note": "Al-Imran 1-20, Opus in-session draft v3 (locked conventions: French-only names, spaced IPN). Triangulated against Hamidullah (FR) + Saheeh (EN). ai_generated drafts only — imam reviews/approves.",
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Alif, Lam, Mim.",
+      "notes": "Lèt yo ki kòmanse sourat la (huruf muqatta'at) — sans egzak yo se yon mistè, se sèlman Allah ki konnen l. Imam an ka deside si l vle yon nòt sou sa.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Allah! Pa gen okenn divinite apa de Li, Vivan an (Al-Hayy), Sila ki egziste pa Li menm e ki kenbe tout bagay (Al-Qayyum).",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Li fè desann sou ou Liv la (Kor'an an) ak verite, ki konfime sa ki te vin anvan l. E Li te fè desann Tora a ak Levanjil la (Injil),",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "anvan sa, kòm yon gid pou lèzòm. E Li te fè desann Al-Furqan (Distenksyon ki separe verite ak fo a). Anverite, moun ki pa kwè nan siy Allah yo, y'ap gen yon chatiman sevè. E Allah Pwisan, Mèt vanjans la.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Anverite, pa gen anyen ki kache devan Allah, ni sou tè a ni nan syèl la.",
+      "notes": "",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Se Li menm ki ba nou fòm nan vant manman nou, jan Li vle. Pa gen okenn divinite apa de Li, Pwisan an, Saj la.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Se Li menm ki fè desann sou ou Liv la. Ladan l gen vèsè ki klè e presi (muhkamat) — se yo menm ki baz Liv la — e gen lòt ki ka prete a plizyè entèpretasyon (mutashabihat). Konsa, moun ki gen yon devyasyon nan kè yo, y'ap swiv sa ki pa klè a (mutashabih yo), pou yo chache divizyon e pou yo ba li yon entèpretasyon dapre dezi yo. Pandan se sèlman Allah ki konnen vrè entèpretasyon an — E moun ki byen anrasinen nan konesans yo di: «Nou kwè ladan l; tout soti nan men Senyè nou an». E se sèlman moun ki gen bon konprann ki sonje sa.",
+      "notes": "Vèsè fondamantal sou vèsè klè (muhkam) kont vèsè ki pa klè (mutashabih), e sou ki moun ki konnen entèpretasyon (ta'wil) yo. Gen yon kesyon klasik nan tafsir: èske se sèlman Allah ki konnen, oswa «Allah ak moun ki anrasinen nan konesans». Imam an ta dwe verifye fòmilasyon an ak tafsir.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 8,
+      "creole": "«Senyè nou! Pa kite kè nou devye aprè Ou fin gide nou; e akòde nou yon mizèrikòd ki soti nan men Ou. Anverite, se Ou menm ki Gran Donatè a.»",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "«Senyè nou! Se Ou menm k'ap rasanble tout moun pou yon Jou ki pa gen okenn dout ladan l. Anverite, Allah pa janm manke a pwomès Li.»",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Anverite, moun ki pa kwè yo, ni byen yo ni pitit yo p ap ka pwoteje yo kont Allah menm yon ti kras. E se yo menm ki bwa dife pou Dife a.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Menm jan ak moun Farawon yo ak sa ki te vin anvan yo: yo te demanti siy Nou yo, konsa Allah te sezi yo pou peche yo. E Allah sevè nan chatiman.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Di ak moun ki pa kwè yo: «N'ap vin venk byento, e y'ap rasanble nou vè Lanfè (Jahannam). Ala move kote pou repoze!»",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Anverite, te gen yon siy pou nou nan de lame ki te rankontre (nan batay Badr la): youn t'ap konbat nan chemen Allah, e lòt la pa t kwè. Moun ki pa t kwè yo te wè kwayan yo, ak pwòp je yo, de fwa plis pase yo. E Allah ranfòse ak viktwa Li nenpòt moun Li vle. Anverite, nan sa gen yon leson pou moun ki gen je pou wè (klèvwayans).",
+      "notes": "Referans a batay Badr la — ajoute kòm presizyon, jan Saheeh fè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Yo anbeli pou lèzòm lanmou pou bagay yo anvi yo: fanm, pitit gason, gwo richès lò ak ajan ki anpile, chwal ras, bèt, ak jaden. Tout sa se jwisans lavi monden an, pandan se bò kote Allah ki gen pi bon retou a (Paradi).",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Di: «Èske mwen ka enfòme nou de yon bagay ki pi bon pase sa? Pou moun ki gen lakrentif pou Allah (pyete) yo, gen bò kote Senyè yo Jaden (Paradi) kote rivyè ap koule anba yo, kote y'ap rete pou toutan, ak madanm ki pirifye, ak agreman Allah». E Allah wè byen sèvitè Li yo —",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "moun ki di: «Senyè nou! Anverite nou kwè; konsa padonnen peche nou yo, e pwoteje nou kont chatiman Dife a»,",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "moun ki pasyan yo, moun ki di verite yo, moun ki obeyisan yo, moun ki depanse [nan chemen Allah] yo, e moun ki mande padon anvan douvanjou yo (lè bajou).",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Allah temwaye ke pa gen okenn divinite apa de Li — e zanj yo ak moun ki gen konesans yo [temwaye] tou — Li ki kenbe [kreyasyon an] nan jistis. Pa gen okenn divinite apa de Li, Pwisan an, Saj la.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Anverite, relijyon ki akseptab bò kote Allah se Islam (soumisyon nèt a Allah). E moun ki te resevwa Liv la pa t divize, sof aprè konesans te rive jwenn yo, akoz jalouzi ant yo menm. E nenpòt moun ki pa kwè nan siy Allah yo, alò anverite Allah rapid nan fè regleman (kont).",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Konsa, si yo diskite avè ou, di: «Mwen soumèt tout tèt mwen nèt a Allah, mwen menm ak moun ki swiv mwen yo». E di ak moun ki te resevwa Liv la ansanm ak moun ki pa konn li yo (iletre yo): «Èske nou soumèt (Mizilman)?» Si yo soumèt, yo jwenn bon chemen; men si yo vire do, alò devwa ou se sèlman transmèt mesaj la. E Allah wè byen sèvitè Li yo.",
+      "notes": "«aslamtu wajhiya» (literalman «mwen soumèt figi mwen») rann an sans — «mwen soumèt tout tèt mwen», jan imam an te fè nan 2:112.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    }
+  ]
+}

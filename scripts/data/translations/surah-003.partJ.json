@@ -1,0 +1,146 @@
+{
+  "surah_number": 3,
+  "_note": "Al-Imran 181-200 (final), Opus in-session draft v3. Zabur=Sòm yo. 3:181 blasphemy-quote flagged.",
+  "ayahs": [
+    {
+      "ayah_number": 181,
+      "creole": "Anverite, Allah te tande pawòl moun ki te di: «Allah pòv, e nou rich». N'ap ekri sa yo te di a, ansanm ak touye yo te touye pwofèt yo san dwa; e N'ap di: «Goute chatiman Dife k'ap boule a.»",
+      "notes": "Pawòl blasfèm kèk nan Moun Liv la te di. Imam an ka mete yon nòt sou kontèks la.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 182,
+      "creole": "Sa se akoz sa men nou te fè anvan; e paske Allah pa janm enjis anvè sèvitè Li yo.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 183,
+      "creole": "Se moun sa yo ki te di: «Anverite, Allah te pran angajman ak nou pou nou pa kwè nan okenn Mesaje jiskaske li pote ban nou yon ofrann ke dife konsonmen». Di: «Anverite, gen Mesaje ki te vin jwenn nou anvan m ak prèv klè ak sa nou di a. Konsa, poukisa nou te touye yo, si nou se moun ki di verite?»",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 184,
+      "creole": "Konsa, si yo demanti ou, ebyen yo te demanti Mesaje anvan ou tou, ki te vin ak prèv klè, ak Sòm yo (Zabur), ak Liv ki klere a.",
+      "notes": "«Zubur» = Sòm yo (Psalms / liv David la).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 185,
+      "creole": "Chak nanm va goute lanmò. E se sèlman nan Jou Rezirèksyon an n'ap resevwa rekonpans nou konplètman. Konsa, nenpòt moun ki rale lwen Dife a e ki antre nan Paradi a, anverite li reyisi. E lavi monden an se sèlman yon jwisans ki twonpe.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 186,
+      "creole": "Anverite, n'ap teste nan byen nou ak nan tèt nou; e anverite, n'ap tande nan men moun ki te resevwa Liv la anvan nou, ak nan men moun k'ap asosye lòt bagay ak Allah yo, anpil pawòl dezagreyab. Men si nou pasyan e nou gen lakrentif — anverite, sa fè pati bagay ki mande gwo desizyon (rezolisyon).",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 187,
+      "creole": "E [sonje] lè Allah te pran angajman moun ki te resevwa Liv la: «Se pou nou fè l klè pou lèzòm e pa kache l». Men yo te jete l dèyè do yo e yo te vann li pou yon ti pri. Ala move bagay yo te achte!",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 188,
+      "creole": "Pa panse moun ki rejwi ak sa yo te fè a e ki renmen yo louwe yo pou sa yo pa t fè, pa panse ke yo nan sekirite kont chatiman an. E y'ap gen yon chatiman douloure.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 189,
+      "creole": "E se pou Allah wayòm syèl yo ak tè a. E Allah gen pouvwa sou tout bagay.",
+      "notes": "",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 190,
+      "creole": "Anverite, nan kreyasyon syèl yo ak tè a, ak nan altènans lannwit ak lajounen, gen siy pou moun ki gen bon konprann yo —",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 191,
+      "creole": "moun ki sonje Allah kanpe, chita, ak kouche sou kote yo, e ki reflechi sou kreyasyon syèl yo ak tè a, [yo di]: «Senyè nou, Ou pa kreye sa pou granmesi. Glwa pou Ou! Konsa, pwoteje nou kont chatiman Dife a.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 192,
+      "creole": "Senyè nou, anverite, nenpòt moun Ou fè antre nan Dife a, Ou deja kouvri l ak wont; e pou moun k'ap fè enjistis yo, p ap gen okenn sekourè.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 193,
+      "creole": "Senyè nou, anverite nou te tande yon moun k'ap rele, k'ap rele vè lafwa: ‹Kwè nan Senyè nou›, e nou kwè. Senyè nou, konsa padonnen peche nou yo, e efase move zak nou yo, e fè nou mouri ansanm ak moun ki dwat yo.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 194,
+      "creole": "Senyè nou, e ban nou sa Ou te pwomèt nou atravè Mesaje Ou yo, e pa kouvri nou ak wont nan Jou Rezirèksyon an. Anverite, Ou pa janm manke a pwomès Ou.»",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 195,
+      "creole": "Konsa, Senyè yo te reponn yo: «Anverite, Mwen p ap janm kite zèv okenn moun pami nou pèdi, kit se gason kit se fi; nou soti youn nan lòt. Konsa, moun ki te emigre, ki te chase soti lakay yo, ki te pèsekite nan chemen Mwen, ki te konbat, e ki te touye — anverite M'ap efase move zak yo, e anverite M'ap fè yo antre nan Jaden kote rivyè ap koule anba yo, kòm yon rekonpans ki soti nan men Allah. E se bò kote Allah ki gen pi bèl rekonpans la.»",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 196,
+      "creole": "Pa kite mouvman moun ki pa kwè yo atravè peyi a twonpe ou.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 197,
+      "creole": "Se yon ti jwisans; apre sa, refij yo se Lanfè (Jahannam). E ala move kote pou repoze!",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 198,
+      "creole": "Men pou moun ki gen lakrentif pou Senyè yo, y'ap gen Jaden kote rivyè ap koule anba yo, kote y'ap rete pou toutan, kòm yon akeyans ki soti nan men Allah. E sa ki bò kote Allah pi bon pou moun ki dwat yo.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 199,
+      "creole": "E anverite, pami Moun Liv la, gen moun ki kwè nan Allah, nan sa yo fè desann ba nou, ak nan sa yo fè desann ba yo, ki imilye devan Allah; yo pa vann siy Allah yo pou yon ti pri. Moun sa yo, rekonpans yo bò kote Senyè yo. Anverite, Allah rapid nan fè kont.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 200,
+      "creole": "O nou menm ki kwè, pasyan, ankouraje youn lòt nan pasyans, rete fèm (nan defans), e gen lakrentif pou Allah, pou nou ka reyisi.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}
