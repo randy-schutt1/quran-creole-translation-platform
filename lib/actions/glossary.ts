@@ -9,6 +9,7 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { denyIfNoWriteAccess } from "@/lib/auth/roles";
 
 export type GlossaryCategoryKey =
   | "core_beliefs"
@@ -49,6 +50,8 @@ function validate(input: GlossaryTermInput): string | null {
 }
 
 export async function addGlossaryTerm(input: GlossaryTermInput): Promise<GlossaryActionResult> {
+  const denied = await denyIfNoWriteAccess("glossary_add");
+  if (denied) return denied;
   const err = validate(input);
   if (err) return { ok: false, message: err };
 
@@ -103,6 +106,8 @@ export async function updateGlossaryTerm(
   id: string,
   input: GlossaryTermInput,
 ): Promise<GlossaryActionResult> {
+  const denied = await denyIfNoWriteAccess("glossary_update");
+  if (denied) return denied;
   const err = validate(input);
   if (err) return { ok: false, message: err };
   if (!id) return { ok: false, message: "Term id is required." };

@@ -202,3 +202,53 @@ pre-existing `.ts`-extension imports in `tests/`, unrelated).
 - Consider a scheduled integrity check (`reconcile-current.mjs` dry-run) so drift is caught early.
 - Longer term: collapse to a single source of truth (or a DB trigger that keeps `translation_current`
   in lockstep with `is_current`) so no future writer can desync them.
+
+---
+
+## 2026-07-12 — Read-only VIEWER role for volunteer commenters (feat/viewer-role)
+
+**Goal:** onboard ~5 volunteers who can READ the translation and ADD comments, but change nothing.
+
+**What already existed (reused, not rebuilt):** the `viewer` role was seeded (`0003_seed.sql`) and
+fully covered by RLS (`0002_rls.sql`); per-user Supabase magic-link auth existed behind
+`SUPABASE_AUTH_ENABLED=1` (`lib/actions/supabase-auth.ts`, `/auth/callback`, `MagicLinkForm`);
+`getSession()` already resolved a signed-in user's roles from `user_roles`.
+
+**The real gap:** the app data layer uses the **service-role client**, which bypasses RLS — so those
+viewer RLS policies were never live enforcement. Live enforcement is app-level `requireRole`, and most
+mutating server actions had **no role check** (safe only because every gate user was trusted). Adding
+lower-trust volunteers required closing that gap.
+
+**Changes:**
+1. **Write guards (security core).** Added `WRITE_ROLES`, `hasWriteAccess()`, `requireWriteAccess()`,
+   and `denyIfNoWriteAccess()` to `lib/auth/roles.ts`. Guarded every previously-ungated mutating action
+   to exclude viewers: `glossary.ts`, `book.ts`, `calendar.ts`, `ai.ts`, `import.ts`
+   (`writeTranslationVersion` + `bulkImportTranslations`), `settings.setReferenceEnabled`. (`admin.ts`,
+   `delete.ts`, `settings.updateSetting` already self-checked `isCurrentUserAdmin()`; `review.ts`,
+   `translation.ts`, `exports.ts` already `requireRole`-gated.) Denied attempts are audit-logged.
+2. **Comments.** `createDiscussion` now allows any authenticated role incl. `viewer` (the deliberate
+   exception — discussion notes ARE the comment surface) and stamps `created_by` = Supabase user id +
+   author label in audit for attribution.
+3. **Cookie tier + escalation fix.** Extended `AuthRole` to `"u" | "a" | "v"`. New `lib/auth/tier.ts`
+   maps a user's real roles → least-privilege cookie tier; `/auth/callback` now signs `"v"` for viewers
+   so an **expired** viewer session can't fall back to reviewer via the surviving 30-day gate cookie.
+   `getSession()` shared-gate fallback maps `"v"` → `["viewer"]`.
+4. **Provisioning.** `scripts/manage-viewers.mjs` (service-role, **dry-run by default**, `--commit`):
+   `--add --email --name [--invite]` creates the auth user + `profiles` + `user_roles(viewer)`;
+   `--list`; `--remove` (deactivate + drop role, no hard auth delete). Documented `SUPABASE_AUTH_ENABLED`
+   + Supabase email setup in `.env.example`.
+5. **Read-only UX.** `AyahWorkbench` gains `canWrite` (hides AI/Accept/Edit/Retry, shows a read-only
+   banner); surah page + mobile `/m/review` compute `canWrite = hasWriteAccess()` and hide save/approve
+   surfaces for viewers; login page adds a "Volunteer sign-in" section (shown when auth is enabled).
+
+**Checks:** `npm run typecheck` clean for changed files (the 2 `tsc` errors are the pre-existing
+`.ts`-extension imports in `tests/`); `npm run lint` 0 errors; `npm run test` 5/5 pass; dev server boots
+with no errors, login renders. Full viewer round-trip needs `SUPABASE_AUTH_ENABLED=1` + a provisioned
+account (not exercisable in local mock mode, where the mock session holds all roles).
+
+**To go live:** set `SUPABASE_AUTH_ENABLED=1`, enable Email provider + allow-list `/auth/callback` in
+Supabase, then `node scripts/manage-viewers.mjs --add --email <e> --name "<Name>" --commit` per volunteer.
+
+**Follow-ups:** optionally hide write-only nav items (Import/Book/Glossary-add) for viewers — currently
+still visible but their actions are blocked; consider an inline per-ayah comment thread later if the
+Discussion Notes surface feels too heavy for volunteers.

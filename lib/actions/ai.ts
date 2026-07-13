@@ -12,6 +12,7 @@ import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { getActorLabel } from "@/lib/auth/actor";
+import { denyIfNoWriteAccess } from "@/lib/auth/roles";
 import { generateTranslationDraft } from "@/lib/ai/provider";
 import type { AISuggestionType } from "@/types/database";
 
@@ -31,6 +32,8 @@ export interface AIDraftResult {
 }
 
 export async function requestAIDraft(input: RequestDraftInput): Promise<AIDraftResult> {
+  const denied = await denyIfNoWriteAccess("ai_draft_request");
+  if (denied) return denied;
   const { surahNumber, ayahNumber } = input;
   if (!surahNumber || !ayahNumber) {
     return { ok: false, message: "Surah and ayah numbers are required." };
@@ -224,6 +227,8 @@ export async function promoteAIDraftToReview(input: {
   ayahNumber: number;
   approve?: boolean;
 }): Promise<PromoteResult> {
+  const denied = await denyIfNoWriteAccess("promote_ai_draft");
+  if (denied) return denied;
   if (!input.surahNumber || !input.ayahNumber) {
     return { ok: false, message: "Surah and ayah numbers are required." };
   }

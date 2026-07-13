@@ -5,6 +5,7 @@ import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
 import { isCurrentUserAdmin } from "@/lib/auth/actor";
+import { denyIfNoWriteAccess } from "@/lib/auth/roles";
 import {
   EDITABLE_SETTING_KEYS,
   SETTING_DEFAULTS,
@@ -55,6 +56,8 @@ export async function setReferenceEnabled(
   source: "fr" | "en",
   value: boolean,
 ): Promise<SettingResult> {
+  const denied = await denyIfNoWriteAccess("reference_toggle");
+  if (denied) return denied;
   const key =
     source === "fr" ? "french_reference_enabled" : "english_reference_enabled";
   if (!SUPABASE_ENABLED) return { ok: true, message: "Saved (mock mode)." };

@@ -14,6 +14,7 @@ import { getSurahs, getSurahAyahs } from "@/lib/db";
 import { resolveSegmentForAyah } from "@/lib/db/segment";
 import { getBismillahTranslation, surahHasBismillahHeader } from "@/lib/db/bismillah";
 import { getRefAyah } from "@/lib/reference";
+import { hasWriteAccess } from "@/lib/auth/roles";
 import {
   isAIConfigured,
   resolveAITextGenerationConfig,
@@ -53,11 +54,12 @@ export default async function SurahReviewWorkspace({
     ayahs.find((a) => a.id === requestedAyahNumber) ?? ayahs[0] ?? null;
   if (!ayah) return notFound();
 
-  const [resolved, aiConfig, aiEnabled, bismillahTranslation] = await Promise.all([
+  const [resolved, aiConfig, aiEnabled, bismillahTranslation, canWrite] = await Promise.all([
     resolveSegmentForAyah(surah.number, ayah.id),
     resolveAITextGenerationConfig(),
     isAIConfigured(),
     getBismillahTranslation(),
+    hasWriteAccess(),
   ]);
 
   // KNOWN status set for the badge
@@ -196,6 +198,7 @@ export default async function SurahReviewWorkspace({
         currentNotes={resolved?.translatorNotes ?? null}
         aiEnabled={aiEnabled}
         defaultModel={aiConfig.model}
+        canWrite={canWrite}
       />
 
       {/* Surah-to-surah navigation (bottom) */}

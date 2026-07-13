@@ -18,6 +18,7 @@ import { ReviewActionButtons } from "@/components/shared/review-action-buttons";
 import { SaveDraftForm } from "@/components/shared/save-draft-form";
 import { getSurahs, getSurahAyahs } from "@/lib/db";
 import { resolveSegmentForAyah, listSegmentVersions } from "@/lib/db/segment";
+import { hasWriteAccess } from "@/lib/auth/roles";
 
 export const dynamic = "force-dynamic";
 
@@ -30,11 +31,12 @@ export default async function MobileReviewerPage({
   const surahNumber = Math.max(1, Math.min(114, Number(surahParam) || 1));
   const ayahNumber = Math.max(1, Number(ayahParam) || 1);
 
-  const [surahs, surahPayload, resolved, versions] = await Promise.all([
+  const [surahs, surahPayload, resolved, versions, canWrite] = await Promise.all([
     getSurahs(),
     getSurahAyahs(surahNumber),
     resolveSegmentForAyah(surahNumber, ayahNumber),
     listSegmentVersions(surahNumber, ayahNumber),
+    hasWriteAccess(),
   ]);
   const surah = surahs.find((s) => s.number === surahNumber) ?? surahs[0];
   const ayah =
@@ -139,8 +141,21 @@ export default async function MobileReviewerPage({
               </p>
           </section>
 
+          {!canWrite && (
+            <section className="rounded-xl border border-amber-200 bg-amber-50 p-4 shadow-card">
+              <div className="flex items-center gap-2 text-[13px] font-semibold text-amber-800">
+                <ShieldCheck className="h-4 w-4" />
+                Read-only access
+              </div>
+              <p className="mt-1 text-[12.5px] text-amber-800/90">
+                You can review translations and add discussion-note comments, but
+                cannot edit or approve.
+              </p>
+            </section>
+          )}
+
           {/* Reviewer save draft */}
-          {ayah && (
+          {ayah && canWrite && (
             <SaveDraftForm
               surahNumber={surahNumber}
               ayahNumber={ayah.id}
@@ -150,6 +165,7 @@ export default async function MobileReviewerPage({
             />
           )}
 
+          {canWrite && (
           <section className="rounded-xl border border-line bg-white p-4 shadow-card">
             <div className="flex items-center gap-2 text-[13px] font-semibold text-ink">
               <MessageSquareText className="h-4 w-4 text-haiti-blue" />
@@ -166,8 +182,10 @@ export default async function MobileReviewerPage({
               Notes are preserved with the next saved draft.
             </div>
           </section>
+          )}
 
           {/* Action buttons — real segment + version */}
+          {canWrite && (
           <div className="rounded-xl border border-line bg-white p-3 shadow-card">
             {resolved?.segmentId && resolved?.currentVersionId ? (
               <ReviewActionButtons
@@ -180,6 +198,7 @@ export default async function MobileReviewerPage({
               </p>
             )}
           </div>
+          )}
 
           <nav className="grid grid-cols-5 gap-1 py-2 border-t border-line mt-4 -mx-4 px-4 bg-white">
             {[

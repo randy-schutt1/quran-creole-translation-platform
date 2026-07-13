@@ -80,7 +80,11 @@ export default async function LoginPage({
                 or
                 <span className="flex-1 h-px bg-white/15" />
               </div>
-              <h3 className="text-sm font-semibold mb-2 text-white/90">Magic link sign-in</h3>
+              <h3 className="text-sm font-semibold mb-2 text-white/90">Volunteer sign-in</h3>
+              <p className="text-[12px] text-white/60 mb-3">
+                Read-only reviewers: sign in with your email. We&apos;ll send you a
+                secure magic link.
+              </p>
               <MagicLinkForm />
             </>
           )}

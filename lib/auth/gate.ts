@@ -15,8 +15,8 @@
 
 export const AUTH_COOKIE_NAME = "qctp_auth";
 
-/** Cookie role values. "u" = user/reviewer, "a" = admin. */
-export type AuthRole = "u" | "a";
+/** Cookie role values. "u" = user/reviewer, "a" = admin, "v" = read-only viewer. */
+export type AuthRole = "u" | "a" | "v";
 
 const DEV_FALLBACK_SECRET = "dev-secret-please-change";
 
@@ -132,7 +132,7 @@ export async function verifyCookieDetailed(value: string | undefined): Promise<V
     message = ts;
   } else {
     const [tsPart, rolePart, macPart] = parts;
-    if (rolePart !== "u" && rolePart !== "a") return { ok: false, role: null };
+    if (rolePart !== "u" && rolePart !== "a" && rolePart !== "v") return { ok: false, role: null };
     ts = tsPart;
     role = rolePart;
     mac = macPart;

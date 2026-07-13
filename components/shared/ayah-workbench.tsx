@@ -37,6 +37,8 @@ interface Props {
   currentNotes: string | null;
   aiEnabled: boolean;
   defaultModel: string;
+  /** When false (read-only viewers), all edit/AI/approve controls are hidden. */
+  canWrite?: boolean;
 }
 
 /**
@@ -61,6 +63,7 @@ export function AyahWorkbench({
   currentNotes,
   aiEnabled,
   defaultModel,
+  canWrite = true,
 }: Props) {
   const router = useRouter();
   const { shown } = useReference();
@@ -179,6 +182,13 @@ export function AyahWorkbench({
 
   return (
     <div className="space-y-5">
+      {!canWrite && (
+        <div className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-2.5 text-[12.5px] text-amber-800 flex items-center gap-2">
+          <AlertCircle className="h-4 w-4 shrink-0" />
+          Read-only access — you can review and add discussion-note comments, but
+          not change translations.
+        </div>
+      )}
       {/* Arabic source */}
       <div className="rounded-xl border border-line bg-white shadow-card">
         <div className="bg-haiti-navy rounded-t-xl px-5 py-3 text-white flex items-center justify-between gap-2">
@@ -232,8 +242,15 @@ export function AyahWorkbench({
         </div>
 
         <div className="p-5 space-y-4">
+          {/* No-draft, read-only: nothing to act on. */}
+          {!hasDraft && !editing && !canWrite && (
+            <div className="rounded-lg border border-dashed border-line bg-slate-50/60 p-6 text-center">
+              <p className="text-[13.5px] text-muted">No translation yet for this ayah.</p>
+            </div>
+          )}
+
           {/* No-draft state: two paths — let AI start it, or write it yourself. */}
-          {!hasDraft && !editing && (
+          {!hasDraft && !editing && canWrite && (
             <div className="rounded-lg border border-dashed border-line bg-slate-50/60 p-6 text-center">
               <p className="text-[13.5px] text-muted mb-4">
                 No translation yet. Start with an AI draft, or write your own.
@@ -282,6 +299,7 @@ export function AyahWorkbench({
                 </p>
               </div>
 
+              {canWrite && (
               <div className="flex flex-wrap items-center gap-2">
                 {/* Accept — only when an AI draft exists, it isn't already
                     current, AND the current version (if any) is itself an AI
@@ -326,6 +344,7 @@ export function AyahWorkbench({
                   )}
                 </Button>
               </div>
+              )}
             </>
           )}
 
