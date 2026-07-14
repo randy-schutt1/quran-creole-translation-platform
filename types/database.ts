@@ -15,7 +15,7 @@
 // String-literal unions for CHECK-constrained columns
 // =========================================================================
 
-export type RoleName = "admin" | "reviewer" | "translator" | "viewer";
+export type RoleName = "admin" | "reviewer" | "translator" | "viewer" | "commenter";
 
 export type RevelationPlace = "Meccan" | "Medinan";
 

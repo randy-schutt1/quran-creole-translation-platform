@@ -16,17 +16,23 @@ function initialsFor(name: string): string {
 export function TopHeader({
   actorLabel,
   isAdmin = false,
+  isCommenter = false,
   onOpenMenu,
 }: {
   actorLabel: string | null;
   isAdmin?: boolean;
+  isCommenter?: boolean;
   onOpenMenu?: () => void;
 }) {
   const router = useRouter();
   const t = useT();
   const displayName = actorLabel?.trim() || t("common.reviewer");
   const initials = initialsFor(displayName);
-  const roleLabel = isAdmin ? t("common.projectAdmin") : t("common.reviewer");
+  const roleLabel = isAdmin
+    ? t("common.projectAdmin")
+    : isCommenter
+      ? t("common.volunteer")
+      : t("common.reviewer");
   function goToSearch(query: string) {
     const clean = query.trim();
     router.push(clean ? `/surahs?query=${encodeURIComponent(clean)}` : "/surahs");

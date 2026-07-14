@@ -37,14 +37,21 @@ async function getSharedGateSession(): Promise<SessionInfo | null> {
     const { ok, role } = await verifyCookieDetailed(cookieStore.get(AUTH_COOKIE_NAME)?.value);
     if (!ok) return null;
     const actor = await getActorLabel();
-    // The signed cookie carries the real role: "a" (ADMIN_PASSWORD) vs "u"
-    // (APP_PASSWORD). Only "a" gets the admin role — otherwise every
-    // reviewer with the shared password would pass requireRole("admin")
-    // (final-lock, unlock, admin settings).
+    // The signed cookie carries the real role:
+    //   "a" (ADMIN_PASSWORD)     → full admin
+    //   "u" (APP_PASSWORD)       → reviewer / translator (can edit the translation)
+    //   "c" (VOLUNTEER_PASSWORD) → comment-only volunteer
+    // Only "a" gets the admin role — otherwise every reviewer with the shared
+    // password would pass requireRole("admin") (final-lock, unlock, admin
+    // settings). "commenter" is intentionally NOT in any translation-mutating
+    // action's allow-list, so a volunteer can read + add discussion notes but
+    // cannot edit or approve the sacred text.
     const roles: RoleName[] =
       role === "a"
         ? ["admin", "reviewer", "translator"]
-        : ["reviewer", "translator"];
+        : role === "c"
+          ? ["commenter"]
+          : ["reviewer", "translator"];
     return {
       userId: null,
       email: "shared-gate@local",

@@ -23,10 +23,16 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { hasRole } from "@/lib/auth/roles";
 import { parseBulkImportRows, type BulkImportParseMode, type ParsedBulkImportRow } from "@/lib/import-parser";
 import { generateWithOpenRouter } from "@/lib/ai/openrouter";
 import { resolveAITextGenerationConfig } from "@/lib/ai/provider";
 import type { TranslationSourceType } from "@/types/database";
+
+// Comment-only volunteers (role "commenter") must never write the sacred
+// translation text. Reviewers, translators, and admins pass.
+const TRANSLATION_WRITE_FORBIDDEN =
+  "Forbidden: editing the translation isn't available for your role.";
 
 export interface ImamImportInput {
   surahNumber: number;
@@ -277,6 +283,9 @@ async function writeTranslationVersion(
 }
 
 export async function importTranslation(input: ImamImportInput): Promise<ImamImportResult> {
+  if (!(await hasRole("admin", "reviewer", "translator"))) {
+    return { ok: false, message: TRANSLATION_WRITE_FORBIDDEN };
+  }
   return writeTranslationVersion({
     ...input,
     sourceType: "imported",
@@ -358,6 +367,9 @@ ${input.rawText}`,
 }
 
 export async function bulkImportTranslations(input: BulkImportInput): Promise<BulkImportResult> {
+  if (!(await hasRole("admin", "reviewer", "translator"))) {
+    return { ok: false, message: TRANSLATION_WRITE_FORBIDDEN, mappedCount: 0, savedCount: 0, failedCount: 0, errors: [] };
+  }
   const rawText = input.rawText.trim();
   if (!rawText) {
     return { ok: false, message: "Paste or upload translation text first.", mappedCount: 0, savedCount: 0, failedCount: 0, errors: [] };
@@ -434,6 +446,9 @@ export async function bulkImportTranslations(input: BulkImportInput): Promise<Bu
 }
 
 export async function saveTranslationDraft(input: ImamImportInput): Promise<ImamImportResult> {
+  if (!(await hasRole("admin", "reviewer", "translator"))) {
+    return { ok: false, message: TRANSLATION_WRITE_FORBIDDEN };
+  }
   return writeTranslationVersion({
     ...input,
     sourceType: "human_edit",

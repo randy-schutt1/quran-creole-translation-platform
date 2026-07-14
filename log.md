@@ -202,3 +202,34 @@ pre-existing `.ts`-extension imports in `tests/`, unrelated).
 - Consider a scheduled integrity check (`reconcile-current.mjs` dry-run) so drift is caught early.
 - Longer term: collapse to a single source of truth (or a DB trigger that keeps `translation_current`
   in lockstep with `is_current`) so no future writer can desync them.
+
+---
+
+## 2026-07-14 — Comment-only volunteer role (`VOLUNTEER_PASSWORD` → `commenter`)
+
+**Goal:** give volunteers a login that can read + add discussion notes/comments but cannot touch the
+sacred translation.
+
+**Auth plumbing:** added cookie role `"c"` (`lib/auth/gate.ts` `AuthRole`), `VOLUNTEER_PASSWORD`
+(`rolePasswordMatches`, only honored when distinct from APP/ADMIN passwords), `verifyCookieDetailed`
+accepts `"c"`, `gateEnabled()` counts it. `getSharedGateSession` maps `"c"`→`["commenter"]`
+(new `RoleName`). `getGateRole()` added to `lib/auth/actor.ts` for UI shaping.
+
+**Governance fix (the important part):** the app previously assumed every password-holder was a trusted
+reviewer, so many mutation actions had **no role guard**. Added `hasRole(...)` guards (excluding
+`commenter`) to: `import.ts` (importTranslation / saveTranslationDraft / bulkImportTranslations),
+`ai.ts` (requestAIDraft / promoteAIDraftToReview), `glossary.ts`, `book.ts`, `calendar.ts`, and the
+export route handlers (`app/api/export`, `app/api/book/export`). `createDiscussion` explicitly *allows*
+`commenter`. Already-guarded: `translation.ts`, `review.ts`, `exports.ts` action, `admin.ts`, `delete.ts`,
+`settings.updateSetting`. `hasRole` returns true in mock mode, so offline flows are unaffected.
+
+**UI:** sidebar + header (`components/shell/*`) slim to read+comment surfaces for `"c"`; header chip shows
+"Volunteer" (`common.volunteer` in both dictionaries).
+
+**Tested locally (real Supabase, gate on):** volunteer login → dashboard ✅; slimmed nav ✅; created a
+discussion note ✅ (POST 200); `/admin` → redirect to `/dashboard` ✅; direct-URL to `/surahs/1` +
+"Save & Approve" → **blocked server-side** with the Forbidden message, **0 translation_versions written**
+✅. Test discussion row + tamper text cleaned up afterward. `typecheck` clean (pre-existing `.ts`-import
+test errors only), `lint` clean, `test` 5/5.
+
+**Deploy:** `VOLUNTEER_PASSWORD` must be set in the Vercel Production env for the live site to accept it.

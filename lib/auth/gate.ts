@@ -2,12 +2,16 @@
 //
 // Shared-password gate with optional admin role.
 //
-// Two passwords are supported:
-//   - APP_PASSWORD     — everyone (reviewer / imam)   → role "u"
-//   - ADMIN_PASSWORD   — project owner / Abdar        → role "a"
+// Three passwords are supported:
+//   - APP_PASSWORD       — reviewer / imam                 → role "u"
+//   - ADMIN_PASSWORD     — project owner / Abdar           → role "a"
+//   - VOLUNTEER_PASSWORD — comment-only volunteers         → role "c"
 //
 // The signed cookie carries the role so middleware / server actions can
 // gate /admin and destructive endpoints without re-asking for the password.
+// The volunteer ("c") role can read the app and add discussion notes /
+// comments, but every translation-mutating server action excludes it (see
+// lib/auth/roles.ts → getSharedGateSession, which maps "c" to ["commenter"]).
 //
 // Uses the Web Crypto API (not node:crypto) so this module is safe to import
 // from Edge-runtime middleware AND from Node-runtime route handlers and
@@ -15,8 +19,8 @@
 
 export const AUTH_COOKIE_NAME = "qctp_auth";
 
-/** Cookie role values. "u" = user/reviewer, "a" = admin. */
-export type AuthRole = "u" | "a";
+/** Cookie role values. "u" = user/reviewer, "a" = admin, "c" = comment-only volunteer. */
+export type AuthRole = "u" | "a" | "c";
 
 const DEV_FALLBACK_SECRET = "dev-secret-please-change";
 
@@ -40,6 +44,9 @@ function getAppPassword(): string {
 }
 function getAdminPassword(): string {
   return process.env.ADMIN_PASSWORD ?? "";
+}
+function getVolunteerPassword(): string {
+  return process.env.VOLUNTEER_PASSWORD ?? "";
 }
 
 /** Constant-time string comparison. Works in Edge runtime (no Buffer). */
@@ -82,6 +89,20 @@ export function rolePasswordMatches(submitted: string): AuthRole | null {
   if (adminExpected && safeEqual(submitted, adminExpected)) return "a";
   const userExpected = getAppPassword();
   if (userExpected && safeEqual(submitted, userExpected)) return "u";
+  // Volunteer (comment-only) password. Only honored when it is distinct from
+  // the admin/reviewer passwords, so a misconfigured duplicate can never (a)
+  // silently grant volunteers reviewer access, nor (b) downgrade reviewers to
+  // comment-only. Distinctness is the operator's responsibility; this is the
+  // fail-safe.
+  const volunteerExpected = getVolunteerPassword();
+  if (
+    volunteerExpected &&
+    volunteerExpected !== adminExpected &&
+    volunteerExpected !== userExpected &&
+    safeEqual(submitted, volunteerExpected)
+  ) {
+    return "c";
+  }
   return null;
 }
 
@@ -132,7 +153,7 @@ export async function verifyCookieDetailed(value: string | undefined): Promise<V
     message = ts;
   } else {
     const [tsPart, rolePart, macPart] = parts;
-    if (rolePart !== "u" && rolePart !== "a") return { ok: false, role: null };
+    if (rolePart !== "u" && rolePart !== "a" && rolePart !== "c") return { ok: false, role: null };
     ts = tsPart;
     role = rolePart;
     mac = macPart;
@@ -160,9 +181,9 @@ export async function verifyAdminCookie(value: string | undefined): Promise<bool
   return r.ok && r.role === "a";
 }
 
-/** True if at least the reviewer password is configured. When unset, the gate is open (mock mode). */
+/** True if any gate password is configured. When all are unset, the gate is open (mock mode). */
 export function gateEnabled(): boolean {
-  return Boolean(getAppPassword() || getAdminPassword());
+  return Boolean(getAppPassword() || getAdminPassword() || getVolunteerPassword());
 }
 
 /** True if an admin password is configured. When unset, no one can be admin. */

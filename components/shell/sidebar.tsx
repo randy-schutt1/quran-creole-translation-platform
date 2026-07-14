@@ -31,35 +31,39 @@ type NavItem = {
   labelKey: string;
   icon: React.ComponentType<{ className?: string }>;
   adminOnly?: boolean;
+  /** Visible to comment-only volunteers (read + comment surfaces). */
+  commenterOk?: boolean;
 };
 
 const items: NavItem[] = [
-  { href: "/dashboard", labelKey: "nav.dashboard", icon: LayoutDashboard },
-  { href: "/read", labelKey: "nav.read", icon: BookText },
+  { href: "/dashboard", labelKey: "nav.dashboard", icon: LayoutDashboard, commenterOk: true },
+  { href: "/read", labelKey: "nav.read", icon: BookText, commenterOk: true },
   { href: "/import", labelKey: "nav.import", icon: Upload },
   { href: "/surahs", labelKey: "nav.surahs", icon: BookOpen },
   { href: "/review-queue", labelKey: "nav.reviewQueue", icon: ListChecks },
   { href: "/intros", labelKey: "nav.introEditor", icon: ScrollText },
   { href: "/sections", labelKey: "nav.sectionEditor", icon: ListTree },
   { href: "/ai-drafts", labelKey: "nav.aiDrafts", icon: Sparkles },
-  { href: "/approved", labelKey: "nav.approved", icon: CheckCircle2 },
-  { href: "/glossary", labelKey: "nav.glossary", icon: BookMarked },
-  { href: "/discussion-notes", labelKey: "nav.discussion", icon: MessagesSquare },
+  { href: "/approved", labelKey: "nav.approved", icon: CheckCircle2, commenterOk: true },
+  { href: "/glossary", labelKey: "nav.glossary", icon: BookMarked, commenterOk: true },
+  { href: "/discussion-notes", labelKey: "nav.discussion", icon: MessagesSquare, commenterOk: true },
   { href: "/calendar", labelKey: "nav.calendar", icon: CalendarDays },
-  { href: "/version-history", labelKey: "nav.versionHistory", icon: History },
-  { href: "/book", labelKey: "nav.book", icon: BookCopy },
+  { href: "/version-history", labelKey: "nav.versionHistory", icon: History, commenterOk: true },
+  { href: "/book", labelKey: "nav.book", icon: BookCopy, commenterOk: true },
   { href: "/exports", labelKey: "nav.exports", icon: Download },
   { href: "/admin", labelKey: "nav.admin", icon: Settings, adminOnly: true },
 ];
 
 export function Sidebar({
   isAdmin = false,
+  isCommenter = false,
   collapsed = false,
   mobileOpen = false,
   onCloseMobile,
   onToggleCollapse,
 }: {
   isAdmin?: boolean;
+  isCommenter?: boolean;
   collapsed?: boolean;
   mobileOpen?: boolean;
   onCloseMobile?: () => void;
@@ -67,7 +71,11 @@ export function Sidebar({
 }) {
   const pathname = usePathname();
   const t = useT();
-  const visibleItems = items.filter((i) => !i.adminOnly || isAdmin);
+  // Comment-only volunteers see only read + comment surfaces; everyone else
+  // sees everything except the admin-only section (unless they're admin).
+  const visibleItems = items.filter((i) =>
+    isCommenter ? i.commenterOk : !i.adminOnly || isAdmin,
+  );
 
   return (
     <>

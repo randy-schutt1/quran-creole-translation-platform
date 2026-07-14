@@ -22,9 +22,19 @@ auditable, append-only history matter more than raw speed. Treat every translati
 - **Shared-password gate** (`middleware.ts` + `lib/auth/gate.ts`), not per-user Supabase auth. Because the
   gate doesn't authenticate to Supabase, the data layer reads via the **service-role client** — so
   `SUPABASE_ENABLED` requires the service-role key, not just the anon key (see `lib/supabase/config.ts`).
+- **Three gate passwords → three cookie roles** (`rolePasswordMatches` in `lib/auth/gate.ts`):
+  `ADMIN_PASSWORD`→`"a"`, `APP_PASSWORD`→`"u"` (reviewer/translator), `VOLUNTEER_PASSWORD`→`"c"`
+  (comment-only volunteer). `VOLUNTEER_PASSWORD` is only honored when distinct from the other two.
+  `getSharedGateSession` maps `"c"`→`["commenter"]`.
+- **`commenter` role = read + add discussion notes, nothing else.** Because the shared gate uses the
+  service-role client (RLS is bypassed), the security boundary is the **app-layer `requireRole`/`hasRole`
+  guard on every mutation action**, NOT RLS. When adding any new write action/route, gate it with
+  `hasRole(...)` excluding `"commenter"` (translation writes, AI, glossary, book, calendar, exports all do).
+  Only `createDiscussion` includes `"commenter"`. The sidebar/header slim down for `"c"` via `getGateRole()`.
 - **Mock mode:** when Supabase env is absent, `lib/db/*` returns mock data and server actions no-op the DB
-  write but still call `recordAudit()`, so flows are exercisable offline. Mock session has all roles.
-- Roles: `admin`, `reviewer`, `translator` (`lib/auth/roles.ts`), mirrored by RLS `auth_has_role()`.
+  write but still call `recordAudit()`, so flows are exercisable offline. Mock session has all roles
+  (`hasRole` returns `true` in mock mode, so guards don't block offline).
+- Roles: `admin`, `reviewer`, `translator`, `commenter` (`lib/auth/roles.ts`), mirrored by RLS `auth_has_role()`.
 
 ## Data model (the part that bites)
 
