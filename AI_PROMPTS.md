@@ -6,7 +6,39 @@ This document tracks AI prompt versions used by the platform. AI output is alway
 
 ---
 
-## translation-draft-v4 (current)
+## translation-draft-v5 (current)
+
+**Used by:** `lib/ai/prompts.ts` (`TRANSLATION_DRAFT_PROMPT_VERSION = "translation-draft-v5"`)
+
+**Purpose:** v4's conventions **verified against the sheikh's 379 approved ayat** (Fatiha + Baqarah
+full, Ali-Imran 1–86) and corrected where his actual approvals disagreed with the earlier
+hand-written template. The approved corpus is now the source of truth (`scripts/analyze-approved-corpus.mjs`,
+`scripts/build-glossary-from-corpus.mjs`). See `TEMPLATE_SURAH_DRAFT.md` §0/§2.
+
+**What v5 changes over v4**
+
+- **Lexicon corrected to his dominant approved usage (⟳):** Hell → **Dife** (16 in corpus vs Lanfè 3);
+  salat → **lapriyè** (10 vs "fè priyè"/As-Salat 7), NOT "etabli lapriyè"; taqwa → **lakrentif pou
+  Allah** (18 vs pyete 8). v4 had guessed "Lanfè", "fè priyè (As-Salat)", "pyete".
+- **D1 name spelling standardized:** **Muhammad** (not Mouhammad/Mohammad).
+- **New French-only names (decided 2026-07-14):** Noe (Noah), Job (Ayyub), Jonas (Jonah), Aaron
+  (Harun — not "Haroun (Aaron)"), Zacharie (Zakariya). Special cases: **Jan Batis** for Yahya
+  (avoids the *jan* collision); **Imran** kept ("Amram" obscure).
+- **D3 locked:** angels FRENCH-ized (**Gabriel**, **Michel** — corpus 2:97–98); place-names ARABIC
+  (**Maqam Ibrahim** — the only surviving "Ibrahim"; the person is always "Abraham").
+
+**Corpus normalization (2026-07-13/14):** approved surahs 1–2 retro-normalized to all of the above
+via `scripts/normalize-approved.mjs` (append-only, audit-logged; incl. Muhammad spelling, Haroun→Aaron,
+French-spelling + stray-capital + paren-spacing typo fixes). Idempotent re-run → 0 changes.
+
+**Now wired (v5 rollout):** a corpus-derived canonical glossary
+(`scripts/build-glossary-from-corpus.mjs`) and a pre-load/pre-approval convention lint
+(`scripts/lint-creole.mjs`). Still to wire into the *in-app* draft call: per-ayah FR/EN references
+(they are used when drafting in-session).
+
+---
+
+## translation-draft-v4
 
 **Used by:** `lib/ai/prompts.ts` (`TRANSLATION_DRAFT_PROMPT_VERSION = "translation-draft-v4"`)
 

@@ -66,6 +66,20 @@ const NAME_MAP = [
   // Aaron — user decision 2026-07-13: keep the French form Haitians recognize;
   // drop the Arabic-primary "Haroun (Aaron)" (2:248).
   [/\bHaroun \(Aaron\)/g, "Aaron"],
+  // New French-only names — sheikh/user decisions 2026-07-14 (for Al-Imran + Nisa).
+  // Glossed "X (French)" forms collapse via RESOLVE_DUP after these map to French.
+  [/\bYahya\b/g, "Jan Batis"],          // John — "Jan Batis" avoids the jan/Jean collision
+  [/\bJean\b/g, "Jan Batis"],
+  [/\bZakariya\b/g, "Zacharie"],
+  [/\bNouh\b/g, "Noe"],
+  [/\bNuh\b/g, "Noe"],
+  [/\bAyyub\b/g, "Job"],
+  [/\bAyoub\b/g, "Job"],
+  [/\bYunus\b/g, "Jonas"],
+  [/\bYounous\b/g, "Jonas"],
+  [/\bYousou?f\b/g, "Jozèf"],
+  [/\bHaroun\b/g, "Aaron"],             // bare Haroun (after the glossed rule above)
+  // Imran KEPT as-is (surah 3 namesake; French "Amram" obscure) — sheikh call 2026-07-14.
 ];
 
 // Names left as-is on purpose (reported so the decision is visible):

@@ -11,15 +11,38 @@ never `current`, never `approved`. The imam refines and approves.
 
 ---
 
-## ✅ Locked conventions (sheikh decision, 2026-06-28)
+## ✅ Locked conventions (sheikh decisions: 2026-06-28, extended 2026-07-13/14)
 
-- **D1 — Prophet/proper names: FRENCH-ONLY.** Use the familiar French/Biblical form (Creolized), drop the Arabic transliteration: **Moyiz, Abraham, Jezi, Mari, Jakòb, Izarak, Salomon**. Names with no French equivalent stay transliterated: **Mouhammad** (also Harout, Marout).
-- **D2 — Orthography (sheikh-confirmed 2026-06-28).** Pronoun/particle proclitic contractions take an **apostrophe**: **`n'ap`, `l'ap`, `m'ap`, `k'ap`, `t'ap`, `y'ap`, `w'ap`, `s'ap`**. **EXCEPTION:** the negative `pa` stays **spaced** — **`p ap`** (NOT `p'ap`), his explicit call. The deictic `-a` stays **spaced** — **`tè a`** (not `tè-a`). Apostrophes also stay inside transliterations (`Kor'an`, `Ka'aba`) and `al-` terms (`al-Kitab`, `al-asbat`).
+> These are now **empirically confirmed against his 379 approved ayat** (Fatiha + Baqarah
+> full, Ali-Imran 1–86). See `scripts/analyze-approved-corpus.mjs` +
+> `scripts/build-glossary-from-corpus.mjs` — the approved corpus is the source of truth.
 
-**Still to settle with the sheikh at end of Baqarah** (do NOT block Al-Imran drafting on these — just flag affected verses):
-- Whether **angels** (Jibril→Gabriel? Mikal→Michel?) and **place-names** (Maqam Ibrahim→Maqam Abraham?) are exempt from French-only.
-- Names new to Al-Imran where French-only is awkward: **Imran** (surah's namesake; "Amram" is obscure), **Yahya** (French "Jean" collides with Creole *jan* = "manner"), **Zakariya** ("Zacharie"). Draft keeps the Arabic for these and flags them.
-- Whether to retro-normalize approved Baqarah (script ready: `scripts/normalize-approved.mjs`).
+- **D1 — Prophet/proper names: FRENCH-ONLY.** Use the familiar French/Biblical form (Creolized),
+  drop the Arabic transliteration: **Moyiz, Abraham, Jezi, Mari, Jakòb, Izarak, Salomon, David,
+  Farawon, Adam, Jozèf**. Corpus proof: 0 Arabic forms across the approved corpus.
+  - **Names new to Al-Imran / Nisa (decided 2026-07-14), French-ized:** **Noe** (Noah/Nuh),
+    **Job** (Ayyub), **Jonas** (Jonah/Yunus), **Aaron** (Harun — NOT "Haroun (Aaron)"),
+    **Zacharie** (Zakariya).
+  - **`Jan Batis`** for Yahya (John) — his call, since bare French "Jean" collides with Creole
+    *jan* ("manner/how").
+  - **`Imran` kept** (surah 3's namesake) — French "Amram" is obscure.
+  - **Names with no French form stay transliterated:** **Muhammad** (standardized spelling — NOT
+    Mouhammad/Mohammad), Harout, Marout. **Ismayèl/Ismael** kept.
+  - **Talout / Jalout kept as-is** (2:246–251) — Hamidullah keeps Talout (not Saül/Goliath).
+- **D2 — Orthography (sheikh-confirmed 2026-06-28, corpus-verified).** Pronoun/particle proclitic
+  contractions take an **apostrophe**: **`n'ap`, `l'ap`, `m'ap`, `k'ap`, `t'ap`, `y'ap`, `w'ap`,
+  `s'ap`** (straight `'`, never curly). Corpus proof: n'ap 45 / k'ap 63 / y'ap 51 … **0 spaced**.
+  **EXCEPTION:** the negative `pa` stays **spaced** — **`p ap`** (79 in corpus, 0 `p'ap`). The
+  deictic `-a` stays **spaced** — **`tè a`** (0 hyphens remain). Apostrophes also stay inside
+  transliterations (`Kor'an`, `Ka'aba`) and `al-` terms (`al-Kitab`, `al-asbat`).
+- **D3 — Angels FRENCH-ized, place-names ARABIC (locked 2026-07-14).** Angels take the French
+  form: **Gabriel** (Jibril), **Michel** (Mikal) — corpus proof: 2:97–98. Place-names keep the
+  Arabic: **Maqam Ibrahim** (2:125, 3:97) — the *only* place "Ibrahim" survives; the person is
+  always "Abraham".
+
+All open naming questions from prior versions are now **closed**. Approved surahs 1–2 were
+retro-normalized to all of the above (`scripts/normalize-approved.mjs --surah N --commit`); run the
+same on a surah once the imam finishes approving it.
 
 ---
 
@@ -33,25 +56,28 @@ never `current`, never `approved`. The imam refines and approves.
 
 ## 2. Fixed terminology (mandatory — never drift)
 
+Frequencies below are from his **approved corpus** (surahs 1–3). Where an earlier hand-written
+guess disagreed with the corpus, the corpus wins — those three rows are marked ⟳.
+
 | Concept | Use | Notes |
 |---|---|---|
-| Divine name | **Allah** | NEVER "Bondye" |
-| Rabb | **Senyè** | "Senyè nou an" |
-| salat | **fè priyè … (As-Salat)** | his settled form; NOT "etabli lapriyè" |
+| Divine name | **Allah** | NEVER "Bondye" (413 Allah / 0 Bondye) |
+| Rabb | **Senyè** | "Senyè nou an" (63 / 0 other) |
+| salat ⟳ | **lapriyè**; gloss `(As-Salat)` on first use | Corpus: lapriyè 10 > "fè priyè"/As-Salat 7. NOT "etabli lapriyè". |
 | zakat | **zakat (charite obligatwa)** | |
-| taqwa | **pyete** / "lakrentif pou Allah" | |
-| Paradise | **Paradi** / **Jaden (Paradi)** | |
-| Hell-fire | **Dife** / **Dife a**; **Lanfè (Jahim)** | |
+| taqwa ⟳ | **lakrentif pou Allah** | Corpus: lakrentif 18 > pyete 8. "pyete" is the secondary form. |
+| Paradise | **Paradi** / **Jaden (Paradi)** | Paradi 7, Jaden 3 |
+| Hell-fire ⟳ | **Dife** / **Dife a** | Corpus: Dife 16 ≫ Lanfè 3. Lead with Dife; "Lanfè (Jahannam)" only if he later prefers it. |
 | khalifa | **ranplasan (khalifa)** | |
 | Ruh al-Qudus | **Sentespri a** | he replaced "Lespri Sen (Ruh al-Qudus)" |
 | those who submit | **moun ki soumèt (Mizilman)** | keep "soumèt" for islām/muslim specifically |
 | Ka'aba | **Kay la (Ka'aba)** | |
 | Ahl al-Kitab | **Moun Liv la (Ahl al-Kitab)** | |
 | Qur'an | **Kor'an an** | |
-| Scripture / Torah | **Liv la** / **Lekriti a** | |
+| Scripture / Torah | **Liv la** / **Lekriti a** | Gospel → **Levanjil (Injil)** |
 | Resurrection | **Jou Rezirèksyon an** | |
 | Satan(s) | **dyab yo (shaytan yo)** | |
-| angels Jibril/Mikal | **Jibril (Gabriel)**, **Mikal** | |
+| angels | **Gabriel** (Jibril), **Michel** (Mikal) | D3: French-ized (2:97–98) |
 | hanif | **dwat (hanif)** | + note: "vire nèt soti nan fo dye pou monoteyis pi" |
 
 **General rule for Islamic terms:** transliterate + brief Creole gloss in parentheses **on first use** (e.g. `Tawaf (toune)`, `sibgha (mak)`, `asbat (desandan yo)`).
@@ -122,6 +148,8 @@ Author drafts as JSON, then load with `node scripts/load-creole-drafts.mjs <file
 - [ ] **Mechanically spotless** — no French spellings, no stray capitals/spaces/English words?
 - [ ] Sensitive verse → `flag_for_imam: true` + Creole note?
 
-> When D1 and D2 are answered by the sheikh, update §0/§5, bump
-> `TRANSLATION_DRAFT_PROMPT_VERSION` in `lib/ai/prompts.ts` to match, and this
-> template becomes the single source of truth for every remaining surah.
+> **Status 2026-07-14:** D1/D2/D3 + the corpus lexicon are all locked; the prompt is at
+> `translation-draft-v5`. This template is the **single source of truth** for every remaining
+> surah. Keep it synced with reality: after the imam approves a batch, re-run
+> `scripts/build-glossary-from-corpus.mjs` — if his usage has shifted, update the §2 table and
+> bump the prompt version. The corpus, not this doc, is the ultimate authority.
