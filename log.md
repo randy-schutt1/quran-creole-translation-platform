@@ -4,6 +4,46 @@ Reverse-chronological. One entry per meaningful session. Keep it short; link com
 
 ---
 
+## 2026-07-14 — Corpus-grounded reuse system + prompt v5 + drafted all of An-Nisa (feat/reuse-drafting-nisa)
+
+**Premise (user's reframe):** the source of truth for "how the sheikh translates" is his
+**approved corpus**, not any hand-written spec. Built tooling to mine it, corrected the drafting
+conventions to match his real usage, then drafted the next untranslated surah with it.
+
+**Empirical findings (`scripts/analyze-approved-corpus.mjs` over 379 approved ayat, surahs 1–3):**
+- Confirmed locked: Allah 413 / Bondye 0; Senyè 63 / Seyè 1; French-only names (0 Arabic forms);
+  angels already French-ized (Gabriel/Michel 2:97–98); place-names Arabic (Maqam Ibrahim);
+  D2 apostrophe contractions (n'ap 45, k'ap 63… / 0 spaced), `p ap` 79 / `p'ap` 0; «guillemets» 174/174.
+- **Template was wrong on 3 terms** → corrected to his corpus: hell **Dife** (16 vs Lanfè 3),
+  salat **lapriyè** (10 vs 7), taqwa **lakrentif pou Allah** (18 vs pyete 8).
+- Opus drafts already land at **median 0.97** similarity to his approvals (66% verbatim) — the
+  pipeline works; the lever is lexicon + refs + settling new names.
+
+**Sheikh rulings (2026-07-14, via user):** new names French-ized (Noe, Job, Jonas, Aaron, Zacharie);
+**Jan Batis** for Yahya (avoids *jan* collision); **Imran** kept; **Muhammad** standard spelling;
+angels French-ized + place-names Arabic locked.
+
+**Built (all corpus-grounded, re-runnable):**
+- `scripts/build-glossary-from-corpus.mjs` → `scripts/data/glossary-canonical.json`; seeded 40 terms
+  into `glossary_terms` (`--seed --commit`; retired the divergent mock).
+- `scripts/lint-creole.mjs` — convention gate (Bondye, spaced contractions, Arabic names, French
+  spellings, spacing). 0 false positives on 293 approved ayat; caught real drift in Al-Imran drafts.
+- `scripts/build-draft-context.mjs` — per-ayah pack (Arabic + Hamidullah FR + Saheeh EN + glossary).
+- Prompt **v5** (`lib/ai/prompts.ts`) + `TEMPLATE_SURAH_DRAFT.md` §0/§2/§8 + `AI_PROMPTS.md`.
+- `normalize-approved.mjs`: folded the 2026-07-13 audit cleanup (Muhammad, Aaron, surah-1/2 typos)
+  and the new names; **applied to surahs 1–2** (append-only, audit-logged, idempotent re-run = 0).
+
+**Drafted An-Nisa (surah 4): all 176 ayat** — `scripts/data/translations/surah-004.part{A–I}.json`,
+each lint-clean before load, loaded as `ai_generated` (never current/approved). 25 verses flagged for
+the imam incl. 4:34 (qawwamun), 4:11–12/176 (fara'id), 4:157–159 (crucifixion), 4:171 (Trinity).
+Verified: `lint --surah 4` 0/0; `reconcile-current` 0 desynced.
+
+**Left for the imam:** review/approve An-Nisa; then `normalize-approved.mjs --surah 4 --commit`.
+Al-Imran drafts still carry pre-v5 name drift (Mouhammad/Yahya/Zakariya) — lint flags them; they'll
+normalize on approval.
+
+---
+
 ## 2026-07-12 — Normalized approved surahs 1–2 to locked conventions (D1/D2)
 
 Approved Baqarah predated the sheikh's 2026-06-28 locks and was inconsistent — both

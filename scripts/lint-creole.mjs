@@ -109,7 +109,16 @@ async function fromDb(surah, approvedOnly) {
     if (approvedOnly && seg.status !== "approved" && seg.status !== "final_locked") continue;
     const { data: tc } = await svc.from("translation_current")
       .select("current_text").eq("segment_id", seg.id).maybeSingle();
-    if (tc?.current_text) rows.push({ ref: `${surah}:${a.ayah_number}`, text: tc.current_text });
+    let text = tc?.current_text ?? null;
+    // Not yet promoted to current (e.g. a freshly-drafted surah): fall back to the
+    // latest ai_generated draft so the gate is usable before approval too.
+    if (!text) {
+      const { data: latest } = await svc.from("translation_versions")
+        .select("haitian_creole_text")
+        .eq("segment_id", seg.id).order("version_number", { ascending: false }).limit(1).maybeSingle();
+      text = latest?.haitian_creole_text ?? null;
+    }
+    if (text) rows.push({ ref: `${surah}:${a.ayah_number}`, text });
   }
   return rows;
 }
