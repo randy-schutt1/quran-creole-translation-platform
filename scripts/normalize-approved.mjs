@@ -59,10 +59,17 @@ const NAME_MAP = [
   // angels — FLAGGED below for sheikh review, applied tentatively
   [/\bJibril\b/g, "Gabriel"],
   [/\bMikal\b/g, "Michel"],
+  // Prophet name — user decision 2026-07-13: "Muhammad" is the standard
+  // spelling (unify the three variants Mouhammad / Muhammad / Mohammad).
+  [/\bMouhammad\b/g, "Muhammad"],
+  [/\bMohammad\b/g, "Muhammad"],
+  // Aaron — user decision 2026-07-13: keep the French form Haitians recognize;
+  // drop the Arabic-primary "Haroun (Aaron)" (2:248).
+  [/\bHaroun \(Aaron\)/g, "Aaron"],
 ];
 
 // Names left as-is on purpose (reported so the decision is visible):
-const KEPT_NAMES = ["Mouhammad", "Harout", "Marout", "Adam", "Abraham", "Ismayèl", "Ismael"];
+const KEPT_NAMES = ["Muhammad", "Harout", "Marout", "Adam", "Abraham", "Ismayèl", "Ismael"];
 // Tentative/flagged conversions the sheikh should eyeball:
 const FLAG_NAMES = [
   "Gabriel (was Jibril)", "Michel (was Mikal)", "Ismayèl (kept — confirm vs 'Ismaël')",
@@ -100,6 +107,7 @@ function deHyphenDeictic(t) {
     .replace(/([A-Za-zàèéòÀÈÉÒ])\s*=\s*a\b/g, "$1 a")          // stray "latè=a"
     .replace(/\bfi-n\b/g, "fin")                           // "fi-n kwè" is short "fini", not a clitic
     .replace(/\bvi-n\b/g, "vin")                           // "vi-n kwè" is short "vini", not a clitic
+    .replace(/\bli-n\b/g, "lin")                           // "nouvèl li-n yo" = crescent moons "lin" (2:189), NOT clitic "li n"
     .replace(/\blama-n\b/g, "⟦LAMAN⟧")                     // "lama-n" (manna) — garbled, shield + report
     .replace(/\bal-/g, "AL ")                              // shield al-* (restore after)
     .replace(/([A-Za-zàèéòù])-(an?|yo|nan|n|m|l|w)\b/g, "$1 $2")
@@ -109,7 +117,10 @@ function deHyphenDeictic(t) {
 // English curly quotes -> French «guillemets» (register rule; straight " left
 // alone — none in the corpus, and ambiguous open/close).
 function guillemets(t) {
-  return t.replace(/“/g, "«").replace(/”/g, "»");
+  return t.replace(/“/g, "«").replace(/”/g, "»")
+    // 2:55 — a stray straight ASCII open-quote (U+0022) before "O Moyiz"; its
+    // matching close is already a » guillemet, so only the opener is wrong.
+    .replace(/: "O Moyiz/g, ": «O Moyiz");
 }
 // Collapse redundant "X (X)" left after both halves of an "Arabic (French)"
 // name pair map to the same French word, e.g. "Mousa (Moïse)" -> "Moyiz (Moyiz)" -> "Moyiz".
@@ -131,6 +142,32 @@ const TYPO_MAP = [
   [/\bmange\b/g, "manje"],                 // French spelling (2:22)
   [/\bjetel\b/g, "jete l"],                // "yo te jetel" -> "jete l" (2:100)
   [/sa yo Pat['’] dakò/g, "sa yo pa t dakò"], // random capital + glued past-negative (2:113)
+  // ---- audit 2026-07-13: additional mechanical fixes (surah 1 & 2) ----
+  // French spellings -> Creole
+  [/\bchange\b/g, "chanje"],                  // 2:16, 2:41
+  [/\blien\b/g, "lyen"],                       // 2:27
+  // one-off typos
+  [/\bParidi\b/g, "Paradi"],                   // 2:36
+  [/\btitan\b/g, "ti tan"],                    // "yon titan" -> "yon ti tan" (2:36)
+  [/\bkonkont\b/g, "kont"],                    // "viv pou konkont" -> "pou kont" (2:255, Ayat al-Kursi)
+  [/\bokin\b/g, "okenn"],                      // 2:255
+  [/\bkòmadman\b/g, "kòmandman"],              // 2:83
+  [/Senye a di/g, "Senyè a di"],               // missing accent (2:126; clause grammar left for sheikh)
+  [/\bSeyè/g, "Senyè"],                        // Rabb term spelling (1:2)
+  [/\bn a jwenn\b/g, "n'a jwenn"],             // spaced proclitic future (2:135)
+  // stray mid-clause capitals (context-bearing — high-confidence only)
+  [/menm Jan ak/g, "menm jan ak"],             // 2:75
+  [/Men, Apre sa/g, "Men, apre sa"],           // 2:83
+  [/; Malgre sa/g, "; malgre sa"],             // 2:92
+  [/dwe Konnen se/g, "dwe konnen se"],         // 2:97
+  [/» MEN /g, "» Men "],                        // 2:120
+  // missing space before "(" (targeted — deliberately NOT the salat verse 2:3)
+  [/Mesaje a\(/g, "Mesaje a ("],               // 2:143
+  [/ba ou\(/g, "ba ou ("],                     // 2:252
+  [/jèn nan\(As-Siyâm\)/g, "jèn nan (As-Siyâm)"], // 2:187
+  [/tèt nou\(al /g, "tèt nou (al "],           // 2:187 (space only; "(al" content left for sheikh)
+  // missing space after ")" (2:255, Ayat al-Kursi)
+  [/\)e Pi Gran/g, ") e Pi Gran"],
   [/\(\s+(\S)/g, "($1"],   // "( Mizilman" -> "(Mizilman"
   [/(\S)\s+\)/g, "$1)"],   // mirror: "text )" -> "text)"
   [/ +([,;?!])/g, "$1"],   // "konnen ," -> "konnen,"
@@ -188,7 +225,7 @@ async function main() {
     console.log(`\n──── ${SURAH}:${ay.ayah_number} ────`);
     console.log(`OLD: ${before}`);
     console.log(`NEW: ${after}`);
-    writes.push({ segId: seg.id, ver: cur.version_number, after });
+    writes.push({ segId: seg.id, ver: cur.version_number, after, status: seg.status });
   }
 
   console.log(`\n========================================`);
@@ -223,7 +260,7 @@ async function main() {
     const { data: inserted, error: insErr } = await svc.from("translation_versions").insert({
       segment_id: w.segId, version_number: nextVer, source_type: "human_edit",
       haitian_creole_text: w.after, is_current: false,
-      change_reason: "Normalization to locked conventions (D1 French-only names, D2 apostrophe contractions, «guillemets», typo fixes) — sheikh decision 2026-06-28",
+      change_reason: "Normalization to locked conventions (D1 French-only names, D2 apostrophe contractions, «guillemets», typo fixes) — sheikh decision 2026-06-28; incl. 2026-07-13 audit cleanup (Muhammad spelling, Haroun→Aaron, French spellings, stray caps, paren spacing, one-off typos)",
     }).select("id").single();
     if (insErr || !inserted) { console.error(`  seg ${w.segId}  INSERT FAIL: ${insErr?.message}`); continue; }
 
@@ -238,7 +275,7 @@ async function main() {
     if (flagErr) { console.error(`  seg ${w.segId}  FLAG FAIL: ${flagErr.message}`); continue; }
 
     const { error: rpcErr } = await svc.rpc("set_current_translation_version", {
-      p_segment_id: w.segId, p_version_id: inserted.id, p_status: "approved", p_updated_by: null,
+      p_segment_id: w.segId, p_version_id: inserted.id, p_status: w.status, p_updated_by: null,
     });
     if (rpcErr) { console.error(`  seg ${w.segId}  RPC FAIL: ${rpcErr.message}`); continue; }
 
