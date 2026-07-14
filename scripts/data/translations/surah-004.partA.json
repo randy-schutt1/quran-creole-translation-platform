@@ -1,0 +1,146 @@
+{
+  "surah_number": 4,
+  "_note": "An-Nisa 1-20, Opus in-session draft (v5 locked conventions: French-only names + Muhammad, apostrophe D2, D3 angels/place-names, corpus lexicon Dife/lapriyè/lakrentif). Triangulated against Hamidullah (FR) + Saheeh (EN). ai_generated drafts only — imam reviews/approves. Legal surah: inheritance (fara'id) + marriage verses flagged.",
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "O lèzòm! Genyen lakrentif pou Senyè nou an, ki kreye nou apati yon sèl nanm, e ki kreye konjwen li apati li menm, e ki gaye anpil gason ak fanm ki soti nan de moun sa yo. E genyen lakrentif pou Allah, ke nou envoke youn lòt nan non Li, e respekte lyen fanmi (san) yo. Anverite, Allah toujou ap veye sou nou.",
+      "notes": "«al-arham» (matris/lyen fanmi): rann kòm devwa pou kenbe lyen fanmi yo, jan Hamidullah fè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "creole": "E bay òfelen yo byen yo; e pa ranplase [sa ki] move a ak [sa ki] bon an; e pa manje byen yo ansanm ak pa nou. Anverite, sa se yon gwo peche.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "E si nou pè ke nou p ap ka jis anvè òfelen [fi] yo, alò marye ak fanm ki fè nou plezi: de, twa, oswa kat. Men si nou pè ke nou p ap ka aji ak jistis, alò [marye ak] yon sèl, oswa ak sa men dwat nou posede (esklav yo). Sa a pi pre pou nou pa fè lenjistis.",
+      "notes": "Vèsè poligami. «ma malakat aymanukum» (sa men dwat nou posede) = esklav yo, nan kontèks istorik la. Imam an dwe verifye fòmilasyon an ak tafsir/fikh.",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "creole": "E bay fanm yo kado maryaj yo (Al-Mahr) ak bon kè. Men si volontèman yo ba nou yon pati ladan l, alò jwi l ak kè kontan e san pwoblèm.",
+      "notes": "«saduqat» = dò/kado maryaj obligatwa (Al-Mahr).",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "E pa renmèt moun ki pa gen bon konprann yo byen nou yo, ke Allah fè tounen yon mwayen pou nou kanpe nan lavi; men bay yo manje ak rad ladan l, e pale ak yo ak bon pawòl.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "E teste òfelen yo jiskaske yo rive nan laj maryaj. Lè sa a, si nou wè nan yo yon bon jijman, remèt yo byen yo. E pa manje l ak gaspiyaj e ak prese, anvan yo grandi. E nenpòt moun ki rich, se pou l absteni l [de pran anyen]; e nenpòt moun ki pòv, se pou l manje ladan l dapre sa ki kòrèk. E lè nou remèt yo byen yo, mande temwen sou yo. E Allah sifi kòm Kontab.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Pou gason yo genyen yon pòsyon nan sa paran yo ak fanmi pwòch yo kite, e pou fanm yo genyen yon pòsyon nan sa paran yo ak fanmi pwòch yo kite, kit se piti kit se anpil: yon pòsyon ki fikse [pa Allah].",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "E lè fanmi pwòch yo, òfelen yo, ak moun ki nan bezwen yo prezan nan pataj eritaj la, ba yo yon bagay ladan l, e pale ak yo ak bon pawòl.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "E se pou moun yo krenn — menm jan yo ta krenn si se te pwòp pitit fèb yo menm yo t'ap kite dèyè. Konsa, se pou yo genyen lakrentif pou Allah, e se pou yo di pawòl ki jis.",
+      "notes": "",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Anverite, moun k'ap manje byen òfelen yo ak enjistis, se dife sèlman y'ap manje nan vant yo. E byento y'ap boule nan yon flanm dife (Dife).",
+      "notes": "«nar» / «sa'ir» = Dife (Lanfè).",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Allah enstwi nou konsènan pitit nou yo: pou gason an, [yon pati] egal ak pa de fi. Men si se fi sèlman, de oswa plis, pou yo gen de tyè nan sa [defen an] kite. E si se yon sèl fi, pou li mwatye a. E pou paran defen an, chak nan yo genyen yon sizyèm nan sa li kite, si li te gen pitit. Men si li pa t gen pitit e se paran l yo ki eritye l, alò pou manman l yon tyè. E si li te gen frè ak sè, alò pou manman l yon sizyèm — sa fèt apre nenpòt testaman li te kite oswa dèt [ki dwe peye]. Paran nou yo ak pitit nou yo — nou pa konnen kilès nan yo ki pi itil pou nou. [Pòsyon sa yo se] yon obligasyon ki soti nan Allah. Anverite, Allah toujou Konnen, Saj.",
+      "notes": "Vèsè eritaj (fara'id) — fraksyon presi (mwatye, de tyè, yon tyè, yon sizyèm). Imam an dwe verifye chak pòsyon ak terminoloji legal la ak tafsir/fikh.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 12,
+      "creole": "E pou nou menm [mari yo], mwatye nan sa madanm nou yo kite, si yo pa gen pitit. Men si yo gen pitit, alò pou nou yon ka nan sa yo kite — apre nenpòt testaman yo te kite oswa dèt. E pou yo menm [madanm yo], yon ka nan sa nou kite, si nou pa gen pitit. Men si nou gen pitit, alò pou yo yon wityèm nan sa nou kite — apre nenpòt testaman nou te kite oswa dèt. E si yon gason oswa yon fanm ki pa gen ni paran ni pitit (kalala) vin eritye, men li gen yon frè oswa yon sè, alò pou chak nan yo yon sizyèm. Men si yo plis pase sa, alò yo pataje yon tyè — apre nenpòt testaman ki te kite oswa dèt, san fè tò ak pesòn. [Sa se] yon enjonksyon ki soti nan Allah. E Allah Konnen, Pasyan.",
+      "notes": "Vèsè eritaj (fara'id) — «kalala» = moun ki mouri san paran dirèk ni pitit. Imam an dwe verifye fraksyon yo ak sans «kalala» a ak tafsir/fikh.",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Sa yo se limit Allah yo. E nenpòt moun ki obeyi Allah ak Mesaje Li, L'ap fè l antre nan Jaden kote rivyè ap koule anba yo, pou yo rete la pou toutan. E se sa ki gran siksè a.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "E nenpòt moun ki dezobeyi Allah ak Mesaje Li, e ki depase limit Li yo, L'ap fè l antre nan yon Dife pou l rete la pou toutan; e l'ap gen yon chatiman ki imilyan.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "E sa yo ki komèt endesans (adiltè) pami fanm nou yo — fè kat temwen pami nou temwaye kont yo. Si yo temwaye, alò kenbe fanm sa yo nan kay yo jiskaske lanmò pran yo, oswa jiskaske Allah ba yo yon lòt chemen.",
+      "notes": "Premye règ sou «fahisha» (endesans/zina) anvan règ final la (hadd). Imam an dwe eksplike kontèks abwogasyon an.",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 16,
+      "creole": "E de moun pami nou ki komèt li — pini yo toude. Men si yo repanti e yo korije tèt yo, alò kite yo an repo. Anverite, Allah toujou Aksepte repantans, Ki Gen Mizèrikòd.",
+      "notes": "Menm kontèks ak vèsè 15 (règ bonè sou zina, anvan hadd la).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Repantans Allah aksepte a se sèlman pou moun ki fè mal nan inyorans epi ki repanti touswit apre. Se moun sa yo Allah ap padonnen. E Allah toujou Konnen, Saj.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "E repantans pa [aksepte] pou moun k'ap kontinye fè move zak jiskaske, lè lanmò rive sou youn nan yo, li di: «Anverite, mwen repanti kounye a»; ni pou moun k'ap mouri antan yo se moun ki pa kwè (kafir). Se pou moun sa yo Nou prepare yon chatiman douloure.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "O nou menm ki kwè! Li pa lisit pou nou eritye fanm yo kont volonte yo. E pa anpeche yo [remarye] pou nou ka pran yon pati nan sa nou te ba yo, sof si yo komèt yon endesans klè (adiltè). E viv ak yo ak jantiyès. Paske si nou gen degou pou yo — petèt nou gen degou pou yon bagay pandan Allah mete anpil byen ladan l.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "E si nou vle ranplase yon madanm nan plas yon lòt, e nou te bay youn nan yo yon gwo kantite [lò], pa reprann anyen ladan l. Èske nou ta reprann li ak kalomni e peche evidan?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    }
+  ]
+}
