@@ -1,0 +1,146 @@
+{
+  "surah_number": 4,
+  "_note": "An-Nisa 101-120, Opus in-session draft (v5). Triangulated FR (Hamidullah) + EN (Saheeh). ai_generated only. Flag: 4:101-103 salat al-khawf (shortening/battle prayer).",
+  "ayahs": [
+    {
+      "ayah_number": 101,
+      "creole": "E lè n'ap vwayaje sou tè a, pa gen okenn peche sou nou pou nou rakousi lapriyè (As-Salat) a, si nou pè pou moun ki pa kwè yo ta atake nou. Anverite, moun ki pa kwè yo se yon ènmi klè pou nou.",
+      "notes": "Rakousi lapriyè (qasr) nan vwayaj. Imam an dwe presize kondisyon fikh yo.",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 102,
+      "creole": "E lè ou nan mitan yo, [O Muhammad], epi w'ap dirije yo nan lapriyè (As-Salat) a, se pou yon gwoup nan yo kanpe [nan lapriyè] avè ou, e se pou yo kenbe zam yo. E lè yo fin fè pwostèsyon (sujud), se pou yo pase dèyè nou, e se pou lòt gwoup ki poko priye a vin priye avè ou, antan y'ap pran prekosyon ak zam yo. Moun ki pa kwè yo ta renmen pou nou neglije zam nou ak zafè nou pou yo ta ka tonbe sou nou nan yon sèl atak. Men pa gen okenn peche sou nou, si lapli ap deranje nou oswa nou malad, pou nou depoze zam nou; men pran prekosyon nou. Anverite, Allah prepare pou moun ki pa kwè yo yon chatiman imilyan.",
+      "notes": "Lapriyè laperèz (salat al-khawf) — pwosedi presi nan batay. Imam an dwe verifye detay fikh la.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 103,
+      "creole": "E lè nou fin fè lapriyè (As-Salat) a, sonje Allah — kanpe, chita, oswa kouche sou kote nou. Answit, lè nou an sekirite, fè lapriyè a ankò [nòmalman]. Anverite, lapriyè se yon preskripsyon pou kwayan yo nan lè ki fikse yo.",
+      "notes": "",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 104,
+      "creole": "E pa febli nan pouswit ènmi an. Si n'ap soufri, yo menm tou y'ap soufri jan nou soufri; men nou espere nan men Allah sa yo pa espere. E Allah toujou Konnen, Saj.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 105,
+      "creole": "Anverite, Nou fè desann sou ou Liv la ak verite, pou ou ka jije ant moun yo dapre sa Allah montre ou. E pa vin yon avoka pou moun trèt yo.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 106,
+      "creole": "E mande Allah padon. Anverite, Allah toujou Padonnen, Ki Gen Mizèrikòd.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 107,
+      "creole": "E pa diskite an favè moun k'ap trayi tèt yo. Anverite, Allah pa renmen moun ki abitye nan trayizon e nan peche.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 108,
+      "creole": "Y'ap chache kache de moun, men yo pa ka kache de Allah, pandan Li avèk yo lè y'ap pase nwit lan ap fè plan pawòl ke Li pa aksepte. E Allah anglobe nan konesans Li tout sa y'ap fè.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 109,
+      "creole": "Men gade nou! Se nou menm k'ap diskite an favè yo nan lavi sa a — men kilès k'ap diskite ak Allah pou yo nan Jou Rezirèksyon an? Oswa kilès k'ap vin defansè yo?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 110,
+      "creole": "E nenpòt moun ki fè yon mal oswa ki fè tèt li tò, epi answit ki mande Allah padon, l'ap jwenn Allah Padonnen, Ki Gen Mizèrikòd.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 111,
+      "creole": "E nenpòt moun ki fè yon peche, se kont tèt li sèlman li fè l. E Allah toujou Konnen, Saj.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 112,
+      "creole": "E nenpòt moun ki fè yon fot oswa yon peche epi answit ki voye l sou yon inosan, li pran sou li yon kalomni ak yon peche evidan.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 113,
+      "creole": "E si se pa t gras Allah sou ou ak mizèrikòd Li, yon gwoup nan yo t'ap deside egare ou. Men yo pa egare pèsòn sof tèt yo, e yo p ap ka fè ou okenn tò. E Allah fè desann sou ou Liv la ak sajès la, e Li anseye ou sa ou pa t konnen. E gras Allah sou ou toujou gran.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 114,
+      "creole": "Pa gen anyen ki bon nan anpil nan konvèsasyon sekrè yo, sof pou moun ki bay lòd pou charite, oswa pou byen, oswa pou rekonsilyasyon ant moun. E nenpòt moun ki fè sa antan l'ap chache agreman Allah — byento N'ap ba li yon gwo rekonpans.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 115,
+      "creole": "E nenpòt moun ki fè opozisyon ak Mesaje a apre bon chemen an fin klè pou li, e ki swiv yon lòt chemen pase chemen kwayan yo — N'ap kite l ale kote li vire a, e N'ap jete l nan Dife (Jahannam). E ala move destinasyon!",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 116,
+      "creole": "Anverite, Allah pa padonnen pou yo asosye lòt bagay avè L (shirk), men Li padonnen sa ki mwens pase sa pou nenpòt moun Li vle. E nenpòt moun ki asosye lòt bagay ak Allah, anverite li egare byen lwen.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 117,
+      "creole": "Se sèlman fo divinite fi yo yo envoke apa de Li, e se sèlman yon dyab rebèl yo envoke,",
+      "notes": "«inath» = divinite fi/idòl yo Arab payen yo te adore. Imam an ka vle yon nòt.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 118,
+      "creole": "ke Allah modi. E li te di: «Anverite, m'ap sezi yon pati fikse nan sèvitè Ou yo,",
+      "notes": "",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 119,
+      "creole": "e anverite, m'ap egare yo, e m'ap ba yo fo espwa, e m'ap kòmande yo pou yo fann zòrèy bèt yo, e m'ap kòmande yo pou yo chanje kreyasyon Allah». E nenpòt moun ki pran dyab la (Satan) kòm alye olye de Allah, anverite li sibi yon pèt evidan.",
+      "notes": "«chanje kreyasyon Allah» gen entèpretasyon nan tafsir (mitilasyon, chanjman nan lanati kreye a). Imam an ka vle presize.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 120,
+      "creole": "l'ap fè yo pwomès e l'ap ba yo fo espwa. E dyab la (Satan) pa fè yo pwomès sof desepsyon.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    }
+  ]
+}
