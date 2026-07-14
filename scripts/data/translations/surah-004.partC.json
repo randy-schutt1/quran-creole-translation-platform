@@ -1,0 +1,146 @@
+{
+  "surah_number": 4,
+  "_note": "An-Nisa 41-60, Opus in-session draft (v5). Triangulated FR (Hamidullah) + EN (Saheeh). ai_generated only. Flags: 4:43 tayammum/purity, 4:46 Ra'ina, 4:51/4:60 jibt-taghut, 4:59 ulu al-amr.",
+  "ayahs": [
+    {
+      "ayah_number": 41,
+      "creole": "Alò, kijan [sa pral ye] lè Nou fè vini yon temwen soti nan chak nasyon, e Nou fè ou vini, [O Muhammad], kòm yon temwen kont moun sa yo?",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 42,
+      "creole": "Jou sa a, moun ki pa t kwè yo e ki te dezobeyi Mesaje a, y'ap swete pou tè a te kouvri yo nèt. E yo p ap ka kache okenn pawòl devan Allah.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 43,
+      "creole": "O nou menm ki kwè! Pa pwoche bò lapriyè (As-Salat) pandan nou sou (bwè), jiskaske nou konprann sa n'ap di; ni [pa pwoche] antan nou nan eta enpite (janaba), sof si n'ap sèlman travèse [kote lapriyè a], jiskaske nou fin benyen [tout kò a]. E si nou malad, oswa nou an vwayaj, oswa youn nan nou soti kote li fè bezwen l, oswa nou te an kontak ak fanm (relasyon seksyèl), e nou pa jwenn dlo, alò chache yon tè pwòp epi pase l sou figi nou ak men nou (tayammum). Anverite, Allah toujou Endiljan, Padonnen.",
+      "notes": "Vèsè règ pirifikasyon (wudu/ghusl/tayammum). «lamastum an-nisa» konprann kòm relasyon seksyèl (Saheeh); gen deba fikh (Hanafi/Shafi'i) sou si sèl touche kase wudu. Imam an dwe presize.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 44,
+      "creole": "Èske ou pa wè moun ki te resevwa yon pati nan Liv la — y'ap achte egareman e yo vle pou nou pèdi bon chemen an?",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "creole": "E Allah konnen pi byen ènmi nou yo. E Allah sifi kòm pwotektè, e Allah sifi kòm sekourè.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 46,
+      "creole": "Pami Jwif yo, gen moun k'ap defòme mo yo soti nan plas [sans] yo, e yo di: «Nou tande, e nou dezobeyi», e «Tande, ou menm ki pa ka tande», e «Ra'ina» — antan y'ap tòde lang yo e y'ap atake relijyon an. E si yo te di: «Nou tande e nou obeyi», e «Tande», e «Gade nou [pou nou konprann]», sa t'ap pi bon pou yo e pi dwat. Men Allah modi yo akoz enkredilite yo, konsa yo pa kwè, sof yon ti kras.",
+      "notes": "«Ra'ina» — menm jwè mo ak 2:104 (yo tòde l pou l vin yon jouman). Imam an ka mete menm nòt la.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 47,
+      "creole": "O nou menm ki te resevwa Liv la! Kwè nan sa Nou fè desann nan, ki konfime sa nou deja genyen an, anvan Nou efase kèk figi e Nou vire yo nan direksyon do yo, oswa Nou modi yo jan Nou te modi moun ki te vyole Saba (jou repo a) yo. E lòd Allah toujou akonpli.",
+      "notes": "«ashab as-sabt» = moun ki te vyole Saba a — menm referans ak 2:65.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 48,
+      "creole": "Anverite, Allah pa padonnen pou yo asosye lòt bagay avè L (shirk), men Li padonnen sa ki mwens pase sa pou nenpòt moun Li vle. E nenpòt moun ki asosye lòt bagay ak Allah, anverite li envante yon gwo peche.",
+      "notes": "Prensip fondamantal: shirk se sèl peche ki pa padonnen si moun nan mouri san repanti. Imam an ka vle yon nòt.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 49,
+      "creole": "Èske ou pa wè moun k'ap deklare tèt yo pi (san peche)? Okontrè, se Allah ki pirifye nenpòt moun Li vle, e yo p ap sibi okenn lenjistis, menm valè yon ti fil [nan grenn dat].",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 50,
+      "creole": "Gade kijan y'ap envante manti sou Allah. E sa sifi kòm yon peche evidan.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 51,
+      "creole": "Èske ou pa wè moun ki te resevwa yon pati nan Liv la — yo kwè nan sipèstisyon (jibt) ak nan fo divinite (taghut), e yo di sou moun ki pa kwè yo: «Moun sa yo pi byen gide pase moun ki kwè yo»?",
+      "notes": "«jibt» = sipèstisyon/majik; «taghut» = tout sa yo adore oswa swiv apa de Allah (fo divinite, tiran). Imam an dwe konfime glòs la.",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 52,
+      "creole": "Se moun sa yo Allah modi; e nenpòt moun Allah modi, ou p ap janm jwenn yon sekourè pou li.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 53,
+      "creole": "Oswa èske yo gen yon pati nan wayòm nan? Si se te konsa, yo pa t'ap bay moun anyen, menm valè yon ti pwen sou yon grenn dat.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 54,
+      "creole": "Oswa èske yo anvye moun pou sa Allah ba yo nan gras Li? Men Nou te deja bay fanmi Abraham Liv la ak sajès la, e Nou te ba yo yon gwo wayòm.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 55,
+      "creole": "Konsa, pami yo gen moun ki kwè nan li, e pami yo gen moun ki detounen de li. E Dife a (Jahannam) sifi kòm yon flanm dife [pou boule].",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 56,
+      "creole": "Anverite, moun ki pa kwè nan siy Nou yo — byento N'ap jete yo nan yon dife. Chak fwa po yo fin boule, N'ap ranplase yo ak lòt po pou yo ka goute chatiman an. Anverite, Allah toujou Pwisan, Saj.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 57,
+      "creole": "E moun ki kwè yo e ki fè bon zèv — byento N'ap fè yo antre nan Jaden kote rivyè ap koule anba yo, pou yo rete la pou toutan. La, y'ap gen konjwen ki pirifye, e N'ap fè yo antre anba yon lonbraj byen fre.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 58,
+      "creole": "Anverite, Allah kòmande nou pou nou remèt depo yo (sa yo konfye nou) bay moun ki gen dwa sou yo, e lè n'ap jije ant moun, pou nou jije ak jistis. Ala yon bèl bagay Allah konseye nou! Anverite, Allah toujou Tande, Wè tout bagay.",
+      "notes": "",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 59,
+      "creole": "O nou menm ki kwè! Obeyi Allah, e obeyi Mesaje a, ak moun ki gen otorite pami nou yo. Answit, si nou nan yon dispit sou yon bagay, remèt li bay Allah ak Mesaje a, si nou kwè nan Allah ak nan Dènye Jou a. Sa pi bon e pi bon nan rezilta.",
+      "notes": "«ulu al-amr» = moun ki gen otorite/responsablite pami kwayan yo. Vèsè enpòtan sou otorite.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 60,
+      "creole": "Èske ou pa wè moun k'ap pretann yo kwè nan sa Nou fè desann sou ou an, ak nan sa ki te desann anvan ou, [men] yo vle pran fo divinite a (taghut) kòm jij, pandan yo te resevwa lòd pou yo rejte l? E dyab la (Satan) vle egare yo byen lwen.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    }
+  ]
+}

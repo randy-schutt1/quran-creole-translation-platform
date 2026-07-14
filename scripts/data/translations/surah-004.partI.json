@@ -1,0 +1,118 @@
+{
+  "surah_number": 4,
+  "_note": "An-Nisa 161-176, Opus in-session draft (v5). Triangulated FR (Hamidullah) + EN (Saheeh). ai_generated only. 4:163 prophet list (first use of Noe/Job/Jonas/Aaron); 4:164 Allah spoke to Moyiz; MAJOR flag 4:171 Trinity refutation; 4:176 kalala inheritance.",
+  "ayahs": [
+    {
+      "ayah_number": 161,
+      "creole": "e akoz yo pran enterè (riba), pandan yo te entèdi de li, e yo manje byen moun ak mwayen ki pa jis. E Nou prepare pou moun ki pa kwè pami yo yon chatiman douloure.",
+      "notes": "«riba» = enterè/izi — entèdi. Menm prensip ak 2:275-278.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 162,
+      "creole": "Men moun ki byen anrasinen nan konesans pami yo, ak kwayan yo, yo kwè nan sa ki desann sou ou, ak nan sa ki te desann anvan ou. E [espesyalman] moun ki fè lapriyè (As-Salat) yo, ak moun ki bay zakat yo, ak moun ki kwè nan Allah ak nan Dènye Jou a — se moun sa yo N'ap bay yon gwo rekonpans.",
+      "notes": "",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 163,
+      "creole": "Anverite, Nou fè ou yon revelasyon jan Nou te fè Noe ak pwofèt yo ki te vin apre l. E Nou te fè revelasyon a Abraham, Ismayèl, Izarak, Jakòb, ak asbat yo (branch desandan yo), ak Jezi, Job, Jonas, Aaron, ak Salomon; e Nou te bay David Psòm yo (Az-Zabur).",
+      "notes": "Lis pwofèt yo (non fransè yo dapre konvansyon D1): Noe, Abraham, Ismayèl, Izarak, Jakòb, Jezi, Job, Jonas, Aaron, Salomon, David. «al-asbat» = branch/tribi desandan Jakòb yo. «Az-Zabur» = Psòm David yo.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 164,
+      "creole": "E [Nou te voye] Mesaje ke Nou te deja rakonte istwa yo ba ou anvan, ak Mesaje ke Nou pa t rakonte ba ou. E Allah te pale ak Moyiz dirèkteman.",
+      "notes": "«wa kallama Allahu Musa taklima» = Allah pale ak Moyiz dirèkteman (atribi pawòl divin). Imam an ka vle yon nòt.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 165,
+      "creole": "Mesaje ki pote bòn nouvèl e ki avèti, pou moun pa gen okenn agiman kont Allah apre [vini] Mesaje yo. E Allah toujou Pwisan, Saj.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 166,
+      "creole": "Men Allah temwaye sou sa Li fè desann vè ou; Li fè l desann ak konesans Li. E zanj yo temwaye tou. E Allah sifi kòm temwen.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 167,
+      "creole": "Anverite, moun ki pa kwè e ki bloke [moun] soti nan chemen Allah, yo egare byen lwen.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 168,
+      "creole": "Anverite, moun ki pa kwè e ki fè lenjistis — Allah p ap janm padonnen yo, ni Li p ap gide yo sou yon chemen,",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 169,
+      "creole": "sof chemen Dife a (Jahannam), kote y'ap rete pou toutan. E sa, pou Allah, se fasil.",
+      "notes": "",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 170,
+      "creole": "O lèzòm! Mesaje a deja vin jwenn nou ak verite ki soti nan Senyè nou an. Konsa, kwè; sa pi bon pou nou. Men si nou pa kwè — alò anverite se pou Allah tou sa ki nan syèl yo ak sou tè a. E Allah toujou Konnen, Saj.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 171,
+      "creole": "O Moun Liv la (Kretyen yo)! Pa depase limit nan relijyon nou, e pa di sou Allah sof verite. Mesi a, Jezi pitit Mari a, se sèlman yon Mesaje Allah, ak Pawòl Li ke Li te voye bay Mari, ak yon souf (lespri) ki soti nan Li. Konsa, kwè nan Allah ak nan Mesaje Li yo. E pa di: «Twa». Sispann — sa pi bon pou nou. Anverite, Allah se yon sèl Dye. Glwa a Li! Li twò wo pou Li ta gen yon pitit. Se pou Li tou sa ki nan syèl yo ak tou sa ki sou tè a. E Allah sifi kòm Pwotektè.",
+      "notes": "VÈSÈ DOKTRINAL MAJÈ: refitasyon Trinite a ak divinite/filyasyon Jezi. «kalimatuhu» (Pawòl Li) = Jezi kreye pa lòd Allah «Sois»; «ruhun minhu» (yon souf/lespri ki soti nan Li) = kreye pa Li, PA yon pati nan esans Li. «Pa di 'Twa'». Imam an DWE fòmile fòmilasyon egzak la ak swen — se yon diferans fondamantal ak Krisyanis.",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 172,
+      "creole": "Mesi a p ap janm wont pou l ta yon sèvitè Allah, ni zanj ki pwòch [de Li] yo. E nenpòt moun ki wont pou adore L e ki plen ògèy — L'ap rasanble yo tout vè Li menm.",
+      "notes": "Kontinye 4:171: Jezi (Isa) menm pa wont pou l sèvitè Allah — li pa yon dye. Imam an ka kadre l ak 4:171.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 173,
+      "creole": "Konsa, pou moun ki kwè yo e ki fè bon zèv, L'ap bay yo rekonpans yo an antye e L'ap ogmante yo nan gras Li. Men pou moun ki te wont e ki te plen ògèy, L'ap pini yo ak yon chatiman douloure. E yo p ap jwenn, apa de Allah, ni pwotektè ni sekourè.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 174,
+      "creole": "O lèzòm! Anverite, yon prèv konklizif deja vin jwenn nou soti nan Senyè nou an. E Nou fè desann vè nou yon limyè klè (Kor'an an).",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 175,
+      "creole": "Konsa, moun ki kwè nan Allah e ki kenbe fèm ak Li — L'ap fè yo antre nan yon mizèrikòd ki soti nan Li, ak nan yon gras, e L'ap gide yo vè Li menm sou yon chemen dwat.",
+      "notes": "",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 176,
+      "creole": "Yo mande ou yon desizyon. Di: «Allah ban nou desizyon sou moun ki mouri san paran dirèk ni pitit (kalala): si yon nonm mouri san pitit men li gen yon sè, alò pou sè a mwatye nan sa li kite. E li menm [frè a] eritye de sè a si li mouri san pitit. Men si gen de sè [oswa plis], alò pou yo de tyè nan sa li kite. E si gen frè ak sè ansanm, alò pou gason an yon pati egal ak pa de fi». Allah klarifye pou nou pou nou pa egare. E Allah Konnen tout bagay.",
+      "notes": "Dènye vèsè sourat la — eritaj «kalala» (moun san paran dirèk ni pitit). Imam an dwe verifye fraksyon yo (mwatye, de tyè) ak terminoloji legal la.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    }
+  ]
+}
