@@ -31,35 +31,39 @@ type NavItem = {
   labelKey: string;
   icon: React.ComponentType<{ className?: string }>;
   adminOnly?: boolean;
+  /** Hidden from read-only viewers — the page's purpose is a write/edit/generate action. */
+  writeOnly?: boolean;
 };
 
 const items: NavItem[] = [
   { href: "/dashboard", labelKey: "nav.dashboard", icon: LayoutDashboard },
   { href: "/read", labelKey: "nav.read", icon: BookText },
-  { href: "/import", labelKey: "nav.import", icon: Upload },
+  { href: "/import", labelKey: "nav.import", icon: Upload, writeOnly: true },
   { href: "/surahs", labelKey: "nav.surahs", icon: BookOpen },
-  { href: "/review-queue", labelKey: "nav.reviewQueue", icon: ListChecks },
-  { href: "/intros", labelKey: "nav.introEditor", icon: ScrollText },
-  { href: "/sections", labelKey: "nav.sectionEditor", icon: ListTree },
-  { href: "/ai-drafts", labelKey: "nav.aiDrafts", icon: Sparkles },
+  { href: "/review-queue", labelKey: "nav.reviewQueue", icon: ListChecks, writeOnly: true },
+  { href: "/intros", labelKey: "nav.introEditor", icon: ScrollText, writeOnly: true },
+  { href: "/sections", labelKey: "nav.sectionEditor", icon: ListTree, writeOnly: true },
+  { href: "/ai-drafts", labelKey: "nav.aiDrafts", icon: Sparkles, writeOnly: true },
   { href: "/approved", labelKey: "nav.approved", icon: CheckCircle2 },
   { href: "/glossary", labelKey: "nav.glossary", icon: BookMarked },
   { href: "/discussion-notes", labelKey: "nav.discussion", icon: MessagesSquare },
-  { href: "/calendar", labelKey: "nav.calendar", icon: CalendarDays },
+  { href: "/calendar", labelKey: "nav.calendar", icon: CalendarDays, writeOnly: true },
   { href: "/version-history", labelKey: "nav.versionHistory", icon: History },
-  { href: "/book", labelKey: "nav.book", icon: BookCopy },
-  { href: "/exports", labelKey: "nav.exports", icon: Download },
+  { href: "/book", labelKey: "nav.book", icon: BookCopy, writeOnly: true },
+  { href: "/exports", labelKey: "nav.exports", icon: Download, writeOnly: true },
   { href: "/admin", labelKey: "nav.admin", icon: Settings, adminOnly: true },
 ];
 
 export function Sidebar({
   isAdmin = false,
+  canWrite = true,
   collapsed = false,
   mobileOpen = false,
   onCloseMobile,
   onToggleCollapse,
 }: {
   isAdmin?: boolean;
+  canWrite?: boolean;
   collapsed?: boolean;
   mobileOpen?: boolean;
   onCloseMobile?: () => void;
@@ -67,7 +71,9 @@ export function Sidebar({
 }) {
   const pathname = usePathname();
   const t = useT();
-  const visibleItems = items.filter((i) => !i.adminOnly || isAdmin);
+  const visibleItems = items.filter(
+    (i) => (!i.adminOnly || isAdmin) && (!i.writeOnly || canWrite),
+  );
 
   return (
     <>

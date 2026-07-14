@@ -13,12 +13,14 @@ const COLLAPSE_KEY = "qctp_sidebar_collapsed";
 export function AppShellClient({
   actorLabel,
   isAdmin,
+  canWrite = true,
   initialLocale,
   initialReferences,
   children,
 }: {
   actorLabel: string | null;
   isAdmin: boolean;
+  canWrite?: boolean;
   initialLocale?: Locale;
   initialReferences?: { fr: boolean; en: boolean };
   children: React.ReactNode;
@@ -60,6 +62,7 @@ export function AppShellClient({
       <div className="flex min-h-screen">
         <Sidebar
           isAdmin={isAdmin}
+          canWrite={canWrite}
           collapsed={collapsed}
           mobileOpen={mobileOpen}
           onCloseMobile={() => setMobileOpen(false)}
@@ -69,6 +72,7 @@ export function AppShellClient({
           <TopHeader
             actorLabel={actorLabel}
             isAdmin={isAdmin}
+            canWrite={canWrite}
             onOpenMenu={() => setMobileOpen(true)}
           />
           <main className="flex-1 p-4 sm:p-6">{children}</main>
