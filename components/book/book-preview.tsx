@@ -1,6 +1,7 @@
 "use client";
 
 import { memo, useMemo, useState } from "react";
+import { Languages } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { JUZ_NAMES } from "@/lib/book/juz";
 import {
@@ -256,10 +257,58 @@ const SurahBlock = memo(function SurahBlock({
 });
 
 // ---------------------------------------------------------------------------
+// Arabic toggle — a toolbar pill that sits beside the EN/FR reference toggles.
+//
+// Unlike the reference toggles (screen-only aids from ReferenceProvider that are
+// never exported), this drives config.includeArabic — the same setting as the
+// Settings tab — so it controls the Arabic Qur'an text in BOTH the preview and
+// the PDF/DOCX exports. Styled to match the reference pills so all three
+// languages read as one row.
+// ---------------------------------------------------------------------------
+
+function ArabicToggle({
+  checked,
+  onChange,
+  className,
+}: {
+  checked: boolean;
+  onChange: (v: boolean) => void;
+  className?: string;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={() => onChange(!checked)}
+      aria-pressed={checked}
+      title="Show the Arabic Qur'an text (included in PDF / DOCX exports)"
+      className={cn(
+        "inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-[12px] font-medium transition-colors",
+        checked
+          ? "border-haiti-blue bg-haiti-blue text-white"
+          : "border-line bg-white text-muted hover:text-ink",
+        className,
+      )}
+    >
+      <Languages className="h-3.5 w-3.5" />
+      <span lang="ar">العربية</span>
+    </button>
+  );
+}
+
+// ---------------------------------------------------------------------------
 // Full preview
 // ---------------------------------------------------------------------------
 
-export function BookPreview({ config, content }: { config: BookConfig; content: BookContent }) {
+export function BookPreview({
+  config,
+  content,
+  onToggleArabic,
+}: {
+  config: BookConfig;
+  content: BookContent;
+  /** Flip config.includeArabic from the preview toolbar. Omit to hide the pill. */
+  onToggleArabic?: (v: boolean) => void;
+}) {
   const [scope, setScope] = useState<PreviewScope>("cover");
 
   const sections = useMemo(() => buildSections(content, config), [content, config]);
@@ -299,7 +348,12 @@ export function BookPreview({ config, content }: { config: BookConfig; content: 
       {/* Preview toolbar */}
       <div className="flex flex-wrap items-center gap-2 border-b border-line bg-white/60 px-4 py-2.5">
         <span className="text-[12px] font-semibold uppercase tracking-wider text-muted">Preview</span>
-        <ReferenceToggles className="ml-auto" />
+        <div className="ml-auto inline-flex items-center gap-1.5">
+          {onToggleArabic ? (
+            <ArabicToggle checked={config.includeArabic} onChange={onToggleArabic} />
+          ) : null}
+          <ReferenceToggles />
+        </div>
         <select
           value={scope}
           onChange={(e) => setScope(e.target.value as PreviewScope)}
