@@ -233,3 +233,35 @@ discussion note ✅ (POST 200); `/admin` → redirect to `/dashboard` ✅; direc
 test errors only), `lint` clean, `test` 5/5.
 
 **Deploy:** `VOLUNTEER_PASSWORD` must be set in the Vercel Production env for the live site to accept it.
+
+---
+
+## 2026-07-15 — Reader annotations (comments + colored highlights) — LIVE
+
+Feature: on /read/surah/[n], volunteers (and reviewers) can select a word/phrase
+→ pick 1 of 5 highlight colors (yellow/pink/blue/green/red) → attach a comment;
+or add a whole-ayah comment. Word-style highlight + margin comment.
+
+- Table: `quran_ht.ayah_annotations` (migration `0009_ayah_annotations.sql`).
+  **Applied to prod DB via Supabase SQL editor on 2026-07-15.** Note: the SQL
+  editor's search_path is `public`, so `auth_has_role` MUST be schema-qualified
+  as `quran_ht.auth_has_role` in the RLS policies (fixed in the migration).
+- Read: `lib/db/annotations.ts` (degrades to empty if table absent).
+- Write: `lib/actions/annotations.ts` — createAnnotation allows role
+  `commenter`; resolve/delete are reviewer/admin only. Nothing mutates the
+  translation.
+- UI: `components/shared/annotatable-ayah.tsx` (+ `lib/annotations/highlight.ts`
+  pure segmenter). `quran-reader.tsx` renders it when `annotationsEnabled`.
+  Reading page passes annotations + `canModerate = hasRole(admin,reviewer)`.
+  The whole-ayah "Review" jump to the workbench is now an explicit link shown
+  to moderators only (was previously the entire ayah being a link, which
+  blocked text selection).
+
+**Verified LIVE (prod) end-to-end:** volunteer created a yellow highlight on
+"lwanj" (1:2) + comment → persisted (offsets 5–10, correct author) → rendered
+inline + survived reload → volunteer sees no mod controls. Moderator (admin,
+local against same DB): saw comment + Resolve/Delete/Review → Resolve toggled
+status → Delete removed row (DB confirmed 0 rows). typecheck/lint clean.
+
+**Possible follow-up:** a single `/feedback` page listing all annotations across
+surahs (data layer `getAllAnnotations` already exists).
