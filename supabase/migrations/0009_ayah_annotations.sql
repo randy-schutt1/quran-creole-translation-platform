@@ -60,12 +60,14 @@ create trigger trg_ayah_annotations_updated_at
 -- path. Volunteers/commenters may read + create; reviewers/admins may resolve.
 alter table quran_ht.ayah_annotations enable row level security;
 
+-- Schema-qualify auth_has_role — it lives in quran_ht, and the SQL editor's
+-- default search_path is `public`, so the unqualified name won't resolve.
 create policy "aa: read" on quran_ht.ayah_annotations
-  for select using (auth_has_role(array['admin','reviewer','translator','commenter']));
+  for select using (quran_ht.auth_has_role(array['admin','reviewer','translator','commenter']));
 create policy "aa: insert" on quran_ht.ayah_annotations
-  for insert with check (auth_has_role(array['admin','reviewer','translator','commenter']));
+  for insert with check (quran_ht.auth_has_role(array['admin','reviewer','translator','commenter']));
 create policy "aa: update" on quran_ht.ayah_annotations
-  for update using (auth_has_role(array['admin','reviewer']))
-             with check (auth_has_role(array['admin','reviewer']));
+  for update using (quran_ht.auth_has_role(array['admin','reviewer']))
+             with check (quran_ht.auth_has_role(array['admin','reviewer']));
 create policy "aa: delete" on quran_ht.ayah_annotations
-  for delete using (auth_has_role(array['admin']));
+  for delete using (quran_ht.auth_has_role(array['admin']));
