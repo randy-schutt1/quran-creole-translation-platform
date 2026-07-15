@@ -65,14 +65,15 @@ export function ayahKey(surahNumber: number, ayahNumber: number): string {
 }
 
 /**
- * All annotations for a surah, grouped by `"<surah>:<ayah>"`. Returns an empty
- * map in mock mode or if the table doesn't exist yet (migration 0009 not run).
+ * Annotations for one or more surahs, grouped by `"<surah>:<ayah>"`. Returns an
+ * empty map in mock mode or if the table doesn't exist yet (migration 0009 not
+ * run). One query regardless of how many surahs are requested.
  */
-export async function getAnnotationsForSurah(
-  surahNumber: number,
+export async function getAnnotationsForSurahs(
+  surahNumbers: number[],
 ): Promise<Map<string, AyahAnnotation[]>> {
   const byAyah = new Map<string, AyahAnnotation[]>();
-  if (!SUPABASE_ENABLED) return byAyah;
+  if (!SUPABASE_ENABLED || surahNumbers.length === 0) return byAyah;
 
   let svc;
   try {
@@ -86,7 +87,7 @@ export async function getAnnotationsForSurah(
     .select(
       "id, surah_number, ayah_number, target, start_offset, end_offset, selected_text, color, comment, author_label, status, created_at",
     )
-    .eq("surah_number", surahNumber)
+    .in("surah_number", surahNumbers)
     .order("created_at", { ascending: true });
 
   // Missing table (migration not yet applied) or any other error → no
@@ -101,6 +102,15 @@ export async function getAnnotationsForSurah(
     else byAyah.set(key, [a]);
   }
   return byAyah;
+}
+
+/**
+ * All annotations for a single surah, grouped by `"<surah>:<ayah>"`.
+ */
+export async function getAnnotationsForSurah(
+  surahNumber: number,
+): Promise<Map<string, AyahAnnotation[]>> {
+  return getAnnotationsForSurahs([surahNumber]);
 }
 
 /** Flat list of all annotations across the corpus (for a review/feedback list). */
