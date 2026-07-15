@@ -8,6 +8,8 @@ import { getBismillahTranslation, surahHasBismillahHeader, BISMILLAH_ARABIC } fr
 import { QuranReader, type ReaderGroupView } from "@/components/shared/quran-reader";
 import type { Status } from "@/components/shared/status-badge";
 import { getT } from "@/lib/i18n/server";
+import { getAnnotationsForSurah, type AyahAnnotation } from "@/lib/db/annotations";
+import { hasRole } from "@/lib/auth/roles";
 
 export const dynamic = "force-dynamic";
 
@@ -16,12 +18,18 @@ export default async function SurahReaderPage({ params }: { params: Promise<{ su
   const surahNumber = Number(surahId);
   if (!Number.isInteger(surahNumber) || surahNumber < 1 || surahNumber > 114) notFound();
 
-  const [group, bismillahCreole, t] = await Promise.all([
+  const [group, bismillahCreole, t, annotationMap, canModerate] = await Promise.all([
     getSurahReader(surahNumber),
     getBismillahTranslation(),
     getT(),
+    getAnnotationsForSurah(surahNumber),
+    hasRole("admin", "reviewer"),
   ]);
   if (!group) notFound();
+
+  // Map → plain Record so it can cross into the client reader.
+  const annotationsByAyah: Record<string, AyahAnnotation[]> = {};
+  for (const [key, list] of annotationMap) annotationsByAyah[key] = list;
 
   const groupView: ReaderGroupView = {
     surahNumber: group.surahNumber,
@@ -56,6 +64,9 @@ export default async function SurahReaderPage({ params }: { params: Promise<{ su
         groups={[groupView]}
         bismillahArabic={BISMILLAH_ARABIC}
         bismillahCreole={bismillahCreole}
+        annotationsEnabled
+        annotationsByAyah={annotationsByAyah}
+        canModerate={canModerate}
       />
 
       {/* Prev / next surah */}
