@@ -352,3 +352,52 @@ Verified after load: **120 segments `ai_drafted`, 121 versions all `ai_generated
 - Settle the single spelling of the Prophet's name before more surahs are approved; it recurs.
 - The open D1 questions (angels, place-names, Imran/Yahya/Zakariya) now also cover Harun/Nuh.
 - Run `audit-surah.mjs --surah 4` once an-Nisa is marked complete.
+
+---
+
+## 2026-08-13 (cont.) — Surah al-An'am drafted & loaded (165 ayat)
+
+Same pipeline as al-Ma'idah, applied to Surah 6. Files:
+`scripts/data/translations/surah-006.part{A,B,C,D}.json`.
+
+**Legacy draft superseded.** 6:1 already carried one old `ai_generated` version from the
+low-quality (gpt-4.1-nano era) pipeline — `Lwanmoun` for *Lwanj*, `latè` for *tè a*, and a second
+half that gave a different sense. The new draft is v2; v1 is preserved (append-only), and the
+segment was never approved, so nothing was overwritten.
+
+**Naming decisions applied (D1), each flagged on first use:**
+- New French forms: **Job** (Ayyūb), **Jozèf** (Yūsuf), **Aaron** (Hārūn) at 6:84; **Eli** (Ilyās)
+  at 6:85; **Elize** (al-Yasaʿ) and **Jonas** (Yūnus) at 6:86.
+- ⚠️ **`Lout` (Lūṭ) deliberately kept Arabic.** The French "Lot" gives Creole **`Lòt`**, which is
+  the ordinary word for "another/other" — an unacceptable collision in sacred text. This is the
+  same class of problem as Yaḥyā → "Jean" vs Creole *jan*, which the template already exempts.
+  Flagged for the sheikh rather than decided unilaterally.
+- `Zakariya` and `Yahya` stay Arabic, consistent with Al-Imran. `Azar` (6:74) stays Arabic — no
+  established French form.
+
+**41 of 165 flagged** with pre-written Creole notes. The heavy ones: 6:52 (*Wajh* — Face),
+6:64/6:103/6:158 (divine attributes and "your Lord should come" — all kept literal, no taʾwīl,
+same rule as *istawā* in 2:29), 6:59 (keys of the unseen), 6:76–79 (**Abraham and the star, moon,
+sun** — flagged hard, because a careless reading makes a prophet appear to commit shirk; the draft
+uses lowercase *senyè* inside his rhetorical demonstration and says so in the note), 6:82 (*ẓulm*
+here means shirk — without the gloss the verse reads as though no sin is forgivable), 6:100–101
+(refutation of divine offspring), 6:118–121 and 6:145 (slaughter and forbidden foods — kept
+coherent with 5:3), 6:141 (zakāh due on harvest day), and **6:151–153**, the three commandment
+verses, where `sof ak dwa` (*illā bi'l-ḥaqq*) must not drop.
+
+**Verified after load:** 165 segments `ai_drafted`, 166 versions all `ai_generated`, **0
+`is_current`, 0 `translation_current` rows.** Audit layers B and C clean; layer D shows only
+length-vs-Saheeh candidates (Saheeh bracket artifacts) — checked, no dropped clauses.
+
+The `--status any` draft-linting path and the note-sync fix from the Ma'idah session both paid off
+here: two notes (6:7 *siḥr*, 6:79 *ḥanīf*) were added after the fact and reached the imam without
+creating spurious versions.
+
+### Corpus status after this session
+
+| Surah | State |
+|---|---|
+| 1–3 | approved (Surah 3 audited, 17 findings open as annotations) |
+| 4 | 134/176 approved — **sheikh working, untouched** |
+| 5 | 120/120 drafted, awaiting review |
+| 6 | 165/165 drafted, awaiting review |
