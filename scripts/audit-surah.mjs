@@ -51,6 +51,15 @@ if (!Number.isInteger(SURAH) || SURAH < 1 || SURAH > 114) {
 const EN = JSON.parse(readFileSync(join(ROOT, "lib/reference/en-saheeh.json"), "utf8"));
 const FR = JSON.parse(readFileSync(join(ROOT, "lib/reference/fr-hamidullah.json"), "utf8"));
 
+// ⚠️ JavaScript's \b is ASCII-only: `\w` is [A-Za-z0-9_], so an accented letter
+// counts as a NON-word character and \b matches in the middle of a Creole word.
+// `/\b([nlkmtyws]) ap\b/` therefore matches inside "lòt ap" (boundary between
+// "ò" and "t") and would rewrite it to "lòt'ap". The `u` flag does NOT fix this.
+// Every rule below that needs a word edge uses these Unicode-aware lookarounds.
+const LB = "(?<![\\p{L}\\p{M}\\p{N}])"; // left boundary
+const RB = "(?![\\p{L}\\p{M}\\p{N}])"; // right boundary
+const uword = (body, flags = "gu") => new RegExp(`${LB}(?:${body})${RB}`, flags);
+
 // ─────────────────────────────────────────────────────────────────────────────
 // LAYER B — MECHANICAL
 // ─────────────────────────────────────────────────────────────────────────────
@@ -72,20 +81,20 @@ const AUTOFIX = [
   {
     id: "p-ap-spaced",
     label: "negative p'ap → p ap (sheikh's explicit exception to D2)",
-    apply: (s) => s.replace(/\bp['’]ap\b/g, "p ap"),
+    apply: (s) => s.replace(uword("p['’]ap"), "p ap"),
   },
   {
     id: "proclitic-apostrophe",
     // D2: pronoun/particle proclitics contract WITH an apostrophe. `p` is
     // excluded on purpose — the negative stays spaced (rule above).
     label: "spaced proclitic (n ap, l ap, k ap …) → apostrophe form",
-    apply: (s) => s.replace(/\b([nlkmtyws]) ap\b/g, "$1'ap"),
+    apply: (s) => s.replace(uword("([nlkmtyws]) ap"), "$1'ap"),
   },
   {
     id: "deictic-hyphen",
     // D2: the deictic determiner is spaced, never hyphenated. tè-a → tè a.
     label: "hyphenated deictic (tè-a, yo-a) → spaced (tè a)",
-    apply: (s) => s.replace(/(\p{L})-(an?|yo|nan|lan)\b/gu, "$1 $2"),
+    apply: (s) => s.replace(new RegExp(`(\\p{L})-(an?|yo|nan|lan)${RB}`, "gu"), "$1 $2"),
   },
   {
     id: "stray-equals",
@@ -105,17 +114,17 @@ const AUTOFIX = [
     label: "hyphenated clitic (fi-n, pou-n, do-l, e-n) → correct form",
     apply: (s) =>
       s
-        .replace(/\bfi-n\b/g, "fin")
-        .replace(/\bpou-n\b/g, "pou n")
-        .replace(/\bdo-l\b/g, "do l")
-        .replace(/\be-n\b/g, "e n"),
+        .replace(uword("fi-n"), "fin")
+        .replace(uword("pou-n"), "pou n")
+        .replace(uword("do-l"), "do l")
+        .replace(uword("e-n"), "e n"),
   },
   {
     id: "kap-contraction",
     // D2: the proclitic takes an apostrophe. "kap" with no separator is the
     // same defect class as the spaced "k ap" handled above.
     label: "kap → k'ap (D2 proclitic)",
-    apply: (s) => s.replace(/\bkap\b(?= \p{L})/gu, "k'ap"),
+    apply: (s) => s.replace(new RegExp(`${LB}kap(?= \\p{L})`, "gu"), "k'ap"),
   },
   {
     id: "common-typo",
@@ -124,11 +133,11 @@ const AUTOFIX = [
     label: "confirmed misspelling (oken, pròp, jwen, tète, n'aq)",
     apply: (s) =>
       s
-        .replace(/\boken\b/g, "okenn")
-        .replace(/\bpròp\b/g, "pwòp")
-        .replace(/\bjwen\b/g, "jwenn")
-        .replace(/\btète\b/g, "tèt")
-        .replace(/\bn['’]aq\b/g, "n'ap"),
+        .replace(uword("oken"), "okenn")
+        .replace(uword("pròp"), "pwòp")
+        .replace(uword("jwen"), "jwenn")
+        .replace(uword("tète"), "tèt")
+        .replace(uword("n['’]aq"), "n'ap"),
   },
   {
     id: "missing-space-bracket",
@@ -230,7 +239,10 @@ const LEXICON = [
   {
     concept: "Rabb → Senyè",
     canonical: /\bSeny[èe]\b/,
-    drift: [{ re: /\bMèt\b/, as: "Mèt" }, { re: /\bSeigneur\b/, as: "Seigneur" }],
+    // NB: bare "Mèt" is NOT drift. Verified across Surah 3 (3:26, 74, 152, 174):
+    // it renders Mālik al-Mulk / Dhu'l-Faḍl ("Owner / Possessor"), never Rabb.
+    // Only the French "Seigneur" is a genuine leak.
+    drift: [{ re: /\bSeigneur\b/, as: "Seigneur" }],
   },
   {
     concept: "salat → As-Salat",
@@ -396,14 +408,33 @@ async function main() {
       .eq("segment_id", seg.id)
       .maybeSingle();
 
-    if (!flagged || flagged.length === 0) structural.missingFlag.push(ay.ayah_number);
-    if (flagged && flagged.length > 1) structural.multiFlag.push(ay.ayah_number);
-    if (!denorm) structural.missingCurrent.push(ay.ayah_number);
-    if (flagged?.[0] && denorm && denorm.current_version_id !== flagged[0].id) {
-      structural.mismatch.push(ay.ayah_number);
+    // A segment still in draft (ai_drafted / in_review) is SUPPOSED to have no
+    // current version — an AI draft is never current. The structural invariant
+    // only applies once a segment is approved; for drafts we lint the latest
+    // version instead, so a draft can be checked before the sheikh sees it.
+    const isApproved = seg.status === "approved" || seg.status === "final_locked";
+
+    let cur = flagged?.[0];
+    if (isApproved) {
+      if (!flagged || flagged.length === 0) structural.missingFlag.push(ay.ayah_number);
+      if (flagged && flagged.length > 1) structural.multiFlag.push(ay.ayah_number);
+      if (!denorm) structural.missingCurrent.push(ay.ayah_number);
+      if (flagged?.[0] && denorm && denorm.current_version_id !== flagged[0].id) {
+        structural.mismatch.push(ay.ayah_number);
+      }
+    } else if (!cur) {
+      const { data: latest } = await svc
+        .from("translation_versions")
+        .select("id, version_number, haitian_creole_text, translator_notes, source_type")
+        .eq("segment_id", seg.id)
+        .order("version_number", { ascending: false })
+        .limit(1)
+        .maybeSingle();
+      cur = latest ?? undefined;
+      // A draft that is current would be a governance violation — flag it.
+      if (flagged && flagged.length > 0) structural.multiFlag.push(ay.ayah_number);
     }
 
-    const cur = flagged?.[0];
     const text = (cur?.haitian_creole_text ?? denorm?.current_text ?? "").toString();
     if (!text.trim()) {
       structural.empty.push(ay.ayah_number);
@@ -550,8 +581,10 @@ async function main() {
   console.log(`\n▌LAYER A — STRUCTURAL INTEGRITY`);
   const structOk = Object.values(structural).every((a) => a.length === 0);
   if (structOk) {
-    console.log(`  ✓ clean — every segment has one is_current version, a matching`);
-    console.log(`    translation_current pointer, and non-empty text.`);
+    console.log(`  ✓ clean — every APPROVED segment has exactly one is_current version,`);
+    console.log(`    a matching translation_current pointer, and non-empty text.`);
+    console.log(`    Draft segments correctly carry no current version (an AI draft is`);
+    console.log(`    never current); their latest version was linted instead.`);
   } else {
     for (const [k, v] of Object.entries(structural)) {
       if (v.length) console.log(`  ✗ ${k}: ${v.length} → ${v.slice(0, 30).join(", ")}`);

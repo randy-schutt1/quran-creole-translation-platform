@@ -265,3 +265,90 @@ status → Delete removed row (DB confirmed 0 rows). typecheck/lint clean.
 
 **Possible follow-up:** a single `/feedback` page listing all annotations across
 surahs (data layer `getAllAnnotations` already exists).
+
+---
+
+## 2026-08-13 — Ali-Imran audit (4 layers) + Surah al-Maidah drafted & loaded
+
+Two pieces of work: audit Surah 3 now that the sheikh has finished it, then apply the same
+principles forward to Surah 5 so drafts are waiting when he finishes an-Nisa.
+
+### New tooling
+
+**`scripts/audit-surah.mjs`** — reusable four-layer per-surah audit. Dry-run by default;
+`--commit` applies ONLY the unambiguous mechanical class, as new append-only versions promoted
+through `set_current_translation_version` (both tables stay in lockstep). `--status any` lints
+drafts too. `--json <file>` emits structured findings.
+
+- **A structural** — the dual-source-of-truth invariant from 2026-07-08.
+- **B mechanical** — D1 names, D2 orthography, typography, confirmed typos. Split into AUTOFIX
+  (deterministic, meaning-preserving) and REPORT (needs the sheikh).
+- **C terminology** — the locked lexicon + a per-surah usage map for drift.
+- **D completeness** — surah-wide quotation spans, bracket balance, aqida/fiqh verses with no
+  translator note, and length-vs-Saheeh *candidates* for the human meaning pass.
+
+**`scripts/post-audit-annotations.mjs`** — publishes non-mechanical findings as open annotations
+on `/read/surah/N` so the sheikh meets them in context and can Resolve each. Idempotent;
+`--remove` withdraws. Writes only `ayah_annotations` — never translation text.
+
+### Surah 3 (Āl ʿImrān) — audited, 200/200 approved
+
+Full report: `AUDIT_ALI_IMRAN.md`.
+
+- **Structural: clean** before and after. Corpus-wide recheck after the writes: **1191/1191
+  correct, 0 desynced.** The 2026-07-08 desync class has not recurred.
+- **31 ayat auto-fixed** — curly apostrophes (`’`→`'`; surahs 1–2 use ASCII 207:0, so curly was
+  drift), hyphenated clitics, confirmed typos (`oken`→`okenn`, `pròp`→`pwòp`, `jwen`→`jwenn`,
+  `tète`→`tèt`, `n'aq`→`n'ap`), bracket spacing, deictic hyphens, `p'ap`→`p ap`, `kap`→`k'ap`.
+- **17 findings posted as annotations.** Most serious: **3:17's approved Creole is a duplicate of
+  3:16** — the actual content of the verse (*as-sābirīn, as-sādiqīn, al-qānitīn, al-munfiqīn,
+  al-mustaghfirīn bi'l-asḥār*) is absent entirely. No mechanical lint could ever catch this; only
+  reading against the stored references exposes it. Also: 3:140 and 3:180 are garbled, and the
+  Prophet's name appears in **three spellings** (`Mouhammad` / `Muhammad` / `Mohammad`).
+- **Cleared:** `Mèt` at 3:26/74/152/174 is *Mālik al-Mulk* / *Dhu'l-Faḍl*, not *Rabb* — the lexicon
+  rule was wrong, not the translation; the rule was corrected. All 24 length candidates were read
+  individually — no dropped clauses beyond those reported.
+
+⚠️ **Surah 4 (an-Nisāʾ) deliberately untouched** — the sheikh is still working in it. A dry run
+shows one `Bondye` at 4:5 and two double-spaces. Audit it once he marks it complete.
+
+### Surah 5 (al-Māʾidah) — 120 ayat drafted and loaded
+
+Authored in-session (Opus, no API cost) per `TEMPLATE_SURAH_DRAFT.md` plus what Ali-Imran taught.
+Files: `scripts/data/translations/surah-005.part{A,B,C}.json`.
+
+Decisions applied (user, this session):
+- **Tawrat / Injil = transliterate + gloss** — `Tora a (Tawrat)`, `Levanjil la (Injil)` on first
+  use (5:43, 5:46), short form after. Al-Māʾidah contrasts the two scriptures explicitly, so
+  collapsing both into "Liv la" would lose the distinction the surah is making.
+- **New prophet names follow D1**, flagged on first use. Note: the Qur'an does **not** name
+  Qābīl/Hābīl (5:27 says only "the two sons of Adam") — the draft keeps the Qur'anic form and
+  flags it rather than importing Caïn/Abel.
+- **One canonical `Mouhammad`** throughout — directly from the Ali-Imran finding.
+- 41 of 120 ayat flagged for the imam with a pre-written Creole note: 5:3 (forbidden foods +
+  *ikmāl ad-dīn*), 5:6 (wuḍūʾ), 5:33 (ḥirābah), 5:38 (theft), 5:44/45/47 (the three distinct
+  endings — kāfirūn / ẓālimūn / fāsiqūn — which must NOT be translated alike), 5:51 (*awliyāʾ*),
+  5:64 (divine attributes — kept literal, no taʾwīl), 5:72–75 + 5:116–118 (ʿaqīda), 5:90–91
+  (khamr/maysir), 5:95 (hunting in iḥrām), 5:106 (bequest witnesses), 5:110 (Rūḥ al-Qudus, siḥr).
+
+Verified after load: **120 segments `ai_drafted`, 121 versions all `ai_generated`, 0 `is_current`,
+0 `translation_current` rows** — drafts are correctly never current. Audit layers B and C clean.
+
+### Two bugs found and fixed in the tooling itself
+
+1. **`\b` is ASCII-only in JavaScript.** `/\b([nlkmtyws]) ap\b/` matches *inside* `lòt ap` (the
+   accented `ò` counts as a non-word char, creating a false boundary) and would have rewritten it
+   to `lòt'ap`. The `u` flag does not fix this. Caught by the Maidah validator before it could do
+   damage; it never fired on Surah 3, so the corpus was not affected. All boundary-sensitive rules
+   now use explicit Unicode lookarounds (`LB`/`RB`/`uword` in `audit-surah.mjs`).
+2. **`load-creole-drafts.mjs` silently dropped note-only edits.** It skipped when the text matched,
+   so a refined `translator_note` never reached the imam. It now updates `translator_notes` in
+   place (permitted by the append-only trigger, which only blocks text/version/segment/source
+   columns) without creating a spurious version.
+
+### Follow-ups
+
+- 3:17 needs a fresh translation from the sheikh — it is the one finding that is not cosmetic.
+- Settle the single spelling of the Prophet's name before more surahs are approved; it recurs.
+- The open D1 questions (angels, place-names, Imran/Yahya/Zakariya) now also cover Harun/Nuh.
+- Run `audit-surah.mjs --surah 4` once an-Nisa is marked complete.
