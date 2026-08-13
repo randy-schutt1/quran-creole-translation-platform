@@ -260,7 +260,11 @@ const LEXICON = [
   { concept: "Ahl al-Kitab", canonical: /\bMoun Liv la\b|\bAhl al-Kitab\b/, drift: [{ re: /\bgen[ s]du livre\b/i, as: "FR calque" }] },
   { concept: "Resurrection", canonical: /\bJou Rezir[èe]ksyon\b/i, drift: [{ re: /\bjou jijman\b/i, as: "jou jijman" }] },
   { concept: "Satan → dyab/shaytan", canonical: /\bdyab\b|\bshaytan\b|\bShaytan\b/, drift: [{ re: /\bsatan\b/, as: "satan (lowercase, untransliterated)" }] },
-  { concept: "Hell → Dife", canonical: /\bDife\b|\bLanf[èe]\b|\bJahim\b/, drift: [{ re: /\bdife\b(?![ -])/, as: "dife lowercase" }] },
+  // No drift rule for lowercase "dife": Creole uses it for ordinary fire, which
+  // is correct at 3:103 ("pit of fire"), 7:12 ("created me from fire") and 7:41
+  // ("coverings of fire"). Three false positives, zero true ones — the context
+  // needed to tell Hell from fire isn't available to a regex.
+  { concept: "Hell → Dife", canonical: /\bDife\b|\bLanf[èe]\b|\bJahim\b/, drift: [] },
 ];
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -271,13 +275,18 @@ const LEXICON = [
 // Detected off the ENGLISH reference so it works before the Creole exists.
 const SENSITIVE_TRIGGERS = [
   { id: "istawa", re: /\b(established Himself|rose over|ascended)\b/i, note: "istawa — kenbe literal, san ta'wil" },
-  { id: "attributes", re: /\b(His Hand|His Face|His eyes|Throne|Kursi|Footstool)\b/i, note: "atribi divin — fòmilasyon an se pou imam an" },
+  // NB: deliberately case-SENSITIVE. With /i this matched "he drew out his hand"
+  // (Mūsā's hand, 7:108) as though it were a divine attribute. The capital in
+  // "His Hand" is the only thing distinguishing the two in the Saheeh text.
+  { id: "attributes", re: /\b(His Hand|His Face|His eyes|His Self|Throne|Kursi|Footstool)\b/, note: "atribi divin — fòmilasyon an se pou imam an" },
   { id: "sihr", re: /\bmagic|sorcery|sihr\b/i, note: "sihr — chwa mo a gen konsekans doktrinal" },
   { id: "ruh", re: /\b(Holy Spirit|Spirit of|Ruh)\b/i, note: "Ruh al-Qudus — Sentespri a" },
   { id: "hudud", re: /\b(cut off (their|his) hands|lash|flog|stoning|retribution|qisas)\b/i, note: "houdoud/qisas — presizyon fiqh obligatwa" },
   { id: "khamr", re: /\b(intoxicants|wine|gambling|maysir|khamr)\b/i, note: "khamr/maysir — entèdiksyon fòmèl" },
   { id: "wudu", re: /\b(ablution|wipe your heads|wash your faces)\b/i, note: "woudou — detay fiqh, pa senplifye" },
-  { id: "trinity", re: /\b(three|trinity|son of God|third of three)\b/i, note: "akida — refitasyon trinite, mo pa mo" },
+  // Bare "three" is far too generic (it matched "three days" at 3:41), so the
+  // trigger requires the actual trinitarian phrasing.
+  { id: "trinity", re: /\b(trinity|son of God|third of three|begotten)\b/i, note: "akida — refitasyon trinite, mo pa mo" },
   { id: "apostasy", re: /\b(apostat|turns back from his religion|reverts from)\b/i, note: "irtidad — chwa mo sansib" },
   { id: "hanif", re: /\b(inclining toward truth|hanif|upright)\b/i, note: "hanif — dwat, monoteyis pi" },
   { id: "predestination", re: /\b(decreed|whom He wills|leads astray|guides whom)\b/i, note: "qadar — fòmilasyon dwe egzat" },
@@ -369,6 +378,41 @@ async function main() {
     .eq("surah_number", SURAH)
     .order("ayah_number");
 
+  // ── Pre-fetch everything in batches ──
+  // Doing this per-ayah meant ~4 sequential round trips × N ayat (824 for
+  // Surah 7), which took minutes and timed out. Three batched passes instead.
+  const chunk = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_, i) => arr.slice(i * n, i * n + n));
+  const ayahIds = ayahs.map((a) => a.id);
+
+  const allSegments = [];
+  for (const part of chunk(ayahIds, 200)) {
+    const { data } = await svc.from("segments").select("id, ayah_id, status").in("ayah_id", part).eq("segment_number", 1);
+    allSegments.push(...(data ?? []));
+  }
+  const segByAyah = new Map(allSegments.map((s) => [s.ayah_id, s]));
+  const segmentIds = allSegments.map((s) => s.id);
+
+  const allVersions = [];
+  for (const part of chunk(segmentIds, 200)) {
+    const { data } = await svc
+      .from("translation_versions")
+      .select("id, segment_id, version_number, haitian_creole_text, translator_notes, source_type, is_current")
+      .in("segment_id", part);
+    allVersions.push(...(data ?? []));
+  }
+  const versionsBySeg = new Map();
+  for (const v of allVersions) {
+    if (!versionsBySeg.has(v.segment_id)) versionsBySeg.set(v.segment_id, []);
+    versionsBySeg.get(v.segment_id).push(v);
+  }
+
+  const allDenorm = [];
+  for (const part of chunk(segmentIds, 200)) {
+    const { data } = await svc.from("translation_current").select("segment_id, current_version_id, current_text, status").in("segment_id", part);
+    allDenorm.push(...(data ?? []));
+  }
+  const denormBySeg = new Map(allDenorm.map((d) => [d.segment_id, d]));
+
   const findings = [];
   const writes = [];
   const termUsage = new Map(); // concept -> Map(variant -> [ayah numbers])
@@ -381,12 +425,7 @@ async function main() {
   for (const ay of ayahs) {
     const ref = `${SURAH}:${ay.ayah_number}`;
 
-    const { data: seg } = await svc
-      .from("segments")
-      .select("id, status")
-      .eq("ayah_id", ay.id)
-      .eq("segment_number", 1)
-      .maybeSingle();
+    const seg = segByAyah.get(ay.id);
     if (!seg) {
       structural.missingSegment.push(ay.ayah_number);
       continue;
@@ -397,16 +436,9 @@ async function main() {
     }
 
     // ---- LAYER A: structural ----
-    const { data: flagged } = await svc
-      .from("translation_versions")
-      .select("id, version_number, haitian_creole_text, translator_notes, source_type")
-      .eq("segment_id", seg.id)
-      .eq("is_current", true);
-    const { data: denorm } = await svc
-      .from("translation_current")
-      .select("current_version_id, current_text, status")
-      .eq("segment_id", seg.id)
-      .maybeSingle();
+    const segVersions = versionsBySeg.get(seg.id) ?? [];
+    const flagged = segVersions.filter((v) => v.is_current);
+    const denorm = denormBySeg.get(seg.id) ?? null;
 
     // A segment still in draft (ai_drafted / in_review) is SUPPOSED to have no
     // current version — an AI draft is never current. The structural invariant
@@ -423,14 +455,7 @@ async function main() {
         structural.mismatch.push(ay.ayah_number);
       }
     } else if (!cur) {
-      const { data: latest } = await svc
-        .from("translation_versions")
-        .select("id, version_number, haitian_creole_text, translator_notes, source_type")
-        .eq("segment_id", seg.id)
-        .order("version_number", { ascending: false })
-        .limit(1)
-        .maybeSingle();
-      cur = latest ?? undefined;
+      cur = segVersions.slice().sort((a, b) => b.version_number - a.version_number)[0];
       // A draft that is current would be a governance violation — flag it.
       if (flagged && flagged.length > 0) structural.multiFlag.push(ay.ayah_number);
     }

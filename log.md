@@ -401,3 +401,61 @@ creating spurious versions.
 | 4 | 134/176 approved — **sheikh working, untouched** |
 | 5 | 120/120 drafted, awaiting review |
 | 6 | 165/165 drafted, awaiting review |
+
+---
+
+## 2026-08-13 (cont.) — Surah al-A'raf drafted & loaded (206 ayat)
+
+Longest surah drafted so far. Files: `scripts/data/translations/surah-007.part{A..E}.json`.
+**206 segments `ai_drafted`, 206 versions all `ai_generated`, 0 `is_current`, 0 `translation_current`.**
+Audit layers A/B/C clean.
+
+**52 of 206 flagged** — the highest ratio yet, because al-A'raf concentrates the theologically
+loaded material:
+
+- **7:54 — `istawā ʿalā al-ʿarsh`.** Kept literal with the transliteration, exactly as *istawā* was
+  handled at 2:29. No taʾwīl in the translation; the formulation is the imam's.
+- **7:143 — Mūsā asking to see Allah**, and the manifestation on the mountain. One of the central
+  verses in the *ruʾyah* debate. Literal, nothing interpreted, flagged hard.
+- **7:172 — the primordial covenant** (*alastu bi-rabbikum*). Question and answer kept word for
+  word; the nature of the covenant is not glossed in the text.
+- **7:157–158 — the unlettered prophet** (*al-ummī*) and his description in the Torah and Gospel.
+- **7:180 — *al-asmāʾ al-ḥusnā*** and *ilḥād* concerning the names.
+- **7:206 — the first *sajdah* of the Qurʾān.** Noted explicitly, with a reminder that the
+  prostration mark must survive into the book-builder's final layout.
+- **7:76–79** (Ibrāhīm and the star/moon/sun) reuses the 6:76–79 treatment — lowercase *senyè*
+  inside the rhetorical demonstration, with the reason stated in the note.
+- **7:189–190** carries a note that the verse addresses humankind generally, **not** Adam and his
+  wife — the contrary reading would attribute shirk to a prophet.
+
+**Names:** Houd, Salih, Chouayb, Iblis, Azar and Farawon stay Arabic (no French/biblical form —
+same rule as Mouhammad). `Lout` stays Arabic for the reason recorded under Surah 6.
+
+### Three more tooling fixes (all found by the tool's own output)
+
+1. **`attributes` trigger was case-insensitive**, so `he drew out his hand` (Mūsā's hand, 7:108)
+   matched as a divine attribute. In the Saheeh text the capital in "His Hand" is the *only*
+   signal. Now case-sensitive.
+2. **`trinity` trigger matched bare "three"** — it fired on "three days" at 3:41. Now requires
+   actual trinitarian phrasing.
+3. **Lowercase `dife` drift rule deleted.** Three firings, all false: 3:103 ("pit of fire"), 7:12
+   ("created me from fire"), 7:41 ("coverings of fire"). Creole uses *dife* for ordinary fire and a
+   regex cannot see the context that separates it from Hell.
+
+**Performance:** the audit was doing ~4 sequential round trips per ayah (824 for Surah 7) and
+**timed out at two minutes**. Replaced with three batched pre-fetch passes into lookup maps —
+**Surah 7 now audits in 1.6 s**. Regression-checked against surahs 1, 2, 3, 5, 6: all still clean,
+and Surah 3 still reports its one known open finding (`Allahak`, 3:151). Corpus-wide: 0 desynced.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–3 | approved (Surah 3 audited; 17 findings open as annotations) |
+| 4 | 134/176 approved — **sheikh working, untouched** |
+| 5 | 120/120 drafted |
+| 6 | 165/165 drafted |
+| 7 | 206/206 drafted |
+
+**Open with the sheikh:** 3:17 needs a fresh translation · one canonical spelling of the Prophet's
+name · `Lout` vs `Lòt` · `Satan (Chaytan)` vs the template's `dyab (shaytan)`.
