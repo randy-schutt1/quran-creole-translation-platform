@@ -92,6 +92,23 @@ If a write updates one but not the other, the two views **disagree**: a verse th
 - Secrets live in `.env.local` (gitignored). `.env.example` is the template.
 - Keep a running work log in `log.md`.
 
+## Auditing a surah (run this before a surah is considered "done")
+
+- `node scripts/audit-surah.mjs --surah N` — four-layer audit: structural integrity, mechanical
+  conventions (D1/D2/typography), terminology vs the locked lexicon, completeness (quote spans,
+  brackets, unnoted aqida verses, length-vs-Saheeh candidates). **Dry-run by default.**
+  `--commit` applies ONLY the unambiguous mechanical class, as new append-only versions promoted
+  through the RPC. `--status any` also lints `ai_drafted` segments. `--json <file>` for structured output.
+- `node scripts/post-audit-annotations.mjs --commit` — publishes non-mechanical findings as open
+  annotations on `/read/surah/N` so the sheikh rules on them in context. `--remove` withdraws.
+- ⚠️ **The mechanical layer cannot catch a wrong verse.** Surah 3:17 was well-formed, correctly
+  spelled, conventionally perfect — and was a duplicate of 3:16 with the real content missing.
+  Only reading each ayah against the stored EN/FR references finds that class of defect. Do the
+  meaning pass; don't let a green lint stand in for it.
+- ⚠️ **JavaScript `\b` is ASCII-only.** In Creole text an accented letter creates a false word
+  boundary (`/\b[nlkmtyws] ap\b/` matches inside `lòt ap`). Any new text rule must use the
+  Unicode lookarounds (`LB`/`RB`/`uword`) in `audit-surah.mjs`, never bare `\b`.
+
 ## Sanity / integrity checks
 
 - `node scripts/repair-current-flags.mjs` — dry-run report of `is_current` vs `translation_current` drift.
