@@ -8,6 +8,7 @@ import {
   TRANSLATION_DRAFT_PROMPT_VERSION,
 } from "@/lib/ai/prompts";
 import { generateWithOpenRouter } from "@/lib/ai/openrouter";
+import { assertNotDemo } from "@/lib/demo/mode";
 
 export type AIProviderKey = "openrouter" | "vercel_ai_gateway";
 
@@ -134,6 +135,12 @@ export async function getAIModelCandidates(): Promise<string[]> {
 export async function generateTranslationDraft(
   input: GenerateTranslationDraftInput,
 ): Promise<GenerateTranslationDraftOutput> {
+  // Every draft generation funnels through here. Refusing costs the visitor
+  // nothing — the demo's saved drafts already show what the model produces —
+  // and it keeps a public URL from both spending money and generating fresh
+  // proposed renderings of the Qur'an on an anonymous visitor's click.
+  assertNotDemo("AI draft generation");
+
   const config = await resolveAITextGenerationConfig(input);
   const messages = buildTranslationDraftMessages(input.arabic);
 

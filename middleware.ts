@@ -16,6 +16,7 @@ import {
   gateEnabled,
   verifyCookieDetailed,
 } from "@/lib/auth/gate";
+import { IS_DEMO } from "@/lib/demo/mode";
 
 const PUBLIC_PATHS = ["/login", "/auth", "/api/auth"];
 const ADMIN_PREFIXES = ["/admin"];
@@ -29,6 +30,23 @@ export async function middleware(request: NextRequest) {
 
   // Public paths bypass the gate.
   if (PUBLIC_PATHS.some((p) => pathname.startsWith(p))) return response;
+
+  // On the public demo there is no password to hand out and nothing the gate
+  // could protect — every write is already refused. Let visitors browse, but
+  // keep /admin closed: it is a wall of destructive controls that would only
+  // read as broken once every button is refused.
+  if (IS_DEMO) {
+    const isAdminPath = ADMIN_PREFIXES.some(
+      (p) => pathname === p || pathname.startsWith(p + "/"),
+    );
+    if (isAdminPath) {
+      const url = request.nextUrl.clone();
+      url.pathname = "/dashboard";
+      url.search = "";
+      return NextResponse.redirect(url);
+    }
+    return response;
+  }
 
   // If the gate isn't configured (no APP_PASSWORD/ADMIN_PASSWORD), allow
   // through — mock mode for first-boot.
