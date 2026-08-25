@@ -35,6 +35,52 @@ visitors through without a cookie.
 broken once every button was refused, and nothing there demonstrates the
 workflow.
 
+## Seeding it
+
+```bash
+DEMO_SUPABASE_URL=... DEMO_SUPABASE_SERVICE_ROLE_KEY=... \
+npm run seed:demo -- --yes
+```
+
+Loads six surahs (~212 ayahs) with their translations, version history and
+review notes. `--surahs=78-83` changes the range.
+
+**The text is real, not synthetic — deliberately.** Every other app's demo runs
+on invented data. Inventing a rendering of the meanings of the Qur'an would be
+both inappropriate and pointless: the workflow is what's being demonstrated, and
+it is only legible over text a reviewer actually worked on. So the script reads
+the same sources the production importers use — `scripts/data/juz-amma-source.json`
+and `scripts/data/final/` — and the demo presents them read-only.
+
+What *is* arranged for the demo is the review states. Each surah is seeded at a
+different point in the pipeline:
+
+| Surah | Segments | Shows |
+|---|---|---|
+| 78 | `published` | finished work |
+| 79 | `final_locked` | locked, awaiting publication |
+| 80 | `approved` | through review |
+| 81 | `in_review` | mid-review |
+| 82 | `awaiting_review` | queued |
+| 83 | `ai_drafted` | fresh draft, no human edit yet |
+
+A demo where everything reads "approved" would show nothing about how the work
+moves. Everything past `ai_drafted` also carries a second, human-edit version on
+top of the AI one, so the version history is genuine rather than a single row,
+and the real review notes come through as review comments so the queue looks
+like a queue.
+
+Two accounts are created to own that history — a translator and a reviewer —
+**without passwords**. The demo has no login path, so a passwordless user cannot
+be signed into; the rows exist only to give comments and versions named authors.
+
+Note the script does **not** use `scripts/_supabase.mjs` like the other scripts
+here. That helper reads `.env.local`, which points at the real project. This one
+takes `DEMO_`-prefixed variables so the production credentials are never in the
+process — which matters especially here, where the key involved is a
+service-role key that bypasses RLS. `--dry-run` executes the whole script
+against an in-memory stand-in and reports what it would write.
+
 ## How writes are refused
 
 Four layers, deepest first.
