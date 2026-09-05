@@ -604,3 +604,53 @@ times, no names inserted), 11:119 ("for that He created them" — left as ambigu
 | 10 | 109/109 drafted |
 | 11 | 123/123 drafted |
 | 12 | not yet drafted (111 ayat) |
+
+---
+
+## 2026-09-05 (cont.) — Surahs Yusuf (111), ar-Ra'd (43), Ibrahim (52), al-Hijr (99) drafted & loaded
+
+Files: `surah-012.part{A,B,C}.json`, `surah-013.json`, `surah-014.json`, `surah-015.part{A,B}.json`.
+**305 segments `ai_drafted` across the four · 0 `is_current` · 0 `translation_current`.** Layers A/B clean
+after two spaced-proclitic rewords (12:72, 14:23). One Layer-C hit is deliberate and stays: **15:35
+`Jou Jijman an`** renders *Yawm ad-Dīn*, not *Yawm al-Qiyāmah*, per `TRANSLATION_GUIDE.md`; the
+`Resurrection` drift rule cannot tell the two apart. Layer-D length candidates checked — bracket artifacts.
+
+**Surah 12 — 15 flagged.** 12:23–24 (Joseph and the wife of al-ʿAzīz — lowercase `mèt` = the master
+of the house; *hamma bihā* left unexpanded, note only), 12:30 (`Aziz la` kept as a title, no name — the
+Qur'an names no one but Joseph and Jacob), 12:39–40 (separate `senyè` lowercase; "the decision is for
+Allah alone" = 6:57 form), 12:52–53 (speaker left as in Saheeh, the wife; imam decides), 12:76 (*kidnā*
+→ "fè plan", as 8:30/10:21), 12:100 (prostration to Joseph = honour under their law, note only; `twòn`
+lowercase = Joseph's throne), 12:106 (belief mixed with shirk), 12:110 (*ẓannū annahum qad kudhibū* —
+the reading that does not attribute doubt to the messengers, per ʿĀʾishah).
+
+**Surah 13 — 11 flagged.** 13:2 (*istawā*; "pillars you can see" kept ambiguous), 13:11 (8:53 parallel
+kept word for word; guardian angels glossed), 13:13 (thunder glorifies Him — literal), 13:14 (supplication
+of truth is His alone), **13:15 — second sajdah of the Qur'an, mark must survive layout**, 13:22 (*wajh* —
+"Figi", as 6:52), 13:27–28 (guidance to whoever returns; hearts at rest in dhikr), 13:29 (*Ṭūbā*
+transliterated), 13:39 (erase/confirm, Mother of the Book — literal), 13:42 (*makr* → "plan").
+
+**Surah 14 — 8 flagged.** 14:1 (5:16 darkness-to-light form), 14:4 (messenger in his people's language —
+relevant to this project itself), 14:22 (Satan's speech: no authority but invitation), 14:24 (the good
+word = the shahādah, note only), 14:27 ("the firm word" = the grave, note only), 14:41 (Abraham's
+"parents" vs 9:114), 14:47 (*Dhū intiqām*, form to confirm), 14:48 (earth and heavens replaced).
+
+**Surah 15 — 13 flagged.** 15:9 (preservation of the Qur'an — "se Nou menm" twice), 15:12 (denial
+"inserted" — literal as 6:110), 15:18 (stolen hearing and the flame), 15:29 ("of My Spirit" — a created
+spirit honoured by attribution, not `Sentespri`), 15:71 ("my daughters" as 11:78), 15:72 (Allah swears
+by the Prophet's life), 15:78 (`Rakbwa a (Ayka)` = Madyan), 15:80 (`al-Hijr` = Thamūd, namesake),
+15:87 (the seven oft-repeated = al-Fātiḥah), 15:90–91 (the "separators" — lowest confidence in the
+batch, 0.85), 15:99 (*al-yaqīn* glossed as death to close the deviant reading).
+
+**Reused:** `Jozèf` (6:84), `Ejip` (10:87), `Jaden Eden yo` (9:72), `Sèl la, Sila ki Domine tout bagay la`
+(12:39 → 13:16 → 14:48), `Kri a` (11:67 → 15:73/83), 2:49 for 14:6, 7:14/7:16 for 15:36/15:39, the
+6:39 predestination form. New: `Aziz la`, `Rapèl la (Kor'an an)`, `Rakbwa a (Ayka)`, `al-Hijr`,
+`Touba`, `Oumm al-Kitab`.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–15 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99) |
+| 16 | not yet drafted (128 ayat) |
