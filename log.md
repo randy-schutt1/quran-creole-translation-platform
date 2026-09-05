@@ -654,3 +654,58 @@ batch, 0.85), 15:99 (*al-yaqīn* glossed as death to close the deviant reading).
 | 8 | 75/75 drafted — **sheikh working here** |
 | 9–15 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99) |
 | 16 | not yet drafted (128 ayat) |
+
+---
+
+## 2026-09-05 (cont.) — Surahs an-Nahl (128), al-Isra (111), al-Kahf (110) drafted & loaded
+
+Files: `surah-016.part{A..D}.json`, `surah-017.part{A,B,C}.json`, `surah-018.part{A,B,C}.json`.
+**349 segments `ai_drafted` · 0 `is_current` · 0 `translation_current`.** Layers A/C clean on all three.
+One Layer-B hit stays on purpose: **16:72 `pitit pitit`** (grandchildren) is a real Creole word, not a
+repeat. 17:7 was reworded to avoid a `nou nou` that the same rule caught. 17:74 got its missing note.
+
+**Surah 16 — 24 flagged.** 16:2 (*ar-rūḥ* here = revelation, glossed so it is not read as `Sentespri`),
+16:9/93 (guidance for all "if He willed"), 16:35 (the mushrikīn's fatalist argument, rejected — their words,
+not Allah's), 16:36 (every nation's message: worship Allah, shun *ṭāghūt*), **16:50 — third sajdah of
+the Qur'an, mark must survive layout**; also *fawqahum*, "above them", kept literal), 16:57 (daughters
+attributed to Allah), 16:60 ("the highest attribute"), 16:67 (the intoxicant verse pre-dates the
+prohibition, note only), 16:74 ("strike no similitudes for Allah"), 16:90 (the Friday-khutbah verse, three
+commands and three prohibitions in order), 16:98 (*istiʿādhah*), 16:101 (*naskh*), 16:102 (`Sentespri a
+(Jibril)`), 16:106 (coercion exception, heart firm in faith), 16:115 (the 5:3 food list reused),
+16:120/123 (*ḥanīf*), 16:125 (the three means of daʿwah), 16:126 (equivalence in retaliation).
+
+**Surah 17 — 23 flagged.** 17:1 (the Night Journey — body and soul, awake; Jerusalem not named in the
+text), 17:15 (no soul bears another's burden; no punishment before a messenger), 17:23–24 (parents,
+`Ouf!` kept), 17:32 (*zinā* — "do not approach"), 17:33 (*qiṣāṣ* and its limit), 17:42 (`Mèt Twòn nan` —
+Possessor, not Rabb), 17:44 (all creation glorifies Him — literal), 17:55 (`David`, `Zabour la (Sòm
+yo)`), 17:57 (those invoked seek Him themselves), 17:60 (the "vision" of the Isrāʾ, not a dream;
+Zaqqūm), 17:71 (*bi-imāmihim* — both readings offered), 17:73–75 (hypothetical only; the Prophet never
+inclined), 17:78–79 (prayer times; *al-Maqām al-Maḥmūd*), 17:85 (*ar-rūḥ* = the soul, its knowledge
+withheld), 17:93 (a human messenger), 17:97 ("on their faces" — literal), 17:101 (nine signs, note only),
+**17:109 — fourth sajdah**, 17:110 (*al-asmāʾ al-ḥusnā*; voice in prayer).
+
+**Surah 18 — 17 flagged.** 18:9 (*ar-Raqīm*), 18:17 (the 7:178 guidance formula), 18:21 (building a
+mosque over the sleepers — reported, not endorsed), 18:24 (`In cha Allah`), 18:26 (He shares His rule
+with no one), 18:28 (*wajh* → `Figi Li`), 18:29 ("whoever wills, let him disbelieve" = threat, note
+only), 18:39 (`Ma cha Allah, la quwwata illa billah`), 18:50 (Iblīs "was of the jinn"), 18:65 (`al-Khidr`
+— name from hadith, not the text; imam decides placement), 18:82 ("I did it not of my own accord" —
+closes the "hidden knowledge above the Sharia" reading), 18:83 (`Dhoul-Qarnayn`, not identified),
+18:86 (the sun "as if" setting in dark water — perception, not astronomy), 18:94 (`Yajouj ak Majouj
+(Gog ak Magog)`), 18:107 (`Firdaws`), 18:109 (His words without end), 18:110 (the two conditions for
+accepted deeds).
+
+**Reused:** `Taghout la` (2:256/5:60), 4:97 for 16:28, 6:25 for 17:46/18:57, 7:11 for 17:61, 15:42 for
+17:65, 6:73 `Twonpèt la (Sur)`, 13:22 `Figi`, 10:24 for 18:45, 7:178 guidance formula, `Saba (jou repo
+a)` (4:47), `Rapèl la (Kor'an an)` (15:6). New: `Zabour la (Sòm yo)`, `Moske ki pi Lwen an (al-Masjid
+al-Aqsa)`, `al-Maqam al-Mahmoud`, `ar-Raqim`, `al-Khidr`, `Dhoul-Qarnayn`, `Yajouj ak Majouj`, `Firdaws`.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–18 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110) |
+| 19 | not yet drafted (98 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109.
