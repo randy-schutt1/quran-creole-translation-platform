@@ -562,3 +562,45 @@ yo)`; `taks la (jizya)`; `Ouzayr (Esdras)`; `Hounayn`; `Medin`; `Jaden Eden yo`;
 | 8 | 75/75 drafted — **sheikh working here** |
 | 9 | 129/129 drafted |
 | 10 | not yet drafted (109 ayat) |
+
+---
+
+## 2026-09-05 (cont.) — Surahs Yunus (109) and Hud (123) drafted & loaded
+
+Files: `scripts/data/translations/surah-010.part{A,B,C}.json`, `surah-011.part{A,B,C}.json`.
+**10: 109 segments `ai_drafted` · 11: 123 segments `ai_drafted` · 0 `is_current`, 0 `translation_current`.**
+Audit A/B/C clean on both (10:10 reworded to avoid a spaced `l ap`; 11:108 note added). Layer-D length
+candidates checked — Saheeh bracket artifacts.
+
+**Surah 10 — 24 flagged.** 10:3 (*istawā*, literal as 2:29/7:54; intercession only by His leave),
+10:15–16 (the Prophet cannot alter the Qur'an; forty years among them as proof), 10:18 (idols as
+"intercessors" — the surah's central argument against shirk), 10:21 (*makr* → "fè plan", as 8:30),
+10:26 (*ziyāda* = seeing Allah, note only), 10:33/96 ("the word of your Lord has come into effect"),
+10:53 (one of three commanded oaths on the Resurrection), 10:62 (*awliyāʾ Allāh* defined by 10:63),
+10:88–92 (Moses' supplication, Pharaoh's rejected faith, his body as a sign), 10:94 (hypothetical "if
+you are in doubt"), 10:99–100 (no compulsion; belief only by His leave), 10:105 (*ḥanīf*).
+
+**Surah 11 — 20 flagged.** 11:7 ("His Throne was upon water" — literal, no explanation), 11:12
+(hypothetical "you might leave out" — the Prophet conveyed everything), 11:17 (the "witness from Him"
+— left unspecified), 11:37 ("under Our eyes" — literal like *Men Li*), 11:40 (the oven), 11:44
+(Mount Jūdī, first appearance), 11:46 (Noah's son "not of your family" — faith, note only), 11:56
+(forelock), 11:67 (*ṣayḥa* vs 7:78 *rajfa* — kept distinct), 11:70 (`Lout` still Arabic), 11:78
+("my daughters" = the women of the people, note only), 11:90 (*al-Wadūd*, first appearance),
+11:107–108 (the *istithnāʾ* on eternity — literal, unexplained), 11:112 (*istiqāma*), 11:114 (prayer
+times, no names inserted), 11:119 ("for that He created them" — left as ambiguous as the Arabic).
+
+**Reused, not invented:** the 7:65/7:73/7:85 messenger formula for Hūd/Ṣāliḥ/Shuʿayb, `Noe`, `Aad`,
+`Tamoud`, `Madyan`, `Chouayb`, `Salih`, `Houd`, `notab yo`, `Rejis klè` (6:59), `Twòn` (2:255),
+`klèman maji` (the sheikh's 6:7 form), `mirak` for a demanded sign (his 6:37 form), `pi bon jij la`
+(his 6:57/7:87 form). New: `Ejip` (10:87), `Joudi` (11:44), `Jaden Plezi yo` (10:9).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9 | 129/129 drafted |
+| 10 | 109/109 drafted |
+| 11 | 123/123 drafted |
+| 12 | not yet drafted (111 ayat) |
