@@ -459,3 +459,70 @@ and Surah 3 still reports its one known open finding (`Allahak`, 3:151). Corpus-
 
 **Open with the sheikh:** 3:17 needs a fresh translation · one canonical spelling of the Prophet's
 name · `Lout` vs `Lòt` · `Satan (Chaytan)` vs the template's `dyab (shaytan)`.
+
+---
+
+## 2026-09-05 — Surahs 4–7 audited (sheikh done); Surah al-Anfal drafted & loaded (75 ayat)
+
+The sheikh has moved into Surah 8, so per the standing cadence surahs 4, 5, 6, 7 (all 100% approved)
+were audited and Surah 8 was drafted ahead of him.
+
+### What his edits on 5–7 taught the draft (applied to Surah 8)
+
+Read every `ai_generated → human_edit` pair in 5–7 (200 edits). Consistent moves, now baked in:
+- **`siy` → `vèsè`** whenever the Arabic *āyāt* means recited verses (6:33, 6:39, 6:49, 6:54, 6:68,
+  6:126, 7:9, 7:32, 7:35, 7:36). `siy` stays for signs/miracles (he writes `mirak` at 6:37).
+- **Clarifying parentheticals** `(Allah)`, `(Kor'an)`, `(Mouhammad)` added freely on pronouns.
+- Definite forms: `Senyè ou la`, `Senyè mwen an`, `chemen dwat la`; `gidans` for guidance;
+  `moun ki pèdi yo` (5:30) alongside the older `pèdan yo`.
+- He spells the Prophet's name **`Mohammad`** in his own insertions (5:15, 5:19, 6:20, 6:37) while
+  the drafts use `Mouhammad`. Still unresolved — added to the open-decisions list again.
+
+### Surah 4–7 audit results
+
+Mechanical class committed via the RPC as new versions (append-only): **4: 14 · 5: 9 · 6: 18 · 7: 7 =
+48 ayat**, almost all curly apostrophes, French spacing before punctuation, double spaces, bracket
+padding, and two confirmed typos (5:105 `pròp`, 7:63 `jwen`). `repair-current-flags` reports 0 drift.
+
+Judgment findings posted as annotations for the sheikh (`scripts/data/audit-findings/surah-{4,6}.json`):
+- **4:5** `Bondye (Allah)` — must be `Allah` alone.
+- **4:156** starts mid-sentence; the Saheeh `[Nou modi yo]` bracket is missing.
+- **6:116** `(Bondye a)` gloss — remove.
+- **6:154** `(Nan Jou jijman Dènye a)` — canonical is `Jou Rezirèksyon an`.
+- **6:158** parenthesis opened after `Ki sa y'ap tann?` and never closed.
+Surahs 5 and 7: no judgment findings beyond the "unnoted sensitive verse" advisories, which were not
+posted (same policy as Surah 3). Layer-D length candidates all checked against Saheeh — bracket artifacts.
+
+`post-audit-annotations.mjs` was hard-coded to Surah 3; it now takes `--surah N --file <json>` and
+`--remove` is scoped to that surah.
+
+### Surah 8 (al-Anfal) — 75 ayat drafted and loaded
+
+Files: `scripts/data/translations/surah-008.part{A,B}.json`. Loaded: **75 segments `ai_drafted`,
+75 versions `ai_generated`, 0 `is_current`, 0 `translation_current` rows.** Audit A/B/C clean.
+
+Terminology reused from the approved corpus rather than invented: `byen lagè` (3:161) for *anfāl /
+ghanīma*, `emigre (fè Hijra)` (2:218), `trete` (3:112, 4:90), `Moske Sakre a (al-Masjid al-Haram)`,
+`Lanfè (Jahannam)` + `E ala move destinasyon!` (4:97/4:115), `Furqan` (2:53/2:185/3:4), `Badr` (3:13),
+`pèdi kouraj` (3:122/3:146), the 3:11 formula for 8:52/8:54, and `Pwisan, Saj` / `Tande, e Konnen tou`.
+
+**24 of 75 flagged.** The heavy ones: 8:12 (order to the angels — kept literal), 8:16 (fleeing the
+battlefield, the two exceptions), 8:17 (*"you did not kill them, but Allah killed them"* — no attempt
+to explain the act/agency relation in the text), 8:24 (Allah "interposes between a man and his heart"
+— literal, options left to the imam), 8:30 (*makr* attributed to Allah — "fè plan", never "riz"),
+8:39 (*fitna* = shirk + persecution; parallel 2:193), 8:41 (khums — five beneficiaries in order),
+8:50 (punishment at death), 8:58 (openly renouncing a treaty before hostilities), 8:64 (the two
+readings of *ḥasbuka Allāh* — draft follows Saheeh), 8:66 (lightening of 8:65, classic naskh),
+8:67–68 (the Badr captives reproach — addressed to some Muslims, not a sin of the Prophet), 8:72/8:75
+(wilāya between Muhājirūn and Anṣār; inheritance by kinship restored).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited (open annotations: 3 → 17, 4 → 2, 6 → 3) |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9 | not yet drafted (129 ayat) |
+
+**Open with the sheikh:** 3:17 fresh translation · `Mouhammad` vs his `Mohammad` · `Lout` vs `Lòt` ·
+`Satan (Chaytan)` vs `dyab la (shaytan)` · the five 4/6 annotations above.

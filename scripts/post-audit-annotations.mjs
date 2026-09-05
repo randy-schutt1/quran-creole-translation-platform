@@ -15,18 +15,27 @@
 //   node scripts/post-audit-annotations.mjs --commit
 //   node scripts/post-audit-annotations.mjs --remove   # withdraw them all
 
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { serviceClient } from "./_supabase.mjs";
 
 const COMMIT = process.argv.includes("--commit");
 const REMOVE = process.argv.includes("--remove");
-const AUTHOR = "Odit otomatik (Ali-Imran)";
-const SURAH = 3;
+// Default (no flags) = the original Ali-Imran finding set below.
+// Any other surah: --surah N --file scripts/data/audit-findings/surah-N.json
+//   where the file is { "author": "...", "findings": [ { ayah, kind, text }, ... ] }
+const argVal = (flag) => { const i = process.argv.indexOf(flag); return i > -1 ? process.argv[i + 1] : undefined; };
+const SURAH = Number(argVal("--surah") ?? 3);
+const FILE = argVal("--file");
+if (SURAH !== 3 && !FILE) { console.error("For a surah other than 3, pass --file <findings.json>."); process.exit(1); }
+const fileDoc = FILE ? JSON.parse(readFileSync(resolve(FILE), "utf8")) : null;
+const AUTHOR = fileDoc?.author ?? "Odit otomatik (Ali-Imran)";
 
 // severity → what the sheikh should do with it
 // "kontni"      = meaning/содержание defect, must be re-translated
 // "non"         = naming/terminology consistency
 // "ponktiyasyon"= punctuation/typography needing a judgment call
-const FINDINGS = [
+const FINDINGS = fileDoc ? fileDoc.findings : [
   {
     ayah: 17,
     kind: "kontni",
@@ -148,7 +157,7 @@ const FINDINGS = [
 
 // Findings the audit RAISED but which turned out to be correct — recorded here
 // so they are not re-reported next run, and so the reasoning is preserved.
-const CLEARED = [
+const CLEARED = fileDoc ? (fileDoc.cleared ?? []) : [
   '"Mèt" nan 3:26, 3:74, 3:152, 3:174 se tradiksyon "Malik al-Mulk" / "Dhu\'l-Fadl" (Mèt/Detantè), PA "Rabb". Kòrèk jan li ye a.',
   "24 vèsè ki te make «kout parapò ak Saheeh» tcheke youn pa youn: okenn pwopozisyon ki manke, sof sa ki nan lis anwo a. Diferans longè a soti nan kwochè eksplikatif Saheeh yo.",
 ];
@@ -157,7 +166,7 @@ async function main() {
   const svc = serviceClient();
 
   if (REMOVE) {
-    const { data, error } = await svc.from("ayah_annotations").delete().eq("author_label", AUTHOR).select("id");
+    const { data, error } = await svc.from("ayah_annotations").delete().eq("author_label", AUTHOR).eq("surah_number", SURAH).select("id");
     if (error) throw error;
     console.log(`Removed ${data?.length ?? 0} audit annotations.`);
     return;

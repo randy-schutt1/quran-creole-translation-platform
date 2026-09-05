@@ -99,8 +99,11 @@ If a write updates one but not the other, the two views **disagree**: a verse th
   brackets, unnoted aqida verses, length-vs-Saheeh candidates). **Dry-run by default.**
   `--commit` applies ONLY the unambiguous mechanical class, as new append-only versions promoted
   through the RPC. `--status any` also lints `ai_drafted` segments. `--json <file>` for structured output.
-- `node scripts/post-audit-annotations.mjs --commit` — publishes non-mechanical findings as open
-  annotations on `/read/surah/N` so the sheikh rules on them in context. `--remove` withdraws.
+- `node scripts/post-audit-annotations.mjs --surah N --file scripts/data/audit-findings/surah-N.json --commit`
+  — publishes non-mechanical findings as open annotations on `/read/surah/N` so the sheikh rules on
+  them in context. The JSON is `{ author, findings: [{ ayah, kind, text }] }` with `kind` ∈
+  `kontni | non | ponktiyasyon` and Creole `text`. No flags = the original Surah 3 set. `--remove`
+  withdraws that surah's audit annotations only.
 - ⚠️ **The mechanical layer cannot catch a wrong verse.** Surah 3:17 was well-formed, correctly
   spelled, conventionally perfect — and was a duplicate of 3:16 with the real content missing.
   Only reading each ayah against the stored EN/FR references finds that class of defect. Do the
