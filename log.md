@@ -526,3 +526,39 @@ readings of *ḥasbuka Allāh* — draft follows Saheeh), 8:66 (lightening of 8:
 
 **Open with the sheikh:** 3:17 fresh translation · `Mouhammad` vs his `Mohammad` · `Lout` vs `Lòt` ·
 `Satan (Chaytan)` vs `dyab la (shaytan)` · the five 4/6 annotations above.
+
+---
+
+## 2026-09-05 (cont.) — Surah at-Tawbah drafted & loaded (129 ayat)
+
+Files: `scripts/data/translations/surah-009.part{A,B,C,D}.json`. **129 segments `ai_drafted`, 0
+`is_current`, 0 `translation_current` rows.** Audit A/B/C clean (one repeated-word lint at 9:67 fixed
+by rewording; v2). Layer-D length candidates checked — Saheeh bracket artifacts.
+
+⚠️ **No basmala.** At-Tawbah is the only surah without one; 9:1's note says so. The book-builder
+must not insert it automatically for Surah 9 — verify before the first export that includes it.
+
+**39 of 129 flagged.** Concentrated on the fiqh of war and the hypocrite passages: 9:5 (the "sword
+verse", with its repentance clause kept at full weight), 9:6 (amān for an enemy who asks), 9:28
+(*najas* — spiritual impurity), 9:29 (jizya — all three conditions, *wa hum ṣāghirūn* neither softened
+nor sharpened), 9:30–31 (Uzayr / Messiah as "son"; scholars and monks "as lords" = obeyed in
+ḥalāl/ḥarām), 9:34 (*kanz* = wealth without zakāh), 9:36–37 (twelve months, *nasīʾ*), 9:40 (the cave,
+"second of two"), 9:43 (the gentle reproach to the Prophet), 9:60 (the eight zakāh recipients in Arabic
+order), 9:65–66 (mockery = kufr), 9:67 ("He has forgotten them" — literal), 9:73 (jihād against
+hypocrites = by tongue, note only), 9:84 (no janāzah over a known hypocrite), 9:100 (Allah pleased with
+the Companions), 9:111 (the purchase image), 9:113 (no istighfār for mushrikīn), 9:117–118 (Tabūk,
+the three left behind), 9:122 (farḍ kifāyah of religious study), 9:124 (faith increases), 9:129 (Throne).
+
+**Terminology introduced (each glossed on first use, flagged for the sheikh):** `mouchrikin yo`
+short form after the corpus' long `moun k'ap asosye lòt bagay ak Allah yo`; `Arab dezè yo (Bedwen
+yo)`; `taks la (jizya)`; `Ouzayr (Esdras)`; `Hounayn`; `Medin`; `Jaden Eden yo`; `Mouhajiroun yo` /
+`Ansar yo` (glosses as in 8:72); `kalm Li (sakinah)` reusing 2:248; `gwo reyisit la` reusing 4:73.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9 | 129/129 drafted |
+| 10 | not yet drafted (109 ayat) |

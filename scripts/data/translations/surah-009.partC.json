@@ -1,0 +1,194 @@
+{
+  "surah_number": 9,
+  "ayahs": [
+    {
+      "ayah_number": 71,
+      "creole": "Kwayan yo, gason kou fi, se alye youn pou lòt. Yo kòmande sa ki byen, yo entèdi sa ki mal, yo fè priyè a (As-Salat), yo bay zakat la, e yo obeyi Allah ak Mesaje Li a. Moun sa yo — Allah ap fè yo mizèrikòd. Anverite, Allah Pwisan, Saj.",
+      "notes": "Paralèl ekzak (an kontrè) ak 9:67. «kòmande sa ki byen, entèdi sa ki mal» = fòmil 3:104, 3:110.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 72,
+      "creole": "Allah pwomèt kwayan yo, gason kou fi, Jaden (Paradi) kote rivyè ap koule anba yo, kote y'ap rete pou toutan, ak bèl kay nan Jaden Eden yo (jaden ki p ap janm fini). Men agreman Allah pi gran toujou. Sa se gwo reyisit la.",
+      "notes": "«Jannat 'Adn» — premye fwa nan korpis la: «Jaden Eden yo» + glòs. Òtograf «Eden» pou konfime. «Gwo reyisit la» (al-fawz al-'azim) = menm mo ak 4:73; ap repete nan 9:89, 9:100, 9:111.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 73,
+      "creole": "O Pwofèt! Konbat moun ki pa kwè yo ak ipokrit yo, e rèd avèk yo. Refij yo se Lanfè (Jahannam), e ala move destinasyon!",
+      "notes": "«Konbat» (jahid) ipokrit yo — dapre tafsir, ak lang ak agiman, pa ak zam (yo se Mizilman an aparans). Pa mete sa nan tèks la; se pou nòt imam an. Vèsè a repete nan 66:9.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 74,
+      "creole": "Yo sèmante nan non Allah ke yo pa t di [anyen], pandan anverite yo te di pawòl enkredilite a, e yo pa t kwè ankò aprè Islam yo, e yo te fè plan pou sa yo pa t rive fè. E yo pa t gen anyen pou repwoche, sof ke Allah ak Mesaje Li a te fè yo rich ak favè Li. Konsa, si yo repanti, sa pi bon pou yo; men si yo vire do, Allah ap pini yo ak yon chatiman douloure nan lavi monden an ak nan lavi aprè a. E yo p ap gen sou tè a ni pwotektè ni sekourè.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 75,
+      "creole": "E gen pami yo moun ki te fè angajman ak Allah: «Si Li ban nou nan favè Li, sètènman n'ap bay charite, e sètènman n'ap pami moun ki fè byen yo».",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 76,
+      "creole": "Men lè Li te ba yo nan favè Li, yo te vin chich avè l, e yo te vire do, y'ap refize.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 77,
+      "creole": "Konsa, Li te fè ipokrizi swiv yo nan kè yo jiska jou y'ap rankontre Li, paske yo te manke Allah nan sa yo te pwomèt Li, e paske yo te konn bay manti.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 78,
+      "creole": "Èske yo pa konnen ke Allah konnen sekrè yo ak konvèsasyon prive yo, e ke Allah Konnen tou sa ki envizib?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 79,
+      "creole": "Moun k'ap kritike kwayan ki bay charite ak kè kontan yo, ak moun ki pa jwenn [pou bay] sof efò yo, e k'ap moke yo — Allah ap moke yo, e gen pou yo yon chatiman douloure.",
+      "notes": "«Allah ap moke yo» (sakhira-llahou minhoum) — atribi divin an fòm repons (moukabala); kenbe l literal, jan 2:15 «Allah ap moke yo» te fèt.",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 80,
+      "creole": "Mande padon pou yo (Mouhammad), oswa pa mande padon pou yo. Menm si ou ta mande padon pou yo swasanndis fwa, Allah p ap janm padonnen yo. Sa se paske yo pa t kwè nan Allah ak nan Mesaje Li a; e Allah pa gide pèp dezobeyisan an.",
+      "notes": "«Swasanndis» pa yon limit egzak — se ekspresyon arab pou «anpil». Pa mete glòs sa a nan tèks la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 81,
+      "creole": "Moun ki te rete dèyè yo te rejwi paske yo te chita lakay yo dèyè Mesaje Allah la; yo pa t vle lite ak byen yo ak lavi yo nan chemen Allah, e yo te di: «Pa soti nan chalè a». Di: «Dife Lanfè (Jahannam) pi cho toujou» — si sèlman yo te konprann.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 82,
+      "creole": "Konsa, se pou yo ri yon ti kras, e kriye anpil, kòm rekonpans pou sa yo te konn akeri.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 83,
+      "creole": "Si Allah fè ou retounen vè yon gwoup nan yo, epi yo mande ou pèmisyon pou soti [nan konba], di: «Nou p ap janm soti avèk mwen, e nou p ap janm konbat okenn ènmi avèk mwen. Anverite, nou te kontan chita [lakay nou] premye fwa a; konsa, chita ak moun k'ap rete dèyè yo».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 84,
+      "creole": "E pa janm fè priyè [antèman an] sou okenn nan yo ki mouri, e pa kanpe bò tonm li. Anverite, yo pa t kwè nan Allah ak nan Mesaje Li a, e yo te mouri pandan yo te moun dezobeyisan.",
+      "notes": "FIQH — entèdiksyon priyè janaza sou ipokrit ki konni. Kontèks: Abdallah ibn Oubay. Kwòchè [antèman an] nesesè pou sans lan.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 85,
+      "creole": "E pa kite ni byen yo ni pitit yo enpresyone ou. Allah vle sèlman pini yo avè yo nan lavi monden an, e pou nanm yo soti [nan lanmò] pandan yo se moun ki pa kwè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 86,
+      "creole": "E lè yo fè desann yon sourat [ki di]: «Kwè nan Allah, e lite ansanm ak Mesaje Li a», moun ki gen mwayen pami yo mande ou pèmisyon [pou rete], e yo di: «Kite nou ak moun k'ap chita yo».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 87,
+      "creole": "Yo te kontan rete ak moun ki rete dèyè yo (fanm yo), e kè yo te sele; konsa yo pa konprann.",
+      "notes": "«Khawalif» = fanm yo / moun ki pa gen fòs pou konbat. Glòs la ka rete oswa retire, dapre imam an. Ap repete nan 9:93.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 88,
+      "creole": "Men Mesaje a ak moun ki te kwè avè l yo te lite ak byen yo ak lavi yo. Moun sa yo, gen pou yo [tout] sa ki bon; e se yo menm ki moun k'ap reyisi yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 89,
+      "creole": "Allah prepare pou yo Jaden (Paradi) kote rivyè ap koule anba yo, kote y'ap rete pou toutan. Sa se gwo reyisit la.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 90,
+      "creole": "E moun ki te gen eskiz pami Arab dezè yo (Bedwen yo) te vini pou yo ba yo pèmisyon [rete]; e moun ki te bay Allah ak Mesaje Li a manti yo te chita [lakay yo]. Yon chatiman douloure ap frape moun ki pa kwè pami yo.",
+      "notes": "«A'rab» = Arab dezè yo / Bedwen. Premye fwa nan korpis la — tèm nan ap repete nan 9:97-99, 9:101, 9:120. Imam an chwazi fòm nan; draft la kenbe «Arab dezè yo» aprè premye glòs la.",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 91,
+      "creole": "Pa gen okenn repwòch sou moun ki fèb yo, ni sou moun ki malad yo, ni sou moun ki pa jwenn anyen pou depanse yo, depi yo sensè anvè Allah ak Mesaje Li a. Pa gen okenn chemen [pou blame] kont moun k'ap fè byen yo. E Allah Padonè, Plen Mizèrikòd.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 92,
+      "creole": "Ni [pa gen repwòch] sou moun ki, lè yo te vin jwenn ou pou ou ba yo yon bèt pou monte, ou te di: «Mwen pa jwenn anyen pou m fè nou monte». Yo te retounen, je yo ap koule dlo, nan lapenn paske yo pa t jwenn anyen pou depanse.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 93,
+      "creole": "Chemen [pou blame] a se sèlman kont moun k'ap mande ou pèmisyon pandan yo rich. Yo te kontan rete ak moun ki rete dèyè yo, e Allah te sele kè yo; konsa yo pa konnen.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 94,
+      "creole": "Y'ap ba nou eskiz lè nou retounen jwenn yo. Di: «Pa bay eskiz; nou p ap janm kwè nou. Allah te deja enfòme nou sou nouvèl nou yo. E Allah ap wè zèv nou yo, ak Mesaje Li a [tou]; apre sa, y'ap fè nou retounen vè Sila ki Konnen sa ki envizib ak sa ki vizib la, e L'ap enfòme nou sou sa nou te konn fè».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 95,
+      "creole": "Y'ap sèmante nan non Allah devan nou lè nou retounen jwenn yo, pou nou kite yo trankil. Konsa, kite yo trankil; anverite, yo se yon salte, e refij yo se Lanfè (Jahannam), kòm rekonpans pou sa yo te konn akeri.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 96,
+      "creole": "Yo sèmante devan nou pou nou ka kontan ak yo. Men menm si nou ta kontan ak yo — anverite, Allah pa kontan ak pèp dezobeyisan an.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 97,
+      "creole": "Arab dezè yo pi rèd nan enkredilite ak nan ipokrizi, e yo pi kapab pa konnen limit sa Allah te fè desann sou Mesaje Li a. E Allah Konnen, Saj.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 98,
+      "creole": "E gen pami Arab dezè yo moun ki konsidere sa yo depanse a kòm yon pèt, e k'ap tann pou nou malè vire sou nou. Se sou yo menm move malè a ap vire! E Allah Tande, e Konnen tou.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 99,
+      "creole": "Men gen pami Arab dezè yo moun ki kwè nan Allah ak nan Dènye Jou a, e ki konsidere sa yo depanse a kòm yon mwayen pou rapwoche yo de Allah, e pou [jwenn] priyè Mesaje a. Ebyen, se yon mwayen rapwochman pou yo tout bon. Allah ap fè yo antre nan mizèrikòd Li. Anverite, Allah Padonè, Plen Mizèrikòd.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 100,
+      "creole": "E premye moun ki te devanse yo [nan lafwa] pami Mouhajiroun yo (moun ki te emigre yo) ak Ansar yo (moun ki te bay refij yo), ak moun ki te swiv yo nan byenfè — Allah kontan ak yo, e yo kontan ak Li. E Li prepare pou yo Jaden (Paradi) kote rivyè ap koule anba yo, kote y'ap rete pou toutan. Sa se gwo reyisit la.",
+      "notes": "AKIDA — vèsè kle sou plas Konpayon yo (Sahaba): «Allah kontan ak yo». Mouhajiroun / Ansar — premye fwa ak de non yo ansanm; glòs yo swiv 8:72. Kenbe «e yo kontan ak Li» — de direksyon agreman an.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    }
+  ]
+}

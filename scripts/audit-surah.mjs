@@ -217,7 +217,9 @@ const REPORT_MECHANICAL = [
     id: "repeated-word",
     severity: "low",
     label: "word repeated back-to-back",
-    re: /\b(\p{L}{3,})\s+\1\b/giu,
+    // NB: was /\b(\p{L}{3,})\s+\1\b/ — ASCII \b made "fèmen men" (9:67) match
+    // as "men men". Unicode lookarounds, same fix as the other rules.
+    re: new RegExp(`${LB}(\\p{L}{3,})\\s+\\1${RB}`, "giu"),
   },
   {
     id: "glued-allah",
