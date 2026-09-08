@@ -812,3 +812,54 @@ rejected as inauthentic; imam may want a book note), 22:70 (the Record), **22:77
 
 Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
 22:18, 22:77 (disputed).
+
+## 2026-09-07 (cont.) — Surahs al-Mu'minun (118), an-Nur (64), al-Furqan (77) drafted & loaded
+
+**Files:** `surah-023.part{A,B,C}.json` (1–40 · 41–80 · 81–118), `surah-024.part{A,B}.json`
+(1–32 · 33–64), `surah-025.part{A,B}.json` (1–40 · 41–77). 259 segments `ai_drafted`, 0 current.
+`audit-surah --status any`: A clean; B clean after 25:7 and 25:20 (`manje manje` → `manje`, v2);
+C clean; D: unnoted-qadar on 24:21, 24:38, 24:43, 24:46 fixed with notes; every short-vs-Saheeh
+candidate is a Saheeh bracket explanation with the Creole complete.
+
+**Style carried over:** `sa men dwat yo posede (esklav yo)` (4:3/4:24 imam), `endesans` (4:15 imam;
+glossed `(zina)` at 24:2/25:68 since both unmarried and married cases are meant), `notab yo` (7:60),
+`Gwo Kri a` (11:67/15:73), `Kritè a (Furqan)` (2:53/21:48), `Sèvitè Li a (Mouhammad)` (17:1),
+`anba maji` (17:47), `sou figi yo` (17:97), 7:8 balance formula at 23:102, `Wa a, Verite a` (20:114)
+at 23:116, `Vivan an` (2:255) at 25:58, `Firdaws` (18:107) at 23:11, 7:54 istawa pattern at 25:59,
+`Nou tande, e nou obeyi` (2:285) at 24:51, `Twòn ki Gran an` (9:129) at 23:86. Ar-Rahman glossed once
+per surah (25:26).
+
+**New names:** `Mòn Sinayi a` (23:20 — first time the mount is named in the text; 19:52/20:80 left
+it unnamed), `moun Pi a (Ar-Rass)` (25:38), `baryè (barzakh)` (23:100), `kalomni an (ifk la)` (24:11).
+
+**Sajdah:** 25:60 is the eighth, flagged for layout.
+
+**Surah 23 — 10 flagged.** 23:14 (`pi bon nan kreyatè yo`), 23:20 (Sinai spelling), 23:27 ("under
+Our eyes" literal; the oven), 23:67 (`sou li` = the Sacred House), 23:71 (`Verite a (Allah)`),
+23:86 (`Twòn ki Gran an`), 23:88 (`nan men kiyès` literal), 23:91 (tawhid proof), 23:100 (barzakh),
+23:116 (`Twòn Nòb la`).
+
+**Surah 24 — 12 flagged (mostly fiqh).** 24:2 (hadd zina 100 lashes; rajm for the married is Sunnah,
+not in the verse), 24:3 (prohibition vs description), 24:4 (hadd qadhf), 24:6 (liʿān), 24:10 (the
+ellipsis kept), 24:11 (the ifk; Abdullah ibn Ubayy), 24:26 (women/men vs words/people reading — draft
+follows Hamidullah), 24:31 (hijab verse: `illa ma zahara` left open; `vwal tèt yo (khimar yo)`),
+24:33 (mukātaba; the pardon is for the coerced women), 24:35 (Light verse — `Allah se Limyè` literal,
+not "source of light"), 24:55 (istikhlāf promise with its condition), 24:63 (the Messenger's call —
+both readings).
+
+**Surah 25 — 10 flagged.** 25:2 (qadar: `fikse l ak yon mezi`), 25:22 (`hijran mahjoura`), 25:30
+(abandoning the Qur'an), 25:38 (Ar-Rass), 25:52 (jihad with the Qur'an = daʿwa, Makkan), 25:59
+(istawa; "one well informed"), **25:60 sajdah**, 25:68 (the three great sins), 25:70 (deeds replaced
+— both readings), 25:77 (duʿāʾ — ours to Him vs His call to us).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–25 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98 · 135 · 112 · 78 · 118 · 64 · 77) |
+| 26 | not yet drafted (ash-Shu'ara, 227 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
+22:18, 22:77 (disputed), 25:60.
