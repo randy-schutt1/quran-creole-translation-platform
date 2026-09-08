@@ -709,3 +709,44 @@ al-Aqsa)`, `al-Maqam al-Mahmoud`, `ar-Raqim`, `al-Khidr`, `Dhoul-Qarnayn`, `Yajo
 | 19 | not yet drafted (98 ayat) |
 
 Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109.
+
+## 2026-09-07 — Surah Maryam (98) drafted & loaded
+
+**Files:** `scripts/data/translations/surah-019.part{A,B,C}.json` (1–40 · 41–75 · 76–98). Loaded via
+`load-creole-drafts.mjs`; 98 segments `ai_drafted`, 0 current. `audit-surah --surah 19 --status any`:
+layers A/B/C clean; D reports 4 short-vs-Saheeh candidates (19:3, 19:39, 19:81, 19:82 — Saheeh
+brackets, Creole complete) and one unnoted-qadar hit at 19:21, fixed with a note (NOTE UPDATED, no v2).
+
+**Style carried over:** `Zakariya`, `Yahya`, `Mari`, `sanktyè a (mihrab la)` from 3:37–39; `Glwa a
+Li!` (9:31); `Se!` formula (3:47/3:59/16:40); `Jaden Eden yo (jaden ki p ap janm fini)` (9:72);
+`bòn zèv ki dire yo` (18:46); `Izrayèl (Jakòb)` (3:93); `Sila ki Gen Anpil Mizèrikòd la (Ar-Rahman)`
+(13:30/17:110) — Arabic gloss on first use (19:18) only; the name recurs 16 times in this surah, so a
+shorter form is offered to the sheikh. Sheikh moves used: `(Mouhammad)`/`(Kor'an an)` clarifiers,
+`chemen dwat`, `gidans`, `Se pa vre!` for *kallā*, `siy` at 19:10 (a sign, not a verse), `vèsè` at
+19:58/19:73.
+
+**New names:** `Yahya (Jan)` glossed under D1 (19:7, imam decides), `Idris` kept Arabic (19:56, no
+settled French form), `Jou Regrè a` (*Yawm al-Ḥasra*, 19:39), `siddiq` glossed (19:41, 19:56).
+
+**19:58 — fifth sajdah**, flagged for the book layout.
+
+**22 flagged:** 19:1 (letters; the `'Ayn` apostrophe), 19:7, 19:17 (*rūḥanā* = Jibril, not
+`Sentespri` — read with 16:2/16:102/17:85), 19:18 (Ar-Rahman form), 19:21 (qadar), 19:24 (who calls
+from below — Jibril vs Jesus), 19:26 (vow of silence, fiqh note), 19:28 ("sister of Aaron" — not
+Moses' brother; hadith Muslim), 19:30 (Jesus: "servant of Allah"), 19:33 ("the day I will die" —
+future tense, cf. 4:157), 19:35 (no son; `Se!`), 19:39, 19:41, 19:47 (Abraham's istighfār, cf. 9:114),
+19:52 (Allah spoke to Moses; mount unnamed), 19:56, 19:58, 19:64 (Jibril's reply; hadith context),
+19:65 (*samiyy* — none like Him, 42:11), 19:71 (*wurūd* = passing over the Ṣirāṭ, not entering),
+19:83 (devils "sent" on the disbelievers — literal), 19:87 (intercession only by His leave),
+19:92 (19:88–95 refutation of "a son").
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–19 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98) |
+| 20 | not yet drafted (Ta-Ha, 135 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58.
