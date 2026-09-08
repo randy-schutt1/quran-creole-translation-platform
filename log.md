@@ -863,3 +863,61 @@ both readings).
 
 Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
 22:18, 22:77 (disputed), 25:60.
+
+## 2026-09-08 — Surahs ash-Shu'ara (227), an-Naml (93), al-Qasas (88) drafted & loaded
+
+**Files:** `surah-026.part{A,B,C,D}.json` (1–60 · 61–120 · 121–180 · 181–227), `surah-027.part{A,B}.json`
+(1–44 · 45–93), `surah-028.part{A,B}.json` (1–45 · 46–88). 408 segments `ai_drafted`, 0 current.
+Pre-lint caught three spaced proclitics (27:10, 28:15, 28:31) before load. `audit-surah --status any`:
+A/B clean; C: 26:82 `Jou Jijman an` is the deliberate *Yawm ad-Dīn* form (false positive, left);
+D: unnoted-sihr on the magician verses (26:34–41, 26:153, 26:185, 28:48) and unnoted-qadar 28:82
+fixed with notes (NOTE UPDATED); the four long guillemet spans are Abraham's (26:75–82), Hud's
+(26:124–135), Salih's (26:142–152) and Shu'ayb's (26:177–184) speeches — intended; short-vs-Saheeh
+candidates are bracket explanations, Creole complete.
+
+**Refrains kept word-for-word across Surah 26:** `Anverite, gen nan sa yon siy; men pifò nan yo pa
+t'ap kwè` (×8), `E anverite, Senyè ou — se Li ki Pisan an, Sila ki Gen Mizèrikòd la` (×8), `Konsa, gen
+krent Allah, e obeyi m` (×8), `E mwen pa mande nou okenn peman pou sa…` (×5). 27:60–64 refrain `Èske
+gen yon divinite ansanm ak Allah?` (×5).
+
+**Style carried over:** Houd, Salih, Chouayb, Lout, `Rakbwa a (Ayka)` (15:78), `chamèl` (7:73),
+`majisyen yo te tonbe atè, pwostène` (7:120 imam), `gwo sèpan` (7:107) vs `koulèv` (20:20; now also
+27:10/28:31 for *jānn*), `Twòn ki Gran an` (9:129), `Lespri … (Jibril)` pattern (19:17/21:91) for
+*ar-Rūḥ al-Amīn* at 26:193, `fè plan` for makr (27:50), `Figi Li` (13:22/18:28) at 28:88, `Lamèk`,
+`Mizilman (soumèt)`. 28:13 reuses 20:40; 28:14 reuses 12:22; 28:84 reuses 27:89–90.
+
+**New names:** `houdhoud la (ipoup la)` (27:20), `Saba (Cheba)` (27:22 — ⚠️ collision with the imam's
+`Saba (jou repo a)` = sabbath at 4:47; gloss keeps them apart), `foumi` (27:18), `Haman` (28:6),
+`Qaroun (Kore)` (28:76), `Mòn Tour la` gloss (28:46). 27:30 embeds the basmala inside a verse — the
+imam must substitute his official 1:1 wording.
+
+**Sajdah:** 27:25 (some editions mark 27:26) is the ninth, flagged for layout.
+
+**Surah 26 — 6 flagged.** 26:9 (the refrain form for *al-ʿAzīz ar-Raḥīm*), 26:20 (`egare` = ignorant,
+not misguided), 26:86 (Abraham's istighfār for his father), 26:193 (Trustworthy Spirit = Jibril),
+26:200 (disbelief "inserted" — qadar wording), 26:213 (addressed to the Prophet as a warning to all).
+
+**Surah 27 — 15 flagged.** 27:4, 27:8 ("whoever is at the fire" — Moses/angels, not Allah), 27:10
+(*jānn* → `koulèv`), 27:18 (`foumi` spelling), 27:20, 27:22, 27:25 sajdah, 27:30 (basmala), 27:44
+("with Solomon", not "to Solomon"), 27:50 (makr), 27:65 (only Allah knows the ghayb), 27:75 (the
+Preserved Tablet), 27:80 ("the dead" = disbelievers; not a proof-text on the dead hearing), 27:82
+(the Beast of the Earth — real), 27:88 (mountains passing — Day of Resurrection, no science gloss).
+
+**Surah 28 — 13 flagged.** 28:6 (Haman), 28:7 (*waḥy* to Moses' mother = inspiration, not prophethood),
+28:15 (the killing was unintended; before prophethood; forgiven 28:16), 28:19 (who speaks), 28:27
+(labour as mahr — fiqh note), 28:30 ("from the tree" = where the voice came from, no ta'wīl either way),
+28:46 (`Mòn Tour la`), 28:55 (the `nou/nou` ambiguity — "for us our deeds, for you yours"; imam picks
+the clearer form), 28:56 (Abu Talib; guidance is Allah's alone), 28:68 (Allah chooses; no choice was
+theirs), 28:76 (Qaroun), 28:85 (`ma'ād` = Makkah or the Hereafter), 28:88 (`sof Figi Li` literal).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–28 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98 · 135 · 112 · 78 · 118 · 64 · 77 · 227 · 93 · 88) |
+| 29 | not yet drafted (al-Ankabut, 69 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
+22:18, 22:77 (disputed), 25:60, 27:25.
