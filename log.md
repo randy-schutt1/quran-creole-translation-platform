@@ -750,3 +750,65 @@ future tense, cf. 4:157), 19:35 (no son; `Se!`), 19:39, 19:41, 19:47 (Abraham's 
 | 20 | not yet drafted (Ta-Ha, 135 ayat) |
 
 Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58.
+
+## 2026-09-07 (cont.) — Surahs Ta-Ha (135), al-Anbiya (112), al-Hajj (78) drafted & loaded
+
+**Files:** `surah-020.part{A,B,C}.json` (1–50 · 51–98 · 99–135), `surah-021.part{A,B,C}.json`
+(1–40 · 41–80 · 81–112), `surah-022.part{A,B}.json` (1–40 · 41–78). 325 segments `ai_drafted`,
+0 current. `audit-surah --status any` on all three: layer A clean; B clean after 21:8 (`manje manje`
+→ `manje anyen`, v2); C clean; D: 20:97 had a stray closing » (Moses' speech runs to 20:98 — v2);
+unnoted-sihr hits on the nine magician verses (20:57–73, 21:3) and unnoted-qadar on 20:40, 20:97,
+20:129, 22:16 fixed with notes (NOTE UPDATED); remaining short-vs-Saheeh candidates are all Saheeh
+bracket explanations, Creole complete. Long guillemet spans 20:25–35 (Moses' dua) and 20:36–44
+(Allah's reply) are intended.
+
+**Style carried over:** `etabli Li sou Twòn nan (istawa)` (7:54 pattern) at 20:5; `pi bèl non yo`
+(7:180/17:110) at 20:8; `majisyen yo te tonbe atè, pwostène` (7:120, imam) at 20:70; `ti towo bèf`
+(2:51/2:92, imam) at 20:88; `lamàn ak lèkay (as-salwa)` normalised from the imam's 2:57; `Vivan an
+(al-Hayy)` (2:255) at 20:111; `Pi Wo a, Pi Gran an` (2:255) at 22:62; `Kritè a (Furqan)` (2:53) at
+21:48; `Chak nanm ap goute lanmò` (3:185) at 21:35; `Kay la (Ka'aba)`, `fè toune (Tawaf)`, `Pelerinaj
+(Hajj)`, `dwat (hanif)`, `emigre (fè Hijra)`, `Jaden Delis yo (Na'im)` (10:9), `Lanfè (Jahim)`,
+`Dife ki Flanbe a (Sa'ir)`. Names aligned with the imam's approved 4:163/6:84: `Job (Ayyoub)`,
+`Salomon`, `David`, `Jonas`, `Lout`, `Zakariya`, `Yahya`, `Idris`. `Sila ki Gen Anpil Mizèrikòd la
+(Ar-Rahman)` glossed once per surah.
+
+**New names:** `Touwa` (20:12), `Samiri a` (20:85 — Arabic kept, NOT Hamidullah's "Samaritain"),
+`Dhoul-Kifl` (21:85), `Maj yo (adoratè dife yo)` (22:17), `Kay Ansyen an` (22:29/33).
+
+**Sajdah:** 22:18 is the sixth; 22:77 the seventh (disputed — counted by Shafi'i/Hanbali, not
+Hanafi; flagged for the imam's decision on the mark).
+
+**Surah 20 — 17 flagged.** 20:5 (istawa), 20:12 (Touwa), 20:14 (Allah spoke to Moses; tawhid),
+20:15 ("I almost conceal it"), 20:20 (`koulèv` vs 7:107 `gwo sèpan` — two Arabic words), 20:39
+("under My eye" literal), 20:46 (maʿiyya), 20:80 (manna/quail spelling), 20:81 (`kòlè Mwen`
+literal), 20:85 (Samiri), 20:88 ("but he forgot" — who), 20:96 (handful from the messenger's track
+— `(Jibril)` gloss), 20:102 ("blue-eyed"), 20:109 (intercession), 20:111 (al-Qayyum form — the
+imam's 2:255 gloss vs the shorter draft form), 20:121 ("Adam disobeyed… and erred" kept literal;
+20:122 repentance), 20:130 (five prayers, fiqh note).
+
+**Surah 21 — 17 flagged.** 21:17 (no diversion), 21:22 (burhān at-tamānuʿ; `Senyè Twòn nan`),
+21:25 (one message: tawhid), 21:26 (angels "daughters" context), 21:30 (heavens/earth joined — no
+science gloss), 21:47 (the Balance), 21:63 (Abraham's "the big one did it"), 21:67 (`Fi` for uff),
+21:78 (Salomon/David), 21:82 (`dyab yo (jinn yo)`), 21:83 (Job), 21:85 (Dhoul-Kifl), 21:87 (`lan
+naqdira ʿalayhi` = "would not constrain him", never "had no power over him"; Dua Yunus), 21:91
+(blown "from Our Spirit" — `(Jibril)`, parallel to 19:17), 21:101 (excludes Jesus/Uzayr/angels
+from 21:98), 21:105 (Zabour; `Rapèl la` = the Preserved Tablet), 21:107 (`mizèrikòd pou lemonn yo`).
+
+**Surah 22 — 12 flagged.** 22:5 (embryology terms nutfa/ʿalaqa/mudgha), 22:15 (rope to the
+ceiling — two readings), 22:16 (qadar), 22:17 (Sabeyen, Maj), **22:18 sajdah**, 22:28 ("known
+days"), 22:29 (tafath gloss), 22:32 (`rit Allah yo` vs the imam's 2:158 `lye sakre (siy rit)`),
+22:39 (first permission to fight), 22:52 (Satan casting into the recitation — gharāniq story
+rejected as inauthentic; imam may want a book note), 22:70 (the Record), **22:77 sajdah (disputed)**,
+22:78 ("He named you Muslims" — Allah per Saheeh, Abraham per Hamidullah).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–22 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98 · 135 · 112 · 78) |
+| 23 | not yet drafted (al-Mu'minun, 118 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
+22:18, 22:77 (disputed).
