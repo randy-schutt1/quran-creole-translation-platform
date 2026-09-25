@@ -952,3 +952,27 @@ before the book compile.
 discernment (8:29), `kite lakay yo` (8:47), parenthetical glosses on hypocrites (`moun ki gen dout
 yo`, 8:49), `konfyans yo fè nou` for *amānāt* (8:27), `Ala yon bon Pwotektè! E ala yon bon Sekourè!`
 (8:40).
+
+**Follow-up (same day):** Randy accepted all three Surah 8 notes. Applied as new `human_edit`
+versions promoted through the RPC (8:35 v2→v3, 8:36 v2→v3, 8:62 v1→v2), `audit_logs` action
+`audit_annotation_applied`, annotations marked `resolved`. Re-audit: A/B/C clean.
+
+## 2026-09-24 — Surah 9 (at-Tawbah) audited (sheikh finished 2026-09-10)
+
+**Four-layer audit:** A clean. B: 9 mechanical (curly apostrophes ×9, bracket padding 9:3) —
+committed. C clean. D: 9:7 `hanif` flag is a false positive (no hanif in the verse); 9:15/9:27 qadar
+wording is exact (`aksepte repantans nenpòt moun Li vle`); nine short-vs-Saheeh candidates all
+complete (9:93 is his tightened rewrite, meaning intact).
+
+**Meaning pass (all 129; 47 imam edits):** 8 annotations posted (`surah-9.json`):
+- 9:12 `kontni` — `yo violence sèman yo` → `vyole` (second autocorrect English/French word after 8:35).
+- 9:43 `kontni` — orphan `ou` + `bay mantè` → `bay manti`.
+- 9:52 `kontni` — `nou`/`nou` we/you ambiguity (same class as 28:55); bracket clarifiers proposed.
+- 9:126 `kontni` — `nou pase yo aleprèv` reads as "we (believers) test them"; passive → `y'ap pase yo`.
+- 9:3 `L'yo` → `lòt bagay ak Allah yo` (matches 9:1); 9:50 `ya l rejwi` unclear; 9:70 `injistis`
+  (1×) vs `enjistis` (92×); 9:104 `ki Sila ki` doubled.
+
+**Left alone (his deliberate choices):** `mekreyan` (also 3:100, 4:150), `akontre kè yo` (9:54),
+`profan/profane` (9:37), `(asosyatè)` gloss after `mouchrikin` (9:4, 6, 17, 28, 36, 113 — his
+recurring move; fold into drafts), `Ou pa bezwen tris` (9:40), `fèmte` for *ghilẓa* (9:123),
+`(ou moun k'ap jene yo)` for *as-sā'iḥūn* (9:112).
