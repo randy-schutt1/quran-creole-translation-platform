@@ -921,3 +921,34 @@ theirs), 28:76 (Qaroun), 28:85 (`ma'ād` = Makkah or the Hereafter), 28:88 (`sof
 
 Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
 22:18, 22:77 (disputed), 25:60, 27:25.
+
+## 2026-09-24 — Surah 8 (al-Anfal) audited (sheikh finished 2026-09-06)
+
+**Live status on arrival:** 8, 9, 10 approved (finished 09-06 / 09-10 / 09-18); **sheikh in 11**
+(100/123 approved, editing 11:94–95 today); 12–28 drafted. (Homebrew `node` was broken by an
+`ada-url` bump — fixed with `brew upgrade node` → 26.9.0.)
+
+**Four-layer audit:** A clean. B: one mechanical (8:35 space before `.`) — **not committed**, because
+the same line carries a stray English word (`refize keeps .`, almost certainly autocorrect of `kwè`);
+committing would mint a new version that still says `keeps`. C clean. D: nine short-vs-Saheeh
+candidates (8:35, 38, 51, 55, 57, 63, 65, 67, 73) — all read against EN/FR, Creole complete; the
+gap is Saheeh's bracket glosses.
+
+**Meaning pass (all 75 against EN/FR):** 11 imam edits reviewed. Three annotations posted to
+`/read/surah/8` (`scripts/data/audit-findings/surah-8.json`):
+- 8:35 `kontni` — `keeps` → restore `refize kwè.`
+- 8:36 `kontni` — his edit made *thumma yughlabūn* `paske, y'ap venk yo` ("because") — should be
+  `apre sa` (sequence, not cause).
+- 8:62 `ponktiyasyon` — `ak sekou Li ak avèk kwayan yo` doubled conjunction.
+
+**Open lexicon question (not annotated):** *dhāt aṣ-ṣudūr* is `sa ki nan kè` at 2:235, 3:119, 3:154,
+4:63, 5:7 but `sa ki nan lestomak` at 7:43, 8:43, 10:57, 11:5 — both approved by the imam. Pick one
+before the book compile.
+
+**Tooling gap:** the `english-word` lint is a fixed word list and missed `keeps`. A generic check
+(ASCII-only word not in a Creole lexicon) would catch the autocorrect class.
+
+**Imam edit patterns seen in 8:** `(l)` object clarifier (8:6), `fakilte` for *furqān* as
+discernment (8:29), `kite lakay yo` (8:47), parenthetical glosses on hypocrites (`moun ki gen dout
+yo`, 8:49), `konfyans yo fè nou` for *amānāt* (8:27), `Ala yon bon Pwotektè! E ala yon bon Sekourè!`
+(8:40).
