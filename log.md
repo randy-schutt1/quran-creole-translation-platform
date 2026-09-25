@@ -970,7 +970,7 @@ complete (9:93 is his tightened rewrite, meaning intact).
 - 9:52 `kontni` — `nou`/`nou` we/you ambiguity (same class as 28:55); bracket clarifiers proposed.
 - 9:126 `kontni` — `nou pase yo aleprèv` reads as "we (believers) test them"; passive → `y'ap pase yo`.
 - 9:3 `L'yo` → `lòt bagay ak Allah yo` (matches 9:1); 9:50 `ya l rejwi` unclear; 9:70 `injistis`
-  (1×) vs `enjistis` (92×); 9:104 `ki Sila ki` doubled.
+  (1×) vs `enjistis` (94× in 87 approved verses); 9:104 `ki Sila ki` doubled.
 
 **Left alone (his deliberate choices):** `mekreyan` (also 3:100, 4:150), `akontre kè yo` (9:54),
 `profan/profane` (9:37), `(asosyatè)` gloss after `mouchrikin` (9:4, 6, 17, 28, 36, 113 — his
