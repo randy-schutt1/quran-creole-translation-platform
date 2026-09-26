@@ -53,6 +53,14 @@ never `current`, never `approved`. The imam refines and approves.
 | Satan(s) | **dyab la (shaytan)** / **dyab yo (shaytan yo)** | never `Satan (Chaytan)` (normalized out of 1–11 on 2026-09-25) |
 | The Prophet | **Mouhammad** | never Muhammad / Mohammad (2026-09-25) |
 | Divine Names (one word each) | **Padonè** (al-Ghafūr) · **Plen Mizèrikòd** (ar-Raḥīm) · **Saj** (al-Ḥakīm) · **Pwisan** (al-ʿAzīz) · **Konnen** (al-ʿAlīm) · **Tande** (as-Samīʿ) · **byen Enfòme** (al-Khabīr) · **Aksepte repantans** (at-Tawwāb) · **Pasyan** (al-Ḥalīm) · **sevè nan chatiman** · **rapid nan fè kont** · **Diy pou lwanj** (al-Ḥamīd) | locked 2026-09-25 across 1–11; connectors (Li / e / toujou for *kāna*) follow the Arabic. NOT Padonnen, Ki Gen Mizèrikòd, Pisan, Li Gen Sajès, byen okouran |
+| Name-pair syntax | *inna Allāha X Y* → **Allah X, Y** (`Allah Padonè, Plen Mizèrikòd`); *innahu huwa* / *wa huwa* → **se Li ki X, ki Y**; *kāna* → **toujou** | NEVER `se Sila ki X, ki Y` — the approved corpus never uses it (aligned out of drafts 13–28 on 2026-09-26) |
+| More Names (approved 1–11) | **Konpatisan** (ar-Raʾūf) · **Endiljan** (al-ʿAfuww) · **Sibtil** (al-Laṭīf) · **Vas (san limit)** (al-Wāsiʿ) · **Wè tout bagay** (al-Baṣīr in a pair) · **Fò** (al-Qawiyy) · **pa bezwen anyen** (al-Ghanī) · **Jenere** (al-Karīm) · **Pi Wo a … Pi Gran an** (al-ʿAliyy al-Kabīr/ʿAẓīm) · ar-Raḥmān = **Sila ki Gen Anpil Mizèrikòd la** | basmala quoted inside a verse (27:30) = 1:1 word for word |
+| al-Ākhira | **lavi aprè a**; *ad-dār al-ākhira* = **Kay lavi aprè a** | never `lòt lavi a` (0× approved; 19 drafts aligned 2026-09-26) |
+| taqwā (verb) | **gen lakrentif pou Allah** / **pou Li** | never `gen krent Allah` for the taqwā root (0× approved vs 78× lakrentif); `krent` stays available for *khashya*/*khawf* |
+| *lā ilāha illā huwa* | **pa gen okenn divinite apa de Li** (… apa de Mwen / apa de Ou) | approved majority 8 of 12 |
+| *kun fa-yakūn* | **«Fèt», epi li fèt** | approved 2:117, 3:59, 6:73 |
+| *al-ghābirīn* (Lot's wife) | **moun ki te estèmine yo** | the sheikh's own edit at 7:83 |
+| *yaʿlamu mā bayna aydīhim wa mā khalfahum* | **Li konn tout pase yo epi Li konn fiti yo** | as approved at 2:255 |
 | Quotation close | **».** (period outside); `?»` / `!»` take no extra period; nested **‹ ›** | 391:67 in the corpus before the 2026-09-25 pass |
 | angels Jibril/Mikal | **Jibril (Gabriel)**, **Mikal** | |
 | hanif | **dwat (hanif)** | + note: "vire nèt soti nan fo dye pou monoteyis pi" |
@@ -124,6 +132,19 @@ Author drafts as JSON, then load with `node scripts/load-creole-drafts.mjs <file
 - [ ] Phrasing checked against Hamidullah (FR) + Saheeh (EN)?
 - [ ] **Mechanically spotless** — no French spellings, no stray capitals/spaces/English words?
 - [ ] Sensitive verse → `flag_for_imam: true` + Creole note?
+- [ ] **Same Arabic as an approved verse → the approved wording.** Search the approved corpus for the
+      phrase (refrains, prophet stories retold in 7/10/11 ↔ 20/26/27/28) before phrasing it fresh.
+- [ ] **Recurring draft defects found in the 13–28 pre-review (2026-09-26)** — none may appear:
+  - A gloss after the wrong word: `(Mouhammad)` goes right after **ou** (or a leading `[O Mouhammad]`),
+    never after `yo`, an object, or `Kor'an an`.
+  - Passive Arabic read as active in Creole: *wa hum yukhlaqūn* is `yo menm se kreyati`, NOT `yo menm yo kreye`;
+    passive warnings need `resevwa avètisman`; `t'ap detwi` → `t'ap vin detwi`.
+  - A sentence-initial `Nou` right after a divine `Nou` when the Arabic means "you" (27:60, 16:66, 20:135):
+    rephrase or gloss `nou menm` / `Nou (Allah)`.
+  - Missing verb after `ka` / `vle` / `pou … pami` (`ka vin`, `vle vin`, `fè pati`).
+  - Creole false friends: `imb` (→ **enb**), `kòt an fè` (armor = **rad an fè**), `malere` = poor (distressed =
+    **soufri**, disappointed = **desi**), `fè yon tou` = go for a walk (tower = **bati yon tou wo**),
+    `ansent de li` (→ `ansent pitit la`), French `à` (→ **pou** / **bay**), `konni` (→ **koni**).
 
 > When D1 and D2 are answered by the sheikh, update §0/§5, bump
 > `TRANSLATION_DRAFT_PROMPT_VERSION` in `lib/ai/prompts.ts` to match, and this

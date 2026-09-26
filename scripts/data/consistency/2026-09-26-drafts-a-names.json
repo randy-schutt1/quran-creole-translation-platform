@@ -1,0 +1,333 @@
+{
+  "batch": "2026-09-26-drafts-a-names",
+  "reason": "Drafts 13–28 aligned to the divine-Name forms locked 2026-09-25 and approved in 1–11",
+  "minSurah": 13,
+  "maxSurah": 28,
+  "note": "Arabic-anchored: every edit was matched to the Arabic Name pair of the verse and to its approved rendering in Surahs 1–11 (one word per Name; `se Sila ki X, ki Y` → `Allah X, Y`; `innahu huwa` → `se Li ki X, ki Y`; kana → toujou).",
+  "edits": [
+    {
+      "ref": "14:1",
+      "find": "ki Merite Lwanj lan",
+      "replace": "ki Diy pou lwanj lan",
+      "rule": "C4 al-Hamid = Diy pou lwanj"
+    },
+    {
+      "ref": "14:8",
+      "find": "Allah pa bezwen anyen (al-Ghani), e Li Merite Lwanj",
+      "replace": "Allah pa bezwen anyen, Li Diy pou lwanj",
+      "rule": "C4 al-Hamid = Diy pou lwanj (approved 2:267)"
+    },
+    {
+      "ref": "17:1",
+      "find": "se Li ki Tande, ki Wè.",
+      "replace": "se Li ki Tande, ki Wè tout bagay.",
+      "rule": "C4 as-Sami/al-Basir = Tande, Wè tout bagay"
+    },
+    {
+      "ref": "17:17",
+      "find": "Sila ki Byen Enfòme",
+      "replace": "Sila ki byen Enfòme",
+      "rule": "C4 al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "17:30",
+      "find": "Li toujou Byen Enfòme",
+      "replace": "Li toujou byen Enfòme",
+      "rule": "C4 al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "17:96",
+      "find": "Li toujou Byen Enfòme",
+      "replace": "Li toujou byen Enfòme",
+      "rule": "C4 al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "21:4",
+      "find": "e Li se Sila ki Tande, ki Konnen",
+      "replace": "e se Li ki Tande, ki Konnen",
+      "rule": "C4 as-Sami/al-Basir = Tande, Wè tout bagay (wa huwa … = se Li ki …, approved 6:13)"
+    },
+    {
+      "ref": "21:83",
+      "find": "e Ou se pi Mizèrikòdye pami tout moun ki gen mizèrikòd",
+      "replace": "e se Ou ki pi Mizèrikòdye nan moun ki gen mizèrikòd yo",
+      "rule": "arham ar-rahimin as approved 7:151"
+    },
+    {
+      "ref": "22:24",
+      "find": "chemen Sila ki Merite tout Lwanj la (al-Hamid)",
+      "replace": "chemen Sila ki Diy pou lwanj lan",
+      "rule": "C4 al-Hamid = Diy pou lwanj"
+    },
+    {
+      "ref": "22:40",
+      "find": "Allah Fò, Pisan.",
+      "replace": "Allah Fò, Pwisan.",
+      "rule": "C4 al-Aziz = Pwisan (approved 11:66)"
+    },
+    {
+      "ref": "22:52",
+      "find": "Allah se Sila ki Konnen, ki Saj",
+      "replace": "Allah Konnen, Saj",
+      "rule": "C4 al-Alim/al-Hakim = Konnen, Saj"
+    },
+    {
+      "ref": "22:59",
+      "find": "Allah se Sila ki Konnen, ki gen Pasyans (Halim)",
+      "replace": "Allah Konnen, Pasyan",
+      "rule": "C4 al-Halim = Pasyan (approved 4:12)"
+    },
+    {
+      "ref": "22:60",
+      "find": "Allah se Sila ki Efase peche, ki Padonnen",
+      "replace": "Allah Endiljan, Padonè",
+      "rule": "C4 al-Afuww/al-Ghafur = Endiljan, Padonè (approved 4:43, 4:99)"
+    },
+    {
+      "ref": "22:61",
+      "find": "Allah se Sila ki Tande, ki Wè",
+      "replace": "Allah Tande, Wè tout bagay",
+      "rule": "C4 as-Sami/al-Basir = Tande, Wè tout bagay"
+    },
+    {
+      "ref": "22:62",
+      "find": "Allah se Sila ki Pi Wo a, Pi Gran an",
+      "replace": "se Allah ki Pi Wo a, Pi Gran an",
+      "rule": "al-Aliyy al-Kabir as approved 2:255 (huwa = se … ki)"
+    },
+    {
+      "ref": "22:63",
+      "find": "Allah se Sila ki Dou, ki Byen Enfòme",
+      "replace": "Allah Sibtil, byen Enfòme",
+      "rule": "C4 al-Latif = Sibtil (approved 6:103), al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "22:64",
+      "find": "Allah se Sila ki pa Bezwen anyen, ki Merite tout Lwanj",
+      "replace": "Allah, se Li ki pa bezwen anyen, ki Diy pou lwanj",
+      "rule": "C4 al-Hamid = Diy pou lwanj"
+    },
+    {
+      "ref": "22:65",
+      "find": "Allah, anvè moun yo, Dou, Mizèrikòdye",
+      "replace": "Allah Konpatisan, Plen Mizèrikòd anvè moun yo",
+      "rule": "C4 ar-Rauf/ar-Rahim = Konpatisan, Plen Mizèrikòd (approved 9:117)"
+    },
+    {
+      "ref": "22:74",
+      "find": "Allah Fò, Pisan.",
+      "replace": "Allah Fò, Pwisan.",
+      "rule": "C4 al-Aziz = Pwisan"
+    },
+    {
+      "ref": "22:75",
+      "find": "Allah se Sila ki Tande, ki Wè",
+      "replace": "Allah Tande, Wè tout bagay",
+      "rule": "C4 as-Sami/al-Basir = Tande, Wè tout bagay"
+    },
+    {
+      "ref": "24:5",
+      "find": "Allah se Sila ki Padonnen, ki Gen Mizèrikòd",
+      "replace": "Allah Padonè, Plen Mizèrikòd",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd (same Arabic as approved 3:89)"
+    },
+    {
+      "ref": "24:10",
+      "find": "Allah se Sila ki Aksepte repantans, ki Saj",
+      "replace": "Allah Aksepte repantans, Saj",
+      "rule": "C4 at-Tawwab/al-Hakim = Aksepte repantans, Saj"
+    },
+    {
+      "ref": "24:18",
+      "find": "Allah se Sila ki Konnen, ki Saj",
+      "replace": "Allah Konnen, Saj",
+      "rule": "C4 al-Alim/al-Hakim = Konnen, Saj"
+    },
+    {
+      "ref": "24:58",
+      "find": "Allah se Sila ki Konnen, ki Saj",
+      "replace": "Allah Konnen, Saj",
+      "rule": "C4 al-Alim/al-Hakim = Konnen, Saj"
+    },
+    {
+      "ref": "24:59",
+      "find": "Allah se Sila ki Konnen, ki Saj",
+      "replace": "Allah Konnen, Saj",
+      "rule": "C4 al-Alim/al-Hakim = Konnen, Saj"
+    },
+    {
+      "ref": "24:20",
+      "find": "Allah Dou, Mizèrikòdye",
+      "replace": "Allah Konpatisan, Plen Mizèrikòd",
+      "rule": "C4 ar-Rauf/ar-Rahim = Konpatisan, Plen Mizèrikòd (approved 9:117)"
+    },
+    {
+      "ref": "24:21",
+      "find": "Allah se Sila ki Tande, ki Konnen",
+      "replace": "Allah Tande, Konnen",
+      "rule": "C4 as-Sami/al-Basir = Tande, Wè tout bagay"
+    },
+    {
+      "ref": "24:60",
+      "find": "Allah se Sila ki Tande, ki Konnen",
+      "replace": "Allah Tande, Konnen",
+      "rule": "C4 as-Sami/al-Basir = Tande, Wè tout bagay"
+    },
+    {
+      "ref": "24:22",
+      "find": "Allah se Sila ki Padonnen, ki Gen Mizèrikòd",
+      "replace": "Allah Padonè, Plen Mizèrikòd",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd"
+    },
+    {
+      "ref": "24:30",
+      "find": "Allah byen enfòme sou",
+      "replace": "Allah byen Enfòme sou",
+      "rule": "C4 al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "24:32",
+      "find": "Allah se Sila ki Gen Anpil Mwayen, ki Konnen",
+      "replace": "Allah Vas (san limit), Konnen",
+      "rule": "C4 al-Wasi = Vas (san limit) (approved 2:247, 2:261, 2:268)"
+    },
+    {
+      "ref": "24:33",
+      "find": "Padonnen [yo], Gen Mizèrikòd",
+      "replace": "Padonè, Plen Mizèrikòd [anvè yo]",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd"
+    },
+    {
+      "ref": "24:53",
+      "find": "Allah byen enfòme sou",
+      "replace": "Allah byen Enfòme sou",
+      "rule": "C4 al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "24:62",
+      "find": "Allah se Sila ki Padonnen, ki Gen Mizèrikòd",
+      "replace": "Allah Padonè, Plen Mizèrikòd",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd"
+    },
+    {
+      "ref": "25:6",
+      "find": "Li toujou Padonnen, Gen Mizèrikòd",
+      "replace": "Li toujou Padonè, Plen Mizèrikòd",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd (kana = toujou)"
+    },
+    {
+      "ref": "25:58",
+      "find": "Sila ki Byen Enfòme",
+      "replace": "Sila ki byen Enfòme",
+      "rule": "C4 al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "25:70",
+      "find": "Allah toujou Padonnen, Gen Mizèrikòd",
+      "replace": "Allah toujou Padonè, Plen Mizèrikòd",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd (kana = toujou)"
+    },
+    {
+      "ref": "26:9",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:68",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:104",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:122",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:140",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:159",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:175",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:191",
+      "find": "se Li ki Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "se Li ki Pwisan, ki Plen Mizèrikòd",
+      "rule": "C4 al-Aziz/ar-Rahim = Pwisan, Plen Mizèrikòd (Surah 26 refrain, identical ×8)"
+    },
+    {
+      "ref": "26:217",
+      "find": "nan Pisan an, Sila ki Gen Mizèrikòd la",
+      "replace": "nan Sila ki Pwisan an, ki Plen Mizèrikòd la",
+      "rule": "C4 al-Aziz = Pwisan; ar-Rahim = Plen Mizèrikòd"
+    },
+    {
+      "ref": "26:220",
+      "find": "se Li ki Sila ki Tande, ki Konnen",
+      "replace": "se Li ki Tande, ki Konnen",
+      "rule": "C4 as-Sami/al-Basir = Tande, Wè tout bagay (innahu huwa = se Li ki, approved 6:13)"
+    },
+    {
+      "ref": "27:9",
+      "find": "Allah, Pisan an, Saj la",
+      "replace": "Allah, Pwisan an, Saj la",
+      "rule": "C4 al-Aziz = Pwisan"
+    },
+    {
+      "ref": "27:11",
+      "find": "Mwen se Sila ki Padonnen, ki Gen Mizèrikòd",
+      "replace": "Mwen Padonè, Plen Mizèrikòd",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd"
+    },
+    {
+      "ref": "27:30",
+      "find": "Nan non Allah, Sila ki Gen Anpil Mizèrikòd la, Sila ki Gen Mizèrikòd la",
+      "replace": "Nan non Allah, Sila a ki Gen anpil Mizèrikòd la, Sila a ki Toujou Gen Mizèrikòd la",
+      "rule": "basmala word-for-word as approved 1:1"
+    },
+    {
+      "ref": "27:40",
+      "find": "Senyè mwen pa Bezwen anyen, Li Jenere",
+      "replace": "Senyè mwen pa bezwen anyen, Li Jenere",
+      "rule": "al-Ghani = pa bezwen anyen (approved 2:267)"
+    },
+    {
+      "ref": "27:78",
+      "find": "E Li se Pisan an, Sila ki Konnen an.",
+      "replace": "E se Li ki Pwisan, ki Konnen.",
+      "rule": "C4 al-Aziz = Pwisan; wa huwa … = se Li ki … (approved 6:13)"
+    },
+    {
+      "ref": "27:88",
+      "find": "Li byen enfòme sou",
+      "replace": "Li byen Enfòme sou",
+      "rule": "C4 al-Khabir = byen Enfòme"
+    },
+    {
+      "ref": "28:16",
+      "find": "se Li ki Sila ki Padonnen, ki Gen Mizèrikòd",
+      "replace": "se Li ki Padonè, ki Plen Mizèrikòd",
+      "rule": "C4 al-Ghafur/ar-Rahim = Padonè, Plen Mizèrikòd (innahu huwa = se Li ki)"
+    }
+  ]
+}

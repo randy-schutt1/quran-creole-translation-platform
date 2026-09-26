@@ -1,0 +1,168 @@
+{
+  "batch": "2026-09-26-drafts-b-terms",
+  "reason": "Drafts 13–28: corpus-wide terms aligned to the approved 1–11 forms",
+  "minSurah": 13,
+  "maxSurah": 28,
+  "edits": [
+    {
+      "ref": "19:77",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "20:97",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "20:123",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "20:127",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "21:90",
+      "find": "imb",
+      "replace": "enb",
+      "word": true,
+      "rule": "«imb» is not Creole (FR humble) → enb"
+    },
+    {
+      "ref": "22:11",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "22:15",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "22:34",
+      "find": "imb",
+      "replace": "enb",
+      "word": true,
+      "rule": "«imb» is not Creole (FR humble) → enb"
+    },
+    {
+      "ref": "23:2",
+      "find": "imb",
+      "replace": "enb",
+      "word": true,
+      "rule": "«imb» is not Creole (FR humble) → enb"
+    },
+    {
+      "ref": "23:33",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "23:74",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "24:14",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "24:19",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "24:23",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "27:3",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "27:4",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "27:5",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "27:66",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "28:37",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "28:70",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "28:77",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "28:83",
+      "find": "lòt lavi a",
+      "replace": "lavi aprè a",
+      "all": false,
+      "rule": "al-Akhira = lavi aprè a (locked; 38× approved, 0× «lòt lavi a»)"
+    },
+    {
+      "ref": "19:35",
+      "find": "«Se!», e li ye",
+      "replace": "«Fèt», epi li fèt",
+      "rule": "kun fa-yakun as approved 2:117, 3:59, 6:73 (and draft 16:40)"
+    }
+  ]
+}

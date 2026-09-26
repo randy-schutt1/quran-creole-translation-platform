@@ -10,13 +10,13 @@
     { "ayah_number": 57, "creole": "[Abraham] di: «Ebyen, ki misyon nou, O mesaje yo?»", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 58, "creole": "Yo di: «Anverite, yo voye nou bay yon pèp kriminèl,", "confidence": 0.92, "flag_for_imam": false },
     { "ayah_number": 59, "creole": "sof fanmi Lout; anverite, n'ap sove yo tout,", "notes": "Lout — rete an arab (gade 6:86, 11:70).", "confidence": 0.91, "flag_for_imam": false },
-    { "ayah_number": 60, "creole": "sof madanm li». Nou te dekrete ke li pami moun k'ap rete dèyè yo.", "confidence": 0.9, "flag_for_imam": false },
+    { "ayah_number": 60, "creole": "sof madanm li». Nou (Allah) te dekrete ke li pami moun ki te estèmine yo.", "confidence": 0.9, "flag_for_imam": false },
     { "ayah_number": 61, "creole": "E lè mesaje yo te vin jwenn fanmi Lout,", "confidence": 0.92, "flag_for_imam": false },
     { "ayah_number": 62, "creole": "li di: «Anverite, nou se moun mwen pa konnen».", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 63, "creole": "Yo di: «Okontrè, nou vin jwenn ou ak sa yo t'ap doute a,", "confidence": 0.9, "flag_for_imam": false },
     { "ayah_number": 64, "creole": "e nou vin jwenn ou ak verite; e anverite, nou se moun ki di verite.", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 65, "creole": "Konsa, pati ak fanmi ou nan yon pati nan lannwit lan, e mache dèyè yo; e pa kite okenn nan nou gade dèyè; e kontinye kote yo kòmande nou an».", "notes": "Menm fòmil ak 11:81.", "confidence": 0.9, "flag_for_imam": false },
-    { "ayah_number": 66, "creole": "E Nou te fè l konnen desizyon sa a: ke moun sa yo t'ap detwi nèt nan maten.", "confidence": 0.9, "flag_for_imam": false },
+    { "ayah_number": 66, "creole": "E Nou te fè l konnen desizyon sa a: ke moun sa yo t'ap vin detwi nèt nan maten.", "confidence": 0.9, "flag_for_imam": false },
     { "ayah_number": 67, "creole": "E moun vil la te vini, y'ap rejwi.", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 68, "creole": "[Lout] di: «Anverite, sa yo se envite mwen; konsa, pa fè m wont.", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 69, "creole": "E gen lakrentif pou Allah, e pa imilye m».", "confidence": 0.92, "flag_for_imam": false },
@@ -24,7 +24,7 @@
     { "ayah_number": 71, "creole": "[Lout] di: «Men pitit fi mwen yo — si nou vle fè [yon bagay ki lisit]».", "notes": "«Pitit fi mwen yo» = fanm pèp la, nan maryaj — menm nòt ak 11:78. Kwòchè [yon bagay ki lisit] swiv Saheeh.", "confidence": 0.88, "flag_for_imam": true },
     { "ayah_number": 72, "creole": "Pa lavi ou (Mouhammad)! Anverite, yo te nan foli yo, y'ap mache avèg.", "notes": "SANSIB — Allah sèmante pa lavi Pwofèt la (la-'amrouka): onè inik pou Mouhammad. Kreyati pa gen dwa sèmante pa lòt bagay ke Allah; men Allah sèmante pa sa Li vle. Nòt pou imam an.", "confidence": 0.9, "flag_for_imam": true },
     { "ayah_number": 73, "creole": "Konsa, Kri a te sezi yo nan lè solèy la ap leve.", "notes": "«Kri a» (as-sayha) — menm mo ak 11:67, 11:94.", "confidence": 0.91, "flag_for_imam": false },
-    { "ayah_number": 74, "creole": "E Nou te fè tèt anba [vil la], e Nou te fè lapli wòch ajil di tonbe sou yo.", "notes": "Menm fòmil ak 11:82.", "confidence": 0.91, "flag_for_imam": false },
+    { "ayah_number": 74, "creole": "E Nou te mete [vil la] tèt anba, e Nou te fè lapli wòch ajil di tonbe sou yo.", "notes": "Menm fòmil ak 11:82.", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 75, "creole": "Anverite, nan sa gen siy pou moun ki konn obsève yo.", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 76, "creole": "E anverite, yo (vil sa yo) sou yon chemen ki toujou la.", "confidence": 0.9, "flag_for_imam": false },
     { "ayah_number": 77, "creole": "Anverite, nan sa gen yon siy pou kwayan yo.", "confidence": 0.92, "flag_for_imam": false },
@@ -48,7 +48,7 @@
     { "ayah_number": 95, "creole": "Anverite, Nou sifi pou ou kont moun k'ap moke yo,", "confidence": 0.92, "flag_for_imam": false },
     { "ayah_number": 96, "creole": "moun ki mete ansanm ak Allah yon lòt divinite. Men byento y'ap konnen.", "confidence": 0.92, "flag_for_imam": false },
     { "ayah_number": 97, "creole": "E anverite, Nou konnen ke lestomak ou sere akoz sa y'ap di.", "confidence": 0.92, "flag_for_imam": false },
-    { "ayah_number": 98, "creole": "Konsa, glorifye Senyè ou ak lwanj Li, e pami moun k'ap pwostène yo.", "confidence": 0.92, "flag_for_imam": false },
+    { "ayah_number": 98, "creole": "Konsa, glorifye Senyè ou ak lwanj Li, e fè pati moun k'ap pwostène yo.", "confidence": 0.92, "flag_for_imam": false },
     { "ayah_number": 99, "creole": "E adore Senyè ou jiskaske sètitid la (lanmò) vin jwenn ou.", "notes": "AKIDA — «sètitid la» (al-yaqin) = lanmò, dapre konsansis; PA yon nivo espirityèl kote adorasyon sispann. Glòs (lanmò) nesesè pou fèmen lekti sa a.", "confidence": 0.92, "flag_for_imam": true }
   ]
 }

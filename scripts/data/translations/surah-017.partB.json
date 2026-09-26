@@ -54,7 +54,7 @@
     },
     {
       "ayah_number": 46,
-      "creole": "E Nou mete sou kè yo vwal, pou yo pa konprann li, e nan zòrèy yo yon soudite. E lè ou mansyone Senyè ou sèl nan Kor'an an, yo vire do ak repilsyon.",
+      "creole": "E Nou mete sou kè yo yon vwal ki anpeche yo konprann li (Kor'an), e nan zòrèy yo yon soudite. E lè ou mansyone Senyè ou sèl nan Kor'an an, yo vire do ak repilsyon.",
       "notes": "Menm fòmil ak 6:25 (imam an: «Nou mete sou kè yo yon vwal ki anpeche yo konprann li (Kor'an), e nan zòrèy yo yon soudite»).",
       "confidence": 0.91,
       "flag_for_imam": false
@@ -169,7 +169,7 @@
     },
     {
       "ayah_number": 64,
-      "creole": "E eksite nenpòt moun ou kapab pami yo ak vwa ou, e atake yo ak kavalye ou yo ak sòlda ou yo, e vin asosye nan byen yo ak nan pitit yo, e fè yo pwomès». Men dyab la (shaytan) pa pwomèt yo anyen sof twonpri.",
+      "creole": "E eksite nenpòt moun ou kapab pami yo ak vwa ou, e atake yo ak kavalye ou yo ak sòlda ou yo, e vin asosye nan byen yo ak nan pitit yo, e fè yo pwomès». Men dyab la (shaytan) pa fè yo pwomès sof pou twonpe yo.",
       "confidence": 0.89,
       "flag_for_imam": false
     },

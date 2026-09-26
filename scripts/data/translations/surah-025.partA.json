@@ -3,10 +3,10 @@
   "ayahs": [
     {"ayah_number": 1, "creole": "Beni se Sila ki fè Kritè a (Furqan, Kor'an an) desann sou Sèvitè Li a (Mouhammad), pou l ka yon avètisè pou lemonn yo —", "notes": "«Kritè a (Furqan)» = 2:53, 21:48 — isit la = Kor'an an. «Sèvitè Li a (Mouhammad)» = 17:1, 18:1.", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 2, "creole": "Sila ki pou Li wayòm syèl yo ak tè a, ki pa pran okenn pitit, ki pa gen okenn asosye nan wayòm nan, e ki kreye tout bagay e ki fikse l ak yon mezi [egzat].", "notes": "AKIDA (qadar) — «fikse l ak yon mezi» (qaddarahou taqdira): tout bagay gen mezi/desten li. Kenbe.", "confidence": 0.91, "flag_for_imam": true},
-    {"ayah_number": 3, "creole": "Men yo pran, apa de Li, dye ki pa kreye anyen, pandan yo menm yo kreye; e ki pa posede pou pwòp tèt yo ni mal ni byen; e ki pa posede [pouvwa sou] ni lanmò, ni lavi, ni rezirèksyon.", "confidence": 0.91, "flag_for_imam": false},
+    {"ayah_number": 3, "creole": "Men yo pran, apa de Li, dye ki pa kreye anyen, pandan yo menm se kreyati yo ye; e ki pa posede pou pwòp tèt yo ni mal ni byen; e ki pa posede [pouvwa sou] ni lanmò, ni lavi, ni rezirèksyon.", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 4, "creole": "E moun ki pa kwè yo di: «Sa a (Kor'an an) se sèlman yon manti li envante, e lòt moun ede l ladan l». Men yo komèt yon enjistis ak yon manti.", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 5, "creole": "E yo di: «Istwa ansyen yo, li fè ekri yo, e y'ap dikte l yo nan maten ak nan aswè».", "confidence": 0.9, "flag_for_imam": false},
-    {"ayah_number": 6, "creole": "Di (Mouhammad): «Se Sila ki konnen sekrè nan syèl yo ak tè a ki fè l desann. Anverite, Li toujou Padonnen, Gen Mizèrikòd».", "confidence": 0.91, "flag_for_imam": false},
+    {"ayah_number": 6, "creole": "Di (Mouhammad): «Se Sila ki konnen sekrè nan syèl yo ak tè a ki fè l desann. Anverite, Li toujou Padonè, Plen Mizèrikòd».", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 7, "creole": "E yo di: «Ki kalite mesaje sa a, k'ap manje e k'ap mache nan mache yo? Poukisa yo pa t fè desann sou li yon zanj, pou l te yon avètisè ansanm avè l?", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 8, "creole": "Oswa [poukisa] yo pa t jete yon trezò ba li, oswa li pa gen yon jaden pou l manje ladan l?» E moun k'ap fè enjistis yo di: «N'ap swiv sèlman yon nonm ki anba maji».", "notes": "«Anba maji» (mashour) = 17:47 (menm fòm).", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 9, "creole": "Gade kijan y'ap fè konparezon pou ou; men yo egare, e yo pa ka [jwenn] okenn chemen.", "confidence": 0.9, "flag_for_imam": false},
@@ -15,7 +15,7 @@
     {"ayah_number": 12, "creole": "Lè li (Dife a) wè yo soti yon kote lwen, y'ap tande gwo kòlè li ak gwonde li.", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 13, "creole": "E lè yo jete yo nan yon kote ki sere ladan l, mare nan chenn, y'ap rele la pou destriksyon.", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 14, "creole": "[Y'ap di yo]: «Pa rele jodi a pou yon sèl destriksyon, men rele pou anpil destriksyon».", "confidence": 0.89, "flag_for_imam": false},
-    {"ayah_number": 15, "creole": "Di: «Èske sa pi bon, oswa Jaden Etènite a, sa yo pwomèt moun ki gen krent Allah yo? L'ap pou yo yon rekonpans ak yon destinasyon.", "confidence": 0.9, "flag_for_imam": false},
+    {"ayah_number": 15, "creole": "Di: «Èske sa pi bon, oswa Jaden Etènite a, sa yo pwomèt moun ki gen lakrentif pou Allah yo? L'ap pou yo yon rekonpans ak yon destinasyon.", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 16, "creole": "Gen pou yo ladan l tou sa yo vle, [pandan] y'ap rete pou toutan. Sa se yon pwomès sou Senyè ou, [yon pwomès] yo ka mande».", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 17, "creole": "E [sonje] Jou L'ap rasanble yo, ansanm ak sa y'ap adore apa de Allah, e L'ap di: «Èske se nou ki te egare sèvitè Mwen sa yo, oswa èske se yo menm ki te pèdi chemen an?»", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 18, "creole": "Y'ap di: «Glwa a Ou! Li pa t konvnab pou nou pran okenn alye apa de Ou. Men Ou te ba yo jwisans, yo menm ak zansèt yo, jiskaske yo te bliye Rapèl la, e yo te tounen yon pèp ki detwi».", "confidence": 0.89, "flag_for_imam": false},
@@ -38,7 +38,7 @@
     {"ayah_number": 35, "creole": "E anverite, Nou te bay Moyiz Liv la, e Nou te mete avè l frè l Aaron kòm asistan.", "confidence": 0.92, "flag_for_imam": false},
     {"ayah_number": 36, "creole": "E Nou di: «Ale, nou toude, kot pèp ki demanti siy Nou yo». Apre sa, Nou te detwi yo, yon destriksyon [nèt].", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 37, "creole": "E pèp Noe — lè yo te demanti mesaje yo, Nou te neye yo, e Nou te fè yo yon siy pou lèzòm. E Nou prepare pou moun k'ap fè enjistis yo yon chatiman ki fè mal.", "confidence": 0.9, "flag_for_imam": false},
-    {"ayah_number": 38, "creole": "Ak Aad, ak Tamoud, ak moun Pi a (Ar-Rass), ak anpil jenerasyon ant yo.", "notes": "NON — «moun Pi a (Ar-Rass)»: ashab ar-Rass — idantite yo pa sèten. Premye fwa nan kòpis la; imam an deside fòm nan.", "confidence": 0.88, "flag_for_imam": true},
+    {"ayah_number": 38, "creole": "E [Nou te detwi tou] Aad, ak Tamoud, ak moun Pi a (Ar-Rass), ak anpil jenerasyon ant yo.", "notes": "NON — «moun Pi a (Ar-Rass)»: ashab ar-Rass — idantite yo pa sèten. Premye fwa nan kòpis la; imam an deside fòm nan.", "confidence": 0.88, "flag_for_imam": true},
     {"ayah_number": 39, "creole": "E pou yo chak, Nou te bay egzanp [kòm avètisman]; e yo chak, Nou te detwi yo, yon destriksyon [nèt].", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 40, "creole": "E anverite, yo te pase bò vil ki te resevwa lapli malè a (wòch). Alò, èske yo pa t wè l? Okontrè, yo pa espere okenn rezirèksyon.", "notes": "Vil la = Sodòm (pèp Lout). Pa nan tèks.", "confidence": 0.9, "flag_for_imam": false}
   ]

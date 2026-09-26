@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Alif, Lam, Ra. [Sa a se] yon Liv Nou revele ba ou (Mouhammad), pou ou ka fè lèzòm soti nan fènwa yo pou al nan limyè a, ak pèmisyon Senyè yo — vè chemen Sila ki Pwisan an, ki Merite Lwanj lan —",
+      "creole": "Alif, Lam, Ra. [Sa a se] yon Liv Nou revele ba ou (Mouhammad), pou ou ka fè lèzòm soti nan fènwa yo pou al nan limyè a, ak pèmisyon Senyè yo — vè chemen Sila ki Pwisan an, ki Diy pou lwanj lan —",
       "notes": "Lèt yo ki kòmanse sourat la (huruf muqatta'at) — menm tretman ak 10:1, 12:1. «Soti nan fènwa yo pou al nan limyè a» = fòm 5:16 (imam an).",
       "confidence": 0.92,
       "flag_for_imam": true
@@ -36,7 +36,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "E [sonje] lè Moyiz te di ak pèp li a: «Sonje favè Allah sou nou, lè Li te sove nou anba moun Farawon yo, ki t'ap fè nou sibi pi move soufrans lan: yo t'ap koupe kou pitit gason nou yo, e yo t'ap kite fi nou yo vivan. E nan sa te gen yon gwo eprèv ki soti nan Senyè nou.",
+      "creole": "E [sonje] lè Moyiz te di ak pèp li a: «Sonje favè Allah sou nou, lè Li te sove nou anba moun Farawon yo, ki t'ap fè nou sibi pi move soufrans lan: yo t'ap koupe kou pitit gason nou yo, e yo t'ap kite fi nou yo vivan. Sa se te yon gwo eprèv ki soti nan Senyè nou an.",
       "notes": "Menm fòmil ak 2:49 (apwouve: «ki tap fè nou sibi pi move soufrans lan…»).",
       "confidence": 0.91,
       "flag_for_imam": false
@@ -50,7 +50,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "E Moyiz di: «Si nou pa kwè, nou menm ak tout moun ki sou tè a nèt — anverite, Allah pa bezwen anyen (al-Ghani), e Li Merite Lwanj».",
+      "creole": "E Moyiz di: «Si nou pa kwè, nou menm ak tout moun ki sou tè a nèt — anverite, Allah pa bezwen anyen, Li Diy pou lwanj».",
       "confidence": 0.91,
       "flag_for_imam": false
     },
@@ -63,7 +63,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Mesaje yo di: «Èske gen dout sou Allah, Kreyatè syèl yo ak tè a? L'ap rele nou pou L ka padonnen nou peche nou yo, e pou L ba nou delè jiska yon tèm fikse». Yo di: «Nou se sèlman moun menm jan ak nou, ki vle detounen nou de sa zansèt nou yo t'ap adore. Konsa, pote ban nou yon prèv klè».",
+      "creole": "Mesaje yo di: «Èske gen dout sou Allah, Kreyatè syèl yo ak tè a? L'ap rele nou pou L ka padonnen nou peche nou yo, e pou L ba nou delè jiska yon tèm fikse». Yo di: «Nou (Mesaje yo) se sèlman moun menm jan ak nou, ki vle detounen nou de sa zansèt nou yo t'ap adore. Konsa, pote ban nou yon prèv klè».",
       "confidence": 0.9,
       "flag_for_imam": false
     },
@@ -192,7 +192,7 @@
     },
     {
       "ayah_number": 31,
-      "creole": "Di ak sèvitè Mwen yo ki kwè, pou yo fè priyè a (As-Salat), e pou yo depanse nan sa Nou ba yo kòm pwovizyon, an sekrè ak an piblik, anvan yon Jou rive kote p ap gen ni machandaj, ni zanmitay.",
+      "creole": "Di ak sèvitè Mwen yo ki kwè, pou yo fè priyè a (As-Salat), e pou yo depanse nan sa Nou ba yo kòm pwovizyon, an sekrè ak an piblik, anvan yon Jou rive kote p ap gen ni komès, ni zanmitay.",
       "confidence": 0.91,
       "flag_for_imam": false
     },
@@ -323,7 +323,7 @@
     },
     {
       "ayah_number": 52,
-      "creole": "Sa a (Kor'an an) se yon mesaj pou lèzòm, pou yo ka avèti avè l, e pou yo ka konnen ke Li se yon sèl Dye, e pou moun ki gen bon konprann yo ka sonje.",
+      "creole": "Sa a (Kor'an an) se yon mesaj pou lèzòm, pou yo ka resevwa avètisman avè l, e pou yo ka konnen ke Li se yon sèl Dye, e pou moun ki gen bon konprann yo ka sonje.",
       "confidence": 0.92,
       "flag_for_imam": false
     }

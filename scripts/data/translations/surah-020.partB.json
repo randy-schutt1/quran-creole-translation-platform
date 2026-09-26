@@ -2,7 +2,7 @@
   "surah_number": 20,
   "ayahs": [
     {"ayah_number": 51, "creole": "[Farawon] di: «Alò, ki sa ki rive premye jenerasyon yo?»", "confidence": 0.91, "flag_for_imam": false},
-    {"ayah_number": 52, "creole": "[Moyiz] di: «Konesans sa yo bò kote Senyè mwen, nan yon rejis. Senyè mwen pa fè erè, ni Li pa bliye».", "confidence": 0.91, "flag_for_imam": false},
+    {"ayah_number": 52, "creole": "[Moyiz] di: «Konesans sou yo bò kote Senyè mwen, nan yon rejis. Senyè mwen pa fè erè, ni Li pa bliye».", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 53, "creole": "[Se Li] ki fè tè a yon kabann pou nou, e ki trase chemen pou nou ladan l, e ki fè desann dlo soti nan syèl la; konsa, Nou fè soti avè l plizyè kalite plant divès.", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 54, "creole": "Manje, e fè bèt nou yo manje. Anverite, gen nan sa siy pou moun ki gen bon konprann.", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 55, "creole": "Se nan li (tè a) Nou te kreye nou, se nan li N'ap fè nou retounen, e se nan li N'ap fè nou soti yon lòt fwa.", "confidence": 0.92, "flag_for_imam": false},
@@ -16,7 +16,7 @@
     {"ayah_number": 63, "creole": "Yo di: «Anverite, de moun sa yo se de majisyen ki vle fè nou soti nan tè nou an ak maji yo, e ki vle fè disparèt chemen egzanplè nou an.", "notes": "«Maji» = fòm imam an (7:109, 10:76): kenbe menm mo a. Sihr reyèl men li pa ka bat siy Allah.", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 64, "creole": "Konsa, rasanble plan nou, e vini an ranje. E moun ki genyen jodi a deja reyisi».", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 65, "creole": "Yo di: «O Moyiz! Swa ou jete, swa nou menm n'ap premye jete».", "confidence": 0.91, "flag_for_imam": false},
-    {"ayah_number": 66, "creole": "Li di: «Okontrè, jete nou». E men kòd yo ak baton yo te parèt devan li, akòz maji yo, kòmsi yo t'ap kouri [tankou koulèv].", "notes": "«Maji» = fòm imam an (7:109, 10:76): kenbe menm mo a. Sihr reyèl men li pa ka bat siy Allah.", "confidence": 0.89, "flag_for_imam": false},
+    {"ayah_number": 66, "creole": "Li di: «Okontrè, nou menm, jete». E men kòd yo ak baton yo te parèt devan li, akòz maji yo, kòmsi yo t'ap kouri [tankou koulèv].", "notes": "«Maji» = fòm imam an (7:109, 10:76): kenbe menm mo a. Sihr reyèl men li pa ka bat siy Allah.", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 67, "creole": "E Moyiz te santi yon laperèz nan tèt li.", "notes": "Pwofèt yo ka santi laperèz natirèl — sa pa yon defo nan pwofesi. Nòt pou liv la si imam an vle.", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 68, "creole": "Nou di: «Pa pè. Anverite, se ou menm ki pi wo a.", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 69, "creole": "E jete sa ki nan men dwat ou a; l'ap vale sa yo fabrike a. Sa yo fabrike a se sèlman plan yon majisyen; e majisyen p ap reyisi, kèlkeswa kote li ye».", "notes": "«Maji» = fòm imam an (7:109, 10:76): kenbe menm mo a. Sihr reyèl men li pa ka bat siy Allah.", "confidence": 0.9, "flag_for_imam": false},
@@ -39,7 +39,7 @@
     {"ayah_number": 86, "creole": "Konsa, Moyiz te retounen kot pèp li a, fache e chagren. Li di: «O pèp mwen! Èske Senyè nou pa t fè nou yon bèl pwomès? Alò, èske tan an te twò long pou nou, oswa èske nou te vle pou kòlè Senyè nou tonbe sou nou, kifè nou kase pwomès nou te fè m nan?»", "confidence": 0.89, "flag_for_imam": false},
     {"ayah_number": 87, "creole": "Yo di: «Nou pa t kase pwomès nou te fè ou a ak pwòp volonte nou; men yo te fè nou pote chay bijou pèp la (pèp Farawon an), e nou te jete yo [nan dife a]; e se konsa Samiri a te jete tou».", "confidence": 0.88, "flag_for_imam": false},
     {"ayah_number": 88, "creole": "E li te fè soti pou yo [estati] yon ti towo bèf, yon kò ki te gen yon son bèf. E yo di: «Sa se dye nou, ak dye Moyiz; men li bliye».", "notes": "«Ti towo bèf» = fòm 2:51/2:92 (imam an). «Men li bliye» — Moyiz bliye (pawòl yo), oswa Samiri a bliye lafwa li (lòt lekti).", "confidence": 0.88, "flag_for_imam": true},
-    {"ayah_number": 89, "creole": "Èske yo pa t wè ke li pa t ka reponn yo okenn pawòl, e li pa t gen pou yo ni mal ni byen?", "confidence": 0.91, "flag_for_imam": false},
+    {"ayah_number": 89, "creole": "Èske yo pa t wè ke li pa t ka reponn yo okenn pawòl, e li pa t ka fè yo ni mal ni byen?", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 90, "creole": "E anverite, Aaron te deja di yo anvan sa: «O pèp mwen! Se sèlman yon eprèv pou nou avè l. E anverite, Senyè nou se Sila ki Gen Anpil Mizèrikòd la. Konsa, swiv mwen, e obeyi lòd mwen».", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 91, "creole": "Yo di: «Nou p ap janm sispann rete devan l (ti towo bèf la) jiskaske Moyiz retounen vin jwenn nou».", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 92, "creole": "[Moyiz] di: «O Aaron! Ki sa ki te anpeche ou, lè ou te wè yo egare,", "confidence": 0.92, "flag_for_imam": false},
@@ -47,7 +47,7 @@
     {"ayah_number": 94, "creole": "[Aaron] di: «O pitit manman mwen! Pa kenbe m ni nan bab mwen, ni nan tèt mwen. Anverite, mwen te pè pou ou pa di: ‹Ou divize Pitit Izrayèl yo, e ou pa t respekte pawòl mwen›».", "confidence": 0.9, "flag_for_imam": false},
     {"ayah_number": 95, "creole": "[Moyiz] di: «E ki zafè ou, O Samiri?»", "confidence": 0.91, "flag_for_imam": false},
     {"ayah_number": 96, "creole": "Li di: «Mwen te wè sa yo pa t wè. Konsa, mwen te pran yon ponyen [pousyè] nan tras mesaje a (Jibril), e mwen te jete l; e se konsa nanm mwen te sedwi m».", "notes": "«Tras mesaje a» = tras pye chwal Jibril (majorite egzejèt yo). Glòs (Jibril) — imam an deside si li rete.", "confidence": 0.86, "flag_for_imam": true},
-    {"ayah_number": 97, "creole": "[Moyiz] di: «Alò, ale. E anverite, gen pou ou nan lavi [sa a] pou ou di: ‹Pa touche m›. E anverite, gen pou ou yon randevou [nan lòt lavi a] ou p ap manke. E gade dye ou a, sa ou te rete devan l la. Sètènman n'ap boule l, e apre sa n'ap gaye l nan lanmè a, yon gaye nèt.", "notes": "«Ou p ap manke» — AKIDA (qadar) — fòmilasyon egzat: tout bagay dapre desizyon Allah ki te ekri anvan. Pawòl Moyiz la kontinye jiska 20:98.", "confidence": 0.88, "flag_for_imam": false},
-    {"ayah_number": 98, "creole": "Dye nou an se sèlman Allah, ki pa gen okenn divinite sof Li. Li anbrase tout bagay nan konesans Li».", "confidence": 0.92, "flag_for_imam": false}
+    {"ayah_number": 97, "creole": "[Moyiz] di: «Alò, ale. E anverite, gen pou ou nan lavi [sa a] pou ou di: ‹Pa touche m›. E anverite, gen pou ou yon randevou [nan lavi aprè a] ou p ap manke. E gade dye ou a, sa ou te rete devan l la. Sètènman n'ap boule l, e apre sa n'ap gaye l nan lanmè a, yon gaye nèt.", "notes": "«Ou p ap manke» — AKIDA (qadar) — fòmilasyon egzat: tout bagay dapre desizyon Allah ki te ekri anvan. Pawòl Moyiz la kontinye jiska 20:98.", "confidence": 0.88, "flag_for_imam": false},
+    {"ayah_number": 98, "creole": "Dye nou an se sèlman Allah — pa gen okenn divinite apa de Li. Li anbrase tout bagay nan konesans Li».", "confidence": 0.92, "flag_for_imam": false}
   ]
 }

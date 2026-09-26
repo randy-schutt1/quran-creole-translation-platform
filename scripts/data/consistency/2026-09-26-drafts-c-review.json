@@ -1,0 +1,1276 @@
+{
+  "batch": "2026-09-26-drafts-c-review",
+  "reason": "Drafts 13–28 pre-review: meaning/grammar repairs, referent clarity, and wording aligned to the sheikh's approved parallels",
+  "minSurah": 13,
+  "maxSurah": 28,
+  "note": "Findings from a verse-by-verse read of every draft against the Arabic, Saheeh (EN) and Hamidullah (FR), each reviewed before inclusion; `why` records the reason. Cross-draft consistency edits are Arabic-anchored to the approved-corpus majority form.",
+  "edits": [
+    {
+      "ref": "13:31",
+      "find": "yo p ap sispann frape, pou sa yo te fè, pa yon malè",
+      "replace": "yo, yon malè p ap sispann frape yo pou sa yo te fè",
+      "rule": "review d01.0 kontni/medium",
+      "why": "Arabic tusibuhum qari'a = a calamity keeps striking THEM. Creole has no real passive: 'yo p ap sispann frape ... pa yon malè' reads as the disbelievers will not stop hitting (French-style 'pa' agent). Make the calamity the subject."
+    },
+    {
+      "ref": "14:10",
+      "find": "Yo di: «Nou se sèlman moun",
+      "replace": "Yo di: «Nou (Mesaje yo) se sèlman moun",
+      "rule": "review d01.1 kontni/medium",
+      "why": "The disbelievers say 'You are only humans like us' (in antum illa basharun mithluna), but 'Nou se sèlman moun menm jan ak nou' reads just as well as 'We are only humans like you'. 14:11 uses that exact Creole string for the messengers' reply, which has the opposite meaning. One gloss removes the ambiguity."
+    },
+    {
+      "ref": "14:52",
+      "find": "pou yo ka avèti avè l",
+      "replace": "pou yo ka resevwa avètisman avè l",
+      "rule": "review d01.2 kontni/medium",
+      "why": "wa li-yundharu bihi is passive: that the people may be warned by it. 'pou yo ka avèti avè l' reads as active, i.e. that they may warn [others] with it (compare the approved 6:19 'pou m avèti nou avè l')."
+    },
+    {
+      "ref": "15:31",
+      "find": "li te refize pami",
+      "replace": "li te refize fè pati",
+      "rule": "review d01.3 kontni/medium",
+      "why": "aba an yakuna ma'a as-sajidin = he refused TO BE among those who prostrated. 'li te refize pami moun ki te pwostène yo' leaves out 'to be' and can read as if Iblis was among them when he refused."
+    },
+    {
+      "ref": "15:18",
+      "find": "yon pawòl [ki tande]",
+      "replace": "yon pawòl [li tande]",
+      "rule": "review d01.4 non/low",
+      "why": "In 'yon pawòl [ki tande]' the bracket attaches to 'pawòl', so it reads 'a word that hears', which is broken. The sense is a word he overhears (istaraqa as-sam')."
+    },
+    {
+      "ref": "15:47",
+      "find": "[y'ap] frè",
+      "replace": "[y'ap viv tankou] frè",
+      "rule": "review d01.5 non/low",
+      "why": "'[y'ap] frè' is not grammatical Creole: the future marker needs a verb before a noun predicate. Ikhwanan is 'as brothers'."
+    },
+    {
+      "ref": "15:4",
+      "find": "yon dekrè konni",
+      "replace": "yon dekrè koni",
+      "rule": "review d01.6 non/low",
+      "why": "'konni' is not a standard Creole spelling. The adjective 'known' (ma'lum) is 'koni'. The same form occurs in 15:21 and 15:38, and no approved verse uses 'konni'."
+    },
+    {
+      "ref": "15:21",
+      "find": "yon mezi konni",
+      "replace": "yon mezi koni",
+      "rule": "review d01.7 non/low",
+      "why": "Same non-standard spelling 'konni' for ma'lum; standard Creole is 'koni'."
+    },
+    {
+      "ref": "15:38",
+      "find": "moman konni an",
+      "replace": "moman koni an",
+      "rule": "review d01.8 non/low",
+      "why": "Same non-standard spelling 'konni' for al-ma'lum; standard Creole is 'koni'."
+    },
+    {
+      "ref": "14:6",
+      "find": "E nan sa te gen yon gwo eprèv ki soti nan Senyè nou.",
+      "replace": "Sa se te yon gwo eprèv ki soti nan Senyè nou an.",
+      "rule": "review d01.9 non/low",
+      "why": "Parallel wording: wa fi dhalikum bala'un min rabbikum 'azim is identical to 2:49, where the sheikh approved 'Sa se te yon gwo eprèv ki soti nan Senyè nou an.' The translator note itself says this is the same formula as 2:49."
+    },
+    {
+      "ref": "13:37",
+      "find": "ki vin jwenn ou an, ou pa t'ap gen kont Allah ni pwotektè ni defansè",
+      "replace": "ki rive jwenn ou an, ou pa t'ap gen okenn pwotektè ni defansè kont Allah",
+      "rule": "review d01.10 non/low",
+      "why": "Parallel wording: 'wa la'ini ttaba'ta ahwa'ahum ba'da ma ja'aka mina l-'ilm, ma laka mina llahi min waliyyin wa la ...' matches 2:120 and 2:145. The approved form is 'aprè konesans ki rive jwenn ou an, ou pa t'ap gen okenn pwotektè ni ... kont Allah'. The draft word order 'gen kont Allah ni ... ni' is also awkward. Keep 'dezi' (majority approved) and 'defansè' for wāq."
+    },
+    {
+      "ref": "14:31",
+      "find": "ni machandaj, ni zanmitay",
+      "replace": "ni komès, ni zanmitay",
+      "rule": "review d01.11 non/low",
+      "why": "Parallel wording: 'yawmun la bay'un fihi wa la ...' is the same Arabic as 2:254, where the sheikh approved 'p ap gen ni komès, ni zanmitay'. 'machandaj' (haggling) is also a narrower word than bay'."
+    },
+    {
+      "ref": "15:49",
+      "find": "Enfòme sèvitè Mwen yo (Mouhammad) ke",
+      "replace": "[O Mouhammad], enfòme sèvitè Mwen yo ke",
+      "rule": "review d02.0 kontni/medium",
+      "why": "The gloss (Mouhammad) sits right after 'sèvitè Mwen yo', so it reads as if Mouhammad were the servants to be informed. He is the one addressed (Saheeh: [O Muḥammad], inform My servants). Use the vocative form the sheikh approved in 4:41/4:64."
+    },
+    {
+      "ref": "15:60",
+      "find": "Nou te dekrete",
+      "replace": "Nou (Allah) te dekrete",
+      "rule": "review d02.1 kontni/low",
+      "why": "The quote closes after 'sof madanm li', but sentence-initial 'Nou' cannot be told apart by its capital letter, so a reader may think the angels are still speaking ('we'). Saheeh ([i.e., Allāh]) and Hamidullah ('Nous (Allah)') both mark this as Allah's decree."
+    },
+    {
+      "ref": "15:66",
+      "find": "t'ap detwi nèt",
+      "replace": "t'ap vin detwi nèt",
+      "rule": "review d02.2 kontni/low",
+      "why": "'moun sa yo t'ap detwi nèt' with a transitive verb and progressive t'ap reads naturally as active ('these people would destroy completely'). The Arabic is passive: their last remnant would be cut off."
+    },
+    {
+      "ref": "15:74",
+      "find": "Nou te fè tèt anba [vil la]",
+      "replace": "Nou te mete [vil la] tèt anba",
+      "rule": "review d02.3 non/low",
+      "why": "APPROVED PARALLEL 11:82 has the same Arabic (ja'alnā 'āliyahā sāfilahā) and the sheikh approved 'Nou te mete [vil la] tèt anba'. The draft's 'fè tèt anba [vil la]' is also awkward word order."
+    },
+    {
+      "ref": "15:98",
+      "find": "e pami moun k'ap pwostène yo",
+      "replace": "e fè pati moun k'ap pwostène yo",
+      "rule": "review d02.4 kontni/medium",
+      "why": "The command 'wa kun mina s-sājidīn' (and BE among those who prostrate) has lost its verb: 'e pami moun k'ap pwostène yo' is a fragment, not an order. For the same 'kun min' structure the sheikh approved 'fè pati' (7:144 'fè pati moun ki rekonesan yo')."
+    },
+    {
+      "ref": "16:20",
+      "find": "e se yo menm ki kreye",
+      "replace": "e yo menm se kreyati",
+      "rule": "review d02.5 kontni/high",
+      "why": "The meaning is reversed. 'wa hum yukhlaqūn' means they (the false gods) are themselves CREATED. 'se yo menm ki kreye' reads as 'it is they who create', which contradicts the first clause."
+    },
+    {
+      "ref": "16:36",
+      "find": "vwayaje sou tè a",
+      "replace": "mache sou tè a",
+      "rule": "review d02.6 non/low",
+      "why": "APPROVED PARALLEL 6:11 has the same Arabic (sīrū fī l-arḍ) and the sheikh approved 'Mache sou tè a'."
+    },
+    {
+      "ref": "16:36",
+      "find": "(fo divinite yo)",
+      "replace": "(fo divinite rebèl la)",
+      "rule": "review d02.7 non/low",
+      "why": "The translator note itself says to use the imam's gloss from 5:60, 'Taghout la (fo divinite rebèl la)' (same Arabic noun, aṭ-ṭāghūt), but the draft has a different gloss."
+    },
+    {
+      "ref": "16:37",
+      "find": "Menm si ou ta fè tout efò ou pou gide yo (Mouhammad)",
+      "replace": "Menm si ou (Mouhammad) ta fè tout efò ou pou gide yo",
+      "rule": "review d02.8 kontni/medium",
+      "why": "The gloss (Mouhammad) comes after 'pou gide yo', so it reads as 'to guide them (Mouhammad)', as if Mouhammad were the one being guided. The gloss belongs on 'ou', the Prophet who strives (the approved pattern is 'ou (Mouhammad)')."
+    },
+    {
+      "ref": "16:62",
+      "find": "e y'ap kite yo ladan l [an premye]",
+      "replace": "e y'ap abandone yo ladan l",
+      "rule": "review d02.9 kontni/medium",
+      "why": "'mufraṭūn' has two readings: 'abandoned/neglected in it' (Saheeh) and 'sent into it first' (Hamidullah). The draft merges them into 'they will be LEFT in it [first]', which matches neither. Pick one. This proposal follows Saheeh; the alternative is 'e y'ap voye yo ladan l an premye'."
+    },
+    {
+      "ref": "16:66",
+      "find": "Nou ba nou bwè",
+      "replace": "Nou (Allah) ba nou bwè",
+      "rule": "review d02.10 kontni/low",
+      "why": "'Nou ba nou bwè' starts the sentence, so the capital N does not show that it means Allah. It can be read as 'you give yourselves drink' (people milking animals), which moves the act from Allah to people. The Arabic nusqīkum = WE give you drink."
+    },
+    {
+      "ref": "16:82",
+      "find": "ebyen, sou ou se sèlman [devwa] transmèt mesaj la klè",
+      "replace": "alò devwa ou se sèlman transmèt mesaj la klè",
+      "rule": "review d02.11 non/low",
+      "why": "APPROVED PARALLEL 3:20 has the same Arabic (fa-innamā 'alayka l-balāgh) and the sheikh approved 'alò devwa ou se sèlman transmèt mesaj la'. 'klè' is kept for al-mubīn, as in 16:35."
+    },
+    {
+      "ref": "16:85",
+      "find": "yo p ap aleje l pou yo, ni yo p ap ba yo delè",
+      "replace": "li p ap soulaje pou yo, ni yo p ap jwenn menm yon ti poz",
+      "rule": "review d02.12 non/low",
+      "why": "APPROVED PARALLEL 2:162 and 3:88 have the same Arabic (lā yukhaffafu 'anhum wa lā hum yunẓarūn); 3:88 was approved as 'chatiman an p ap soulaje pou yo, ni yo p ap jwenn menm yon ti poz'. The draft's 'yo p ap aleje l pou yo, ni yo p ap ba yo delè' also piles up 'yo' referents."
+    },
+    {
+      "ref": "16:103",
+      "find": "pandan sa a se yon lang arab",
+      "replace": "pandan [Kor'an] sa a se yon lang arab",
+      "rule": "review d02.13 kontni/low",
+      "why": "In Creole 'pandan sa a' is the idiom 'meanwhile', so the subject 'this [Qur'an]' (wa hādhā) gets lost: the line reads 'meanwhile it is a clear Arabic language'."
+    },
+    {
+      "ref": "16:114",
+      "find": "E rekonesan pou favè Allah",
+      "replace": "E remèsye Allah pou favè Li",
+      "rule": "review d02.14 non/low",
+      "why": "'E rekonesan pou favè Allah' uses an adjective as a command, with no verb. For nearly the same Arabic (washkurū … in kuntum iyyāhu ta'budūn) the sheikh approved 'e remèsye Allah' in 2:172."
+    },
+    {
+      "ref": "16:115",
+      "find": "sèlman bèt ki mouri",
+      "replace": "sèlman bèt nou jwenn mouri",
+      "rule": "review d02.15 non/low",
+      "why": "The translator note says to keep the 5:3 imam wording 'bèt nou jwenn mouri' (6:145 uses it too). The draft's 'bèt ki mouri' drops the carrion sense, since a slaughtered animal also 'died'."
+    },
+    {
+      "ref": "17:100",
+      "find": "pa laperèz pou nou pa depanse",
+      "replace": "paske nou t'ap pè depanse",
+      "rule": "review d03.0 kontni/medium",
+      "why": "Arabic khashyata al-infaq = 'out of fear of spending'. In Creole 'laperèz pou nou pa depanse' reads as 'fear that you would NOT spend' (pè pou ... pa = fear that ... not), which inverts the point of the verse."
+    },
+    {
+      "ref": "18:18",
+      "find": "laperèz pou yo",
+      "replace": "laperèz devan yo",
+      "rule": "review d03.1 kontni/medium",
+      "why": "Arabic la-muli'ta minhum ru'ban = 'filled with terror of them'. Creole 'laperèz pou yo' normally means fear FOR them (worry on their behalf), not fear of them; FR has 'rempli d'effroi devant eux'."
+    },
+    {
+      "ref": "17:14",
+      "find": "Ou sifi pou tèt ou jodi a kòm kontab",
+      "replace": "Jodi a, ou menm sifi kòm kontab kont tèt ou",
+      "rule": "review d03.2 kontni/medium",
+      "why": "Arabic 'alayka (against you) is dropped: the verse says your own self suffices today as reckoner AGAINST you. 'Ou sifi pou tèt ou' can be read as 'you are enough for yourself / on your own behalf', losing the accusatory sense."
+    },
+    {
+      "ref": "18:6",
+      "find": "petèt w'ap touye tèt ou ak lapenn pou yo (Mouhammad)",
+      "replace": "petèt ou (Mouhammad) ap touye tèt ou ak lapenn pou yo",
+      "rule": "review d03.3 kontni/low",
+      "why": "The gloss (Mouhammad) sits right after 'pou yo' (them), so it reads as glossing the disbelievers. Place it after the pronoun that means the Prophet."
+    },
+    {
+      "ref": "16:122",
+      "find": "moun ki fè byen yo",
+      "replace": "moun ki dwat yo",
+      "rule": "review d03.4 non/low",
+      "why": "Same Arabic as approved 2:130 (wa innahu fi al-akhirati la-mina as-salihin); the sheikh renders as-salihin 'moun ki dwat yo' throughout 1-11 (2:130, 3:39, 3:46, 3:114, 4:69, 5:84, 6:85, 7:196). 'moun ki fè byen yo' is the chunk's rendering of muhsinun (16:128)."
+    },
+    {
+      "ref": "16:123",
+      "find": "Swiv relijyon Abraham, dwat (hanif)",
+      "replace": "Swiv relijyon Abraham nan, ki te dwat (hanif)",
+      "rule": "review d03.5 non/low",
+      "why": "Same Arabic as approved 3:95 (ittabi' millata Ibrahima hanifan); approved wording 'relijyon Abraham nan, ki te dwat (hanif)' (also 4:125, 6:161) also makes clear that 'dwat' describes Abraham, not the command."
+    },
+    {
+      "ref": "17:34",
+      "find": "E pa pwoche byen òfelen an, sof nan fason ki pi bon an, jiskaske li rive nan matirite.",
+      "replace": "E pa pwoche bò byen òfelen an, sof nan pi bon fason, jiskaske li rive nan matirite l.",
+      "rule": "review d03.6 non/low",
+      "why": "First sentence is identical Arabic to approved 6:152; approved wording uses 'pwoche bò' (avoids misreading 'pa pwoche byen' as 'do not approach well') and 'matirite l'."
+    },
+    {
+      "ref": "17:46",
+      "find": "E Nou mete sou kè yo vwal, pou yo pa konprann li,",
+      "replace": "E Nou mete sou kè yo yon vwal ki anpeche yo konprann li (Kor'an),",
+      "rule": "review d03.7 non/low",
+      "why": "Opening clause is identical Arabic to approved 6:25 (the draft's own note cites it) but the draft did not follow it; 'sou kè yo vwal' also lacks the article."
+    },
+    {
+      "ref": "17:64",
+      "find": "pa pwomèt yo anyen sof twonpri",
+      "replace": "pa fè yo pwomès sof pou twonpe yo",
+      "rule": "review d03.8 non/low",
+      "why": "Final clause is identical Arabic to approved 4:120 (wa ma ya'iduhumu ash-shaytanu illa ghurura); use the approved wording."
+    },
+    {
+      "ref": "18:42",
+      "find": "pandan li te tonbe sou treyi li yo",
+      "replace": "pandan jaden an te tonbe sou treyi li yo",
+      "rule": "review d04.0 kontni/medium",
+      "why": "wa hiya khāwiyatun ʿalā ʿurūshihā: it is the GARDEN (feminine hiya) that had collapsed on its trellises. Every preceding 'li' in the verse is the man, so 'li te tonbe' reads as the man falling onto his trellises."
+    },
+    {
+      "ref": "18:50",
+      "find": "Nou te di ak zanj yo: «Pwostène devan Adam», e yo te pwostène, sof Iblis",
+      "replace": "Nou te mande zanj yo: «Pwostène devan Adam»; yo tout te pwostène, eksepte Iblis",
+      "rule": "review d04.1 non/low",
+      "why": "APPROVED PARALLEL 2:34: the clause wa idh qulnā lil-malāʾikati sjudū li-Ādama fa-sajadū illā Iblīs is identical Arabic; align with the sheikh's approved wording."
+    },
+    {
+      "ref": "18:51",
+      "find": "moun k'ap egare yo",
+      "replace": "moun k'ap fè moun egare yo",
+      "rule": "review d04.2 kontni/medium",
+      "why": "al-muḍillīn = those who LEAD others astray. 'moun k'ap egare yo' is most naturally read as 'the people who are going astray' (egare is usually intransitive), which swaps misguiders for the misguided."
+    },
+    {
+      "ref": "18:108",
+      "find": "Yo p ap vle okenn chanjman de li.",
+      "replace": "Yo p ap vle kite l pou ale okenn lòt kote.",
+      "rule": "review d04.3 non/low",
+      "why": "'chanjman de li' is a French construction (changement de…); lā yabghūna ʿanhā ḥiwalā = they will not want to move away from it."
+    },
+    {
+      "ref": "19:4",
+      "find": "mwen pa t janm malere nan priyè mwen",
+      "replace": "mwen pa t janm desi nan priyè mwen",
+      "rule": "review d04.4 non/low",
+      "why": "shaqiyyan here = disappointed/unanswered in supplication. In current Creole 'malere' reads as 'poor, destitute', so 'mwen pa t janm malere nan priyè mwen' suggests poverty. Same Arabic recurs in 19:48; keep both identical."
+    },
+    {
+      "ref": "19:10",
+      "find": "ou p ap pale ak moun yo pandan",
+      "replace": "ou p ap ka pale ak moun pandan",
+      "rule": "review d04.5 non/low",
+      "why": "APPROVED PARALLEL 3:41: āyatuka allā tukallima an-nāsa thalātha… is the same Arabic; the approved wording is 'ou p ap ka pale ak moun pandan' (he WILL NOT BE ABLE to speak, as Hamidullah also has)."
+    },
+    {
+      "ref": "19:11",
+      "find": "li te soti kot pèp li a nan sanktyè a (mihrab la)",
+      "replace": "li te soti nan sanktyè a (mihrab la), li al jwenn pèp li a",
+      "rule": "review d04.6 kontni/medium",
+      "why": "fa-kharaja ʿalā qawmihi mina al-miḥrāb = he came out FROM the sanctuary TO his people. 'li te soti kot pèp li a nan sanktyè a' reads 'he left his people's place [going] into the sanctuary', which reverses the direction."
+    },
+    {
+      "ref": "19:22",
+      "find": "li te vin ansent de li",
+      "replace": "li te vin ansent pitit la",
+      "rule": "review d04.7 kontni/medium",
+      "why": "fa-ḥamalathu = she conceived HIM (the child). 'ansent de li' is a Gallicism and, coming right after 19:21 where 'li' is the angel speaking, can be read as 'pregnant by him'. That is a theologically sensitive misreading, so name the child."
+    },
+    {
+      "ref": "19:36",
+      "find": "Sa se yon chemen dwat",
+      "replace": "Sa se chemen dwat la",
+      "rule": "review d04.9 non/low",
+      "why": "APPROVED PARALLEL 3:51 (100% Arabic overlap): hādhā ṣirāṭun mustaqīm was approved as 'Sa se chemen dwat la'."
+    },
+    {
+      "ref": "19:41",
+      "find": "yon moun ki verite nèt (siddiq)",
+      "replace": "yon moun ki te toujou di verite (siddiq)",
+      "rule": "review d04.10 non/low",
+      "why": "'yon moun ki verite nèt' has no verb, because a noun (verite) cannot be a predicate after 'ki'. A reader stumbles. ṣiddīq = a man of complete truthfulness. The same wording is in 19:56; keep both identical."
+    },
+    {
+      "ref": "19:48",
+      "find": "mwen p ap malere nan envokasyon",
+      "replace": "mwen p ap desi nan envokasyon",
+      "rule": "review d04.11 non/low",
+      "why": "Same Arabic as 19:4 (bi-duʿāʾi rabbī shaqiyyā = disappointed in my supplication). 'malere' reads as 'poor'; keep it identical to the 19:4 fix."
+    },
+    {
+      "ref": "19:56",
+      "find": "yon moun ki verite nèt (siddiq)",
+      "replace": "yon moun ki te toujou di verite (siddiq)",
+      "rule": "review d04.12 non/low",
+      "why": "Identical to 19:41: 'yon moun ki verite nèt' lacks a verb. ṣiddīq = a man of complete truthfulness. Keep it matching 19:41."
+    },
+    {
+      "ref": "19:63",
+      "find": "sa N'ap bay kòm eritaj a moun nan sèvitè Nou yo ki te gen krent Allah",
+      "replace": "sa N'ap bay moun pami sèvitè Nou yo ki te gen krent Allah kòm eritaj",
+      "rule": "review d04.13 non/medium",
+      "why": "'bay kòm eritaj a moun' uses the French preposition 'à', which is not Creole. Nūrithu min ʿibādinā man kāna taqiyyā = We give it as inheritance to those of Our servants who fear Allah."
+    },
+    {
+      "ref": "19:81",
+      "find": "ka yon sous",
+      "replace": "ka vin yon sous",
+      "rule": "review d05.0 non/medium",
+      "why": "'pou yo ka yon sous onè' has no verb after the modal 'ka' (Creole needs 'ka vin' / 'ka sèvi'); a reader stumbles on the purpose clause 'that they would be for them [a source of] honor'."
+    },
+    {
+      "ref": "19:84",
+      "find": "yon [kantite] jou",
+      "replace": "yon kantite [jou]",
+      "rule": "review d05.1 kontni/low",
+      "why": "Arabic is only 'We count for them a counting'; 'jou' (days) is an interpretive addition left outside the brackets while the literal 'kantite' is bracketed. Swap so the addition is marked."
+    },
+    {
+      "ref": "20:2",
+      "find": "pou ou malere",
+      "replace": "pou ou soufri",
+      "rule": "review d05.2 non/medium",
+      "why": "li-tashqa = to be distressed/suffer. Creole 'malere' primarily means 'poor/destitute', so the verse reads 'We did not send the Qur'an for you to be poor'. The same root is rendered 'soufri' in 20:117 and 20:123 in this chunk."
+    },
+    {
+      "ref": "20:52",
+      "find": "Konesans sa yo",
+      "replace": "Konesans sou yo",
+      "rule": "review d05.3 non/low",
+      "why": "'ilmuha = knowledge of them (the former generations). 'Konesans sa yo' reads as 'these pieces of knowledge', not 'the knowledge about them'."
+    },
+    {
+      "ref": "20:66",
+      "find": "Okontrè, jete nou",
+      "replace": "Okontrè, nou menm, jete",
+      "rule": "review d05.4 kontni/medium",
+      "why": "bal alqu = 'Rather, you (pl.) throw'. In Creole 'jete nou' after an imperative is the object: 'throw us'. Put the addressee as a vocative before the imperative."
+    },
+    {
+      "ref": "20:89",
+      "find": "li pa t gen pou yo ni mal ni byen",
+      "replace": "li pa t ka fè yo ni mal ni byen",
+      "rule": "review d05.5 non/low",
+      "why": "la yamliku lahum darran wa la naf'an = it had no power to harm or benefit them. 'pa t gen pou yo ni mal ni byen' is not idiomatic ('gen pou' reads as 'must'); the usual Creole is 'pa ka fè yo ni mal ni byen'."
+    },
+    {
+      "ref": "20:98",
+      "find": "Allah, ki pa gen okenn divinite sof Li",
+      "replace": "Allah — pa gen okenn divinite apa de Li",
+      "rule": "review d05.6 non/low",
+      "why": "'Allah, ki pa gen okenn divinite sof Li' parses as 'Allah, who has no deity except Himself'. The tawhid formula elsewhere (20:8, approved 2:255) is 'pa gen okenn divinite sof Li' without the relative 'ki'."
+    },
+    {
+      "ref": "20:110",
+      "find": "Li konnen sa ki devan yo ak sa ki dèyè yo",
+      "replace": "Li konn tout pase yo epi Li konn fiti yo",
+      "rule": "review d05.7 non/low",
+      "why": "APPROVED PARALLEL: ya'lamu ma bayna aydihim wa ma khalfahum is word-for-word the phrase the sheikh approved in 2:255 as 'Li konn tout pase yo epi Li konn fiti yo' (the draft's own note says 'same formula as 2:255'). Only this phrase is aligned; the second half's Arabic differs."
+    },
+    {
+      "ref": "20:135",
+      "find": "N'ap konnen kiyès",
+      "replace": "Nou menm (asosyatè yo), n'ap konnen kiyès",
+      "rule": "review d05.8 kontni/medium",
+      "why": "fa-sata'lamuna = 'YOU will know' (a warning to the disbelievers). Sentence-initial 'N'ap konnen' in the Prophet's speech reads naturally as 'WE will know', which removes the threat. Name the addressees once."
+    },
+    {
+      "ref": "21:41",
+      "find": "yo te pase mesaje anvan ou nan rizib; men moun ki te moke yo, sa yo t'ap pase nan rizib la te anvlope yo",
+      "replace": "yo te pase Mesaje yo nan rizib anvan ou; men sa yo te konn pase nan rizib la te vlope moun ki t'ap moke yo",
+      "rule": "review d06.0 non/low",
+      "why": "Arabic is identical to 6:10 (APPROVED PARALLEL, 100% overlap); the draft reorders it and 'moun ki te moke yo' can be read as 'the people who mocked' or 'those who mocked them'. Use the sheikh's approved wording."
+    },
+    {
+      "ref": "21:80",
+      "find": "kòt an fè",
+      "replace": "rad an fè",
+      "rule": "review d06.1 non/medium",
+      "why": "'kòt an fè' is a French leak (cotte de mailles); in Creole 'kòt' means rib/side/coast, so a reader gets 'iron ribs'. Labūs here = coats of armor."
+    },
+    {
+      "ref": "21:91",
+      "find": "soufle nan li ki soti nan Lespri Nou an",
+      "replace": "soufle ladan l nan Lespri Nou an",
+      "rule": "review d06.3 non/low",
+      "why": "'Nou te soufle nan li ki soti nan Lespri Nou an' is broken: 'ki' has no antecedent (blew into her [what] comes from...). The 15:29 draft renders the same construction (nafakh ... min rūḥ) as 'soufle ladan l nan Lespri Mwen an'."
+    },
+    {
+      "ref": "22:10",
+      "find": "pa janm fè enjistis ak sèvitè [Li] yo",
+      "replace": "pa janm enjis anvè sèvitè Li yo",
+      "rule": "review d06.4 non/low",
+      "why": "The phrase 'wa anna Allāha laysa bi-ẓallāmin lil-ʿabīd' is identical to 8:51 (APPROVED PARALLEL), approved as 'pa janm enjis anvè sèvitè Li yo'."
+    },
+    {
+      "ref": "22:34",
+      "find": "E bay moun ki enb yo bòn nouvèl (Mouhammad)",
+      "replace": "E (Mouhammad), bay moun ki enb yo bòn nouvèl",
+      "rule": "review d06.7 non/medium",
+      "why": "'imb' is not Creole (should be 'enb'). Also the gloss '(Mouhammad)' sits right after 'bòn nouvèl', so it reads as if the good news were Muhammad. Put it at the vocative position, as in Saheeh '[O Muḥammad], give good tidings'."
+    },
+    {
+      "ref": "22:35",
+      "find": "depanse nan sa Nou ba yo",
+      "replace": "depanse [nan chemen Allah] nan sa Nou ba yo kòm pwovizyon",
+      "rule": "review d06.8 non/low",
+      "why": "The phrase 'wa mimmā razaqnāhum yunfiqūn' is identical to 8:3 (APPROVED PARALLEL), approved as 'depanse [nan chemen Allah] nan sa Nou ba yo kòm pwovizyon'."
+    },
+    {
+      "ref": "22:45",
+      "find": "yo tonbe sou do yo [an rin]",
+      "replace": "yo kraze nèt sou twati yo",
+      "rule": "review d06.9 non/low",
+      "why": "'yo tonbe sou do yo' reads as 'they fell on their backs'. The Arabic 'khāwiyatun ʿalā ʿurūshihā' means the city collapsed onto its roofs. The 2:259 draft renders the same phrase 'kraze nèt sou twati l'."
+    },
+    {
+      "ref": "23:23",
+      "find": "kot pèp li a",
+      "replace": "bay pèp li a",
+      "rule": "review d07.1 non/low",
+      "why": "Parallel wording: 'arsalna Nuhan ila qawmihi' is identical to 7:59, where the sheikh approved 'voye Noe bay pèp li a'."
+    },
+    {
+      "ref": "23:23",
+      "find": "Alò, èske nou p ap gen krent [Li]?",
+      "replace": "Konsa, èske nou p ap gen lakrentif pou Li?",
+      "rule": "review d07.2 non/low",
+      "why": "Parallel wording: 'afala tattaqun' is identical to 7:65, approved as 'Konsa, èske nou p ap gen lakrentif pou Li?'. The same refrain recurs in 23:32 and 23:87 and should match."
+    },
+    {
+      "ref": "23:27",
+      "find": "Konstwi bato a",
+      "replace": "Bati bato a",
+      "rule": "review d07.3 non/low",
+      "why": "Parallel wording: 'isna'i al-fulka bi-a'yunina wa wahyina' is identical to 11:37, where the sheikh approved 'bati bato a anba je Nou e dapre revelasyon Nou'."
+    },
+    {
+      "ref": "23:27",
+      "find": "pa pale Mwen sou moun k'ap fè enjistis yo; anverite, y'ap neye",
+      "replace": "pa pale avè M sou moun ki fè enjistis yo. Anverite, yo pral neye",
+      "rule": "review d07.4 non/low",
+      "why": "Parallel wording: 'wa la tukhatibni fi alladhina zalamu innahum mughraqun' is identical to 11:37 (approved 'pa pale avè M sou moun ki fè enjistis yo. Anverite, yo pral neye'). 'pa pale Mwen' also lacks the needed 'avè/ak'."
+    },
+    {
+      "ref": "23:32",
+      "find": "Alò, èske nou p ap gen krent [Li]?",
+      "replace": "Konsa, èske nou p ap gen lakrentif pou Li?",
+      "rule": "review d07.5 non/low",
+      "why": "Parallel wording: 'afala tattaqun' is identical to the approved line 7:65, 'Konsa, èske nou p ap gen lakrentif pou Li?'."
+    },
+    {
+      "ref": "23:37",
+      "find": "Se sèlman lavi monden nou an",
+      "replace": "Pa gen anyen sof lavi monden nou an",
+      "rule": "review d07.7 non/low",
+      "why": "Parallel wording: 'in hiya illa hayatuna ad-dunya' is identical to 6:29, approved as 'Pa gen anyen sof lavi monden nou an'."
+    },
+    {
+      "ref": "23:37",
+      "find": "yo p ap leve nou",
+      "replace": "yo p ap resisite nou",
+      "rule": "review d07.8 non/low",
+      "why": "Parallel wording: 'wa ma nahnu bi-mab'uthin' is identical to 6:29, approved as 'yo p ap resisite nou'."
+    },
+    {
+      "ref": "23:46",
+      "find": "kot Farawon",
+      "replace": "bay Farawon",
+      "rule": "review d07.9 non/low",
+      "why": "Parallel wording: 'ila Fir'awna wa mala'ihi' is identical to 10:75, approved as 'bay Farawon ak notab li yo'."
+    },
+    {
+      "ref": "23:72",
+      "find": "èske w'ap mande yo (Mouhammad) yon peman",
+      "replace": "èske ou (Mouhammad) ap mande yo yon peman",
+      "rule": "review d07.10 kontni/medium",
+      "why": "The gloss '(Mouhammad)' sits right after 'yo', so it reads as if 'them' were Muhammad. The person addressed is 'you' (the Prophet), so the gloss should follow the 'you' pronoun."
+    },
+    {
+      "ref": "23:87",
+      "find": "Alò, èske nou p ap gen krent [Li]?",
+      "replace": "Konsa, èske nou p ap gen lakrentif pou Li?",
+      "rule": "review d07.12 non/low",
+      "why": "Refrain 'afala tattaqun': to match 23:23, 23:32 and the approved 7:65, use 'Konsa, èske nou p ap gen lakrentif pou Li?'."
+    },
+    {
+      "ref": "23:102",
+      "find": "moun balans yo lou",
+      "replace": "moun ke balans yo lou",
+      "rule": "review d07.13 non/low",
+      "why": "Parallel wording: the Arabic is 100% identical to 7:8, approved as 'moun ke balans yo lou — se yo menm k'ap reyisi'. The draft drops the relative 'ke'."
+    },
+    {
+      "ref": "23:103",
+      "find": "moun balans yo lejè — se moun sa yo ki pèdi",
+      "replace": "moun ki balans yo lejè — se yo menm ki pèdi",
+      "rule": "review d07.14 non/low",
+      "why": "Parallel wording: 'wa man khaffat mawazinuhu fa-ula'ika alladhina khasiru anfusahum' is identical to 7:9, approved as 'moun ki balans yo lejè — se yo menm ki pèdi pwòp tèt yo'."
+    },
+    {
+      "ref": "23:107",
+      "find": "n'ap moun k'ap fè enjistis",
+      "replace": "nou se moun k'ap fè enjistis",
+      "rule": "review d07.15 non/medium",
+      "why": "'n'ap moun k'ap fè enjistis' is ungrammatical, because 'ap' cannot come before a noun. The sense 'then indeed we would be wrongdoers' needs a copula."
+    },
+    {
+      "ref": "24:13",
+      "find": "Poukisa yo pa t pote",
+      "replace": "Poukisa yo (kalomnyatè yo) pa t pote",
+      "rule": "review d07.16 kontni/low",
+      "why": "In 24:12 'yo' was the believers who should have thought well. Here 'yo' switches to the slanderers without any signal, so a reader would take it as the believers again (Saheeh adds '[who slandered]')."
+    },
+    {
+      "ref": "24:21",
+      "find": "anverite, li kòmande",
+      "replace": "anverite, li (dyab la) kòmande",
+      "rule": "review d07.19 kontni/low",
+      "why": "Right after 'nenpòt moun ki swiv tras pye dyab la', 'li kòmande' reads as the follower commanding immorality. In the Arabic (Saheeh, Hamidullah) the one who commands is Satan."
+    },
+    {
+      "ref": "25:3",
+      "find": "pandan yo menm yo kreye",
+      "replace": "pandan yo menm se kreyati yo ye",
+      "rule": "review d08.0 kontni/high",
+      "why": "'wa hum yukhlaqun' = 'while they themselves are created'. Right after 'ki pa kreye anyen', 'pandan yo menm yo kreye' reads as active: 'while they themselves create'. That contradicts the point of the verse."
+    },
+    {
+      "ref": "26:32",
+      "find": "e men li tounen yon gwo sèpan, byen klè",
+      "replace": "e menm moman an li te tounen yon sèpan evidan",
+      "rule": "review d08.1 kontni/medium",
+      "why": "'e men li tounen yon gwo sèpan' can be read as 'and his HAND became a serpent' (men li = his hand), and the next verse is about his hand. The Arabic is identical to 7:107, so use the approved 7:107 wording, which also avoids the ambiguity."
+    },
+    {
+      "ref": "26:45",
+      "find": "e men li vale sa yo te fabrike a",
+      "replace": "e menm moman an, li te vale sa yo te fabrike yo",
+      "rule": "review d08.2 kontni/medium",
+      "why": "'e men li vale sa yo te fabrike a' can be read as 'and his HAND swallowed what they fabricated'. The clause fa-idha hiya talqafu ma ya'fikun is identical to 7:117, so use the approved 7:117 wording."
+    },
+    {
+      "ref": "25:38",
+      "find": "Ak Aad, ak Tamoud",
+      "replace": "E [Nou te detwi tou] Aad, ak Tamoud",
+      "rule": "review d08.3 kontni/low",
+      "why": "The accusative list ('Ad, Thamud, ...) is the object of an implied 'We destroyed' (Saheeh inserts it). Standing alone, the Creole sentence has no verb and reads as unfinished."
+    },
+    {
+      "ref": "24:47",
+      "find": "yon gwoup nan yo vire do aprè sa",
+      "replace": "yon gwoup nan yo vire do",
+      "rule": "review d08.4 non/low",
+      "why": "'apre sa ... aprè sa' appears twice in one clause ('apre sa, yon gwoup nan yo vire do aprè sa'). It reads as a copy glitch. The opening 'apre sa' already carries thumma/min ba'di dhalika."
+    },
+    {
+      "ref": "24:46",
+      "find": "E Allah gide moun Li vle",
+      "replace": "E Allah gide nenpòt moun Li vle",
+      "rule": "review d08.5 non/low",
+      "why": "Parallel wording: 'wallahu yahdi man yasha'u ila siratin mustaqim' is identical to 2:213 (also 10:25). The approved form there is 'Allah gide nenpòt moun Li vle'."
+    },
+    {
+      "ref": "24:55",
+      "find": "se moun sa yo ki dezobeyisan",
+      "replace": "se yo menm ki moun dezobeyisan yo (fasik)",
+      "rule": "review d08.6 non/low",
+      "why": "Parallel wording: 'fa-ula'ika humu al-fasiqun' is identical to 3:82, which approved 'se yo menm ki moun dezobeyisan yo (fasik)'. 5:47 and 9:67 use the same form."
+    },
+    {
+      "ref": "26:6",
+      "find": "ap vin jwenn yo",
+      "replace": "ap rive jwenn yo",
+      "rule": "review d08.7 non/low",
+      "why": "Parallel wording: the clause 'fa-saya'tihim anba'u ma kanu bihi yastahzi'un' matches 6:5, which approved '... ap rive jwenn yo'."
+    },
+    {
+      "ref": "26:33",
+      "find": "E li te rale men l soti, e men li te blanch pou moun k'ap gade yo.",
+      "replace": "E li te retire men l; e menm moman an li te blan [ak yon klète] pou moun ki t'ap gade yo.",
+      "rule": "review d08.8 non/low",
+      "why": "Parallel wording: the Arabic is 100% identical to 7:108. Use the approved 7:108 wording, which also renders fa-idha ('at once') the way 7:107/26:32 do."
+    },
+    {
+      "ref": "26:35",
+      "find": "fè nou soti nan tè nou an ak maji li. Alò, ki sa nou konseye?",
+      "replace": "mete nou deyò nan peyi nou ak maji li. Konsa, kisa nou kòmande?",
+      "rule": "review d08.9 non/low",
+      "why": "Parallel wording: 'yuridu an yukhrijakum min ardikum ... fa-madha ta'murun' is the same as 7:110, which approved 'mete nou deyò nan peyi nou. Konsa, kisa nou kòmande?'. Only 'bi-sihrihi' is extra here."
+    },
+    {
+      "ref": "26:36",
+      "find": "moun k'ap rasanble,",
+      "replace": "moun pou rasanble,",
+      "rule": "review d08.10 non/low",
+      "why": "Parallel wording: the verse matches approved 7:111, which has 'moun pou rasanble' for hashirin. 'moun k'ap rasanble' can also be read as people who are gathering themselves."
+    },
+    {
+      "ref": "26:53",
+      "find": "moun k'ap rasanble,",
+      "replace": "moun pou rasanble,",
+      "rule": "review d08.11 non/low",
+      "why": "Same 'fi al-mada'ini hashirin' as 26:36 and approved 7:111. Keep it identical inside the chunk: 'moun pou rasanble'."
+    },
+    {
+      "ref": "26:43",
+      "find": "sa nou gen pou nou jete",
+      "replace": "sa nou gen pou jete",
+      "rule": "review d08.12 non/low",
+      "why": "Parallel wording: 'alqu ma antum mulqun' is 100% identical to 10:80, which approved 'Jete sa nou gen pou jete'."
+    },
+    {
+      "ref": "26:49",
+      "find": "pye nou, yon bò kont lòt,",
+      "replace": "pye nou an sans opoze,",
+      "rule": "review d08.13 non/low",
+      "why": "Parallel wording: 'la-uqatti'anna aydiyakum wa arjulakum min khilaf' is identical to 7:124, which approved 'an sans opoze' for min khilaf."
+    },
+    {
+      "ref": "26:69",
+      "find": "E resite yo istwa Abraham",
+      "replace": "E resite ba yo istwa Abraham",
+      "rule": "review d08.14 non/low",
+      "why": "Parallel wording: 'watlu 'alayhim naba'a' is rendered 'resite ba yo' in approved 5:27 (also 7:175, 10:71). 'resite yo' can read as 'recite them'."
+    },
+    {
+      "ref": "26:98",
+      "find": "te fè nou egal",
+      "replace": "te fè nou (zidòl yo) egal",
+      "rule": "review d09.0 kontni/low",
+      "why": "'lè nou te fè nou egal' reads naturally as 'when we made ourselves equal'; the idolaters are addressing the false deities they worshipped (26:92-93). A short gloss fixes the object."
+    },
+    {
+      "ref": "26:106",
+      "find": "gen krent Allah?",
+      "replace": "gen lakrentif pou Allah?",
+      "rule": "review d09.1 non/low",
+      "why": "Parallel wording: (a-fa-)lā tattaqūn is approved at 7:65 and 10:31 as 'èske nou p ap gen lakrentif pou Li?'; 'gen krent' never occurs in approved 1–11 (the sheikh uses 'gen lakrentif pou Allah' ~78x). Aligns the whole 26 refrain set."
+    },
+    {
+      "ref": "26:124",
+      "find": "gen krent Allah?",
+      "replace": "gen lakrentif pou Allah?",
+      "rule": "review d09.2 non/low",
+      "why": "Parallel wording: (a-fa-)lā tattaqūn is approved at 7:65 and 10:31 as 'èske nou p ap gen lakrentif pou Li?'; 'gen krent' never occurs in approved 1–11 (the sheikh uses 'gen lakrentif pou Allah' ~78x). Aligns the whole 26 refrain set."
+    },
+    {
+      "ref": "26:142",
+      "find": "gen krent Allah?",
+      "replace": "gen lakrentif pou Allah?",
+      "rule": "review d09.3 non/low",
+      "why": "Parallel wording: (a-fa-)lā tattaqūn is approved at 7:65 and 10:31 as 'èske nou p ap gen lakrentif pou Li?'; 'gen krent' never occurs in approved 1–11 (the sheikh uses 'gen lakrentif pou Allah' ~78x). Aligns the whole 26 refrain set."
+    },
+    {
+      "ref": "26:161",
+      "find": "gen krent Allah?",
+      "replace": "gen lakrentif pou Allah?",
+      "rule": "review d09.4 non/low",
+      "why": "Parallel wording: (a-fa-)lā tattaqūn is approved at 7:65 and 10:31 as 'èske nou p ap gen lakrentif pou Li?'; 'gen krent' never occurs in approved 1–11 (the sheikh uses 'gen lakrentif pou Allah' ~78x). Aligns the whole 26 refrain set."
+    },
+    {
+      "ref": "26:177",
+      "find": "gen krent Allah?",
+      "replace": "gen lakrentif pou Allah?",
+      "rule": "review d09.5 non/low",
+      "why": "Parallel wording: (a-fa-)lā tattaqūn is approved at 7:65 and 10:31 as 'èske nou p ap gen lakrentif pou Li?'; 'gen krent' never occurs in approved 1–11 (the sheikh uses 'gen lakrentif pou Allah' ~78x). Aligns the whole 26 refrain set."
+    },
+    {
+      "ref": "26:108",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.6 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:110",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.7 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:126",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.8 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:131",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.9 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:144",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.10 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:150",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.11 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:163",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.12 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:179",
+      "find": "gen krent Allah, e obeyi m",
+      "replace": "gen lakrentif pou Allah e obeyi mwen",
+      "rule": "review d09.13 non/low",
+      "why": "Parallel wording: the identical Arabic fattaqū Allāha wa aṭīʿūn is approved at 3:50 as 'Konsa, gen lakrentif pou Allah e obeyi mwen.' Refrain — apply to all eight occurrences so they stay identical."
+    },
+    {
+      "ref": "26:109",
+      "find": "peman pou sa. Peman mwen se sèlman nan men",
+      "replace": "rekonpans pou sa. Rekonpans mwen se sèlman bò kote",
+      "rule": "review d09.14 non/low",
+      "why": "Parallel wording: 'mā/lā asʾalukum ʿalayhi … ajr, in ajriya illā ʿalā …' is approved at 11:51 (also 10:72, 11:29) as 'Mwen pa mande nou okenn rekonpans pou sa. Rekonpans mwen se sèlman bò kote …'; 'peman' never occurs in approved text. Refrain — apply to all five."
+    },
+    {
+      "ref": "26:127",
+      "find": "peman pou sa. Peman mwen se sèlman nan men",
+      "replace": "rekonpans pou sa. Rekonpans mwen se sèlman bò kote",
+      "rule": "review d09.15 non/low",
+      "why": "Parallel wording: 'mā/lā asʾalukum ʿalayhi … ajr, in ajriya illā ʿalā …' is approved at 11:51 (also 10:72, 11:29) as 'Mwen pa mande nou okenn rekonpans pou sa. Rekonpans mwen se sèlman bò kote …'; 'peman' never occurs in approved text. Refrain — apply to all five."
+    },
+    {
+      "ref": "26:145",
+      "find": "peman pou sa. Peman mwen se sèlman nan men",
+      "replace": "rekonpans pou sa. Rekonpans mwen se sèlman bò kote",
+      "rule": "review d09.16 non/low",
+      "why": "Parallel wording: 'mā/lā asʾalukum ʿalayhi … ajr, in ajriya illā ʿalā …' is approved at 11:51 (also 10:72, 11:29) as 'Mwen pa mande nou okenn rekonpans pou sa. Rekonpans mwen se sèlman bò kote …'; 'peman' never occurs in approved text. Refrain — apply to all five."
+    },
+    {
+      "ref": "26:164",
+      "find": "peman pou sa. Peman mwen se sèlman nan men",
+      "replace": "rekonpans pou sa. Rekonpans mwen se sèlman bò kote",
+      "rule": "review d09.17 non/low",
+      "why": "Parallel wording: 'mā/lā asʾalukum ʿalayhi … ajr, in ajriya illā ʿalā …' is approved at 11:51 (also 10:72, 11:29) as 'Mwen pa mande nou okenn rekonpans pou sa. Rekonpans mwen se sèlman bò kote …'; 'peman' never occurs in approved text. Refrain — apply to all five."
+    },
+    {
+      "ref": "26:180",
+      "find": "peman pou sa. Peman mwen se sèlman nan men",
+      "replace": "rekonpans pou sa. Rekonpans mwen se sèlman bò kote",
+      "rule": "review d09.18 non/low",
+      "why": "Parallel wording: 'mā/lā asʾalukum ʿalayhi … ajr, in ajriya illā ʿalā …' is approved at 11:51 (also 10:72, 11:29) as 'Mwen pa mande nou okenn rekonpans pou sa. Rekonpans mwen se sèlman bò kote …'; 'peman' never occurs in approved text. Refrain — apply to all five."
+    },
+    {
+      "ref": "26:114",
+      "find": "mwen pa moun k'ap chase",
+      "replace": "mwen p ap chase",
+      "rule": "review d09.19 non/low",
+      "why": "Parallel wording: wa mā ana bi-ṭāridi … is approved at 11:29 as 'E mwen p ap chase …'."
+    },
+    {
+      "ref": "26:115",
+      "find": "yon avètisè klè",
+      "replace": "yon moun k'ap avèti klèman",
+      "rule": "review d09.20 non/low",
+      "why": "Parallel wording: '(illā) nadhīrun mubīn' is approved at 7:184 and 11:25 as 'yon moun k'ap avèti klèman' (7:188 also uses 'moun k'ap avèti')."
+    },
+    {
+      "ref": "26:132",
+      "find": "gen krent Sila",
+      "replace": "gen lakrentif pou Sila",
+      "rule": "review d09.21 non/low",
+      "why": "Parallel wording for ittaqū (see 26:108 refrain, approved 3:50): keeps this verse consistent with the refrain in the same speech."
+    },
+    {
+      "ref": "26:135",
+      "find": "Jou ki terib",
+      "replace": "Jou terib",
+      "rule": "review d09.22 non/low",
+      "why": "Parallel wording: ʿadhāba yawmin ʿaẓīm is approved as 'chatiman yon Jou terib' at 7:59 (identical Arabic to 26:135), 6:15, 10:15; 'Jou ki terib' does not occur in approved text. Apply to 26:135, 26:156, 26:189 together."
+    },
+    {
+      "ref": "26:156",
+      "find": "touche l ak mal",
+      "replace": "touche l ak okenn mal",
+      "rule": "review d09.23 non/low",
+      "why": "Parallel wording: wa lā tamassūhā bi-sūʾin is approved at 7:73 and 11:64 as 'pa touche l ak okenn mal'."
+    },
+    {
+      "ref": "26:156",
+      "find": "Jou ki terib",
+      "replace": "Jou terib",
+      "rule": "review d09.24 non/low",
+      "why": "Parallel wording: ʿadhāba yawmin ʿaẓīm is approved as 'chatiman yon Jou terib' at 7:59 (identical Arabic to 26:135), 6:15, 10:15; 'Jou ki terib' does not occur in approved text. Apply to 26:135, 26:156, 26:189 together."
+    },
+    {
+      "ref": "26:171",
+      "find": "moun ki te rete dèyè yo",
+      "replace": "moun ki te estèmine yo",
+      "rule": "review d09.25 non/low",
+      "why": "Parallel wording: al-ghābirīn (Lot's wife) is approved at 7:83 as 'moun ki te estèmine yo'. 26:171 and 27:57 should match it and each other (the 26:171 note already points to 7:83)."
+    },
+    {
+      "ref": "26:183",
+      "find": "pa bay moun yo mwens pase sa yo dwe, e pa fè dezòd sou tè a, ap simen koripsyon",
+      "replace": "pa fè moun pèdi nan sa ki pou yo; e pa simen koripsyon sou tè a, pa fè dezòd",
+      "rule": "review d09.26 kontni/medium",
+      "why": "'mwens pase sa yo dwe' means 'less than what they OWE' — the Arabic (lā tabkhasū an-nāsa ashyāʾahum) forbids cheating people of what is THEIRS. The identical Arabic is approved at 11:85 (the attached note says 'menm fòmil'); use that wording."
+    },
+    {
+      "ref": "26:184",
+      "find": "gen krent Sila",
+      "replace": "gen lakrentif pou Sila",
+      "rule": "review d09.27 non/low",
+      "why": "Parallel wording for ittaqū (see 26:108 refrain, approved 3:50), consistent with the refrain in the same speech."
+    },
+    {
+      "ref": "26:184",
+      "find": "kreye nou, ak jenerasyon",
+      "replace": "kreye nou menm ak jenerasyon",
+      "rule": "review d09.28 kontni/low",
+      "why": "With the comma, 'gen krent Sila ki kreye nou, ak jenerasyon anvan yo' can read as 'fear Him … and fear the former generations'. The former generations are a second object of 'created'."
+    },
+    {
+      "ref": "26:189",
+      "find": "Jou ki terib",
+      "replace": "Jou terib",
+      "rule": "review d09.29 non/low",
+      "why": "Parallel wording: ʿadhāba yawmin ʿaẓīm is approved as 'chatiman yon Jou terib' at 7:59 (identical Arabic to 26:135), 6:15, 10:15; 'Jou ki terib' does not occur in approved text. Apply to 26:135, 26:156, 26:189 together."
+    },
+    {
+      "ref": "26:202",
+      "find": "pandan yo pa konprann",
+      "replace": "pandan yo pa menm rann kont",
+      "rule": "review d09.30 non/low",
+      "why": "Parallel wording: wa hum lā yashʿurūn is approved at 7:95 as 'pandan yo pa t menm rann kont' (2:9 'san yo pa menm rann kont'); 'pa konprann' ('do not understand') is weaker than 'do not perceive/realize'. Apply to 26:202, 27:18, 27:50 together."
+    },
+    {
+      "ref": "27:6",
+      "find": "w'ap resevwa Kor'an an (Mouhammad)",
+      "replace": "ou (Mouhammad) ap resevwa Kor'an an",
+      "rule": "review d09.34 kontni/low",
+      "why": "The gloss '(Mouhammad)' sits after 'Kor'an an', so it reads as a gloss on the Qur'an ('the Qur'an (Mouhammad)'). It belongs on the addressee 'ou'."
+    },
+    {
+      "ref": "27:11",
+      "find": "».",
+      "replace": ".",
+      "rule": "review d09.35 ponktiyasyon/low",
+      "why": "Allah's speech opened in 27:10 continues through 27:12 ('E mete men ou …', EN/FR close the quote at the end of 27:12). Closing » here leaves 27:12's commands outside the quotation; move the close to 27:12."
+    },
+    {
+      "ref": "27:12",
+      "find": "dezobeyisan.",
+      "replace": "dezobeyisan».",
+      "rule": "review d09.36 ponktiyasyon/low",
+      "why": "Closing guillemet for the speech opened in 27:10 (moved here from 27:11)."
+    },
+    {
+      "ref": "27:18",
+      "find": "pandan yo pa konprann",
+      "replace": "pandan yo pa menm rann kont",
+      "rule": "review d09.37 non/low",
+      "why": "Parallel wording: wa hum lā yashʿurūn is approved at 7:95 as 'pandan yo pa t menm rann kont' (2:9 'san yo pa menm rann kont'); 'pa konprann' ('do not understand') is weaker than 'do not perceive/realize'. Apply to 26:202, 27:18, 27:50 together."
+    },
+    {
+      "ref": "27:19",
+      "find": "favè Ou fè m nan, ak paran mwen yo",
+      "replace": "favè Ou fè mwen ak paran mwen yo",
+      "rule": "review d09.38 kontni/low",
+      "why": "With the comma, 'rekonesan pou favè Ou fè m nan, ak paran mwen yo' can read as 'grateful for Your favor … and for my parents'. The Arabic is the favor bestowed on me AND on my parents."
+    },
+    {
+      "ref": "27:26",
+      "find": "Senyè Twòn ki Gran an",
+      "replace": "Senyè gran Twòn nan",
+      "rule": "review d09.39 non/low",
+      "why": "Parallel wording: rabbu l-ʿarshi l-ʿaẓīm is approved at 9:129 as 'Senyè gran Twòn nan' (the attached note says it matches 9:129, but the approved text differs)."
+    },
+    {
+      "ref": "27:50",
+      "find": "pandan yo pa t konprann",
+      "replace": "pandan yo pa t menm rann kont",
+      "rule": "review d09.40 non/low",
+      "why": "Parallel wording: wa hum lā yashʿurūn is approved at 7:95 as 'pandan yo pa t menm rann kont' (2:9 'san yo pa menm rann kont'); 'pa konprann' ('do not understand') is weaker than 'do not perceive/realize'. Apply to 26:202, 27:18, 27:50 together."
+    },
+    {
+      "ref": "27:53",
+      "find": "e ki te konn gen krent Allah",
+      "replace": "e ki te gen lakrentif pou Allah",
+      "rule": "review d09.41 non/low",
+      "why": "Parallel wording: identical Arabic (alladhīna āmanū wa kānū yattaqūn) approved at 10:63 as 'moun ki te kwè e ki te gen lakrentif pou Allah'."
+    },
+    {
+      "ref": "27:55",
+      "find": "olye de fanm",
+      "replace": "nan plas fanm",
+      "rule": "review d09.42 non/low",
+      "why": "Parallel wording: shahwatan min dūni n-nisāʾ is approved at 7:81 as 'ak dezi, nan plas fanm'."
+    },
+    {
+      "ref": "27:56",
+      "find": "Men repons pèp li a pa t anyen sof ke yo di",
+      "replace": "Men sèl repons pèp li a se te pou yo di",
+      "rule": "review d09.43 non/low",
+      "why": "Parallel wording: mā kāna jawāba qawmihī illā an qālū is approved at 7:82 as 'sèl repons pèp li a se te pou yo di'."
+    },
+    {
+      "ref": "27:57",
+      "find": "moun ki rete dèyè yo",
+      "replace": "moun ki te estèmine yo",
+      "rule": "review d09.44 non/low",
+      "why": "Parallel wording: al-ghābirīn (Lot's wife) is approved at 7:83 as 'moun ki te estèmine yo'. 26:171 and 27:57 should match it and each other (the 26:171 note already points to 7:83)."
+    },
+    {
+      "ref": "27:60",
+      "find": "bèlte? Nou pa t'ap ka fè pye bwa yo pouse.",
+      "replace": "bèlte, pandan nou menm, nou pa t'ap ka fè pye bwa yo pouse?",
+      "rule": "review d09.45 kontni/high",
+      "why": "'Nou pa t'ap ka fè pye bwa yo pouse' starts a sentence, so 'Nou' is capitalized right after the divine 'Nou fè pouse' — it reads as 'WE (Allah) could not make its trees grow'. The Arabic (mā kāna lakum an tunbitū shajarahā) says YOU could not. Keep it in the same sentence with lowercase 'nou menm'."
+    },
+    {
+      "ref": "27:69",
+      "find": "Vwayaje sou tè a",
+      "replace": "Mache sou tè a",
+      "rule": "review d09.47 non/low",
+      "why": "Parallel wording: sīrū fi l-arḍi fa-nẓurū kayfa kāna ʿāqibatu … is approved at 3:137 and 6:11 as 'mache sou tè a … gade kijan fen … te ye'."
+    },
+    {
+      "ref": "27:71",
+      "find": "si nou di verite?",
+      "replace": "si nou se moun ki di verite?",
+      "rule": "review d09.48 non/low",
+      "why": "Parallel wording: this verse's Arabic is identical to 10:48, approved as 'si nou se moun ki di verite?'."
+    },
+    {
+      "ref": "27:73",
+      "find": "pou moun yo",
+      "replace": "pou lèzòm",
+      "rule": "review d09.49 non/low",
+      "why": "Parallel wording: la-dhū faḍlin ʿala n-nāsi … is approved at 10:60 as 'gen favè pou lèzòm' ('moun yo' = 'the people', narrower than mankind)."
+    },
+    {
+      "ref": "28:14",
+      "find": "li te vin matirite",
+      "replace": "li te vin gen matirite",
+      "rule": "review d10.0 non/low",
+      "why": "'vin matirite' puts the noun 'matirite' directly after 'vin' ('became maturity'); a reader stumbles. wa-stawā = he became mature."
+    },
+    {
+      "ref": "28:15",
+      "find": "moun li yo pa t'ap veye",
+      "replace": "moun vil la pa t'ap veye",
+      "rule": "review d10.1 kontni/medium",
+      "why": "Arabic min ahlihā = 'its (the city's) people'. 'moun li yo' will be read as 'his (Moses') people', i.e. the Israelites were not watching, which is not what the verse says."
+    },
+    {
+      "ref": "28:18",
+      "find": "Konsa, li te vin nan vil la,",
+      "replace": "Konsa, nan maten, li te nan vil la,",
+      "rule": "review d10.2 kontni/low",
+      "why": "fa-aṣbaḥa fī al-madīna = the next morning he was (still) in the city, afraid. 'li te vin nan vil la' reads as 'he came into the city', as if he had left and returned."
+    },
+    {
+      "ref": "28:19",
+      "find": "Ou vle sèlman yon tiran sou tè a, e ou pa vle pami",
+      "replace": "Ou vle sèlman vin yon tiran sou tè a, e ou pa vle vin pami",
+      "rule": "review d10.3 non/medium",
+      "why": "Without a verb, 'Ou vle sèlman yon tiran' means 'you only want a tyrant', and 'pa vle pami' is broken. The Arabic is 'you only want to BE a tyrant... and do not want to be among the reformers'."
+    },
+    {
+      "ref": "28:25",
+      "find": "istwa a, li di:",
+      "replace": "istwa a, li (papa a) di:",
+      "rule": "review d10.4 kontni/low",
+      "why": "Three 'li' in a row (Moses came to him, told him, he said). A reader could take Moses as the one who says 'Pa pè'. The speaker is the father (Hamidullah: le vieillard)."
+    },
+    {
+      "ref": "28:28",
+      "find": "Kèlkeswa nan de tèm yo",
+      "replace": "Kèlkeswa youn nan de tèm yo",
+      "rule": "review d10.5 non/low",
+      "why": "'Kèlkeswa nan de tèm yo' has no head noun, so it reads 'whatever in the two terms'. The Arabic ayyamā al-ajalayn = whichever of the two terms."
+    },
+    {
+      "ref": "28:38",
+      "find": "fè yon tou pou mwen",
+      "replace": "bati yon tou wo pou mwen",
+      "rule": "review d10.7 non/medium",
+      "why": "'fè yon tou' is the everyday Creole for 'take a walk/trip', so the reader gets 'take a trip for me'. Pharaoh orders a tower (ṣarḥ) built."
+    },
+    {
+      "ref": "28:46",
+      "find": "[ou voye]",
+      "replace": "[ou vini]",
+      "rule": "review d10.8 kontni/low",
+      "why": "The inserted '[ou voye]' most naturally reads 'you send', but the sense is that the Prophet was sent/came as a mercy (Saheeh '[were sent]', Hamidullah 'tu es venu comme')."
+    },
+    {
+      "ref": "28:55",
+      "find": "e pou nou zèv nou.",
+      "replace": "e pou nou [lòt yo] zèv pa nou.",
+      "rule": "review d10.9 kontni/low",
+      "why": "lanā aʿmālunā wa lakum aʿmālukum comes out as two identical halves ('Pou nou zèv nou, e pou nou zèv nou'), so 'we' and 'you' are not distinguished. One clarifier on the second half fixes it (the attached note flags the same problem)."
+    },
+    {
+      "ref": "28:67",
+      "find": "pou li pami moun",
+      "replace": "pou li vin pami moun",
+      "rule": "review d10.10 non/medium",
+      "why": "'se yon espwa [pwomès] pou li pami moun k'ap reyisi yo' has no verb and reads 'a hope for him among the successful'. The Arabic is 'it may be that he will BE among the successful'."
+    },
+    {
+      "ref": "28:70",
+      "find": "divinite sof Li",
+      "replace": "divinite apa de Li",
+      "rule": "review d10.11 non/low",
+      "why": "APPROVED PARALLEL 3:2 (also 7:59, 9:31, 9:129, 11:14) renders the same Arabic lā ilāha illā huwa as 'pa gen okenn divinite apa de Li'."
+    },
+    {
+      "ref": "28:80",
+      "find": "Malè pou nou!",
+      "replace": "Malè pou nou [ki swete sa a]!",
+      "rule": "review d10.14 kontni/low",
+      "why": "waylakum = 'woe to YOU', said by the learned to those who envied Qārūn. 'Malè pou nou!' reads by default as 'woe to us!' (compare 21:14, 21:97, where it is self-directed)."
+    },
+    {
+      "ref": "28:82",
+      "find": "pwovizyon a moun Li vle",
+      "replace": "pwovizyon pou moun Li vle",
+      "rule": "review d10.15 non/low",
+      "why": "'a' used as a preposition ('pwovizyon a moun') is a French leak (à); Creole uses 'pou'."
+    },
+    {
+      "ref": "28:88",
+      "find": "divinite sof Li",
+      "replace": "divinite apa de Li",
+      "rule": "review d10.17 non/low",
+      "why": "Same Arabic lā ilāha illā huwa as 28:70 and approved 3:2, 9:31 and 11:14: use 'apa de Li' so the chunk and the corpus match."
+    },
+    {
+      "ref": "20:8",
+      "find": "divinite sof Li",
+      "replace": "divinite apa de Li",
+      "rule": "la ilaha illa huwa = apa de Li",
+      "why": "Approved 1–11 majority (8 of 12: 3:2, 3:6, 3:18, 6:106, 7:158, 9:31, 9:129, 11:14)."
+    },
+    {
+      "ref": "23:116",
+      "find": "divinite sof Li",
+      "replace": "divinite apa de Li",
+      "rule": "la ilaha illa huwa = apa de Li",
+      "why": "Approved 1–11 majority (8 of 12: 3:2, 3:6, 3:18, 6:106, 7:158, 9:31, 9:129, 11:14)."
+    },
+    {
+      "ref": "27:26",
+      "find": "divinite sof Li",
+      "replace": "divinite apa de Li",
+      "rule": "la ilaha illa huwa = apa de Li",
+      "why": "Approved 1–11 majority (8 of 12: 3:2, 3:6, 3:18, 6:106, 7:158, 9:31, 9:129, 11:14)."
+    },
+    {
+      "ref": "20:14",
+      "find": "divinite sof Mwen",
+      "replace": "divinite apa de Mwen",
+      "rule": "la ilaha illa ana = apa de Mwen",
+      "why": "Same formula; approved majority form, as draft 16:2."
+    },
+    {
+      "ref": "21:25",
+      "find": "divinite sof Mwen",
+      "replace": "divinite apa de Mwen",
+      "rule": "la ilaha illa ana = apa de Mwen",
+      "why": "Same formula; approved majority form, as draft 16:2."
+    },
+    {
+      "ref": "21:87",
+      "find": "divinite sof Ou!",
+      "replace": "divinite apa de Ou!",
+      "rule": "la ilaha illa anta = apa de Ou",
+      "why": "Same formula; approved majority form."
+    },
+    {
+      "ref": "21:28",
+      "find": "Li konnen sa ki devan yo ak sa ki dèyè yo",
+      "replace": "Li konn tout pase yo epi Li konn fiti yo",
+      "rule": "ya'lamu ma bayna aydihim wa ma khalfahum as approved 2:255",
+      "why": "Same Arabic phrase as Ayat al-Kursi (2:255), approved by the sheikh; keeps 20:110 / 21:28 / 22:76 identical."
+    },
+    {
+      "ref": "22:76",
+      "find": "Li konnen sa ki devan yo ak sa ki dèyè yo",
+      "replace": "Li konn tout pase yo epi Li konn fiti yo",
+      "rule": "ya'lamu ma bayna aydihim wa ma khalfahum as approved 2:255",
+      "why": "Same Arabic phrase as Ayat al-Kursi (2:255), approved by the sheikh; keeps 20:110 / 21:28 / 22:76 identical."
+    },
+    {
+      "ref": "15:60",
+      "find": "moun k'ap rete dèyè yo",
+      "replace": "moun ki te estèmine yo",
+      "rule": "al-ghabirin as approved 7:83",
+      "why": "The sheikh changed «rete dèyè» to «estèmine» at 7:83; 26:171 and 27:57 align too."
+    },
+    {
+      "ref": "19:37",
+      "find": "Jou ki terib",
+      "replace": "Jou terib",
+      "rule": "yawmin 'azim = Jou terib (approved 6:15, 7:59, 10:15)",
+      "why": "Matches 26:135/156/189."
+    },
+    {
+      "ref": "19:13",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "19:18",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "19:63",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "19:72",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "19:85",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "19:97",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "21:48",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "24:34",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "25:15",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "25:74",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "26:11",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "26:90",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "28:83",
+      "find": "gen krent Allah",
+      "replace": "gen lakrentif pou Allah",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic is the taqwa root; the sheikh's settled rendering (TEMPLATE §2: pyete / lakrentif pou Allah)."
+    },
+    {
+      "ref": "20:113",
+      "find": "gen krent [Allah]",
+      "replace": "gen lakrentif [pou Allah]",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic la'allahum yattaqun."
+    },
+    {
+      "ref": "23:52",
+      "find": "gen krent Mwen",
+      "replace": "gen lakrentif pou Mwen",
+      "rule": "taqwa = gen lakrentif pou Allah (approved 78×, «gen krent» 0×)",
+      "why": "Arabic fattaqun."
+    }
+  ]
+}
