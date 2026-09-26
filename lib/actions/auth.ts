@@ -101,7 +101,7 @@ export async function loginAction(formData: FormData) {
     objectType: "auth",
     metadata: {
       actor_label: displayName || null,
-      role: role === "a" ? "admin" : "reviewer",
+      role: role === "a" ? "admin" : role === "c" ? "volunteer" : "reviewer",
     },
     ipAddress: meta.ipAddress,
     userAgent: meta.userAgent,

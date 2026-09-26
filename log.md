@@ -202,3 +202,875 @@ pre-existing `.ts`-extension imports in `tests/`, unrelated).
 - Consider a scheduled integrity check (`reconcile-current.mjs` dry-run) so drift is caught early.
 - Longer term: collapse to a single source of truth (or a DB trigger that keeps `translation_current`
   in lockstep with `is_current`) so no future writer can desync them.
+
+---
+
+## 2026-07-14 — Comment-only volunteer role (`VOLUNTEER_PASSWORD` → `commenter`)
+
+**Goal:** give volunteers a login that can read + add discussion notes/comments but cannot touch the
+sacred translation.
+
+**Auth plumbing:** added cookie role `"c"` (`lib/auth/gate.ts` `AuthRole`), `VOLUNTEER_PASSWORD`
+(`rolePasswordMatches`, only honored when distinct from APP/ADMIN passwords), `verifyCookieDetailed`
+accepts `"c"`, `gateEnabled()` counts it. `getSharedGateSession` maps `"c"`→`["commenter"]`
+(new `RoleName`). `getGateRole()` added to `lib/auth/actor.ts` for UI shaping.
+
+**Governance fix (the important part):** the app previously assumed every password-holder was a trusted
+reviewer, so many mutation actions had **no role guard**. Added `hasRole(...)` guards (excluding
+`commenter`) to: `import.ts` (importTranslation / saveTranslationDraft / bulkImportTranslations),
+`ai.ts` (requestAIDraft / promoteAIDraftToReview), `glossary.ts`, `book.ts`, `calendar.ts`, and the
+export route handlers (`app/api/export`, `app/api/book/export`). `createDiscussion` explicitly *allows*
+`commenter`. Already-guarded: `translation.ts`, `review.ts`, `exports.ts` action, `admin.ts`, `delete.ts`,
+`settings.updateSetting`. `hasRole` returns true in mock mode, so offline flows are unaffected.
+
+**UI:** sidebar + header (`components/shell/*`) slim to read+comment surfaces for `"c"`; header chip shows
+"Volunteer" (`common.volunteer` in both dictionaries).
+
+**Tested locally (real Supabase, gate on):** volunteer login → dashboard ✅; slimmed nav ✅; created a
+discussion note ✅ (POST 200); `/admin` → redirect to `/dashboard` ✅; direct-URL to `/surahs/1` +
+"Save & Approve" → **blocked server-side** with the Forbidden message, **0 translation_versions written**
+✅. Test discussion row + tamper text cleaned up afterward. `typecheck` clean (pre-existing `.ts`-import
+test errors only), `lint` clean, `test` 5/5.
+
+**Deploy:** `VOLUNTEER_PASSWORD` must be set in the Vercel Production env for the live site to accept it.
+
+---
+
+## 2026-07-15 — Reader annotations (comments + colored highlights) — LIVE
+
+Feature: on /read/surah/[n], volunteers (and reviewers) can select a word/phrase
+→ pick 1 of 5 highlight colors (yellow/pink/blue/green/red) → attach a comment;
+or add a whole-ayah comment. Word-style highlight + margin comment.
+
+- Table: `quran_ht.ayah_annotations` (migration `0009_ayah_annotations.sql`).
+  **Applied to prod DB via Supabase SQL editor on 2026-07-15.** Note: the SQL
+  editor's search_path is `public`, so `auth_has_role` MUST be schema-qualified
+  as `quran_ht.auth_has_role` in the RLS policies (fixed in the migration).
+- Read: `lib/db/annotations.ts` (degrades to empty if table absent).
+- Write: `lib/actions/annotations.ts` — createAnnotation allows role
+  `commenter`; resolve/delete are reviewer/admin only. Nothing mutates the
+  translation.
+- UI: `components/shared/annotatable-ayah.tsx` (+ `lib/annotations/highlight.ts`
+  pure segmenter). `quran-reader.tsx` renders it when `annotationsEnabled`.
+  Reading page passes annotations + `canModerate = hasRole(admin,reviewer)`.
+  The whole-ayah "Review" jump to the workbench is now an explicit link shown
+  to moderators only (was previously the entire ayah being a link, which
+  blocked text selection).
+
+**Verified LIVE (prod) end-to-end:** volunteer created a yellow highlight on
+"lwanj" (1:2) + comment → persisted (offsets 5–10, correct author) → rendered
+inline + survived reload → volunteer sees no mod controls. Moderator (admin,
+local against same DB): saw comment + Resolve/Delete/Review → Resolve toggled
+status → Delete removed row (DB confirmed 0 rows). typecheck/lint clean.
+
+**Possible follow-up:** a single `/feedback` page listing all annotations across
+surahs (data layer `getAllAnnotations` already exists).
+
+---
+
+## 2026-08-13 — Ali-Imran audit (4 layers) + Surah al-Maidah drafted & loaded
+
+Two pieces of work: audit Surah 3 now that the sheikh has finished it, then apply the same
+principles forward to Surah 5 so drafts are waiting when he finishes an-Nisa.
+
+### New tooling
+
+**`scripts/audit-surah.mjs`** — reusable four-layer per-surah audit. Dry-run by default;
+`--commit` applies ONLY the unambiguous mechanical class, as new append-only versions promoted
+through `set_current_translation_version` (both tables stay in lockstep). `--status any` lints
+drafts too. `--json <file>` emits structured findings.
+
+- **A structural** — the dual-source-of-truth invariant from 2026-07-08.
+- **B mechanical** — D1 names, D2 orthography, typography, confirmed typos. Split into AUTOFIX
+  (deterministic, meaning-preserving) and REPORT (needs the sheikh).
+- **C terminology** — the locked lexicon + a per-surah usage map for drift.
+- **D completeness** — surah-wide quotation spans, bracket balance, aqida/fiqh verses with no
+  translator note, and length-vs-Saheeh *candidates* for the human meaning pass.
+
+**`scripts/post-audit-annotations.mjs`** — publishes non-mechanical findings as open annotations
+on `/read/surah/N` so the sheikh meets them in context and can Resolve each. Idempotent;
+`--remove` withdraws. Writes only `ayah_annotations` — never translation text.
+
+### Surah 3 (Āl ʿImrān) — audited, 200/200 approved
+
+Full report: `AUDIT_ALI_IMRAN.md`.
+
+- **Structural: clean** before and after. Corpus-wide recheck after the writes: **1191/1191
+  correct, 0 desynced.** The 2026-07-08 desync class has not recurred.
+- **31 ayat auto-fixed** — curly apostrophes (`’`→`'`; surahs 1–2 use ASCII 207:0, so curly was
+  drift), hyphenated clitics, confirmed typos (`oken`→`okenn`, `pròp`→`pwòp`, `jwen`→`jwenn`,
+  `tète`→`tèt`, `n'aq`→`n'ap`), bracket spacing, deictic hyphens, `p'ap`→`p ap`, `kap`→`k'ap`.
+- **17 findings posted as annotations.** Most serious: **3:17's approved Creole is a duplicate of
+  3:16** — the actual content of the verse (*as-sābirīn, as-sādiqīn, al-qānitīn, al-munfiqīn,
+  al-mustaghfirīn bi'l-asḥār*) is absent entirely. No mechanical lint could ever catch this; only
+  reading against the stored references exposes it. Also: 3:140 and 3:180 are garbled, and the
+  Prophet's name appears in **three spellings** (`Mouhammad` / `Muhammad` / `Mohammad`).
+- **Cleared:** `Mèt` at 3:26/74/152/174 is *Mālik al-Mulk* / *Dhu'l-Faḍl*, not *Rabb* — the lexicon
+  rule was wrong, not the translation; the rule was corrected. All 24 length candidates were read
+  individually — no dropped clauses beyond those reported.
+
+⚠️ **Surah 4 (an-Nisāʾ) deliberately untouched** — the sheikh is still working in it. A dry run
+shows one `Bondye` at 4:5 and two double-spaces. Audit it once he marks it complete.
+
+### Surah 5 (al-Māʾidah) — 120 ayat drafted and loaded
+
+Authored in-session (Opus, no API cost) per `TEMPLATE_SURAH_DRAFT.md` plus what Ali-Imran taught.
+Files: `scripts/data/translations/surah-005.part{A,B,C}.json`.
+
+Decisions applied (user, this session):
+- **Tawrat / Injil = transliterate + gloss** — `Tora a (Tawrat)`, `Levanjil la (Injil)` on first
+  use (5:43, 5:46), short form after. Al-Māʾidah contrasts the two scriptures explicitly, so
+  collapsing both into "Liv la" would lose the distinction the surah is making.
+- **New prophet names follow D1**, flagged on first use. Note: the Qur'an does **not** name
+  Qābīl/Hābīl (5:27 says only "the two sons of Adam") — the draft keeps the Qur'anic form and
+  flags it rather than importing Caïn/Abel.
+- **One canonical `Mouhammad`** throughout — directly from the Ali-Imran finding.
+- 41 of 120 ayat flagged for the imam with a pre-written Creole note: 5:3 (forbidden foods +
+  *ikmāl ad-dīn*), 5:6 (wuḍūʾ), 5:33 (ḥirābah), 5:38 (theft), 5:44/45/47 (the three distinct
+  endings — kāfirūn / ẓālimūn / fāsiqūn — which must NOT be translated alike), 5:51 (*awliyāʾ*),
+  5:64 (divine attributes — kept literal, no taʾwīl), 5:72–75 + 5:116–118 (ʿaqīda), 5:90–91
+  (khamr/maysir), 5:95 (hunting in iḥrām), 5:106 (bequest witnesses), 5:110 (Rūḥ al-Qudus, siḥr).
+
+Verified after load: **120 segments `ai_drafted`, 121 versions all `ai_generated`, 0 `is_current`,
+0 `translation_current` rows** — drafts are correctly never current. Audit layers B and C clean.
+
+### Two bugs found and fixed in the tooling itself
+
+1. **`\b` is ASCII-only in JavaScript.** `/\b([nlkmtyws]) ap\b/` matches *inside* `lòt ap` (the
+   accented `ò` counts as a non-word char, creating a false boundary) and would have rewritten it
+   to `lòt'ap`. The `u` flag does not fix this. Caught by the Maidah validator before it could do
+   damage; it never fired on Surah 3, so the corpus was not affected. All boundary-sensitive rules
+   now use explicit Unicode lookarounds (`LB`/`RB`/`uword` in `audit-surah.mjs`).
+2. **`load-creole-drafts.mjs` silently dropped note-only edits.** It skipped when the text matched,
+   so a refined `translator_note` never reached the imam. It now updates `translator_notes` in
+   place (permitted by the append-only trigger, which only blocks text/version/segment/source
+   columns) without creating a spurious version.
+
+### Follow-ups
+
+- 3:17 needs a fresh translation from the sheikh — it is the one finding that is not cosmetic.
+- Settle the single spelling of the Prophet's name before more surahs are approved; it recurs.
+- The open D1 questions (angels, place-names, Imran/Yahya/Zakariya) now also cover Harun/Nuh.
+- Run `audit-surah.mjs --surah 4` once an-Nisa is marked complete.
+
+---
+
+## 2026-08-13 (cont.) — Surah al-An'am drafted & loaded (165 ayat)
+
+Same pipeline as al-Ma'idah, applied to Surah 6. Files:
+`scripts/data/translations/surah-006.part{A,B,C,D}.json`.
+
+**Legacy draft superseded.** 6:1 already carried one old `ai_generated` version from the
+low-quality (gpt-4.1-nano era) pipeline — `Lwanmoun` for *Lwanj*, `latè` for *tè a*, and a second
+half that gave a different sense. The new draft is v2; v1 is preserved (append-only), and the
+segment was never approved, so nothing was overwritten.
+
+**Naming decisions applied (D1), each flagged on first use:**
+- New French forms: **Job** (Ayyūb), **Jozèf** (Yūsuf), **Aaron** (Hārūn) at 6:84; **Eli** (Ilyās)
+  at 6:85; **Elize** (al-Yasaʿ) and **Jonas** (Yūnus) at 6:86.
+- ⚠️ **`Lout` (Lūṭ) deliberately kept Arabic.** The French "Lot" gives Creole **`Lòt`**, which is
+  the ordinary word for "another/other" — an unacceptable collision in sacred text. This is the
+  same class of problem as Yaḥyā → "Jean" vs Creole *jan*, which the template already exempts.
+  Flagged for the sheikh rather than decided unilaterally.
+- `Zakariya` and `Yahya` stay Arabic, consistent with Al-Imran. `Azar` (6:74) stays Arabic — no
+  established French form.
+
+**41 of 165 flagged** with pre-written Creole notes. The heavy ones: 6:52 (*Wajh* — Face),
+6:64/6:103/6:158 (divine attributes and "your Lord should come" — all kept literal, no taʾwīl,
+same rule as *istawā* in 2:29), 6:59 (keys of the unseen), 6:76–79 (**Abraham and the star, moon,
+sun** — flagged hard, because a careless reading makes a prophet appear to commit shirk; the draft
+uses lowercase *senyè* inside his rhetorical demonstration and says so in the note), 6:82 (*ẓulm*
+here means shirk — without the gloss the verse reads as though no sin is forgivable), 6:100–101
+(refutation of divine offspring), 6:118–121 and 6:145 (slaughter and forbidden foods — kept
+coherent with 5:3), 6:141 (zakāh due on harvest day), and **6:151–153**, the three commandment
+verses, where `sof ak dwa` (*illā bi'l-ḥaqq*) must not drop.
+
+**Verified after load:** 165 segments `ai_drafted`, 166 versions all `ai_generated`, **0
+`is_current`, 0 `translation_current` rows.** Audit layers B and C clean; layer D shows only
+length-vs-Saheeh candidates (Saheeh bracket artifacts) — checked, no dropped clauses.
+
+The `--status any` draft-linting path and the note-sync fix from the Ma'idah session both paid off
+here: two notes (6:7 *siḥr*, 6:79 *ḥanīf*) were added after the fact and reached the imam without
+creating spurious versions.
+
+### Corpus status after this session
+
+| Surah | State |
+|---|---|
+| 1–3 | approved (Surah 3 audited, 17 findings open as annotations) |
+| 4 | 134/176 approved — **sheikh working, untouched** |
+| 5 | 120/120 drafted, awaiting review |
+| 6 | 165/165 drafted, awaiting review |
+
+---
+
+## 2026-08-13 (cont.) — Surah al-A'raf drafted & loaded (206 ayat)
+
+Longest surah drafted so far. Files: `scripts/data/translations/surah-007.part{A..E}.json`.
+**206 segments `ai_drafted`, 206 versions all `ai_generated`, 0 `is_current`, 0 `translation_current`.**
+Audit layers A/B/C clean.
+
+**52 of 206 flagged** — the highest ratio yet, because al-A'raf concentrates the theologically
+loaded material:
+
+- **7:54 — `istawā ʿalā al-ʿarsh`.** Kept literal with the transliteration, exactly as *istawā* was
+  handled at 2:29. No taʾwīl in the translation; the formulation is the imam's.
+- **7:143 — Mūsā asking to see Allah**, and the manifestation on the mountain. One of the central
+  verses in the *ruʾyah* debate. Literal, nothing interpreted, flagged hard.
+- **7:172 — the primordial covenant** (*alastu bi-rabbikum*). Question and answer kept word for
+  word; the nature of the covenant is not glossed in the text.
+- **7:157–158 — the unlettered prophet** (*al-ummī*) and his description in the Torah and Gospel.
+- **7:180 — *al-asmāʾ al-ḥusnā*** and *ilḥād* concerning the names.
+- **7:206 — the first *sajdah* of the Qurʾān.** Noted explicitly, with a reminder that the
+  prostration mark must survive into the book-builder's final layout.
+- **7:76–79** (Ibrāhīm and the star/moon/sun) reuses the 6:76–79 treatment — lowercase *senyè*
+  inside the rhetorical demonstration, with the reason stated in the note.
+- **7:189–190** carries a note that the verse addresses humankind generally, **not** Adam and his
+  wife — the contrary reading would attribute shirk to a prophet.
+
+**Names:** Houd, Salih, Chouayb, Iblis, Azar and Farawon stay Arabic (no French/biblical form —
+same rule as Mouhammad). `Lout` stays Arabic for the reason recorded under Surah 6.
+
+### Three more tooling fixes (all found by the tool's own output)
+
+1. **`attributes` trigger was case-insensitive**, so `he drew out his hand` (Mūsā's hand, 7:108)
+   matched as a divine attribute. In the Saheeh text the capital in "His Hand" is the *only*
+   signal. Now case-sensitive.
+2. **`trinity` trigger matched bare "three"** — it fired on "three days" at 3:41. Now requires
+   actual trinitarian phrasing.
+3. **Lowercase `dife` drift rule deleted.** Three firings, all false: 3:103 ("pit of fire"), 7:12
+   ("created me from fire"), 7:41 ("coverings of fire"). Creole uses *dife* for ordinary fire and a
+   regex cannot see the context that separates it from Hell.
+
+**Performance:** the audit was doing ~4 sequential round trips per ayah (824 for Surah 7) and
+**timed out at two minutes**. Replaced with three batched pre-fetch passes into lookup maps —
+**Surah 7 now audits in 1.6 s**. Regression-checked against surahs 1, 2, 3, 5, 6: all still clean,
+and Surah 3 still reports its one known open finding (`Allahak`, 3:151). Corpus-wide: 0 desynced.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–3 | approved (Surah 3 audited; 17 findings open as annotations) |
+| 4 | 134/176 approved — **sheikh working, untouched** |
+| 5 | 120/120 drafted |
+| 6 | 165/165 drafted |
+| 7 | 206/206 drafted |
+
+**Open with the sheikh:** 3:17 needs a fresh translation · one canonical spelling of the Prophet's
+name · `Lout` vs `Lòt` · `Satan (Chaytan)` vs the template's `dyab (shaytan)`.
+
+---
+
+## 2026-09-05 — Surahs 4–7 audited (sheikh done); Surah al-Anfal drafted & loaded (75 ayat)
+
+The sheikh has moved into Surah 8, so per the standing cadence surahs 4, 5, 6, 7 (all 100% approved)
+were audited and Surah 8 was drafted ahead of him.
+
+### What his edits on 5–7 taught the draft (applied to Surah 8)
+
+Read every `ai_generated → human_edit` pair in 5–7 (200 edits). Consistent moves, now baked in:
+- **`siy` → `vèsè`** whenever the Arabic *āyāt* means recited verses (6:33, 6:39, 6:49, 6:54, 6:68,
+  6:126, 7:9, 7:32, 7:35, 7:36). `siy` stays for signs/miracles (he writes `mirak` at 6:37).
+- **Clarifying parentheticals** `(Allah)`, `(Kor'an)`, `(Mouhammad)` added freely on pronouns.
+- Definite forms: `Senyè ou la`, `Senyè mwen an`, `chemen dwat la`; `gidans` for guidance;
+  `moun ki pèdi yo` (5:30) alongside the older `pèdan yo`.
+- He spells the Prophet's name **`Mohammad`** in his own insertions (5:15, 5:19, 6:20, 6:37) while
+  the drafts use `Mouhammad`. Still unresolved — added to the open-decisions list again.
+
+### Surah 4–7 audit results
+
+Mechanical class committed via the RPC as new versions (append-only): **4: 14 · 5: 9 · 6: 18 · 7: 7 =
+48 ayat**, almost all curly apostrophes, French spacing before punctuation, double spaces, bracket
+padding, and two confirmed typos (5:105 `pròp`, 7:63 `jwen`). `repair-current-flags` reports 0 drift.
+
+Judgment findings posted as annotations for the sheikh (`scripts/data/audit-findings/surah-{4,6}.json`):
+- **4:5** `Bondye (Allah)` — must be `Allah` alone.
+- **4:156** starts mid-sentence; the Saheeh `[Nou modi yo]` bracket is missing.
+- **6:116** `(Bondye a)` gloss — remove.
+- **6:154** `(Nan Jou jijman Dènye a)` — canonical is `Jou Rezirèksyon an`.
+- **6:158** parenthesis opened after `Ki sa y'ap tann?` and never closed.
+Surahs 5 and 7: no judgment findings beyond the "unnoted sensitive verse" advisories, which were not
+posted (same policy as Surah 3). Layer-D length candidates all checked against Saheeh — bracket artifacts.
+
+`post-audit-annotations.mjs` was hard-coded to Surah 3; it now takes `--surah N --file <json>` and
+`--remove` is scoped to that surah.
+
+### Surah 8 (al-Anfal) — 75 ayat drafted and loaded
+
+Files: `scripts/data/translations/surah-008.part{A,B}.json`. Loaded: **75 segments `ai_drafted`,
+75 versions `ai_generated`, 0 `is_current`, 0 `translation_current` rows.** Audit A/B/C clean.
+
+Terminology reused from the approved corpus rather than invented: `byen lagè` (3:161) for *anfāl /
+ghanīma*, `emigre (fè Hijra)` (2:218), `trete` (3:112, 4:90), `Moske Sakre a (al-Masjid al-Haram)`,
+`Lanfè (Jahannam)` + `E ala move destinasyon!` (4:97/4:115), `Furqan` (2:53/2:185/3:4), `Badr` (3:13),
+`pèdi kouraj` (3:122/3:146), the 3:11 formula for 8:52/8:54, and `Pwisan, Saj` / `Tande, e Konnen tou`.
+
+**24 of 75 flagged.** The heavy ones: 8:12 (order to the angels — kept literal), 8:16 (fleeing the
+battlefield, the two exceptions), 8:17 (*"you did not kill them, but Allah killed them"* — no attempt
+to explain the act/agency relation in the text), 8:24 (Allah "interposes between a man and his heart"
+— literal, options left to the imam), 8:30 (*makr* attributed to Allah — "fè plan", never "riz"),
+8:39 (*fitna* = shirk + persecution; parallel 2:193), 8:41 (khums — five beneficiaries in order),
+8:50 (punishment at death), 8:58 (openly renouncing a treaty before hostilities), 8:64 (the two
+readings of *ḥasbuka Allāh* — draft follows Saheeh), 8:66 (lightening of 8:65, classic naskh),
+8:67–68 (the Badr captives reproach — addressed to some Muslims, not a sin of the Prophet), 8:72/8:75
+(wilāya between Muhājirūn and Anṣār; inheritance by kinship restored).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited (open annotations: 3 → 17, 4 → 2, 6 → 3) |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9 | not yet drafted (129 ayat) |
+
+**Open with the sheikh:** 3:17 fresh translation · `Mouhammad` vs his `Mohammad` · `Lout` vs `Lòt` ·
+`Satan (Chaytan)` vs `dyab la (shaytan)` · the five 4/6 annotations above.
+
+---
+
+## 2026-09-05 (cont.) — Surah at-Tawbah drafted & loaded (129 ayat)
+
+Files: `scripts/data/translations/surah-009.part{A,B,C,D}.json`. **129 segments `ai_drafted`, 0
+`is_current`, 0 `translation_current` rows.** Audit A/B/C clean (one repeated-word lint at 9:67 fixed
+by rewording; v2). Layer-D length candidates checked — Saheeh bracket artifacts.
+
+⚠️ **No basmala.** At-Tawbah is the only surah without one; 9:1's note says so. The book-builder
+must not insert it automatically for Surah 9 — verify before the first export that includes it.
+
+**39 of 129 flagged.** Concentrated on the fiqh of war and the hypocrite passages: 9:5 (the "sword
+verse", with its repentance clause kept at full weight), 9:6 (amān for an enemy who asks), 9:28
+(*najas* — spiritual impurity), 9:29 (jizya — all three conditions, *wa hum ṣāghirūn* neither softened
+nor sharpened), 9:30–31 (Uzayr / Messiah as "son"; scholars and monks "as lords" = obeyed in
+ḥalāl/ḥarām), 9:34 (*kanz* = wealth without zakāh), 9:36–37 (twelve months, *nasīʾ*), 9:40 (the cave,
+"second of two"), 9:43 (the gentle reproach to the Prophet), 9:60 (the eight zakāh recipients in Arabic
+order), 9:65–66 (mockery = kufr), 9:67 ("He has forgotten them" — literal), 9:73 (jihād against
+hypocrites = by tongue, note only), 9:84 (no janāzah over a known hypocrite), 9:100 (Allah pleased with
+the Companions), 9:111 (the purchase image), 9:113 (no istighfār for mushrikīn), 9:117–118 (Tabūk,
+the three left behind), 9:122 (farḍ kifāyah of religious study), 9:124 (faith increases), 9:129 (Throne).
+
+**Terminology introduced (each glossed on first use, flagged for the sheikh):** `mouchrikin yo`
+short form after the corpus' long `moun k'ap asosye lòt bagay ak Allah yo`; `Arab dezè yo (Bedwen
+yo)`; `taks la (jizya)`; `Ouzayr (Esdras)`; `Hounayn`; `Medin`; `Jaden Eden yo`; `Mouhajiroun yo` /
+`Ansar yo` (glosses as in 8:72); `kalm Li (sakinah)` reusing 2:248; `gwo reyisit la` reusing 4:73.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9 | 129/129 drafted |
+| 10 | not yet drafted (109 ayat) |
+
+---
+
+## 2026-09-05 (cont.) — Surahs Yunus (109) and Hud (123) drafted & loaded
+
+Files: `scripts/data/translations/surah-010.part{A,B,C}.json`, `surah-011.part{A,B,C}.json`.
+**10: 109 segments `ai_drafted` · 11: 123 segments `ai_drafted` · 0 `is_current`, 0 `translation_current`.**
+Audit A/B/C clean on both (10:10 reworded to avoid a spaced `l ap`; 11:108 note added). Layer-D length
+candidates checked — Saheeh bracket artifacts.
+
+**Surah 10 — 24 flagged.** 10:3 (*istawā*, literal as 2:29/7:54; intercession only by His leave),
+10:15–16 (the Prophet cannot alter the Qur'an; forty years among them as proof), 10:18 (idols as
+"intercessors" — the surah's central argument against shirk), 10:21 (*makr* → "fè plan", as 8:30),
+10:26 (*ziyāda* = seeing Allah, note only), 10:33/96 ("the word of your Lord has come into effect"),
+10:53 (one of three commanded oaths on the Resurrection), 10:62 (*awliyāʾ Allāh* defined by 10:63),
+10:88–92 (Moses' supplication, Pharaoh's rejected faith, his body as a sign), 10:94 (hypothetical "if
+you are in doubt"), 10:99–100 (no compulsion; belief only by His leave), 10:105 (*ḥanīf*).
+
+**Surah 11 — 20 flagged.** 11:7 ("His Throne was upon water" — literal, no explanation), 11:12
+(hypothetical "you might leave out" — the Prophet conveyed everything), 11:17 (the "witness from Him"
+— left unspecified), 11:37 ("under Our eyes" — literal like *Men Li*), 11:40 (the oven), 11:44
+(Mount Jūdī, first appearance), 11:46 (Noah's son "not of your family" — faith, note only), 11:56
+(forelock), 11:67 (*ṣayḥa* vs 7:78 *rajfa* — kept distinct), 11:70 (`Lout` still Arabic), 11:78
+("my daughters" = the women of the people, note only), 11:90 (*al-Wadūd*, first appearance),
+11:107–108 (the *istithnāʾ* on eternity — literal, unexplained), 11:112 (*istiqāma*), 11:114 (prayer
+times, no names inserted), 11:119 ("for that He created them" — left as ambiguous as the Arabic).
+
+**Reused, not invented:** the 7:65/7:73/7:85 messenger formula for Hūd/Ṣāliḥ/Shuʿayb, `Noe`, `Aad`,
+`Tamoud`, `Madyan`, `Chouayb`, `Salih`, `Houd`, `notab yo`, `Rejis klè` (6:59), `Twòn` (2:255),
+`klèman maji` (the sheikh's 6:7 form), `mirak` for a demanded sign (his 6:37 form), `pi bon jij la`
+(his 6:57/7:87 form). New: `Ejip` (10:87), `Joudi` (11:44), `Jaden Plezi yo` (10:9).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9 | 129/129 drafted |
+| 10 | 109/109 drafted |
+| 11 | 123/123 drafted |
+| 12 | not yet drafted (111 ayat) |
+
+---
+
+## 2026-09-05 (cont.) — Surahs Yusuf (111), ar-Ra'd (43), Ibrahim (52), al-Hijr (99) drafted & loaded
+
+Files: `surah-012.part{A,B,C}.json`, `surah-013.json`, `surah-014.json`, `surah-015.part{A,B}.json`.
+**305 segments `ai_drafted` across the four · 0 `is_current` · 0 `translation_current`.** Layers A/B clean
+after two spaced-proclitic rewords (12:72, 14:23). One Layer-C hit is deliberate and stays: **15:35
+`Jou Jijman an`** renders *Yawm ad-Dīn*, not *Yawm al-Qiyāmah*, per `TRANSLATION_GUIDE.md`; the
+`Resurrection` drift rule cannot tell the two apart. Layer-D length candidates checked — bracket artifacts.
+
+**Surah 12 — 15 flagged.** 12:23–24 (Joseph and the wife of al-ʿAzīz — lowercase `mèt` = the master
+of the house; *hamma bihā* left unexpanded, note only), 12:30 (`Aziz la` kept as a title, no name — the
+Qur'an names no one but Joseph and Jacob), 12:39–40 (separate `senyè` lowercase; "the decision is for
+Allah alone" = 6:57 form), 12:52–53 (speaker left as in Saheeh, the wife; imam decides), 12:76 (*kidnā*
+→ "fè plan", as 8:30/10:21), 12:100 (prostration to Joseph = honour under their law, note only; `twòn`
+lowercase = Joseph's throne), 12:106 (belief mixed with shirk), 12:110 (*ẓannū annahum qad kudhibū* —
+the reading that does not attribute doubt to the messengers, per ʿĀʾishah).
+
+**Surah 13 — 11 flagged.** 13:2 (*istawā*; "pillars you can see" kept ambiguous), 13:11 (8:53 parallel
+kept word for word; guardian angels glossed), 13:13 (thunder glorifies Him — literal), 13:14 (supplication
+of truth is His alone), **13:15 — second sajdah of the Qur'an, mark must survive layout**, 13:22 (*wajh* —
+"Figi", as 6:52), 13:27–28 (guidance to whoever returns; hearts at rest in dhikr), 13:29 (*Ṭūbā*
+transliterated), 13:39 (erase/confirm, Mother of the Book — literal), 13:42 (*makr* → "plan").
+
+**Surah 14 — 8 flagged.** 14:1 (5:16 darkness-to-light form), 14:4 (messenger in his people's language —
+relevant to this project itself), 14:22 (Satan's speech: no authority but invitation), 14:24 (the good
+word = the shahādah, note only), 14:27 ("the firm word" = the grave, note only), 14:41 (Abraham's
+"parents" vs 9:114), 14:47 (*Dhū intiqām*, form to confirm), 14:48 (earth and heavens replaced).
+
+**Surah 15 — 13 flagged.** 15:9 (preservation of the Qur'an — "se Nou menm" twice), 15:12 (denial
+"inserted" — literal as 6:110), 15:18 (stolen hearing and the flame), 15:29 ("of My Spirit" — a created
+spirit honoured by attribution, not `Sentespri`), 15:71 ("my daughters" as 11:78), 15:72 (Allah swears
+by the Prophet's life), 15:78 (`Rakbwa a (Ayka)` = Madyan), 15:80 (`al-Hijr` = Thamūd, namesake),
+15:87 (the seven oft-repeated = al-Fātiḥah), 15:90–91 (the "separators" — lowest confidence in the
+batch, 0.85), 15:99 (*al-yaqīn* glossed as death to close the deviant reading).
+
+**Reused:** `Jozèf` (6:84), `Ejip` (10:87), `Jaden Eden yo` (9:72), `Sèl la, Sila ki Domine tout bagay la`
+(12:39 → 13:16 → 14:48), `Kri a` (11:67 → 15:73/83), 2:49 for 14:6, 7:14/7:16 for 15:36/15:39, the
+6:39 predestination form. New: `Aziz la`, `Rapèl la (Kor'an an)`, `Rakbwa a (Ayka)`, `al-Hijr`,
+`Touba`, `Oumm al-Kitab`.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–15 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99) |
+| 16 | not yet drafted (128 ayat) |
+
+---
+
+## 2026-09-05 (cont.) — Surahs an-Nahl (128), al-Isra (111), al-Kahf (110) drafted & loaded
+
+Files: `surah-016.part{A..D}.json`, `surah-017.part{A,B,C}.json`, `surah-018.part{A,B,C}.json`.
+**349 segments `ai_drafted` · 0 `is_current` · 0 `translation_current`.** Layers A/C clean on all three.
+One Layer-B hit stays on purpose: **16:72 `pitit pitit`** (grandchildren) is a real Creole word, not a
+repeat. 17:7 was reworded to avoid a `nou nou` that the same rule caught. 17:74 got its missing note.
+
+**Surah 16 — 24 flagged.** 16:2 (*ar-rūḥ* here = revelation, glossed so it is not read as `Sentespri`),
+16:9/93 (guidance for all "if He willed"), 16:35 (the mushrikīn's fatalist argument, rejected — their words,
+not Allah's), 16:36 (every nation's message: worship Allah, shun *ṭāghūt*), **16:50 — third sajdah of
+the Qur'an, mark must survive layout**; also *fawqahum*, "above them", kept literal), 16:57 (daughters
+attributed to Allah), 16:60 ("the highest attribute"), 16:67 (the intoxicant verse pre-dates the
+prohibition, note only), 16:74 ("strike no similitudes for Allah"), 16:90 (the Friday-khutbah verse, three
+commands and three prohibitions in order), 16:98 (*istiʿādhah*), 16:101 (*naskh*), 16:102 (`Sentespri a
+(Jibril)`), 16:106 (coercion exception, heart firm in faith), 16:115 (the 5:3 food list reused),
+16:120/123 (*ḥanīf*), 16:125 (the three means of daʿwah), 16:126 (equivalence in retaliation).
+
+**Surah 17 — 23 flagged.** 17:1 (the Night Journey — body and soul, awake; Jerusalem not named in the
+text), 17:15 (no soul bears another's burden; no punishment before a messenger), 17:23–24 (parents,
+`Ouf!` kept), 17:32 (*zinā* — "do not approach"), 17:33 (*qiṣāṣ* and its limit), 17:42 (`Mèt Twòn nan` —
+Possessor, not Rabb), 17:44 (all creation glorifies Him — literal), 17:55 (`David`, `Zabour la (Sòm
+yo)`), 17:57 (those invoked seek Him themselves), 17:60 (the "vision" of the Isrāʾ, not a dream;
+Zaqqūm), 17:71 (*bi-imāmihim* — both readings offered), 17:73–75 (hypothetical only; the Prophet never
+inclined), 17:78–79 (prayer times; *al-Maqām al-Maḥmūd*), 17:85 (*ar-rūḥ* = the soul, its knowledge
+withheld), 17:93 (a human messenger), 17:97 ("on their faces" — literal), 17:101 (nine signs, note only),
+**17:109 — fourth sajdah**, 17:110 (*al-asmāʾ al-ḥusnā*; voice in prayer).
+
+**Surah 18 — 17 flagged.** 18:9 (*ar-Raqīm*), 18:17 (the 7:178 guidance formula), 18:21 (building a
+mosque over the sleepers — reported, not endorsed), 18:24 (`In cha Allah`), 18:26 (He shares His rule
+with no one), 18:28 (*wajh* → `Figi Li`), 18:29 ("whoever wills, let him disbelieve" = threat, note
+only), 18:39 (`Ma cha Allah, la quwwata illa billah`), 18:50 (Iblīs "was of the jinn"), 18:65 (`al-Khidr`
+— name from hadith, not the text; imam decides placement), 18:82 ("I did it not of my own accord" —
+closes the "hidden knowledge above the Sharia" reading), 18:83 (`Dhoul-Qarnayn`, not identified),
+18:86 (the sun "as if" setting in dark water — perception, not astronomy), 18:94 (`Yajouj ak Majouj
+(Gog ak Magog)`), 18:107 (`Firdaws`), 18:109 (His words without end), 18:110 (the two conditions for
+accepted deeds).
+
+**Reused:** `Taghout la` (2:256/5:60), 4:97 for 16:28, 6:25 for 17:46/18:57, 7:11 for 17:61, 15:42 for
+17:65, 6:73 `Twonpèt la (Sur)`, 13:22 `Figi`, 10:24 for 18:45, 7:178 guidance formula, `Saba (jou repo
+a)` (4:47), `Rapèl la (Kor'an an)` (15:6). New: `Zabour la (Sòm yo)`, `Moske ki pi Lwen an (al-Masjid
+al-Aqsa)`, `al-Maqam al-Mahmoud`, `ar-Raqim`, `al-Khidr`, `Dhoul-Qarnayn`, `Yajouj ak Majouj`, `Firdaws`.
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–18 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110) |
+| 19 | not yet drafted (98 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109.
+
+## 2026-09-07 — Surah Maryam (98) drafted & loaded
+
+**Files:** `scripts/data/translations/surah-019.part{A,B,C}.json` (1–40 · 41–75 · 76–98). Loaded via
+`load-creole-drafts.mjs`; 98 segments `ai_drafted`, 0 current. `audit-surah --surah 19 --status any`:
+layers A/B/C clean; D reports 4 short-vs-Saheeh candidates (19:3, 19:39, 19:81, 19:82 — Saheeh
+brackets, Creole complete) and one unnoted-qadar hit at 19:21, fixed with a note (NOTE UPDATED, no v2).
+
+**Style carried over:** `Zakariya`, `Yahya`, `Mari`, `sanktyè a (mihrab la)` from 3:37–39; `Glwa a
+Li!` (9:31); `Se!` formula (3:47/3:59/16:40); `Jaden Eden yo (jaden ki p ap janm fini)` (9:72);
+`bòn zèv ki dire yo` (18:46); `Izrayèl (Jakòb)` (3:93); `Sila ki Gen Anpil Mizèrikòd la (Ar-Rahman)`
+(13:30/17:110) — Arabic gloss on first use (19:18) only; the name recurs 16 times in this surah, so a
+shorter form is offered to the sheikh. Sheikh moves used: `(Mouhammad)`/`(Kor'an an)` clarifiers,
+`chemen dwat`, `gidans`, `Se pa vre!` for *kallā*, `siy` at 19:10 (a sign, not a verse), `vèsè` at
+19:58/19:73.
+
+**New names:** `Yahya (Jan)` glossed under D1 (19:7, imam decides), `Idris` kept Arabic (19:56, no
+settled French form), `Jou Regrè a` (*Yawm al-Ḥasra*, 19:39), `siddiq` glossed (19:41, 19:56).
+
+**19:58 — fifth sajdah**, flagged for the book layout.
+
+**22 flagged:** 19:1 (letters; the `'Ayn` apostrophe), 19:7, 19:17 (*rūḥanā* = Jibril, not
+`Sentespri` — read with 16:2/16:102/17:85), 19:18 (Ar-Rahman form), 19:21 (qadar), 19:24 (who calls
+from below — Jibril vs Jesus), 19:26 (vow of silence, fiqh note), 19:28 ("sister of Aaron" — not
+Moses' brother; hadith Muslim), 19:30 (Jesus: "servant of Allah"), 19:33 ("the day I will die" —
+future tense, cf. 4:157), 19:35 (no son; `Se!`), 19:39, 19:41, 19:47 (Abraham's istighfār, cf. 9:114),
+19:52 (Allah spoke to Moses; mount unnamed), 19:56, 19:58, 19:64 (Jibril's reply; hadith context),
+19:65 (*samiyy* — none like Him, 42:11), 19:71 (*wurūd* = passing over the Ṣirāṭ, not entering),
+19:83 (devils "sent" on the disbelievers — literal), 19:87 (intercession only by His leave),
+19:92 (19:88–95 refutation of "a son").
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–19 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98) |
+| 20 | not yet drafted (Ta-Ha, 135 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58.
+
+## 2026-09-07 (cont.) — Surahs Ta-Ha (135), al-Anbiya (112), al-Hajj (78) drafted & loaded
+
+**Files:** `surah-020.part{A,B,C}.json` (1–50 · 51–98 · 99–135), `surah-021.part{A,B,C}.json`
+(1–40 · 41–80 · 81–112), `surah-022.part{A,B}.json` (1–40 · 41–78). 325 segments `ai_drafted`,
+0 current. `audit-surah --status any` on all three: layer A clean; B clean after 21:8 (`manje manje`
+→ `manje anyen`, v2); C clean; D: 20:97 had a stray closing » (Moses' speech runs to 20:98 — v2);
+unnoted-sihr hits on the nine magician verses (20:57–73, 21:3) and unnoted-qadar on 20:40, 20:97,
+20:129, 22:16 fixed with notes (NOTE UPDATED); remaining short-vs-Saheeh candidates are all Saheeh
+bracket explanations, Creole complete. Long guillemet spans 20:25–35 (Moses' dua) and 20:36–44
+(Allah's reply) are intended.
+
+**Style carried over:** `etabli Li sou Twòn nan (istawa)` (7:54 pattern) at 20:5; `pi bèl non yo`
+(7:180/17:110) at 20:8; `majisyen yo te tonbe atè, pwostène` (7:120, imam) at 20:70; `ti towo bèf`
+(2:51/2:92, imam) at 20:88; `lamàn ak lèkay (as-salwa)` normalised from the imam's 2:57; `Vivan an
+(al-Hayy)` (2:255) at 20:111; `Pi Wo a, Pi Gran an` (2:255) at 22:62; `Kritè a (Furqan)` (2:53) at
+21:48; `Chak nanm ap goute lanmò` (3:185) at 21:35; `Kay la (Ka'aba)`, `fè toune (Tawaf)`, `Pelerinaj
+(Hajj)`, `dwat (hanif)`, `emigre (fè Hijra)`, `Jaden Delis yo (Na'im)` (10:9), `Lanfè (Jahim)`,
+`Dife ki Flanbe a (Sa'ir)`. Names aligned with the imam's approved 4:163/6:84: `Job (Ayyoub)`,
+`Salomon`, `David`, `Jonas`, `Lout`, `Zakariya`, `Yahya`, `Idris`. `Sila ki Gen Anpil Mizèrikòd la
+(Ar-Rahman)` glossed once per surah.
+
+**New names:** `Touwa` (20:12), `Samiri a` (20:85 — Arabic kept, NOT Hamidullah's "Samaritain"),
+`Dhoul-Kifl` (21:85), `Maj yo (adoratè dife yo)` (22:17), `Kay Ansyen an` (22:29/33).
+
+**Sajdah:** 22:18 is the sixth; 22:77 the seventh (disputed — counted by Shafi'i/Hanbali, not
+Hanafi; flagged for the imam's decision on the mark).
+
+**Surah 20 — 17 flagged.** 20:5 (istawa), 20:12 (Touwa), 20:14 (Allah spoke to Moses; tawhid),
+20:15 ("I almost conceal it"), 20:20 (`koulèv` vs 7:107 `gwo sèpan` — two Arabic words), 20:39
+("under My eye" literal), 20:46 (maʿiyya), 20:80 (manna/quail spelling), 20:81 (`kòlè Mwen`
+literal), 20:85 (Samiri), 20:88 ("but he forgot" — who), 20:96 (handful from the messenger's track
+— `(Jibril)` gloss), 20:102 ("blue-eyed"), 20:109 (intercession), 20:111 (al-Qayyum form — the
+imam's 2:255 gloss vs the shorter draft form), 20:121 ("Adam disobeyed… and erred" kept literal;
+20:122 repentance), 20:130 (five prayers, fiqh note).
+
+**Surah 21 — 17 flagged.** 21:17 (no diversion), 21:22 (burhān at-tamānuʿ; `Senyè Twòn nan`),
+21:25 (one message: tawhid), 21:26 (angels "daughters" context), 21:30 (heavens/earth joined — no
+science gloss), 21:47 (the Balance), 21:63 (Abraham's "the big one did it"), 21:67 (`Fi` for uff),
+21:78 (Salomon/David), 21:82 (`dyab yo (jinn yo)`), 21:83 (Job), 21:85 (Dhoul-Kifl), 21:87 (`lan
+naqdira ʿalayhi` = "would not constrain him", never "had no power over him"; Dua Yunus), 21:91
+(blown "from Our Spirit" — `(Jibril)`, parallel to 19:17), 21:101 (excludes Jesus/Uzayr/angels
+from 21:98), 21:105 (Zabour; `Rapèl la` = the Preserved Tablet), 21:107 (`mizèrikòd pou lemonn yo`).
+
+**Surah 22 — 12 flagged.** 22:5 (embryology terms nutfa/ʿalaqa/mudgha), 22:15 (rope to the
+ceiling — two readings), 22:16 (qadar), 22:17 (Sabeyen, Maj), **22:18 sajdah**, 22:28 ("known
+days"), 22:29 (tafath gloss), 22:32 (`rit Allah yo` vs the imam's 2:158 `lye sakre (siy rit)`),
+22:39 (first permission to fight), 22:52 (Satan casting into the recitation — gharāniq story
+rejected as inauthentic; imam may want a book note), 22:70 (the Record), **22:77 sajdah (disputed)**,
+22:78 ("He named you Muslims" — Allah per Saheeh, Abraham per Hamidullah).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–22 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98 · 135 · 112 · 78) |
+| 23 | not yet drafted (al-Mu'minun, 118 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
+22:18, 22:77 (disputed).
+
+## 2026-09-07 (cont.) — Surahs al-Mu'minun (118), an-Nur (64), al-Furqan (77) drafted & loaded
+
+**Files:** `surah-023.part{A,B,C}.json` (1–40 · 41–80 · 81–118), `surah-024.part{A,B}.json`
+(1–32 · 33–64), `surah-025.part{A,B}.json` (1–40 · 41–77). 259 segments `ai_drafted`, 0 current.
+`audit-surah --status any`: A clean; B clean after 25:7 and 25:20 (`manje manje` → `manje`, v2);
+C clean; D: unnoted-qadar on 24:21, 24:38, 24:43, 24:46 fixed with notes; every short-vs-Saheeh
+candidate is a Saheeh bracket explanation with the Creole complete.
+
+**Style carried over:** `sa men dwat yo posede (esklav yo)` (4:3/4:24 imam), `endesans` (4:15 imam;
+glossed `(zina)` at 24:2/25:68 since both unmarried and married cases are meant), `notab yo` (7:60),
+`Gwo Kri a` (11:67/15:73), `Kritè a (Furqan)` (2:53/21:48), `Sèvitè Li a (Mouhammad)` (17:1),
+`anba maji` (17:47), `sou figi yo` (17:97), 7:8 balance formula at 23:102, `Wa a, Verite a` (20:114)
+at 23:116, `Vivan an` (2:255) at 25:58, `Firdaws` (18:107) at 23:11, 7:54 istawa pattern at 25:59,
+`Nou tande, e nou obeyi` (2:285) at 24:51, `Twòn ki Gran an` (9:129) at 23:86. Ar-Rahman glossed once
+per surah (25:26).
+
+**New names:** `Mòn Sinayi a` (23:20 — first time the mount is named in the text; 19:52/20:80 left
+it unnamed), `moun Pi a (Ar-Rass)` (25:38), `baryè (barzakh)` (23:100), `kalomni an (ifk la)` (24:11).
+
+**Sajdah:** 25:60 is the eighth, flagged for layout.
+
+**Surah 23 — 10 flagged.** 23:14 (`pi bon nan kreyatè yo`), 23:20 (Sinai spelling), 23:27 ("under
+Our eyes" literal; the oven), 23:67 (`sou li` = the Sacred House), 23:71 (`Verite a (Allah)`),
+23:86 (`Twòn ki Gran an`), 23:88 (`nan men kiyès` literal), 23:91 (tawhid proof), 23:100 (barzakh),
+23:116 (`Twòn Nòb la`).
+
+**Surah 24 — 12 flagged (mostly fiqh).** 24:2 (hadd zina 100 lashes; rajm for the married is Sunnah,
+not in the verse), 24:3 (prohibition vs description), 24:4 (hadd qadhf), 24:6 (liʿān), 24:10 (the
+ellipsis kept), 24:11 (the ifk; Abdullah ibn Ubayy), 24:26 (women/men vs words/people reading — draft
+follows Hamidullah), 24:31 (hijab verse: `illa ma zahara` left open; `vwal tèt yo (khimar yo)`),
+24:33 (mukātaba; the pardon is for the coerced women), 24:35 (Light verse — `Allah se Limyè` literal,
+not "source of light"), 24:55 (istikhlāf promise with its condition), 24:63 (the Messenger's call —
+both readings).
+
+**Surah 25 — 10 flagged.** 25:2 (qadar: `fikse l ak yon mezi`), 25:22 (`hijran mahjoura`), 25:30
+(abandoning the Qur'an), 25:38 (Ar-Rass), 25:52 (jihad with the Qur'an = daʿwa, Makkan), 25:59
+(istawa; "one well informed"), **25:60 sajdah**, 25:68 (the three great sins), 25:70 (deeds replaced
+— both readings), 25:77 (duʿāʾ — ours to Him vs His call to us).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–25 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98 · 135 · 112 · 78 · 118 · 64 · 77) |
+| 26 | not yet drafted (ash-Shu'ara, 227 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
+22:18, 22:77 (disputed), 25:60.
+
+## 2026-09-08 — Surahs ash-Shu'ara (227), an-Naml (93), al-Qasas (88) drafted & loaded
+
+**Files:** `surah-026.part{A,B,C,D}.json` (1–60 · 61–120 · 121–180 · 181–227), `surah-027.part{A,B}.json`
+(1–44 · 45–93), `surah-028.part{A,B}.json` (1–45 · 46–88). 408 segments `ai_drafted`, 0 current.
+Pre-lint caught three spaced proclitics (27:10, 28:15, 28:31) before load. `audit-surah --status any`:
+A/B clean; C: 26:82 `Jou Jijman an` is the deliberate *Yawm ad-Dīn* form (false positive, left);
+D: unnoted-sihr on the magician verses (26:34–41, 26:153, 26:185, 28:48) and unnoted-qadar 28:82
+fixed with notes (NOTE UPDATED); the four long guillemet spans are Abraham's (26:75–82), Hud's
+(26:124–135), Salih's (26:142–152) and Shu'ayb's (26:177–184) speeches — intended; short-vs-Saheeh
+candidates are bracket explanations, Creole complete.
+
+**Refrains kept word-for-word across Surah 26:** `Anverite, gen nan sa yon siy; men pifò nan yo pa
+t'ap kwè` (×8), `E anverite, Senyè ou — se Li ki Pisan an, Sila ki Gen Mizèrikòd la` (×8), `Konsa, gen
+krent Allah, e obeyi m` (×8), `E mwen pa mande nou okenn peman pou sa…` (×5). 27:60–64 refrain `Èske
+gen yon divinite ansanm ak Allah?` (×5).
+
+**Style carried over:** Houd, Salih, Chouayb, Lout, `Rakbwa a (Ayka)` (15:78), `chamèl` (7:73),
+`majisyen yo te tonbe atè, pwostène` (7:120 imam), `gwo sèpan` (7:107) vs `koulèv` (20:20; now also
+27:10/28:31 for *jānn*), `Twòn ki Gran an` (9:129), `Lespri … (Jibril)` pattern (19:17/21:91) for
+*ar-Rūḥ al-Amīn* at 26:193, `fè plan` for makr (27:50), `Figi Li` (13:22/18:28) at 28:88, `Lamèk`,
+`Mizilman (soumèt)`. 28:13 reuses 20:40; 28:14 reuses 12:22; 28:84 reuses 27:89–90.
+
+**New names:** `houdhoud la (ipoup la)` (27:20), `Saba (Cheba)` (27:22 — ⚠️ collision with the imam's
+`Saba (jou repo a)` = sabbath at 4:47; gloss keeps them apart), `foumi` (27:18), `Haman` (28:6),
+`Qaroun (Kore)` (28:76), `Mòn Tour la` gloss (28:46). 27:30 embeds the basmala inside a verse — the
+imam must substitute his official 1:1 wording.
+
+**Sajdah:** 27:25 (some editions mark 27:26) is the ninth, flagged for layout.
+
+**Surah 26 — 6 flagged.** 26:9 (the refrain form for *al-ʿAzīz ar-Raḥīm*), 26:20 (`egare` = ignorant,
+not misguided), 26:86 (Abraham's istighfār for his father), 26:193 (Trustworthy Spirit = Jibril),
+26:200 (disbelief "inserted" — qadar wording), 26:213 (addressed to the Prophet as a warning to all).
+
+**Surah 27 — 15 flagged.** 27:4, 27:8 ("whoever is at the fire" — Moses/angels, not Allah), 27:10
+(*jānn* → `koulèv`), 27:18 (`foumi` spelling), 27:20, 27:22, 27:25 sajdah, 27:30 (basmala), 27:44
+("with Solomon", not "to Solomon"), 27:50 (makr), 27:65 (only Allah knows the ghayb), 27:75 (the
+Preserved Tablet), 27:80 ("the dead" = disbelievers; not a proof-text on the dead hearing), 27:82
+(the Beast of the Earth — real), 27:88 (mountains passing — Day of Resurrection, no science gloss).
+
+**Surah 28 — 13 flagged.** 28:6 (Haman), 28:7 (*waḥy* to Moses' mother = inspiration, not prophethood),
+28:15 (the killing was unintended; before prophethood; forgiven 28:16), 28:19 (who speaks), 28:27
+(labour as mahr — fiqh note), 28:30 ("from the tree" = where the voice came from, no ta'wīl either way),
+28:46 (`Mòn Tour la`), 28:55 (the `nou/nou` ambiguity — "for us our deeds, for you yours"; imam picks
+the clearer form), 28:56 (Abu Talib; guidance is Allah's alone), 28:68 (Allah chooses; no choice was
+theirs), 28:76 (Qaroun), 28:85 (`ma'ād` = Makkah or the Hereafter), 28:88 (`sof Figi Li` literal).
+
+### Corpus status
+
+| Surah | State |
+|---|---|
+| 1–7 | approved · audited |
+| 8 | 75/75 drafted — **sheikh working here** |
+| 9–28 | drafted (129 · 109 · 123 · 111 · 43 · 52 · 99 · 128 · 111 · 110 · 98 · 135 · 112 · 78 · 118 · 64 · 77 · 227 · 93 · 88) |
+| 29 | not yet drafted (al-Ankabut, 69 ayat) |
+
+Sajdah verses drafted so far, all flagged for the book layout: 7:206, 13:15, 16:50, 17:109, 19:58,
+22:18, 22:77 (disputed), 25:60, 27:25.
+
+## 2026-09-24 — Surah 8 (al-Anfal) audited (sheikh finished 2026-09-06)
+
+**Live status on arrival:** 8, 9, 10 approved (finished 09-06 / 09-10 / 09-18); **sheikh in 11**
+(100/123 approved, editing 11:94–95 today); 12–28 drafted. (Homebrew `node` was broken by an
+`ada-url` bump — fixed with `brew upgrade node` → 26.9.0.)
+
+**Four-layer audit:** A clean. B: one mechanical (8:35 space before `.`) — **not committed**, because
+the same line carries a stray English word (`refize keeps .`, almost certainly autocorrect of `kwè`);
+committing would mint a new version that still says `keeps`. C clean. D: nine short-vs-Saheeh
+candidates (8:35, 38, 51, 55, 57, 63, 65, 67, 73) — all read against EN/FR, Creole complete; the
+gap is Saheeh's bracket glosses.
+
+**Meaning pass (all 75 against EN/FR):** 11 imam edits reviewed. Three annotations posted to
+`/read/surah/8` (`scripts/data/audit-findings/surah-8.json`):
+- 8:35 `kontni` — `keeps` → restore `refize kwè.`
+- 8:36 `kontni` — his edit made *thumma yughlabūn* `paske, y'ap venk yo` ("because") — should be
+  `apre sa` (sequence, not cause).
+- 8:62 `ponktiyasyon` — `ak sekou Li ak avèk kwayan yo` doubled conjunction.
+
+**Open lexicon question (not annotated):** *dhāt aṣ-ṣudūr* is `sa ki nan kè` at 2:235, 3:119, 3:154,
+4:63, 5:7 but `sa ki nan lestomak` at 7:43, 8:43, 10:57, 11:5 — both approved by the imam. Pick one
+before the book compile.
+
+**Tooling gap:** the `english-word` lint is a fixed word list and missed `keeps`. A generic check
+(ASCII-only word not in a Creole lexicon) would catch the autocorrect class.
+
+**Imam edit patterns seen in 8:** `(l)` object clarifier (8:6), `fakilte` for *furqān* as
+discernment (8:29), `kite lakay yo` (8:47), parenthetical glosses on hypocrites (`moun ki gen dout
+yo`, 8:49), `konfyans yo fè nou` for *amānāt* (8:27), `Ala yon bon Pwotektè! E ala yon bon Sekourè!`
+(8:40).
+
+**Follow-up (same day):** Randy accepted all three Surah 8 notes. Applied as new `human_edit`
+versions promoted through the RPC (8:35 v2→v3, 8:36 v2→v3, 8:62 v1→v2), `audit_logs` action
+`audit_annotation_applied`, annotations marked `resolved`. Re-audit: A/B/C clean.
+
+## 2026-09-24 — Surah 9 (at-Tawbah) audited (sheikh finished 2026-09-10)
+
+**Four-layer audit:** A clean. B: 9 mechanical (curly apostrophes ×9, bracket padding 9:3) —
+committed. C clean. D: 9:7 `hanif` flag is a false positive (no hanif in the verse); 9:15/9:27 qadar
+wording is exact (`aksepte repantans nenpòt moun Li vle`); nine short-vs-Saheeh candidates all
+complete (9:93 is his tightened rewrite, meaning intact).
+
+**Meaning pass (all 129; 47 imam edits):** 8 annotations posted (`surah-9.json`):
+- 9:12 `kontni` — `yo violence sèman yo` → `vyole` (second autocorrect English/French word after 8:35).
+- 9:43 `kontni` — orphan `ou` + `bay mantè` → `bay manti`.
+- 9:52 `kontni` — `nou`/`nou` we/you ambiguity (same class as 28:55); bracket clarifiers proposed.
+- 9:126 `kontni` — `nou pase yo aleprèv` reads as "we (believers) test them"; passive → `y'ap pase yo`.
+- 9:3 `L'yo` → `lòt bagay ak Allah yo` (matches 9:1); 9:50 `ya l rejwi` unclear; 9:70 `injistis`
+  (1×) vs `enjistis` (94× in 87 approved verses); 9:104 `ki Sila ki` doubled.
+
+**Left alone (his deliberate choices):** `mekreyan` (also 3:100, 4:150), `akontre kè yo` (9:54),
+`profan/profane` (9:37), `(asosyatè)` gloss after `mouchrikin` (9:4, 6, 17, 28, 36, 113 — his
+recurring move; fold into drafts), `Ou pa bezwen tris` (9:40), `fèmte` for *ghilẓa* (9:123),
+`(ou moun k'ap jene yo)` for *as-sā'iḥūn* (9:112).
+
+**Follow-up:** Randy accepted six Surah 9 notes (9:3, 12, 43, 70, 104, 126) — applied via RPC,
+annotations resolved; 9:50 (`ya l`) and 9:52 (`nou/nou`) left open for the sheikh. Re-audit A/B/C
+clean. (9:70 note corrected: `enjistis` is 94× in 87 approved verses; the earlier "92" was a
+substring verse count.)
+
+## 2026-09-25 — Surah 10 (Yunus) audited (sheikh finished 2026-09-18)
+
+**Four-layer audit:** A clean. B: 5 mechanical committed (spaced proclitics 10:11/10:98, curly
+apostrophes, `(Kor'an)Li` spacing, `sa !`); **`Bondye` at 10:104** (high). C: same. D: sihr/qadar
+flags on the Moses–magicians verses and 10:25/10:107 — wording exact, no change; short-vs-Saheeh
+candidates complete.
+
+**Meaning pass (all 109; 23 imam edits):** 9 annotations (`surah-10.json`):
+- 10:11 `kontni` — rewrite lost the conditional consequence ("their term would already be ended")
+  and *yaʿmahūn*. Note: the **AI draft here was also garbled** (v4), as was 10:12's (`dout ak
+  ipokrizi` for *ḍurr*) — the imam was repairing bad drafts, not polishing good ones.
+- 10:12 `kontni` — lost "to the transgressors"; `rele nou` → `Nou` (divine).
+- 10:98 `kontni` — `chastisman` (1×) vs `chatiman` (131×); `lavi desann la` vs `lavi monden an` (42×);
+  added `anpil`; gloss `(Yinous la)` → `(Younous)` (ou-transliteration like Houd/Mouhammad).
+- 10:104 `non` — `(sèl grenn Bondye)`.
+- 10:38 `kontni` — `rele nenpòt saw vle pou èd nou pap kapab` broken + adds "you won't be able".
+- 10:29 (+10:28) `kontni` — nou/nou ambiguity (same class as 9:52, 28:55).
+- 10:4 `resisiste` → `resisite`; 10:51 `trota` → `twò ta`; 10:10 `priyè yo ap:` → `se:`.
+
+**Open policy question — `Bondye`:** approved text has it at 4:5 `Bondye (Allah)`, 6:116 `(Bondye a)`
+(annotation open since 09-05, not acted on), 10:104, 114:3 `Bondye moun yo` (*ilāh an-nās*). The
+sheikh keeps reaching for it as a gloss; the house rule says `Allah` only. Needs a decision from
+Randy/the sheikh rather than another annotation.
+
+**Corpus-wide cleanup candidates (not annotated):** `pap` 13× (all Surah 2) vs `p ap` 240×;
+`nwayaj` (10:90) vs verb `neye`; `sa ki nan kè` vs `sa ki nan lestomak` (see Surah 8 entry).
+
+**Follow-up:** Randy accepted all nine Surah 10 notes — applied via RPC as 10 new versions (10:28
+and 10:29 both edited for the one nou/nou note), annotations resolved. Re-audit A/B/C clean;
+`Bondye` gone from Surah 10 (still at 4:5, 6:116, 114:3 — policy question open).
+
+## 2026-09-25 — Corpus consistency pass, Surahs 1–11 (editor handoff prep)
+
+**Live status on arrival:** 1–11 fully approved (Surah 11 finished; not yet audited); **sheikh in 12**
+(5/111 approved) — Surah 12 untouched. Randy's ask: make everything the imam has approved consistent
+enough to hand to a copy-editor, and report the recurring issues. Report page (private):
+https://claude.ai/artifact/AH9DFXHg1vpRjWksH57Mam
+
+**Gap found:** the verse-by-verse meaning pass only began at Surah 8. Surahs 1–7 (and 11) had only the
+mechanical lint, which is why 3:17 sat as a duplicate of 3:16 since August and why 2:175 was a verbatim
+copy of 2:174. Today: 11 parallel reviewers read every ayah of 1–7 and 11 against Arabic/Saheeh/Hamidullah
+(~217 findings), each verified against the stored AI draft; plus a corpus-wide vocabulary scan (approved
+words that occur in no AI draft = imam-introduced noise) and Arabic-anchored term checks.
+
+**New tool:** `scripts/apply-text-edits.mjs` — applies a reviewed JSON of exact find→replace edits to
+approved verses (new append-only versions via the RPC, `audit_logs` action `text_edit_applied`, optional
+annotation resolution, `maxSurah` ceiling, dry-run default). Edit sets live in `scripts/data/consistency/`.
+
+**Applied (360 distinct verses; drift check 0 desynced after each batch):**
+- `audit-surah --commit` on 2 and 11 — 12 verses (curly apostrophes, bracket spacing, oken/pròp).
+- `a-orthography` — 164 verses, meaning-neutral: D2 regressions (tap/pap/pat/poun/baw), minority
+  spellings → house form (chimen, avan, pli, bòn zèv, kolè, zorèy, gro, padone), foreign-keyboard
+  spellings (group, têt, règle, akóde, (ou blé), nenpòl kèl), names (**Mèsi→Mesi** = Messiah at 5:72/75,
+  Zakari→Zakariya, Thamoud→Tamoud, La Mèk→Lamèk, Taghut→Taghout), quotation close `.»`→`».` (house form,
+  391:67), `!».`→`!»`, sentence-boundary fixes.
+- `b-meaning` — 177 verses (Randy: apply all). 17 high: duplicated verses **2:175, 3:17** restored; reversed
+  referents **2:75, 2:85, 2:145, 2:93**; dropped clauses **1:7** (second group "those astray"), **2:49**
+  (vivan), **4:34** (faʿiẓūhunna — was «ekatew de yo»); **4:12** kalala reversed (from the AI draft);
+  **2:66** paye→pyete, **2:239** «toutan ma han», **2:275**, **3:83**, **3:180**, **5:91** trayizan→lènmiti,
+  **6:129**. Held (not changed): 2:62 `pami` and 2:87 `Sentespri` — posted as questions.
+- `c-style` — 68 verses (Randy: C1–C4): **Mouhammad** only (was Muhammad ×9 / Mohammad ×7);
+  **dyab la (shaytan)** (was Satan (Chaytan) / dyab la (Satan)); **Bondye** removed at 4:5, 6:116;
+  **one word per divine Name** — Padonè (al-Ghafūr), Plen Mizèrikòd (ar-Raḥīm), Saj (al-Ḥakīm),
+  byen Enfòme (al-Khabīr), sevè nan chatiman, rapid nan fè kont, Diy pou lwanj.
+- `d-residual` — 20 verses from the post-pass rescan (demèm, an adoran, lama-n, pouki, infidèl, janmè,
+  epwèv, chaken, depan, dwat chemen yan, bokou, pwèv, mezon, **nwayaj** at 10:90).
+
+**Deferred by decision:** C5 *ṣadr* — `kè` in 3–5 (3:29, 3:118, 3:119, 3:154, 4:90, 5:7) vs `lestomak` in
+6–11. 3:154 now reads «teste sa ki nan kè nou… pirifye sa ki nan kè nou» (breasts and hearts merged).
+Editor/sheikh to settle.
+
+**Notes for the sheikh:** 19 annotations by `Odit konsistans 1–11 (25 sept.)` — 17 «CHANJE (konfime
+tanpri)» on the high-severity repairs + 2 «KESYON» (2:62, 2:87); files
+`scripts/data/audit-findings/consistency-surah-{1..6}.json`. 21 older open notes closed by the edits.
+Still open from before: 3:103 (lowercase `dife` is correct — "a pit of fire"; can be closed), 9:50, 9:52.
+
+**Post-pass verification:** four-layer audit on 1–11 → structural clean, no mechanical findings (2:229
+`nan nan` is correct); no `.»`, curly quotes, Mèsi, Muhammad/Mohammad, Satan, Padonnen-as-attribute left;
+approved words absent from every AI draft 212 → 124 (remaining are legitimate Creole or the sheikh's
+deliberate forms: mekreyan, asosyatè, fakilte, profan, akontre, aleprèv).
+
+**Recurring patterns (for the drafting side):** (1) the imam's edits occasionally replace a verse with its
+neighbour — read every verse, don't trust a green lint; (2) `nou`/`ou`/`yo` slips reverse meaning (~30);
+(3) phone autocorrect/dictation injects English/French and wrong-but-real Creole words (Mèsi, gè, sè,
+paye, swè, trayizan); (4) divine-Name wording drifts by surah; (5) AI-draft errors can be approved
+unchanged (4:12, 4:123).
+
+**Follow-up — drafts drifted too:** drafts 13–28 (not approved, not touched) carry `Padonnen` ×10
+(14, 22, 24, 25, 27, 28), `Ki Gen Mizèrikòd` / `Sila ki Gen Mizèrikòd la` ×15 (24, 26–28) and `Pisan` ×13
+(22, 26, 27; corpus is `Pwisan`). Align them to the Name list before the sheikh reaches them.
+Editor's-call orthography left as-is (both valid): aprè/apre 128/77, vrè/vre, esplike/eksplike,
+remèt/renmèt, Hajj/pelerinaj.

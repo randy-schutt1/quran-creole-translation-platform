@@ -68,9 +68,25 @@ async function main() {
     }
 
     const { data: latestAi } = await svc.from("translation_versions")
-      .select("haitian_creole_text").eq("segment_id", segmentId).eq("source_type", "ai_generated")
+      .select("id, haitian_creole_text, translator_notes").eq("segment_id", segmentId).eq("source_type", "ai_generated")
       .order("version_number", { ascending: false }).limit(1).maybeSingle();
     if (latestAi && latestAi.haitian_creole_text.trim() === text) {
+      // Text is unchanged, so no new version is warranted (append-only history
+      // shouldn't grow for a note edit). But a refined translator_note SHOULD
+      // still reach the imam — notes are guidance, not translation. The
+      // append-only trigger permits updating translator_notes; it only blocks
+      // text/version_number/segment_id/source_type/created_by/created_at.
+      const noteParts = [];
+      if (a.notes && String(a.notes).trim()) noteParts.push(String(a.notes).trim());
+      if (a.flag_for_imam) noteParts.push("⚑ Make pou imam an egzamine vèsè sa a.");
+      const desiredNote = noteParts.join(" | ") || null;
+      if ((latestAi.translator_notes ?? null) !== desiredNote) {
+        const { error: noteErr } = await svc.from("translation_versions")
+          .update({ translator_notes: desiredNote }).eq("id", latestAi.id);
+        if (noteErr) { console.error(`  ${ref}  NOTE FAIL: ${noteErr.message}`); failed++; continue; }
+        console.log(`  ${ref}  NOTE UPDATED (text unchanged)`);
+        skipped++; continue;
+      }
       console.log(`  ${ref}  SKIP (identical draft already loaded)`); skipped++; continue;
     }
 

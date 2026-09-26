@@ -1,0 +1,260 @@
+{
+  "surah_number": 10,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Alif, Lam, Ra. Sa yo se vèsè Liv ki plen sajès la.",
+      "notes": "Lèt yo ki kòmanse sourat la (huruf muqatta'at) — menm tretman ak 3:1, 7:1.",
+      "confidence": 0.95,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Èske se yon bagay etonan pou moun yo ke Nou te revele bay yon nonm pami yo: «Avèti lèzòm, e anonse bòn nouvèl bay moun ki kwè yo ke yo gen bò kote Senyè yo yon plas onè [ki deja etabli]»? Moun ki pa kwè yo di: «Anverite, sa a se klèman yon majisyen».",
+      "notes": "«Qadama sidq» = plas onè / rekonpans pou bòn zèv anvan. Fòmilasyon an ka ajiste. «Klèman yon majisyen» — imam an te chwazi «klèman maji» nan 6:7.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Anverite, Senyè nou se Allah, ki kreye syèl yo ak tè a nan sis jou, epi Li etabli Li sou Twòn nan (istawa), k'ap dirije tout zafè. Pa gen okenn entèsesè sof aprè pèmisyon Li. Sa se Allah, Senyè nou; konsa, adore Li. Èske nou p ap sonje?",
+      "notes": "ISTAWA — menm tretman literal ak 2:29 ak 7:54, san ta'wil. Entèsesyon sèlman ak pèmisyon Li — vèsè kle sou shafa'a.",
+      "confidence": 0.91,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Se vè Li retou nou tout ye. [Sa se] pwomès Allah, verite a. Anverite, se Li ki kòmanse kreyasyon an, epi L'ap repete l, pou L ka rekonpanse ak jistis moun ki kwè yo e ki fè bòn zèv yo. Men moun ki pa kwè yo, gen pou yo yon bwason dlo k'ap boule ak yon chatiman douloure, pou sa yo te konn refize kwè a.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Se Li ki fè solèy la yon klète, e lalin lan yon limyè, e Li detèmine pou li faz yo, pou nou ka konnen kantite ane yo ak kalkil [tan an]. Allah pa kreye sa sof ak verite. Li detaye siy yo pou yon pèp ki konnen.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Anverite, nan altènans lannwit ak lajounen, ak nan tou sa Allah kreye nan syèl yo ak sou tè a, gen siy pou yon pèp ki gen lakrentif pou Allah.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Anverite, moun ki pa espere rankontre Nou, ki kontan ak lavi monden an e ki santi yo an sekirite ladan l, ak moun ki neglijan anvè siy Nou yo —",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "moun sa yo, refij yo se Dife a, pou sa yo te konn akeri.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Anverite, moun ki kwè yo e ki fè bòn zèv yo — Senyè yo ap gide yo akoz lafwa yo. Rivyè ap koule anba yo nan Jaden Plezi yo (Paradi).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Ladan l, priyè yo ap: «Glwa a Ou, O Allah!», e salitasyon yo ladan l se: «Lapè!». E dènye priyè yo ap: «Lwanj pou Allah, Senyè lemonn yo!»",
+      "notes": "«Senyè lemonn yo» — menm fòm ak 6:71, 7:104. Twa fòmil yo se doua moun Paradi — kenbe yo kout.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "E si Allah te prese mal la pou lèzòm menm jan yo prese [mande] byen an, tèm yo t'ap deja fini pou yo. Men Nou kite moun ki pa espere rankontre Nou yo nan rebelyon yo, y'ap mache avèg.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "E lè malè touche lòm, li rele Nou, kit li kouche sou kote l, kit li chita, kit li kanpe; men lè Nou retire malè a sou li, li kontinye kòmsi li pa t janm rele Nou pou yon malè ki te touche l. Se konsa sa yo t'ap fè a anbeli pou moun ki depase limit yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "E anverite, Nou te detwi jenerasyon anvan nou yo lè yo te fè enjistis, pandan Mesaje yo te vin jwenn yo ak prèv klè; men yo pa t prè pou kwè. Se konsa Nou rekonpanse pèp kriminèl la.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Apre sa, Nou te fè nou siksesè sou tè a aprè yo, pou Nou wè kijan n'ap aji.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "E lè y'ap resite vèsè Nou yo pou yo, klè, moun ki pa espere rankontre Nou yo di: «Pote yon lòt Kor'an pase sa a, oswa chanje l». Di (Mouhammad): «Li pa pou mwen pou m chanje l nan pwòp tèt mwen. Mwen sèlman swiv sa yo revele ban mwen. Anverite, mwen pè, si mwen ta dezobeyi Senyè mwen, chatiman yon Jou terib».",
+      "notes": "Paralèl ak 6:15 (menm fen vèsè a — imam an te ekri «Senyè mwen an»). Vèsè kle: Pwofèt la pa ka chanje Kor'an an.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Di: «Si Allah te vle, mwen pa t'ap resite l pou nou, e Li pa t'ap fè nou konnen l. Anverite, mwen te rete pami nou tout yon lavi anvan li. Èske nou p ap rezone?»",
+      "notes": "Prèv pwofesi a: karant an lavi Pwofèt la pami yo anvan revelasyon an, san li pa t janm fè powezi ni bay manti.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Konsa, kiyès ki pi enjis pase moun ki envante yon manti sou Allah, oswa ki demanti siy Li yo? Anverite, kriminèl yo p ap reyisi.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "E y'ap adore, apa de Allah, sa ki pa ka ni fè yo mal ni fè yo byen, e yo di: «Sa yo se entèsesè nou bò kote Allah». Di: «Èske n'ap enfòme Allah de yon bagay Li pa konnen nan syèl yo ni sou tè a?» Glwa a Li! Li pi wo pase sa y'ap asosye avè L la.",
+      "notes": "AKIDA — refitasyon entèsesyon zidòl yo; se agiman prensipal kont shirk nan sourat la. Kenbe kesyon an ak tout fòs ironik li.",
+      "confidence": 0.91,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 19,
+      "creole": "E lèzòm pa t anyen sof yon sèl kominote [nan relijyon], epi yo te vin divize. E si se pa t yon pawòl ki te vin anvan ki soti nan Senyè ou, yo t'ap deja jije ant yo sou sa yo t'ap diverje a.",
+      "notes": "«Yon pawòl ki te vin anvan» (kalima sabaqat) = dekrè Allah pou retade jijman an jiska Jou Rezirèksyon an. Menm fòmil ap parèt nan 11:110.",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 20,
+      "creole": "E yo di: «Poukisa yo pa fè desann sou li yon siy (mirak) ki soti nan Senyè li?» Konsa, di: «Envizib la se pou Allah sèlman. Konsa, tann; anverite, mwen avèk nou pami moun k'ap tann yo».",
+      "notes": "Imam an te ekri «mirak» pou siy sa a nan 6:37 — menm chwa isit la, ak «siy» devan pou konsistans korpis la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "creole": "E lè Nou fè lèzòm goute yon mizèrikòd aprè yon malè te touche yo, menm moman an y'ap fè konplo kont vèsè Nou yo. Di: «Allah pi rapid nan fè plan». Anverite, mesaje Nou yo (zanj yo) ap ekri sa n'ap konplote a.",
+      "notes": "ATRIBI DIVIN — «makr» pou Allah: menm tretman ak 8:30 («fè plan», pa «riz»).",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Se Li ki fè nou vwayaje sou tè a ak sou lanmè a, jiskaske, lè nou nan bato yo, e yo pote yo ak yon bon van, e yo rejwi ladan l, yon van tanpèt vin sou yo, e vag yo vin sou yo de tout kote, e yo panse yo ansèkle [pa lanmò] — yo rele Allah, sensè anvè Li nan relijyon an: «Si Ou sove nou de sa a, sètènman n'ap pami moun ki rekonesan yo».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Men lè Li sove yo, menm moman an y'ap fè enjistis sou tè a san dwa. O lèzòm! Enjistis nou an se sèlman kont pwòp tèt nou; [se] jwisans lavi monden an. Apre sa, se vè Nou retou nou ye, e N'ap enfòme nou sou sa nou te konn fè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Egzanp lavi monden an se tankou yon lapli Nou fè desann soti nan syèl la, e plant tè a melanje avè l — sa lèzòm ak bèt yo manje — jiskaske, lè tè a pran bèl rad li e li vin bèl, e moun li yo panse yo gen pouvwa sou li, lòd Nou an vin sou li lannwit oswa lajounen, e Nou fè l tounen yon rekòt koupe, kòmsi li pa t janm fleri yè. Se konsa Nou detaye siy yo pou yon pèp ki reflechi.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "creole": "E Allah rele [lèzòm] vè Kay Lapè a (Paradi), e Li gide nenpòt moun Li vle vè yon chemen dwat.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Pou moun ki fè byen yo, gen pi bon [rekonpans] la, ak plis toujou. Ni fènwa ni imilyasyon p ap kouvri figi yo. Se yo menm ki konpayon Paradi a; y'ap rete ladan l pou toutan.",
+      "notes": "AKIDA — «plis toujou» (ziyada) = wè Figi Allah nan Paradi, dapre hadith Mouslim. Pa mete sa nan tèks la; se pou nòt imam an.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Men moun ki te akeri move zak yo — rekonpans yon move zak se ekivalan li, e imilyasyon ap kouvri yo. Yo p ap gen okenn pwotektè kont Allah. Se kòmsi figi yo te kouvri ak moso lannwit nwa. Se yo menm ki konpayon Dife a; y'ap rete ladan l pou toutan.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "creole": "E [sonje] Jou N'ap rasanble yo tout; apre sa, N'ap di ak moun ki te asosye lòt bagay ak Allah yo: «[Rete] nan plas nou, nou menm ak asosye nou yo». Apre sa, N'ap separe yo, e asosye yo a ap di: «Se pa nou menm nou t'ap adore.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "creole": "E Allah sifi kòm temwen ant nou menm ak nou, ke nou pa t menm okouran adorasyon nou an».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "creole": "La, chak nanm ap goute [rezilta] sa li te fè anvan; e y'ap retounen vè Allah, vrè Mèt yo a; e sa yo te konn envante a ap disparèt lwen yo.",
+      "notes": "«Mawlahoum al-haqq» = vrè Mèt yo. «Mèt» pa drift isit la (menm jan ak 3:26) — se Mawla, pa Rabb.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Di: «Kiyès ki ba nou pwovizyon soti nan syèl la ak tè a? Oswa kiyès ki gen pouvwa sou tande ak wè? E kiyès ki fè vivan an soti nan mò a, e ki fè mò a soti nan vivan an? E kiyès k'ap dirije tout zafè?» Y'ap di: «Allah». Konsa, di: «Èske nou p ap gen lakrentif pou Li?»",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "creole": "Sa se Allah, vrè Senyè nou an. E sa ki gen apre verite a, sof egareman? Konsa, kijan nou detounen konsa?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "creole": "Se konsa pawòl Senyè ou a te reyalize kont moun ki dezobeyi yo: ke yo p ap kwè.",
+      "notes": "QADAR — «pawòl Senyè ou a te reyalize» — fòmil la dwe rete egzat (menm ak 10:96).",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 34,
+      "creole": "Di: «Èske gen pami asosye nou yo youn ki kòmanse kreyasyon an, epi ki repete l?» Di: «Se Allah ki kòmanse kreyasyon an, epi ki repete l. Konsa, kijan nou egare konsa?»",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "creole": "Di: «Èske gen pami asosye nou yo youn ki gide vè verite a?» Di: «Se Allah ki gide vè verite a. Konsa, èske sila ki gide vè verite a pi merite pou yo swiv li, oswa sila ki pa jwenn chemen sof si yo gide l? Kisa nou genyen? Kijan n'ap jije konsa?»",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "creole": "E pifò nan yo pa swiv anyen sof sipozisyon. Anverite, sipozisyon pa sèvi anyen kont verite a. Anverite, Allah konnen sa y'ap fè.",
+      "notes": "«sipozisyon (konjekti)» — imam an te ekri konsa nan 6:116. Isit la san glòs paske mo a repete.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "creole": "E Kor'an sa a pa t ka envante pa yon lòt ke Allah; men [li se] yon konfimasyon sa ki te anvan l, ak yon eksplikasyon detaye Liv la, san okenn dout ladan l, ki soti nan Senyè lemonn yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 38,
+      "creole": "Oswa èske yo di: «Li (Mouhammad) envante l»? Di: «Ebyen, pote yon sourat ki menm jan avè l, e rele nenpòt moun nou kapab apa de Allah, si nou se moun ki di verite».",
+      "notes": "Defi a (tahaddi) — menm fòmil ak 2:23. 11:13 ap mande dis sourat.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "creole": "Okontrè, yo demanti sa yo pa t ka anbrase ak konesans yo, e ke entèpretasyon li poko rive jwenn yo. Se konsa moun anvan yo te demanti. Konsa, gade kijan fen moun k'ap fè enjistis yo te ye.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 40,
+      "creole": "E gen pami yo moun ki kwè nan li, e gen pami yo moun ki pa kwè nan li. E Senyè ou konnen pi byen moun k'ap simen koripsyon yo.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

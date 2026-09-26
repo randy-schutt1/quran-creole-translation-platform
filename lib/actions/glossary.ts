@@ -9,6 +9,11 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { hasRole } from "@/lib/auth/roles";
+
+// Glossary terms are part of translation governance — comment-only
+// volunteers are excluded from creating/editing them.
+const GLOSSARY_FORBIDDEN = "Forbidden: editing the glossary isn't available for your role.";
 
 export type GlossaryCategoryKey =
   | "core_beliefs"
@@ -49,6 +54,9 @@ function validate(input: GlossaryTermInput): string | null {
 }
 
 export async function addGlossaryTerm(input: GlossaryTermInput): Promise<GlossaryActionResult> {
+  if (!(await hasRole("admin", "reviewer", "translator"))) {
+    return { ok: false, message: GLOSSARY_FORBIDDEN };
+  }
   const err = validate(input);
   if (err) return { ok: false, message: err };
 
@@ -103,6 +111,9 @@ export async function updateGlossaryTerm(
   id: string,
   input: GlossaryTermInput,
 ): Promise<GlossaryActionResult> {
+  if (!(await hasRole("admin", "reviewer", "translator"))) {
+    return { ok: false, message: GLOSSARY_FORBIDDEN };
+  }
   const err = validate(input);
   if (err) return { ok: false, message: err };
   if (!id) return { ok: false, message: "Term id is required." };

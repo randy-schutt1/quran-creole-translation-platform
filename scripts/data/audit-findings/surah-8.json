@@ -1,0 +1,8 @@
+{
+  "author": "Odit otomatik (al-Anfal)",
+  "findings": [
+    { "ayah": 35, "kind": "kontni", "text": "Fen vèsè a li «…pou sa nou te konn refize keeps .» — «keeps» se yon mo angle ki antre pa aksidan (sanble se korektè otomatik la ki chanje «kwè»). Vèsyon anvan an te di «…pou sa nou te konn refize kwè.» Pwopozisyon: «Konsa, goute chatiman an pou sa nou te konn refize kwè.» (san espas anvan pwen an)." },
+    { "ayah": 36, "kind": "kontni", "text": "«…yon regrè pou yo; paske, y'ap venk yo.» — «paske» (because) chanje sans lan. Arab la di «thumma yughlabūn» = «APRE SA, y'ap venk yo» (FR: «Puis, ils seront vaincus»). Se yon etap ki vini apre, pa yon rezon. Pwopozisyon: «Poutan aprè yo fini depanse, sa ap vin tounen yon regrè pou yo; apre sa, y'ap venk yo.» (retire «apre sa» ki double a tou)." },
+    { "ayah": 62, "kind": "ponktiyasyon", "text": "«…ak sekou Li ak avèk kwayan yo,» — «ak avèk» double. Pwopozisyon: «Se Li ki te ranfòse ou ak sekou Li, ak kwayan yo,»" }
+  ]
+}

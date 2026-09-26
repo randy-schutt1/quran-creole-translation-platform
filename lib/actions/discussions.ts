@@ -8,6 +8,7 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { hasRole } from "@/lib/auth/roles";
 
 export type DiscussionTypeKey =
   | "translation_review"
@@ -41,6 +42,12 @@ export interface DiscussionActionResult {
 export async function createDiscussion(
   input: CreateDiscussionInput,
 ): Promise<DiscussionActionResult> {
+  // Comment surface: reviewers, translators, admins AND comment-only
+  // volunteers may add a discussion note. (Every authenticated gate role has
+  // at least "commenter".)
+  if (!(await hasRole("admin", "reviewer", "translator", "commenter"))) {
+    return { ok: false, message: "Forbidden: sign in to add a discussion note." };
+  }
   if (!input.title?.trim()) return { ok: false, message: "Title is required." };
 
   if (!SUPABASE_ENABLED) {

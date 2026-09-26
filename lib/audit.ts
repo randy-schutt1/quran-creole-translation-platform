@@ -10,6 +10,7 @@ import "server-only";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { getActorLabel } from "@/lib/auth/actor";
+import { IS_DEMO } from "@/lib/demo/mode";
 
 export interface AuditEvent {
   actorId: string | null;
@@ -24,6 +25,11 @@ export interface AuditEvent {
 }
 
 export async function recordAudit(evt: AuditEvent): Promise<void> {
+  // An audit row is a side effect of the action that triggered it. In demo
+  // mode that action has already been refused, so drop this quietly rather
+  // than raising a second, more confusing error on the way out.
+  if (IS_DEMO) return;
+
   // Try to attach the per-session actor label so the audit log shows
   // *who* did each action even though we have no per-user Supabase auth.
   let actorLabel: string | null = null;

@@ -1,0 +1,331 @@
+{
+  "surah_number": 14,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Alif, Lam, Ra. [Sa a se] yon Liv Nou revele ba ou (Mouhammad), pou ou ka fè lèzòm soti nan fènwa yo pou al nan limyè a, ak pèmisyon Senyè yo — vè chemen Sila ki Pwisan an, ki Merite Lwanj lan —",
+      "notes": "Lèt yo ki kòmanse sourat la (huruf muqatta'at) — menm tretman ak 10:1, 12:1. «Soti nan fènwa yo pou al nan limyè a» = fòm 5:16 (imam an).",
+      "confidence": 0.92,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Allah, ki gen tou sa ki nan syèl yo ak tou sa ki sou tè a. E malè pou moun ki pa kwè yo, pou yon chatiman sevè —",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "moun ki prefere lavi monden an pase lavi aprè a, e ki bloke [lèzòm] soti nan chemen Allah, e k'ap chache fè l parèt kwochi. Moun sa yo nan yon egareman ki lwen.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "E Nou pa voye okenn Mesaje sof nan lang pèp li a, pou l ka fè [mesaj la] klè pou yo. E Allah egare nenpòt moun Li vle, e Li gide nenpòt moun Li vle. E se Li ki Pwisan, ki Saj.",
+      "notes": "QADAR — fòmil «egare/gide nenpòt moun Li vle» = 6:39. Vèsè kle pou tradiksyon menm: Mesaje yo pale lang pèp yo.",
+      "confidence": 0.91,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "creole": "E anverite, Nou te voye Moyiz ak siy Nou yo, [Nou di]: «Fè pèp ou a soti nan fènwa yo pou al nan limyè a, e fè yo sonje jou Allah yo». Anverite, nan sa gen siy pou tout moun ki pasyan, ki rekonesan.",
+      "notes": "«Jou Allah yo» (ayyam Allah) = byenfè Li yo ak chatiman Li yo nan istwa. Kenbe literal.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "E [sonje] lè Moyiz te di ak pèp li a: «Sonje favè Allah sou nou, lè Li te sove nou anba moun Farawon yo, ki t'ap fè nou sibi pi move soufrans lan: yo t'ap koupe kou pitit gason nou yo, e yo t'ap kite fi nou yo vivan. E nan sa te gen yon gwo eprèv ki soti nan Senyè nou.",
+      "notes": "Menm fòmil ak 2:49 (apwouve: «ki tap fè nou sibi pi move soufrans lan…»).",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "E [sonje] lè Senyè nou te deklare: ‹Si nou rekonesan, sètènman M'ap ogmante nou [nan favè]; men si nou engra, anverite, chatiman Mwen an sevè›».",
+      "notes": "Vèsè kle sou rekonesans (choukr). Gilmè andedan ‹ › paske se sitasyon andedan pawòl Moyiz.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "E Moyiz di: «Si nou pa kwè, nou menm ak tout moun ki sou tè a nèt — anverite, Allah pa bezwen anyen (al-Ghani), e Li Merite Lwanj».",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Èske nouvèl moun ki te anvan nou yo pa rive jwenn nou — pèp Noe, Aad, Tamoud, ak moun ki te vin aprè yo? Pèsonn pa konnen yo [kantite yo] sof Allah. Mesaje yo te vin jwenn yo ak prèv klè, men yo te mete men yo nan bouch yo, e yo di: «Anverite, nou pa kwè nan sa yo voye nou avè l la, e anverite, nou nan yon dout ki twouble nou sou sa n'ap rele nou vè li a».",
+      "notes": "«Yo te mete men yo nan bouch yo» — plizyè entèpretasyon (kòlè, moke, fè silans). Kenbe imaj la literal.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Mesaje yo di: «Èske gen dout sou Allah, Kreyatè syèl yo ak tè a? L'ap rele nou pou L ka padonnen nou peche nou yo, e pou L ba nou delè jiska yon tèm fikse». Yo di: «Nou se sèlman moun menm jan ak nou, ki vle detounen nou de sa zansèt nou yo t'ap adore. Konsa, pote ban nou yon prèv klè».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Mesaje yo di yo: «Nou se sèlman moun menm jan ak nou, men Allah fè favè a nenpòt moun Li vle pami sèvitè Li yo. E li pa t pou nou pou nou pote nou yon prèv, sof ak pèmisyon Allah. E se nan Allah pou kwayan yo mete konfyans yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "E poukisa nou pa ta mete konfyans nou nan Allah, pandan Li gide nou nan chemen nou yo? E sètènman n'ap pran pasyans anba tout mal n'ap fè nou. E se sou Allah pou moun ki mete konfyans yo mete l».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "E moun ki pa t kwè yo di ak Mesaje yo: «Sètènman n'ap mete nou deyò nan peyi nou, oswa nou dwe retounen nan relijyon nou». Konsa, Senyè yo te revele ba yo: «Sètènman N'ap detwi moun k'ap fè enjistis yo,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "e sètènman N'ap fè nou rete nan peyi a aprè yo. Sa se pou moun ki pè kanpe devan Mwen, e ki pè menas Mwen».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "E yo te mande [Allah] viktwa; e tout tiran tèt di te desi.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Devan l gen Lanfè (Jahannam), e y'ap ba li bwè yon dlo pouri.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "L'ap vale l ti gòje pa ti gòje, men li p ap ka fè l pase. E lanmò ap vin sou li de tout kote, men li p ap mouri. E devan l gen yon chatiman ki lou.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Egzanp moun ki pa kwè nan Senyè yo: zèv yo tankou sann van an soufle ak fòs nan yon jou tanpèt; yo p ap kapab [kenbe] anyen nan sa yo te akeri. Sa se egareman ki lwen an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Èske ou pa wè ke Allah kreye syèl yo ak tè a ak verite? Si Li vle, Li ka fè nou disparèt, e fè vini yon kreyasyon nouvo.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "E sa pa difisil pou Allah.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "creole": "E y'ap parèt devan Allah tout ansanm; e moun ki fèb yo ap di ak moun ki te fè ògèy yo: «Anverite, nou te swiv nou; konsa, èske nou ka fè nou anyen kont chatiman Allah?» Y'ap di: «Si Allah te gide nou, nou t'ap gide nou. Se menm bagay pou nou, kit nou plenyen kit nou pran pasyans: pa gen okenn kote pou nou chape».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "E dyab la (shaytan) ap di, lè zafè a fin regle: «Anverite, Allah te fè nou yon pwomès verite. E mwen menm, mwen te fè nou yon pwomès, men mwen te trayi nou. E mwen pa t gen okenn otorite sou nou, sof ke mwen te rele nou, e nou te reponn mwen. Konsa, pa blame m; men blame pwòp tèt nou. Mwen pa ka sekouri nou, e nou pa ka sekouri m. Anverite, mwen rejte sa nou te fè anvan an, lè nou te asosye m [ak Allah]. Anverite, pou moun k'ap fè enjistis yo gen yon chatiman douloure».",
+      "notes": "AKIDA — diskou dyab la nan Lanfè: li pa t gen okenn otorite sof envitasyon. Vèsè kle sou responsablite lòm. Kenbe l antye.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 23,
+      "creole": "E y'ap fè moun ki te kwè yo e ki te fè bòn zèv yo antre nan Jaden (Paradi) kote rivyè ap koule anba yo, kote y'ap rete pou toutan, ak pèmisyon Senyè yo; e salitasyon yo ladan l se: «Lapè!»",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Èske ou pa wè kijan Allah bay yon egzanp: yon bon pawòl tankou yon bon pyebwa, ki gen rasin li fèm, e branch li yo nan syèl la?",
+      "notes": "«Bon pawòl la» = «La ilaha illa Allah», dapre tafsir. Pa nan tèks; nòt pou imam an.",
+      "confidence": 0.92,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Li bay fwi li tout tan, ak pèmisyon Senyè li. E Allah bay egzanp pou lèzòm, pou yo ka sonje.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "E egzanp yon move pawòl se tankou yon move pyebwa, yo rache l sou tè a; li pa gen okenn estabilite.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Allah kenbe fèm moun ki kwè yo, ak pawòl ki fèm nan, nan lavi monden an ak nan lavi aprè a. E Allah egare moun k'ap fè enjistis yo. E Allah fè sa Li vle.",
+      "notes": "AKIDA — «pawòl ki fèm nan» nan lavi aprè a = repons nan tonm nan (kesyon de zanj yo), dapre hadith Boukhari/Mouslim. Vèsè kle pou chatiman/benediksyon tonm nan. Nòt pou imam an; pa nan tèks.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 28,
+      "creole": "Èske ou pa wè moun ki chanje favè Allah pou enkredilite, e ki fè pèp yo desann nan kay pèdisyon an?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "creole": "[Se] Lanfè (Jahannam), y'ap boule ladan l; e ala move kote pou rete!",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "creole": "E yo bay Allah egal, pou yo egare [lèzòm] de chemen Li. Di: «Jwi; anverite, destinasyon nou se Dife a».",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Di ak sèvitè Mwen yo ki kwè, pou yo fè priyè a (As-Salat), e pou yo depanse nan sa Nou ba yo kòm pwovizyon, an sekrè ak an piblik, anvan yon Jou rive kote p ap gen ni machandaj, ni zanmitay.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "creole": "Se Allah ki kreye syèl yo ak tè a, e ki fè desann lapli soti nan syèl la, e ki fè soti avè l fwi kòm pwovizyon pou nou; e Li soumèt pou nou bato yo, pou yo navige sou lanmè a pa lòd Li; e Li soumèt pou nou rivyè yo.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "creole": "E Li soumèt pou nou solèy la ak lalin lan, k'ap kouri san rete; e Li soumèt pou nou lannwit lan ak lajounen an.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 34,
+      "creole": "E Li ba nou nan tou sa nou te mande L. E si nou ta konte favè Allah yo, nou pa t'ap ka kalkile yo. Anverite, lòm se yon gwo enjis, yon gwo engra.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "creole": "E [sonje] lè Abraham te di: «Senyè mwen! Fè vil sa a (Lamèk) an sekirite, e kenbe mwen ak pitit gason m yo lwen adorasyon zidòl.",
+      "notes": "Doua Abraham (14:35–41) — sourat la pran non li nan li. «Lamèk» = 2:144.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "creole": "Senyè mwen! Anverite, yo (zidòl yo) egare anpil moun. Konsa, nenpòt moun ki swiv mwen — li fè pati mwen; e nenpòt moun ki dezobeyi m — anverite, Ou Padonè, Plen Mizèrikòd.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "creole": "Senyè nou! Anverite, mwen etabli yon pati nan desandan mwen yo nan yon vale san kilti, toupre Kay Sakre Ou a — Senyè nou — pou yo ka fè priyè a (As-Salat). Konsa, fè kè kèk moun panche vè yo, e ba yo fwi kòm pwovizyon, pou yo ka rekonesan.",
+      "notes": "Ismayèl ak Hajar nan Lamèk. «Kay Sakre a» = 5:2, 5:97.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 38,
+      "creole": "Senyè nou! Anverite, Ou konnen sa nou kache ak sa nou fè parèt; e anyen pa kache pou Allah, ni sou tè a, ni nan syèl la.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "creole": "Lwanj pou Allah, ki ban mwen, nan vyeyès mwen, Ismayèl ak Izarak. Anverite, Senyè mwen Tande priyè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 40,
+      "creole": "Senyè mwen! Fè m yon moun ki fè priyè a (As-Salat), e [tou] nan desandan mwen yo. Senyè nou! E aksepte priyè mwen.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 41,
+      "creole": "Senyè nou! Padonnen mwen, ak paran mwen yo, ak kwayan yo, Jou kont lan ap etabli».",
+      "notes": "«Paran mwen yo» — Abraham te mande padon pou papa l anvan li te konnen l se ènmi Allah (9:114). Nòt pou imam an.",
+      "confidence": 0.91,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 42,
+      "creole": "E pa janm panse ke Allah neglije sa moun k'ap fè enjistis yo ap fè. Li sèlman ba yo delè jiska yon Jou kote je yo ap rete fikse [ak laperèz].",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 43,
+      "creole": "Y'ap kouri, tèt yo leve, je yo pa ka bat, e kè yo vid.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 44,
+      "creole": "E avèti lèzòm (Mouhammad) sou yon Jou kote chatiman an ap vin sou yo, e moun ki te fè enjistis yo ap di: «Senyè nou! Ban nou yon ti delè; n'ap reponn apèl Ou, e n'ap swiv Mesaje yo». [Y'ap di yo]: «Èske nou pa t sèmante anvan sa ke nou p ap janm disparèt?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "creole": "E nou te rete nan kay moun ki te fè tèt yo enjistis yo, e li te vin klè pou nou kijan Nou te aji ak yo. E Nou te ba nou [anpil] egzanp».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 46,
+      "creole": "E yo te fè plan yo, men plan yo a [ekri] bò kote Allah, menm si plan yo a te ase pou fè mòn yo disparèt.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 47,
+      "creole": "Konsa, pa janm panse ke Allah ap manke pwomès Li bay Mesaje Li yo. Anverite, Allah Pwisan, e Li se Mèt Vanjans lan.",
+      "notes": "«Dhou intiqam» (Mèt Vanjans) — non Allah; fòm pou konfime.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 48,
+      "creole": "[Se] Jou y'ap ranplase tè a ak yon lòt tè, ak syèl yo [tou]; e y'ap parèt devan Allah, Sèl la, Sila ki Domine tout bagay la.",
+      "notes": "AKIDA — chanjman tè a ak syèl yo Jou Rezirèksyon an. Kenbe literal.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 49,
+      "creole": "E w'ap wè kriminèl yo Jou sa a mare ansanm ak chenn,",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 50,
+      "creole": "rad yo se goudwon, e Dife a ap kouvri figi yo —",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 51,
+      "creole": "pou Allah ka rekonpanse chak nanm pou sa li te akeri. Anverite, Allah rapid nan fè kont.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 52,
+      "creole": "Sa a (Kor'an an) se yon mesaj pou lèzòm, pou yo ka avèti avè l, e pou yo ka konnen ke Li se yon sèl Dye, e pou moun ki gen bon konprann yo ka sonje.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    }
+  ]
+}

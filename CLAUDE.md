@@ -22,9 +22,19 @@ auditable, append-only history matter more than raw speed. Treat every translati
 - **Shared-password gate** (`middleware.ts` + `lib/auth/gate.ts`), not per-user Supabase auth. Because the
   gate doesn't authenticate to Supabase, the data layer reads via the **service-role client** — so
   `SUPABASE_ENABLED` requires the service-role key, not just the anon key (see `lib/supabase/config.ts`).
+- **Three gate passwords → three cookie roles** (`rolePasswordMatches` in `lib/auth/gate.ts`):
+  `ADMIN_PASSWORD`→`"a"`, `APP_PASSWORD`→`"u"` (reviewer/translator), `VOLUNTEER_PASSWORD`→`"c"`
+  (comment-only volunteer). `VOLUNTEER_PASSWORD` is only honored when distinct from the other two.
+  `getSharedGateSession` maps `"c"`→`["commenter"]`.
+- **`commenter` role = read + add discussion notes, nothing else.** Because the shared gate uses the
+  service-role client (RLS is bypassed), the security boundary is the **app-layer `requireRole`/`hasRole`
+  guard on every mutation action**, NOT RLS. When adding any new write action/route, gate it with
+  `hasRole(...)` excluding `"commenter"` (translation writes, AI, glossary, book, calendar, exports all do).
+  Only `createDiscussion` includes `"commenter"`. The sidebar/header slim down for `"c"` via `getGateRole()`.
 - **Mock mode:** when Supabase env is absent, `lib/db/*` returns mock data and server actions no-op the DB
-  write but still call `recordAudit()`, so flows are exercisable offline. Mock session has all roles.
-- Roles: `admin`, `reviewer`, `translator` (`lib/auth/roles.ts`), mirrored by RLS `auth_has_role()`.
+  write but still call `recordAudit()`, so flows are exercisable offline. Mock session has all roles
+  (`hasRole` returns `true` in mock mode, so guards don't block offline).
+- Roles: `admin`, `reviewer`, `translator`, `commenter` (`lib/auth/roles.ts`), mirrored by RLS `auth_has_role()`.
 
 ## Data model (the part that bites)
 
@@ -81,6 +91,34 @@ If a write updates one but not the other, the two views **disagree**: a verse th
 - Reference PDFs (`Clear Quran.pdf`, French/standard Qur'an PDFs) are large and committed; don't add more.
 - Secrets live in `.env.local` (gitignored). `.env.example` is the template.
 - Keep a running work log in `log.md`.
+
+## Auditing a surah (run this before a surah is considered "done")
+
+- `node scripts/audit-surah.mjs --surah N` — four-layer audit: structural integrity, mechanical
+  conventions (D1/D2/typography), terminology vs the locked lexicon, completeness (quote spans,
+  brackets, unnoted aqida verses, length-vs-Saheeh candidates). **Dry-run by default.**
+  `--commit` applies ONLY the unambiguous mechanical class, as new append-only versions promoted
+  through the RPC. `--status any` also lints `ai_drafted` segments. `--json <file>` for structured output.
+- `node scripts/post-audit-annotations.mjs --surah N --file scripts/data/audit-findings/surah-N.json --commit`
+  — publishes non-mechanical findings as open annotations on `/read/surah/N` so the sheikh rules on
+  them in context. The JSON is `{ author, findings: [{ ayah, kind, text }] }` with `kind` ∈
+  `kontni | non | ponktiyasyon` and Creole `text`. No flags = the original Surah 3 set. `--remove`
+  withdraws that surah's audit annotations only.
+- ⚠️ **The mechanical layer cannot catch a wrong verse.** Surah 3:17 was well-formed, correctly
+  spelled, conventionally perfect — and was a duplicate of 3:16 with the real content missing.
+  Only reading each ayah against the stored EN/FR references finds that class of defect. Do the
+  meaning pass; don't let a green lint stand in for it.
+- ⚠️ **Every approved surah needs the verse-by-verse meaning pass, not just the lint.** Until
+  2026-09-25 it had only been done for 8–10; the corpus pass that day found ~200 meaning defects in 1–7
+  and 11 (two more duplicated verses, 2:175 and 3:17; reversed referents; dropped clauses). Run it on
+  every surah the sheikh finishes.
+- Accepted notes and corpus-wide consistency changes are applied with
+  `node scripts/apply-text-edits.mjs --file scripts/data/consistency/<batch>.json` (dry-run default,
+  `--commit`, `--only 2:49,3:17`). Edits are exact find→replace data, reviewed before commit; each verse
+  becomes one new append-only version through the RPC. Set `maxSurah` below the surah the sheikh is in.
+- ⚠️ **JavaScript `\b` is ASCII-only.** In Creole text an accented letter creates a false word
+  boundary (`/\b[nlkmtyws] ap\b/` matches inside `lòt ap`). Any new text rule must use the
+  Unicode lookarounds (`LB`/`RB`/`uword`) in `audit-surah.mjs`, never bare `\b`.
 
 ## Sanity / integrity checks
 

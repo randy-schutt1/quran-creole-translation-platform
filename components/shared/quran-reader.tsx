@@ -10,6 +10,8 @@ import {
   ReferenceToggles,
   useReference,
 } from "@/components/shared/reference-provider";
+import { AnnotatableAyah } from "@/components/shared/annotatable-ayah";
+import type { AyahAnnotation } from "@/lib/db/annotations";
 
 export type ReaderMode = "both" | "arabic" | "creole";
 
@@ -52,6 +54,9 @@ export function QuranReader({
   bismillahCreole,
   showGroupHeaders = false,
   initialMode = "both",
+  annotationsEnabled = false,
+  annotationsByAyah,
+  canModerate = false,
 }: {
   groups: ReaderGroupView[];
   bismillahArabic: string;
@@ -59,6 +64,12 @@ export function QuranReader({
   /** Show a surah header card before each group (used by the juz / continuous readers). */
   showGroupHeaders?: boolean;
   initialMode?: ReaderMode;
+  /** When true, each ayah becomes a comment/highlight surface instead of a link to the workbench. */
+  annotationsEnabled?: boolean;
+  /** Annotations keyed by `"<surah>:<ayah>"`. */
+  annotationsByAyah?: Record<string, AyahAnnotation[]>;
+  /** Reviewer/admin: can resolve/delete comments and jump to the workbench. */
+  canModerate?: boolean;
 }) {
   const t = useT();
   const { shown } = useReference();
@@ -146,7 +157,28 @@ export function QuranReader({
 
           {/* Ayahs */}
           <div className="overflow-hidden rounded-xl border border-line/70 bg-white">
-            {g.ayahs.map((a, i) => {
+            {annotationsEnabled
+              ? g.ayahs.map((a, i) => (
+                  <div key={a.ayahNumber} className={cn(i > 0 && "border-t border-line/60")}>
+                    <AnnotatableAyah
+                      surahNumber={a.surahNumber}
+                      ayahNumber={a.ayahNumber}
+                      arabic={a.arabic}
+                      creole={a.creole}
+                      showArabic={showArabic}
+                      showCreole={showCreole}
+                      size={size}
+                      status={a.status}
+                      english={a.english}
+                      french={a.french}
+                      showEnglish={Boolean(shown.en)}
+                      showFrench={Boolean(shown.fr)}
+                      annotations={annotationsByAyah?.[`${a.surahNumber}:${a.ayahNumber}`] ?? []}
+                      canModerate={canModerate}
+                    />
+                  </div>
+                ))
+              : g.ayahs.map((a, i) => {
               const pending = !a.creole || !a.creole.trim();
               return (
                 <Link

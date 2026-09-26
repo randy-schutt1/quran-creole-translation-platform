@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { recordAudit } from "@/lib/audit";
+import { hasRole } from "@/lib/auth/roles";
 import { saveBookConfig } from "@/lib/book/config";
 import { normalizeBookConfig, type BookConfig } from "@/lib/book/types";
 
@@ -11,6 +12,9 @@ export interface SaveBookResult {
 }
 
 export async function saveBookConfigAction(config: BookConfig): Promise<SaveBookResult> {
+  if (!(await hasRole("admin", "reviewer"))) {
+    return { ok: false, message: "Forbidden: editing the book config isn't available for your role." };
+  }
   const normalized = normalizeBookConfig(config);
   const result = await saveBookConfig(normalized);
 

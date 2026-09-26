@@ -8,6 +8,9 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { hasRole } from "@/lib/auth/roles";
+
+const CALENDAR_FORBIDDEN = "Forbidden: managing the calendar isn't available for your role.";
 
 export type CalendarEventTypeKey =
   | "review_session"
@@ -50,6 +53,9 @@ export interface CalendarResult {
 export async function createCalendarEvent(
   input: CreateCalendarEventInput,
 ): Promise<CalendarResult> {
+  if (!(await hasRole("admin", "reviewer"))) {
+    return { ok: false, message: CALENDAR_FORBIDDEN };
+  }
   if (!input.title?.trim()) return { ok: false, message: "Title is required." };
   if (!input.startTime) return { ok: false, message: "Start time is required." };
 
@@ -103,6 +109,9 @@ export async function createCalendarEvent(
 export async function createMilestone(
   input: CreateMilestoneInput,
 ): Promise<CalendarResult> {
+  if (!(await hasRole("admin", "reviewer"))) {
+    return { ok: false, message: CALENDAR_FORBIDDEN };
+  }
   if (!input.title?.trim()) return { ok: false, message: "Title is required." };
 
   if (!SUPABASE_ENABLED) {

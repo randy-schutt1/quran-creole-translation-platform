@@ -50,7 +50,10 @@ never `current`, never `approved`. The imam refines and approves.
 | Qur'an | **Kor'an an** | |
 | Scripture / Torah | **Liv la** / **Lekriti a** | |
 | Resurrection | **Jou Rezirèksyon an** | |
-| Satan(s) | **dyab yo (shaytan yo)** | |
+| Satan(s) | **dyab la (shaytan)** / **dyab yo (shaytan yo)** | never `Satan (Chaytan)` (normalized out of 1–11 on 2026-09-25) |
+| The Prophet | **Mouhammad** | never Muhammad / Mohammad (2026-09-25) |
+| Divine Names (one word each) | **Padonè** (al-Ghafūr) · **Plen Mizèrikòd** (ar-Raḥīm) · **Saj** (al-Ḥakīm) · **Pwisan** (al-ʿAzīz) · **Konnen** (al-ʿAlīm) · **Tande** (as-Samīʿ) · **byen Enfòme** (al-Khabīr) · **Aksepte repantans** (at-Tawwāb) · **Pasyan** (al-Ḥalīm) · **sevè nan chatiman** · **rapid nan fè kont** · **Diy pou lwanj** (al-Ḥamīd) | locked 2026-09-25 across 1–11; connectors (Li / e / toujou for *kāna*) follow the Arabic. NOT Padonnen, Ki Gen Mizèrikòd, Pisan, Li Gen Sajès, byen okouran |
+| Quotation close | **».** (period outside); `?»` / `!»` take no extra period; nested **‹ ›** | 391:67 in the corpus before the 2026-09-25 pass |
 | angels Jibril/Mikal | **Jibril (Gabriel)**, **Mikal** | |
 | hanif | **dwat (hanif)** | + note: "vire nèt soti nan fo dye pou monoteyis pi" |
 

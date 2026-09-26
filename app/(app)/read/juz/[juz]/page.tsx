@@ -8,6 +8,8 @@ import { getBismillahTranslation, surahHasBismillahHeader, BISMILLAH_ARABIC } fr
 import { QuranReader, type ReaderGroupView } from "@/components/shared/quran-reader";
 import type { Status } from "@/components/shared/status-badge";
 import { getT } from "@/lib/i18n/server";
+import { getAnnotationsForSurahs, type AyahAnnotation } from "@/lib/db/annotations";
+import { hasRole } from "@/lib/auth/roles";
 
 export const dynamic = "force-dynamic";
 
@@ -16,11 +18,17 @@ export default async function JuzReaderPage({ params }: { params: Promise<{ juz:
   const juz = Number(juzParam);
   if (!Number.isInteger(juz) || juz < 1 || juz > 30) notFound();
 
-  const [groups, bismillahCreole, t] = await Promise.all([
+  const [groups, bismillahCreole, t, canModerate] = await Promise.all([
     getJuzReader(juz),
     getBismillahTranslation(),
     getT(),
+    hasRole("admin", "reviewer"),
   ]);
+
+  // Annotations for every surah that appears in this juz (one query).
+  const annotationMap = await getAnnotationsForSurahs(groups.map((g) => g.surahNumber));
+  const annotationsByAyah: Record<string, AyahAnnotation[]> = {};
+  for (const [key, list] of annotationMap) annotationsByAyah[key] = list;
 
   // A juz can begin mid-surah; only show a bismillah for a surah when this juz
   // contains that surah's ayah 1.
@@ -65,6 +73,9 @@ export default async function JuzReaderPage({ params }: { params: Promise<{ juz:
           bismillahArabic={BISMILLAH_ARABIC}
           bismillahCreole={bismillahCreole}
           showGroupHeaders
+          annotationsEnabled
+          annotationsByAyah={annotationsByAyah}
+          canModerate={canModerate}
         />
       ) : (
         <p className="rounded-xl border border-line bg-white p-6 text-center text-muted">

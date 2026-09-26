@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BookOpen, ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 import { PageHeader } from "@/components/shared/page-header";
-import { SectionCard } from "@/components/shared/section-card";
+import { CollapsibleSection } from "@/components/shared/collapsible-section";
 import { Button } from "@/components/ui/button";
 import { getReaderSurahIndex, JUZ_NAMES, type ReaderSurahIndexEntry } from "@/lib/db/reader";
 import { getT } from "@/lib/i18n/server";
@@ -67,8 +67,9 @@ export default async function ReaderIndexPage() {
         </div>
       </div>
 
-      {/* By Juz */}
-      <SectionCard title={t("reader.byJuz")} subtitle={t("reader.byJuzSub")}>
+      {/* By Juz — collapsed by default; juz start mid-surah, which confuses
+          readers who expect ayah 1. */}
+      <CollapsibleSection title={t("reader.byJuz")} subtitle={t("reader.byJuzSub")} defaultOpen={false}>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {juzList.map((j) => (
             <Link
@@ -96,10 +97,10 @@ export default async function ReaderIndexPage() {
             </Link>
           ))}
         </div>
-      </SectionCard>
+      </CollapsibleSection>
 
-      {/* By Surah */}
-      <SectionCard title={t("reader.bySurah")} subtitle={t("reader.bySurahSub")}>
+      {/* By Surah — the reliable path: each surah starts at ayah 1. */}
+      <CollapsibleSection title={t("reader.bySurah")} subtitle={t("reader.bySurahSub")} defaultOpen>
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {surahs.map((s) => {
             const tone = translationTone(s, t);
@@ -130,7 +131,7 @@ export default async function ReaderIndexPage() {
             );
           })}
         </div>
-      </SectionCard>
+      </CollapsibleSection>
     </div>
   );
 }

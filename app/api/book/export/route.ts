@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { recordAudit } from "@/lib/audit";
 import { checkRateLimit, rateLimitKey } from "@/lib/rate-limit";
+import { hasRole } from "@/lib/auth/roles";
 import { getBookConfig } from "@/lib/book/config";
 import { getBookContent } from "@/lib/book/content";
 import { compileBook } from "@/lib/book/types";
@@ -16,6 +17,13 @@ const MIME = {
 } as const;
 
 export async function GET(req: NextRequest) {
+  // Book exports are a reviewer/admin capability — comment-only volunteers excluded.
+  if (!(await hasRole("admin", "reviewer"))) {
+    return NextResponse.json(
+      { error: "Forbidden: book exports aren't available for your role." },
+      { status: 403 },
+    );
+  }
   // Book exports are heavier than the generic exports — keep them rate limited.
   const rl = checkRateLimit(rateLimitKey(req, "book-export"), 10, 600);
   if (!rl.ok) {

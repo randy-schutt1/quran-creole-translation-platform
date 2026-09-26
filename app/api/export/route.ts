@@ -11,6 +11,7 @@ import {
   renderPdf,
 } from "@/lib/exports/renderers";
 import { checkRateLimit, rateLimitKey } from "@/lib/rate-limit";
+import { hasRole } from "@/lib/auth/roles";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -45,6 +46,14 @@ const EXT: Record<Format, string> = {
 };
 
 export async function GET(req: NextRequest) {
+  // Exports are a reviewer/admin capability (mirrors the requestExport action).
+  // Comment-only volunteers are excluded.
+  if (!(await hasRole("admin", "reviewer"))) {
+    return NextResponse.json(
+      { error: "Forbidden: exports aren't available for your role." },
+      { status: 403 },
+    );
+  }
   // 20 exports per IP per 10 minutes — generous for human use, cheap protection
   // against accidental loops.
   const rl = checkRateLimit(rateLimitKey(req, "export"), 20, 600);

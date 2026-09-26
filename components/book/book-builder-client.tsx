@@ -209,7 +209,11 @@ export function BookBuilderClient({
 
       {/* ---------------- Preview panel ---------------- */}
       <div className="overflow-hidden rounded-xl border border-line bg-card shadow-card">
-        <BookPreview config={config} content={content} />
+        <BookPreview
+          config={config}
+          content={content}
+          onToggleArabic={(v) => update("includeArabic", v)}
+        />
       </div>
     </div>
   );
