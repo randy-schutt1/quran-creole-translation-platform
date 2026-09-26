@@ -1,0 +1,13 @@
+{
+  "batch": "2026-09-26-e-residual",
+  "reason": "Corpus consistency: residual divine-Name form found when the audit linter learned the 2026-09-25 locks",
+  "maxSurah": 11,
+  "edits": [
+    {
+      "ref": "4:29",
+      "find": "Allah toujou Gen Mizèrikòd pou nou",
+      "replace": "Allah toujou Plen Mizèrikòd pou nou",
+      "rule": "C4 ar-Rahim = Plen Mizèrikòd (kana = toujou)"
+    }
+  ]
+}

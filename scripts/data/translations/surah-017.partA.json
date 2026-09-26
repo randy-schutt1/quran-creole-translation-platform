@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Glwa a Sila ki te fè Sèvitè Li a (Mouhammad) vwayaje nan lannwit, soti nan Moske Sakre a (al-Masjid al-Haram) pou al nan Moske ki pi Lwen an (al-Masjid al-Aqsa), ke Nou beni alantou li, pou Nou montre l kèk nan siy Nou yo. Anverite, se Li ki Tande, ki Wè.",
+      "creole": "Glwa a Sila ki te fè Sèvitè Li a (Mouhammad) vwayaje nan lannwit, soti nan Moske Sakre a (al-Masjid al-Haram) pou al nan Moske ki pi Lwen an (al-Masjid al-Aqsa), ke Nou beni alantou li, pou Nou montre l kèk nan siy Nou yo. Anverite, se Li ki Tande, ki Wè tout bagay.",
       "notes": "AKIDA — Isra (vwayaj lannwit) — konsansis: vwayaj kò ak nanm, reveye, pa yon rèv. Pa mete okenn glòs ki ta sijere rèv. «Moske ki pi Lwen an» = Jerizalèm (Bayt al-Maqdis); non vil la pa nan tèks — pa ajoute l.",
       "confidence": 0.91,
       "flag_for_imam": true
@@ -83,7 +83,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "[Y'ap di l]: «Li rejis ou. Ou sifi pou tèt ou jodi a kòm kontab».",
+      "creole": "[Y'ap di l]: «Li rejis ou. Jodi a, ou menm sifi kòm kontab kont tèt ou».",
       "confidence": 0.91,
       "flag_for_imam": false
     },
@@ -103,7 +103,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "E konbyen jenerasyon Nou te detwi aprè Noe! E Senyè ou sifi, kòm Sila ki Byen Enfòme, ki Wè peche sèvitè Li yo.",
+      "creole": "E konbyen jenerasyon Nou te detwi aprè Noe! E Senyè ou sifi, kòm Sila ki byen Enfòme, ki Wè peche sèvitè Li yo.",
       "confidence": 0.9,
       "flag_for_imam": false
     },
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 30,
-      "creole": "Anverite, Senyè ou elaji pwovizyon pou nenpòt moun Li vle, e Li limite [li]. Anverite, Li toujou Byen Enfòme, e Li Wè sèvitè Li yo.",
+      "creole": "Anverite, Senyè ou elaji pwovizyon pou nenpòt moun Li vle, e Li limite [li]. Anverite, Li toujou byen Enfòme, e Li Wè sèvitè Li yo.",
       "confidence": 0.91,
       "flag_for_imam": false
     },
@@ -210,7 +210,7 @@
     },
     {
       "ayah_number": 34,
-      "creole": "E pa pwoche byen òfelen an, sof nan fason ki pi bon an, jiskaske li rive nan matirite. E kenbe angajman an. Anverite, y'ap toujou mande kont sou angajman an.",
+      "creole": "E pa pwoche bò byen òfelen an, sof nan pi bon fason, jiskaske li rive nan matirite l. E kenbe angajman an. Anverite, y'ap toujou mande kont sou angajman an.",
       "confidence": 0.91,
       "flag_for_imam": false
     },

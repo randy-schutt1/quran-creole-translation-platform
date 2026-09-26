@@ -116,6 +116,16 @@ If a write updates one but not the other, the two views **disagree**: a verse th
   `node scripts/apply-text-edits.mjs --file scripts/data/consistency/<batch>.json` (dry-run default,
   `--commit`, `--only 2:49,3:17`). Edits are exact find→replace data, reviewed before commit; each verse
   becomes one new append-only version through the RPC. Set `maxSurah` below the surah the sheikh is in.
+- **Drafts ahead of the sheikh** (not yet reviewed) are fixed in their source files, not in the DB:
+  `node scripts/apply-draft-edits.mjs --file scripts/data/consistency/<batch>.json [--write]` edits the
+  `creole` strings in `scripts/data/translations/surah-0NN*.json` in place (same edit shape, plus
+  `minSurah`), refusing any verse that is not `ai_drafted`, has a non-AI version, or whose file text
+  differs from the DB. Then `node scripts/load-creole-drafts.mjs <file> --reason <batch> --model <id>`
+  appends the revised drafts as new `ai_generated` versions (run loads in the background — many files
+  exceed the 2-minute shell limit). Load after each batch; a second batch on an unloaded file is refused.
+- Before the sheikh reaches a drafted surah, give it the same meaning pass (read against AR/EN/FR +
+  the approved parallels) — AI-draft errors he approves unchanged are the hardest to catch later.
+  2026-09-26 pre-review of 13–28: ~180 fixes, 3 of them outright reversals (16:20, 25:3, 27:60).
 - ⚠️ **JavaScript `\b` is ASCII-only.** In Creole text an accented letter creates a false word
   boundary (`/\b[nlkmtyws] ap\b/` matches inside `lòt ap`). Any new text rule must use the
   Unicode lookarounds (`LB`/`RB`/`uword`) in `audit-surah.mjs`, never bare `\b`.

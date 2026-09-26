@@ -1074,3 +1074,48 @@ unchanged (4:12, 4:123).
 (22, 26, 27; corpus is `Pwisan`). Align them to the Name list before the sheikh reaches them.
 Editor's-call orthography left as-is (both valid): aprè/apre 128/77, vrè/vre, esplike/eksplike,
 remèt/renmèt, Hajj/pelerinaj.
+
+## 2026-09-26 — Drafts 13–28 pre-review (aligned to the approved corpus + meaning pass)
+
+**Why:** make the sheikh's pass on 13–28 faster and safer. The 1–11 audit showed three draft-side causes of
+his work: divine-Name wording that drifted by surah, AI-draft errors approved unchanged (4:12, 4:123), and
+unclear referents that he later "fixed" into reversals. Surah 12 (he is in it) was not touched.
+
+**Starting point:** 1,633 verses, all `ai_drafted`, all Opus drafts, file == DB for every verse, no human
+versions. Mining his edits of the 1,589 Opus-drafted approved verses in 1–12: 47% approved unchanged, edit
+rate falling from ~100% (Surah 2) to 12–35% (8–11). His context-free preferences (`n'ap retounen`,
+`dyab la (shaytan)`, Mouhammad, D2) were already in 13–28; the drift was in divine Names and a few terms.
+
+**Batches** (`scripts/data/consistency/2026-09-26-drafts-*.json`, applied with the new
+`scripts/apply-draft-edits.mjs`, loaded with `load-creole-drafts.mjs --reason <batch> --model claude-opus-5-5`):
+- `a-names` — 54 verses. One word per Name (Padonè, Plen Mizèrikòd, Pwisan, Konnen, Saj, Tande,
+  byen Enfòme, Diy pou lwanj, Konpatisan, Endiljan, Sibtil, Vas); syntax `Allah se Sila ki X, ki Y` →
+  `Allah X, Y` and *innahu huwa* → `se Li ki X, ki Y`; Surah 26 refrain ×8; 27:30 basmala = 1:1.
+- `b-terms` — 23 verses. `lòt lavi a` → `lavi aprè a` (19; 0× in approved text), `imb` → `enb` (3),
+  19:35 *kun fa-yakūn* → «Fèt», epi li fèt.
+- `c-review` — 181 edits / 172 verses from a ten-way verse-by-verse read against AR/EN/FR and the
+  approved parallels (96 draft verses share Arabic with an approved verse). 3 high — reversals at 16:20 and
+  25:3 (false gods "create" → "are created") and 27:60 ("We could not make the trees grow"); 30 medium —
+  e.g. 19:22 `ansent de li` (read as "pregnant by him"), 19:11 direction reversed, 18:42, 21:80
+  `kòt an fè`, 28:38 `fè yon tou` ("take a walk"), 20:66 `jete nou` ("throw us"); 121 low — gloss
+  placement, referent clarifiers, the sheikh's approved wording for identical Arabic (Moses in 26 ↔ 7,
+  Noah/Hud refrains ↔ 7/11), refrains made identical. Plus 25 Arabic-anchored consistency edits:
+  *lā ilāha illā huwa* → `apa de Li` ×6, taqwā → `gen lakrentif pou Allah` ×15, the 2:255 formula ×2,
+  *al-ghābirīn* → `moun ki te estèmine yo` (his own edit at 7:83), `Jou terib`.
+- `d-notes` — Creole translator notes where the pre-review made an interpretive choice (16:62, 20:110,
+  21:28, 22:63, 22:76).
+- `e-residual` (approved, via apply-text-edits) — 4:29 `toujou Gen Mizèrikòd` → `toujou Plen Mizèrikòd`,
+  a C4 miss surfaced when the linter learned the locks.
+
+**Result:** 244 of 1,633 draft verses revised (26: 51, 27: 24, 24: 22, 19: 19, 22: 19, 28: 18 …). Each
+revision is a new `ai_generated` version — originals kept, drafts still `ai_drafted`, never current. File ==
+DB for all 1,633; `repair-current-flags` 0 desynced; no version written in Surah 12.
+
+**Tooling:** `audit-surah.mjs` now reports `style-divine-name`, `style-prophet-name`, `style-satan`,
+`quote-close-period`; the `Jou Jijman` false positive (Yawm ad-Din is itself locked) is fixed; `pitit pitit`
+(grandchildren) shielded. Re-audit of 13–28: 0 mechanical, 0 terminology; left = length candidates, 6 long
+speeches (verified), 6 heuristic "unnoted" triggers. TEMPLATE_SURAH_DRAFT.md §2 gains the settled forms,
+§8 the recurring draft defects, so 29+ are drafted right the first time.
+
+**Still open (sheikh/editor):** `siy` vs `vèsè` for recited āyāt (approved text itself mixed, ~96/24);
+ṣadr `kè`/`lestomak`; aprè/apre-type pairs; `Oswa èske` for *am* (he kept it 9 of 12 times — left as is).

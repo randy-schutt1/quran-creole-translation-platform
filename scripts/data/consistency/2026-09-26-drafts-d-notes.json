@@ -1,0 +1,43 @@
+{
+  "batch": "2026-09-26-drafts-d-notes",
+  "reason": "Drafts 13–28: Creole translator notes where the pre-review made an interpretive choice",
+  "minSurah": 13,
+  "maxSurah": 28,
+  "edits": [
+    {
+      "ref": "16:62",
+      "find": "E yo bay Allah sa yo pa renmen",
+      "replace": "E yo bay Allah sa yo pa renmen",
+      "rule": "translator note (interpretive choice for the sheikh)",
+      "note": "Mufraṭūn gen de lekti klasik: «y'ap abandone yo ladan l» (Saheeh) oswa «y'ap voye yo ladan l an premye» (Hamidullah). Imam an deside."
+    },
+    {
+      "ref": "20:110",
+      "find": "Li konn tout pase yo epi Li ko",
+      "replace": "Li konn tout pase yo epi Li ko",
+      "rule": "translator note (interpretive choice for the sheikh)",
+      "note": "Kounye a ekri jan imam an te apwouve l nan 2:255. Literalman: «sa ki devan yo ak sa ki dèyè yo»."
+    },
+    {
+      "ref": "21:28",
+      "find": "Li konn tout pase yo epi Li ko",
+      "replace": "Li konn tout pase yo epi Li ko",
+      "rule": "translator note (interpretive choice for the sheikh)",
+      "note": "Menm fòmil ak 2:255 (Ayat al-Kursi), jan imam an te apwouve l la. Literalman: «sa ki devan yo ak sa ki dèyè yo»."
+    },
+    {
+      "ref": "22:76",
+      "find": "Li konn tout pase yo epi Li ko",
+      "replace": "Li konn tout pase yo epi Li ko",
+      "rule": "translator note (interpretive choice for the sheikh)",
+      "note": "Menm fòmil ak 2:255 (Ayat al-Kursi), jan imam an te apwouve l la. Literalman: «sa ki devan yo ak sa ki dèyè yo»."
+    },
+    {
+      "ref": "22:63",
+      "find": "Èske ou pa wè ke Allah fè desa",
+      "replace": "Èske ou pa wè ke Allah fè desa",
+      "rule": "translator note (interpretive choice for the sheikh)",
+      "note": "Al-Laṭīf = «Sibtil» jan nan 6:103. Nan kontèks lapli a, sans «Dou» (janti) posib tou; imam an deside."
+    }
+  ]
+}

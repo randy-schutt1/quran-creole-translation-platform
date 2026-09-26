@@ -16,14 +16,22 @@
 //                                    confidence, flag_for_imam}, ... ] }
 //
 // Usage: node scripts/load-creole-drafts.mjs scripts/data/translations/surah-002.partA.json
+//          [--reason "2026-09-26-drafts-names"] [--model claude-opus-5-5]
+//   --reason is appended to change_reason (e.g. the apply-draft-edits.mjs batch that revised the file);
+//   --model records which in-session model authored/revised the text (default claude-opus-4-8).
 // Idempotent: if the LATEST ai_generated version for an ayah is identical, skip.
 
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { serviceClient } from "./_supabase.mjs";
 
+const flagArg = (name) => {
+  const i = process.argv.indexOf(`--${name}`);
+  return i === -1 ? null : process.argv[i + 1];
+};
 const PROVIDER = "anthropic";
-const MODEL = "claude-opus-4-8";
+const MODEL = flagArg("model") ?? "claude-opus-4-8";
+const REASON = flagArg("reason");
 const PROMPT_VERSION = "translation-draft-opus-v1";
 
 async function main() {
@@ -111,7 +119,7 @@ async function main() {
     const { error: insErr } = await svc.from("translation_versions").insert({
       segment_id: segmentId, version_number: versionNumber, source_type: "ai_generated",
       haitian_creole_text: text, translator_notes: note,
-      change_reason: `AI draft via ${PROVIDER}:${MODEL} (in-session, no API cost)`,
+      change_reason: `AI draft via ${PROVIDER}:${MODEL} (in-session, no API cost)${REASON ? ` — ${REASON}` : ""}`,
       ai_confidence: confidence, is_current: false,
     });
     if (insErr) { console.error(`  ${ref}  FAIL (version): ${insErr.message}`); failed++; continue; }
@@ -121,7 +129,7 @@ async function main() {
       metadata: { surah, ayah: ayahNumber, suggestionId: sug?.id ?? null, versionNumber,
         provider: PROVIDER, model: MODEL, promptVersion: PROMPT_VERSION,
         flag_for_imam: Boolean(a.flag_for_imam), length: text.length,
-        seededBy: "scripts/load-creole-drafts.mjs" },
+        seededBy: "scripts/load-creole-drafts.mjs", reason: REASON },
     });
 
     console.log(`  ${ref}  OK  v${versionNumber}${a.flag_for_imam ? "  ⚑" : ""}`);

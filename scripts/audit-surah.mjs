@@ -220,6 +220,43 @@ const REPORT_MECHANICAL = [
     // NB: was /\b(\p{L}{3,})\s+\1\b/ — ASCII \b made "fèmen men" (9:67) match
     // as "men men". Unicode lookarounds, same fix as the other rules.
     re: new RegExp(`${LB}(\\p{L}{3,})\\s+\\1${RB}`, "giu"),
+    // "pitit pitit" = grandchildren (16:72) — a real Creole compound, not a typo.
+    shield: [/pitit pitit/gi],
+  },
+  // ── House-style locks of 2026-09-25 (TEMPLATE_SURAH_DRAFT.md §2), applied to all of 1–11
+  // and to drafts 13–28. Report-only: the fix depends on the Arabic Name pair and its connector.
+  {
+    id: "style-divine-name",
+    severity: "medium",
+    label: "divine Name outside the locked forms (Padonè · Plen Mizèrikòd · Pwisan · Saj · Konnen · Tande · byen Enfòme · Diy pou lwanj)",
+    // Padonnen only as an attribute (no object after it — the verb "padonnen yo" is fine);
+    // Mizèrikòdye only as a verse-final Name ("pi Mizèrikòdye nan moun…" is arham ar-rahimin);
+    // "Gen Mizèrikòd" except the basmala's "Toujou Gen" and ar-Rahman's "Gen Anpil";
+    // "byen okouran" only after a divine subject (7:187 uses it of the Prophet, correctly).
+    re: new RegExp(
+      `${LB}(?:Pisan|Mizèrikòdye(?= *[.,;»])|Li Gen Sajès|(?:Allah|Li|Ou) (?:toujou )?byen okouran|Merite (?:tout )?Lwanj|` +
+        `(?:ki|toujou|Allah|Li|Ou|Mwen) Padonnen(?! (?:mwen|m|nou|n|yo|li|l|peche)${RB})|` +
+        `(?<!(?:[Aa]npil|Toujou) )Gen Mizèrikòd|se Sila ki (?:Padonnen|Konnen|Tande|Saj|Pwisan))${RB}`,
+      "gu",
+    ),
+  },
+  {
+    id: "style-prophet-name",
+    severity: "medium",
+    label: 'Prophet\'s name — house form is "Mouhammad"',
+    re: new RegExp(`${LB}(?:Muhammad|Mohammad|Mohamed|Mouhamed|Mohammed)${RB}`, "gu"),
+  },
+  {
+    id: "style-satan",
+    severity: "medium",
+    label: 'Satan — house form is "dyab la (shaytan)" / "dyab yo (shaytan yo)"',
+    re: new RegExp(`${LB}(?:Satan|Chaytan|Chaitan)${RB}`, "gu"),
+  },
+  {
+    id: "quote-close-period",
+    severity: "low",
+    label: 'period inside the closing guillemet — house form is "»." (period outside)',
+    re: /\.»/g,
   },
   {
     id: "glued-allah",
@@ -260,7 +297,9 @@ const LEXICON = [
   { concept: "Paradise → Paradi", canonical: /\bParadi\b/, drift: [{ re: /\bsyèl la\b.*\brekonpans\b/i, as: "paraphrase" }] },
   { concept: "Qur'an → Kor'an", canonical: /\bKor['’]an\b/, drift: [{ re: /\bCoran\b/, as: "Coran (FR)" }, { re: /\bKoran\b/, as: "Koran (no apostrophe)" }] },
   { concept: "Ahl al-Kitab", canonical: /\bMoun Liv la\b|\bAhl al-Kitab\b/, drift: [{ re: /\bgen[ s]du livre\b/i, as: "FR calque" }] },
-  { concept: "Resurrection", canonical: /\bJou Rezir[èe]ksyon\b/i, drift: [{ re: /\bjou jijman\b/i, as: "jou jijman" }] },
+  // "Jou Jijman an" is itself locked (Yawm ad-Din), so only the lowercase form is drift —
+  // the old /i flag flagged every correct Yawm ad-Din (15:35, 26:82) as a Qiyama error.
+  { concept: "Resurrection", canonical: /\bJou Rezir[èe]ksyon\b/i, drift: [{ re: /\bjou jijman\b/, as: "jou jijman (lowercase; Yawm ad-Din = Jou Jijman an)" }] },
   { concept: "Satan → dyab/shaytan", canonical: /\bdyab\b|\bshaytan\b|\bShaytan\b/, drift: [{ re: /\bsatan\b/, as: "satan (lowercase, untransliterated)" }] },
   // No drift rule for lowercase "dife": Creole uses it for ordinary fire, which
   // is correct at 3:103 ("pit of fire"), 7:12 ("created me from fire") and 7:41
