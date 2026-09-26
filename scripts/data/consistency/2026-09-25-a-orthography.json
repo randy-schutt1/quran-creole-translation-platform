@@ -1,0 +1,1358 @@
+{
+ "batch": "2026-09-25-a-orthography",
+ "reason": "Corpus consistency: orthography & punctuation to the house form",
+ "maxSurah": 11,
+ "generated": "2026-09-25 corpus consistency pass (surahs 1–11)",
+ "edits": [
+  {
+   "ref": "2:49",
+   "find": "tap",
+   "replace": "t'ap",
+   "rule": "D2 t'ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:50",
+   "find": "tap",
+   "replace": "t'ap",
+   "rule": "D2 t'ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:6",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:16",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:18",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:48",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:270",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:107",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "6:164",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "10:36",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "11:88",
+   "find": "pap",
+   "replace": "p ap",
+   "rule": "D2 negative p ap",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:28",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:33",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:64",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:101",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:102",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "6:70",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "7:50",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "3:155",
+   "find": "pat",
+   "replace": "pa t",
+   "rule": "D2 negative pa t",
+   "word": true,
+   "all": true,
+   "resolves": "40349aa2-61c6-4acf-b4c2-2ab45c9e3eae"
+  },
+  {
+   "ref": "2:4",
+   "find": "baw",
+   "replace": "ba w",
+   "rule": "glued pronoun",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:145",
+   "find": "paw",
+   "replace": "pa w",
+   "rule": "glued pronoun",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "11:13",
+   "find": "poun",
+   "replace": "pou n",
+   "rule": "glued pronoun",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "7:195",
+   "find": "m'okenn",
+   "replace": "m okenn",
+   "rule": "glued pronoun"
+  },
+  {
+   "ref": "2:233",
+   "find": "k´ap",
+   "replace": "k'ap",
+   "rule": "acute accent for apostrophe",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "1:3",
+   "find": ". konpasyon",
+   "replace": ". Konpasyon",
+   "rule": "capital after full stop"
+  },
+  {
+   "ref": "1:4",
+   "find": "jou jijman an",
+   "replace": "Jou Jijman an",
+   "rule": "Jou Jijman an (Yawm ad-Din)"
+  },
+  {
+   "ref": "1:6",
+   "find": "chimen",
+   "replace": "chemen",
+   "rule": "chemen (122×) not chimen",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "1:7",
+   "find": "chimen",
+   "replace": "chemen",
+   "rule": "chemen (122×) not chimen",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:5",
+   "find": "chimen",
+   "replace": "chemen",
+   "rule": "chemen (122×) not chimen",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:16",
+   "find": "chimen",
+   "replace": "chemen",
+   "rule": "chemen (122×) not chimen",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:41",
+   "find": "chimen",
+   "replace": "chemen",
+   "rule": "chemen (122×) not chimen",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "1:7",
+   "find": "Chimen",
+   "replace": "Chemen",
+   "rule": "chemen (122×) not chimen",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "1:7",
+   "find": "kolè",
+   "replace": "kòlè",
+   "rule": "kòlè (anger)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "3:162",
+   "find": "kolè",
+   "replace": "kòlè",
+   "rule": "kòlè (anger)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:93",
+   "find": "kolè",
+   "replace": "kòlè",
+   "rule": "kòlè (anger)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "8:16",
+   "find": "kolè",
+   "replace": "kòlè",
+   "rule": "kòlè (anger)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:4",
+   "find": "avan",
+   "replace": "anvan",
+   "rule": "anvan (97×) not avan",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:118",
+   "find": "avan",
+   "replace": "anvan",
+   "rule": "anvan (97×) not avan",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:223",
+   "find": "avan",
+   "replace": "anvan",
+   "rule": "anvan (97×) not avan",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "7:38",
+   "find": "avan",
+   "replace": "anvan",
+   "rule": "anvan (97×) not avan",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:19",
+   "find": "gro",
+   "replace": "gwo",
+   "rule": "gwo",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:82",
+   "find": "gro",
+   "replace": "gwo",
+   "rule": "gwo",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:19",
+   "find": "zorèy",
+   "replace": "zòrèy",
+   "rule": "zòrèy",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:20",
+   "find": "zòrey",
+   "replace": "zòrèy",
+   "rule": "zòrèy",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:19",
+   "find": "senen",
+   "replace": "sènen",
+   "rule": "sènen (encircle)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:26",
+   "find": "veni",
+   "replace": "vini",
+   "rule": "vini",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:51",
+   "find": "têt",
+   "replace": "tèt",
+   "rule": "French circumflex",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:52",
+   "find": "padone",
+   "replace": "padonnen",
+   "rule": "padonnen (verb, 67×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:58",
+   "find": "padone",
+   "replace": "padonnen",
+   "rule": "padonnen (verb, 67×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:57",
+   "find": " - ",
+   "replace": " — ",
+   "rule": "em dash"
+  },
+  {
+   "ref": "2:60",
+   "find": " - ",
+   "replace": " — ",
+   "rule": "em dash"
+  },
+  {
+   "ref": "2:125",
+   "find": " - ",
+   "replace": " — ",
+   "rule": "em dash"
+  },
+  {
+   "ref": "2:60",
+   "find": "group",
+   "replace": "gwoup",
+   "rule": "English autocorrect",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:75",
+   "find": "group",
+   "replace": "gwoup",
+   "rule": "English autocorrect",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:66",
+   "find": "group",
+   "replace": "gwoup",
+   "rule": "English autocorrect",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:61",
+   "find": "(ou blé)",
+   "replace": "(oswa ble)",
+   "rule": "French gloss (ou = or)"
+  },
+  {
+   "ref": "2:61",
+   "find": "nenpòl kèl",
+   "replace": "nenpòt ki",
+   "rule": "French calque"
+  },
+  {
+   "ref": "2:75",
+   "find": "eske",
+   "replace": "èske",
+   "rule": "èske",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:214",
+   "find": "Eske",
+   "replace": "Èske",
+   "rule": "Èske",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:84",
+   "find": "tiye",
+   "replace": "touye",
+   "rule": "touye",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:137",
+   "find": "règle",
+   "replace": "regle",
+   "rule": "French è",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:168",
+   "find": "Diab",
+   "replace": "dyab",
+   "rule": "dyab",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:118",
+   "find": "diab",
+   "replace": "dyab",
+   "rule": "dyab",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:220",
+   "find": "religyon",
+   "replace": "relijyon",
+   "rule": "relijyon",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:225",
+   "find": "sòti",
+   "replace": "soti",
+   "rule": "soti",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:259",
+   "find": "...",
+   "replace": "…",
+   "rule": "ellipsis"
+  },
+  {
+   "ref": "2:280",
+   "find": "akóde",
+   "replace": "akòde",
+   "rule": "acute accent",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:282",
+   "find": "neglige",
+   "replace": "neglije",
+   "rule": "neglije",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "3:41",
+   "find": "Zakari",
+   "replace": "Zakariya",
+   "rule": "Zakariya (3:37–39)",
+   "word": true,
+   "resolves": "13a42509-04e6-4493-bac1-1afa1de35227"
+  },
+  {
+   "ref": "3:92",
+   "find": "pli",
+   "replace": "pi",
+   "rule": "pi (comparative, 185×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "3:187",
+   "find": "pli",
+   "replace": "pi",
+   "rule": "pi (comparative, 185×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:122",
+   "find": "pli",
+   "replace": "pi",
+   "rule": "pi (comparative, 185×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:107",
+   "find": "pli",
+   "replace": "pi",
+   "rule": "pi (comparative, 185×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "3:96",
+   "find": "(La Mèk)",
+   "replace": "(Lamèk)",
+   "rule": "Lamèk"
+  },
+  {
+   "ref": "6:92",
+   "find": "(La Mèk)",
+   "replace": "(Lamèk)",
+   "rule": "Lamèk"
+  },
+  {
+   "ref": "3:137",
+   "find": "(Profèt yo)",
+   "replace": "(pwofèt yo)",
+   "rule": "pwofèt",
+   "resolves": "86784308-dbad-4077-bdd8-1538f19a3634"
+  },
+  {
+   "ref": "4:83",
+   "find": "Profèt la",
+   "replace": "Pwofèt la",
+   "rule": "Pwofèt"
+  },
+  {
+   "ref": "3:154",
+   "find": "andan",
+   "replace": "anndan",
+   "rule": "anndan",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:34",
+   "find": "proteksyon",
+   "replace": "pwoteksyon",
+   "rule": "pwoteksyon",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:100",
+   "find": "mizerikòd",
+   "replace": "mizèrikòd",
+   "rule": "mizèrikòd",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:120",
+   "find": "tronpe",
+   "replace": "twonpe",
+   "rule": "twonpe",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:62",
+   "find": "intèdi",
+   "replace": "entèdi",
+   "rule": "entèdi",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:72",
+   "find": "Mèsi",
+   "replace": "Mesi",
+   "rule": "Mesi a = the Messiah (Mèsi = thanks)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:75",
+   "find": "Mèsi",
+   "replace": "Mesi",
+   "rule": "Mesi a = the Messiah (Mèsi = thanks)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "5:82",
+   "find": "enmi",
+   "replace": "ènmi",
+   "rule": "ènmi",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "7:73",
+   "find": "Thamoud",
+   "replace": "Tamoud",
+   "rule": "Tamoud",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "7:146",
+   "find": "okin",
+   "replace": "okenn",
+   "rule": "okenn",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "7:146",
+   "find": "(Siy yo) »",
+   "replace": "(Siy yo)»",
+   "rule": "space before »"
+  },
+  {
+   "ref": "7:161",
+   "find": "prostène",
+   "replace": "pwostène",
+   "rule": "pwostène",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "11:17",
+   "find": "[Lanj Gabriyèl]",
+   "replace": "[zanj Gabriel]",
+   "rule": "Gabriel (2:97–98), zanj"
+  },
+  {
+   "ref": "2:43",
+   "find": "as-Salat",
+   "replace": "As-Salat",
+   "rule": "As-Salat",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:45",
+   "find": "as-Salat",
+   "replace": "As-Salat",
+   "rule": "As-Salat",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:25",
+   "find": "bòn zèv",
+   "replace": "bon zèv",
+   "rule": "bon zèv (17×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:277",
+   "find": "bòn zèv",
+   "replace": "bon zèv",
+   "rule": "bon zèv (17×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "10:4",
+   "find": "bòn zèv",
+   "replace": "bon zèv",
+   "rule": "bon zèv (17×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "10:9",
+   "find": "bòn zèv",
+   "replace": "bon zèv",
+   "rule": "bon zèv (17×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "11:11",
+   "find": "bòn zèv",
+   "replace": "bon zèv",
+   "rule": "bon zèv (17×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "11:23",
+   "find": "bòn zèv",
+   "replace": "bon zèv",
+   "rule": "bon zèv (17×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "11:114",
+   "find": "bòn zèv",
+   "replace": "bon zèv",
+   "rule": "bon zèv (17×)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:256",
+   "find": "Taghut",
+   "replace": "Taghout",
+   "rule": "Taghout (ou transliteration)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:257",
+   "find": "Taghut",
+   "replace": "Taghout",
+   "rule": "Taghout (ou transliteration)",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:51",
+   "find": "taghut",
+   "replace": "taghout",
+   "rule": "taghout",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:60",
+   "find": "taghut",
+   "replace": "taghout",
+   "rule": "taghout",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "4:76",
+   "find": "taghut",
+   "replace": "taghout",
+   "rule": "taghout",
+   "word": true,
+   "all": true
+  },
+  {
+   "ref": "2:73",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:80",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:88",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:93",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:94",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:98",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:120",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:125",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:275",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:286",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:8",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:9",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:27",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:29",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:31",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:35",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:36",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:37",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:38",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:39",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:41",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:43",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:46",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:47",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:51",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:52",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:53",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:55",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:61",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:64",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:73",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:81",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:84",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:93",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:95",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:99",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:106",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:125",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:147",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:168",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:173",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:181",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:194",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "3:195",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "4:78",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:12",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:21",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:22",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:23",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:24",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:25",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:26",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:29",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:59",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:60",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:84",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:106",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:107",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:110",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:111",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:112",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:113",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:114",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:115",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "5:118",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "6:57",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "6:67",
+   "find": ".»",
+   "replace": "».",
+   "rule": "period outside » (house: ».)",
+   "all": true
+  },
+  {
+   "ref": "2:61",
+   "find": "!».",
+   "replace": "!»",
+   "rule": "no period after !»",
+   "all": true
+  },
+  {
+   "ref": "2:80",
+   "find": "!».",
+   "replace": "!»",
+   "rule": "no period after !»",
+   "all": true
+  },
+  {
+   "ref": "3:41",
+   "find": "!».",
+   "replace": "!»",
+   "rule": "no period after !»",
+   "all": true
+  },
+  {
+   "ref": "4:153",
+   "find": "!».",
+   "replace": "!»",
+   "rule": "no period after !»",
+   "all": true
+  },
+  {
+   "ref": "10:10",
+   "find": "!».",
+   "replace": "!»",
+   "rule": "no period after !»",
+   "all": true
+  },
+  {
+   "ref": "2:1",
+   "find": "Alif Lam Mim",
+   "replace": "Alif, Lam, Mim.",
+   "rule": "muqatta'at as 3:1"
+  },
+  {
+   "ref": "2:166",
+   "find": "koupe nèt,",
+   "replace": "koupe nèt.",
+   "rule": "sentence ends (2:167 starts new)"
+  },
+  {
+   "ref": "2:162",
+   "find": "Y'ap rete ladan l",
+   "replace": "y'ap rete ladan l",
+   "rule": "continues 2:161"
+  },
+  {
+   "ref": "7:122",
+   "find": "Nan Senyè Moyiz",
+   "replace": "nan Senyè Moyiz",
+   "rule": "continues 7:121"
+  },
+  {
+   "ref": "2:159",
+   "find": "modi yo tout.",
+   "replace": "modi yo tout,",
+   "rule": "continues into 2:160 (sof…)"
+  },
+  {
+   "ref": "4:120",
+   "find": "l'ap fè yo pwomès e",
+   "replace": "L'ap fè yo pwomès e",
+   "rule": "sentence start"
+  },
+  {
+   "ref": "11:94",
+   "find": "andedan lakay yo.",
+   "replace": "andedan lakay yo,",
+   "rule": "continues into 11:95 (kòmsi…)"
+  }
+ ]
+}

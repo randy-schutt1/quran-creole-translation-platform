@@ -1,0 +1,693 @@
+{
+ "batch": "2026-09-25-c-style",
+ "reason": "Corpus consistency: style-sheet standardization",
+ "maxSurah": 11,
+ "generated": "2026-09-25 corpus consistency pass (surahs 1–11)",
+ "edits": [
+  {
+   "ref": "2:23",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "2:143",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "2:252",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "3:108",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1",
+   "resolves": "6ee0717d-5ee0-4f6a-a991-d42a7e2475d2"
+  },
+  {
+   "ref": "3:121",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "3:128",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "3:159",
+   "find": "Mohammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "3:184",
+   "find": "Mohammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "4:41",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "4:64",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "4:102",
+   "find": "Muhammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "5:15",
+   "find": "Mohammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "5:19",
+   "find": "Mohammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "6:8",
+   "find": "Mohammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "6:20",
+   "find": "Mohammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "6:37",
+   "find": "Mohammad",
+   "replace": "Mouhammad",
+   "rule": "C1 Mouhammad",
+   "word": true,
+   "all": true,
+   "group": "C1"
+  },
+  {
+   "ref": "2:268",
+   "find": "Satan (Chaytan)",
+   "replace": "Dyab la (shaytan)",
+   "rule": "C2 dyab la (shaytan)",
+   "group": "C2"
+  },
+  {
+   "ref": "2:36",
+   "find": "Satan (Chaytan)",
+   "replace": "dyab la (shaytan)",
+   "rule": "C2 dyab la (shaytan)",
+   "group": "C2"
+  },
+  {
+   "ref": "2:275",
+   "find": "Satan (Chaytan)",
+   "replace": "dyab la (shaytan)",
+   "rule": "C2 dyab la (shaytan)",
+   "group": "C2"
+  },
+  {
+   "ref": "3:36",
+   "find": "Satan (Chaytan)",
+   "replace": "dyab la (shaytan)",
+   "rule": "C2 dyab la (shaytan)",
+   "group": "C2",
+   "resolves": "36958fc0-d7c8-49af-a299-4e0d70f6cc3b"
+  },
+  {
+   "ref": "3:155",
+   "find": "Satan (Chaytan)",
+   "replace": "dyab la (shaytan)",
+   "rule": "C2 dyab la (shaytan)",
+   "group": "C2"
+  },
+  {
+   "ref": "3:175",
+   "find": "Satan (Chaytan)",
+   "replace": "dyab la (shaytan)",
+   "rule": "C2 dyab la (shaytan)",
+   "group": "C2"
+  },
+  {
+   "ref": "2:168",
+   "find": "(Chaytan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "2:208",
+   "find": "(Chaytan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "4:38",
+   "find": "(Chaytan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "4:76",
+   "find": "(Chaytan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "4:60",
+   "find": "(Satan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "4:83",
+   "find": "(Satan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "4:119",
+   "find": "(Satan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "4:120",
+   "find": "(Satan)",
+   "replace": "(shaytan)",
+   "rule": "C2 shaytan",
+   "group": "C2",
+   "all": true
+  },
+  {
+   "ref": "2:208",
+   "find": "pa Dyab la",
+   "replace": "pa dyab la",
+   "rule": "C2 dyab (common noun)",
+   "group": "C2"
+  },
+  {
+   "ref": "4:5",
+   "find": "richès Bondye (Allah) ba nou",
+   "replace": "richès Allah ba nou",
+   "rule": "C3 Allah, never Bondye",
+   "group": "C3",
+   "resolves": "136ade40-ad9f-4cca-be3e-f2f7fd1576f2"
+  },
+  {
+   "ref": "6:116",
+   "find": "chemen Allah a (Bondye a)",
+   "replace": "chemen Allah a",
+   "rule": "C3 Allah, never Bondye",
+   "group": "C3",
+   "resolves": "94aae5b4-14b7-4adb-8ffb-1b296c05a201"
+  },
+  {
+   "ref": "2:173",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "2:182",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "2:192",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "2:199",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "2:218",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "2:225",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "2:226",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "2:235",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:23",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:25",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:43",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:96",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:99",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:100",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:106",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:110",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:129",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:149",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:152",
+   "find": "Padonnen",
+   "replace": "Padonè",
+   "rule": "C4 al-Ghafur = Padonè",
+   "word": true,
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:16",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:23",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:25",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:64",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:96",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:106",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:129",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:152",
+   "find": "Ki Gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "all": true,
+   "group": "C4"
+  },
+  {
+   "ref": "4:110",
+   "find": "ki gen Mizèrikòd",
+   "replace": "Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "group": "C4"
+  },
+  {
+   "ref": "4:100",
+   "find": "e plen mizèrikòd",
+   "replace": "e Plen Mizèrikòd",
+   "rule": "C4 ar-Rahim = Plen Mizèrikòd",
+   "group": "C4"
+  },
+  {
+   "ref": "2:209",
+   "find": "Li Gen Sajès",
+   "replace": "Saj",
+   "rule": "C4 al-Hakim = Saj",
+   "group": "C4"
+  },
+  {
+   "ref": "2:220",
+   "find": "Li Gen Sajès",
+   "replace": "Saj",
+   "rule": "C4 al-Hakim = Saj",
+   "group": "C4"
+  },
+  {
+   "ref": "2:228",
+   "find": "Li Gen Sajès",
+   "replace": "Saj",
+   "rule": "C4 al-Hakim = Saj",
+   "group": "C4"
+  },
+  {
+   "ref": "2:260",
+   "find": "Li Gen Sajès",
+   "replace": "Saj",
+   "rule": "C4 al-Hakim = Saj",
+   "group": "C4"
+  },
+  {
+   "ref": "2:32",
+   "find": "Ki Gen Sajès la",
+   "replace": "Ki Saj la",
+   "rule": "C4 al-Hakim = Saj",
+   "group": "C4"
+  },
+  {
+   "ref": "2:196",
+   "find": "sevè nan pinisyon",
+   "replace": "sevè nan chatiman",
+   "rule": "C4 shadid al-iqab",
+   "group": "C4"
+  },
+  {
+   "ref": "2:211",
+   "find": "sevè nan pinisyon",
+   "replace": "sevè nan chatiman",
+   "rule": "C4 shadid al-iqab",
+   "group": "C4"
+  },
+  {
+   "ref": "2:202",
+   "find": "rapid nan mande kont",
+   "replace": "rapid nan fè kont",
+   "rule": "C4 sari al-hisab",
+   "group": "C4"
+  },
+  {
+   "ref": "3:19",
+   "find": "rapid nan fè regleman (kont)",
+   "replace": "rapid nan fè kont",
+   "rule": "C4 sari al-hisab",
+   "group": "C4"
+  },
+  {
+   "ref": "2:267",
+   "find": "Diy pou Louwanj",
+   "replace": "Diy pou lwanj",
+   "rule": "C4 al-Hamid",
+   "group": "C4"
+  },
+  {
+   "ref": "2:234",
+   "find": "Allah byen enfòme sou",
+   "replace": "Allah byen Enfòme sou",
+   "rule": "C4 al-Khabir",
+   "group": "C4"
+  },
+  {
+   "ref": "2:271",
+   "find": "Allah byen enfòme sou",
+   "replace": "Allah byen Enfòme sou",
+   "rule": "C4 al-Khabir",
+   "group": "C4"
+  },
+  {
+   "ref": "9:16",
+   "find": "Allah byen enfòme sou",
+   "replace": "Allah byen Enfòme sou",
+   "rule": "C4 al-Khabir",
+   "group": "C4"
+  },
+  {
+   "ref": "3:153",
+   "find": "Allah byen okouran de sa",
+   "replace": "Allah byen Enfòme sou sa",
+   "rule": "C4 al-Khabir",
+   "group": "C4"
+  },
+  {
+   "ref": "3:180",
+   "find": "Allah byen okouran de sa",
+   "replace": "Allah byen Enfòme sou sa",
+   "rule": "C4 al-Khabir",
+   "group": "C4"
+  },
+  {
+   "ref": "5:8",
+   "find": "Allah byen okouran de sa",
+   "replace": "Allah byen Enfòme sou sa",
+   "rule": "C4 al-Khabir",
+   "group": "C4"
+  },
+  {
+   "ref": "3:29",
+   "find": "kache sa ki nan kè nou",
+   "replace": "kache sa ki nan lestomak nou",
+   "rule": "C5 sadr = lestomak",
+   "group": "C5"
+  },
+  {
+   "ref": "3:118",
+   "find": "sa kè yo kache",
+   "replace": "sa yo kache nan lestomak yo",
+   "rule": "C5 sadr = lestomak",
+   "group": "C5"
+  },
+  {
+   "ref": "3:119",
+   "find": "konnen sa ki nan kè yo",
+   "replace": "konnen sa ki nan lestomak yo",
+   "rule": "C5 sadr = lestomak",
+   "group": "C5"
+  },
+  {
+   "ref": "3:154",
+   "find": "teste sa ki nan kè nou",
+   "replace": "teste sa ki nan lestomak nou",
+   "rule": "C5 sadr = lestomak (qalb stays kè)",
+   "group": "C5"
+  },
+  {
+   "ref": "3:154",
+   "find": "konnen sa ki nan kè yo",
+   "replace": "konnen sa ki nan lestomak yo",
+   "rule": "C5 sadr = lestomak",
+   "group": "C5"
+  },
+  {
+   "ref": "4:90",
+   "find": "ak kè yo sere",
+   "replace": "ak lestomak yo sere",
+   "rule": "C5 sadr = lestomak",
+   "group": "C5"
+  },
+  {
+   "ref": "5:7",
+   "find": "konnen sa ki nan kè nou",
+   "replace": "konnen sa ki nan lestomak nou",
+   "rule": "C5 sadr = lestomak",
+   "group": "C5"
+  }
+ ]
+}

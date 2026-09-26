@@ -1,0 +1,1624 @@
+{
+ "batch": "2026-09-25-b-meaning",
+ "reason": "Corpus consistency: meaning-pass repairs (reviewed against Arabic/EN/FR)",
+ "maxSurah": 11,
+ "generated": "2026-09-25 corpus consistency pass (surahs 1–11)",
+ "edits": [
+  {
+   "ref": "1:6",
+   "find": "sou dwat chemen yan",
+   "replace": "sou chemen dwat la",
+   "rule": "kontni: Adjective placed before the noun ('dwat chimen').",
+   "severity": "low",
+   "id": "c01.2"
+  },
+  {
+   "ref": "1:7",
+   "find": ", ki se yon bann egare",
+   "replace": ", ni chimen moun ki egare yo",
+   "rule": "kontni: The Arabic names two separate groups: those who earned anger, and (wa la) those who are astray.",
+   "severity": "high",
+   "id": "c01.3"
+  },
+  {
+   "ref": "2:3",
+   "find": "epi de depanse",
+   "replace": "epi depanse",
+   "rule": "kontni: A stray French 'de' before the verb makes 'epi de depanse' ungrammatical.",
+   "severity": "medium",
+   "id": "c01.4"
+  },
+  {
+   "ref": "2:6",
+   "find": "menm si ou avèti yo, ou pa avèti yo",
+   "replace": "kit ou avèti yo, kit ou pa avèti yo",
+   "rule": "kontni: Without 'kit ...",
+   "severity": "low",
+   "id": "c01.5"
+  },
+  {
+   "ref": "2:26",
+   "find": "anpil anpil nan yo",
+   "replace": "anpil nan yo",
+   "rule": "kontni: 'anpil anpil' looks like a dictation duplicate.",
+   "severity": "low",
+   "id": "c01.7"
+  },
+  {
+   "ref": "2:27",
+   "find": "pwomès ye te fè",
+   "replace": "pwomès yo te fè",
+   "rule": "kontni: 'ye' (the copula 'to be') was typed where the pronoun 'yo' (they) belongs, which garbles the clause.",
+   "severity": "medium",
+   "id": "c01.8"
+  },
+  {
+   "ref": "2:28",
+   "find": "nou fè rechte Allah",
+   "replace": "nou fè rejte Allah",
+   "rule": "kontni: 'rechte' is not a Creole word;",
+   "severity": "medium",
+   "id": "c01.9"
+  },
+  {
+   "ref": "2:33",
+   "find": "sa nou montre pi lis ak sa nou kache",
+   "replace": "sa nou montre ak sa nou kache",
+   "rule": "kontni: 'pi lis' is a meaningless token, probably a dictation artifact (perhaps meant 'piblikman').",
+   "severity": "medium",
+   "id": "c01.10"
+  },
+  {
+   "ref": "2:35",
+   "find": "E nou di:",
+   "replace": "E Nou di:",
+   "rule": "ponktiyasyon: The divine 'We said' (qulna) is lowercase, so the verse opens as if a human 'we' or 'you' is speaking.",
+   "severity": "low",
+   "id": "c01.11"
+  },
+  {
+   "ref": "2:36",
+   "find": "Desann (nan Paradi)",
+   "replace": "Desann (soti nan Paradi)",
+   "rule": "kontni: 'Desann (nan Paradi)' means 'go down into Paradise', which reverses the direction.",
+   "severity": "medium",
+   "id": "c01.12"
+  },
+  {
+   "ref": "2:38",
+   "find": "Desann isit la",
+   "replace": "Desann soti isit la",
+   "rule": "kontni: 'Desann isit la' reads as 'come down here'.",
+   "severity": "low",
+   "id": "c01.13"
+  },
+  {
+   "ref": "2:39",
+   "find": "(nan message Nou yo)",
+   "replace": "(nan mesaje Nou yo)",
+   "rule": "non: 'message' is an English/French autocorrect word, not Creole.",
+   "severity": "medium",
+   "id": "c01.14"
+  },
+  {
+   "ref": "2:40",
+   "find": "si respekte angajman",
+   "replace": "si nou respekte angajman",
+   "rule": "kontni: The subject is missing: 'si respekte angajman' has no subject, so a reader cannot tell who must keep the covenant.",
+   "severity": "medium",
+   "id": "c01.15"
+  },
+  {
+   "ref": "2:49",
+   "find": "yo t'ap kite fi nou yo.",
+   "replace": "yo t'ap kite fi nou yo vivan.",
+   "rule": "kontni: 'vivan' (alive) was dropped.",
+   "severity": "high",
+   "id": "c01.16"
+  },
+  {
+   "ref": "2:49",
+   "find": "ki de Senyè nou an",
+   "replace": "ki soti nan Senyè nou an",
+   "rule": "kontni: The verb is missing: 'ki de Senyè nou an' has no verb and is ungrammatical.",
+   "severity": "low",
+   "id": "c01.17"
+  },
+  {
+   "ref": "2:50",
+   "find": "Nou fèw pase!… Nou sovew, e neye",
+   "replace": "Nou fè nou pase, Nou sove nou, e Nou neye",
+   "rule": "kontni: The singular 'fèw'/'sovew' (you, one person) addresses a plural people (-kum), and the '!…' breaks the sentence in the middle.",
+   "severity": "medium",
+   "id": "c01.18"
+  },
+  {
+   "ref": "2:51",
+   "find": "karant nwit! epi",
+   "replace": "karant nwit; epi",
+   "rule": "ponktiyasyon: An exclamation mark followed by lowercase 'epi' breaks one sentence in two (copied from Hamidullah's punctuation).",
+   "severity": "low",
+   "id": "c01.19"
+  },
+  {
+   "ref": "2:52",
+   "find": "afin ke nou rekonèt (byenfè Nou sou nou)",
+   "replace": "pou nou ka rekonèt (byenfè Nou sou nou).",
+   "rule": "kontni: 'afin ke' is French, not Creole, and the verse also has no final full stop.",
+   "severity": "medium",
+   "id": "c01.21"
+  },
+  {
+   "ref": "2:54",
+   "find": "Apre sa L'ap aksepte",
+   "replace": "Apre sa Li aksepte",
+   "rule": "kontni: 'fa-taba 'alaykum' is a past event (He accepted your repentance), but 'L'ap aksepte' turns it into a present/future promise.",
+   "severity": "medium",
+   "id": "c01.22"
+  },
+  {
+   "ref": "2:58",
+   "find": "si nou fè san",
+   "replace": "si nou fè sa",
+   "rule": "kontni: 'fè san' means 'shed blood' / 'make blood'.",
+   "severity": "medium",
+   "id": "c01.23"
+  },
+  {
+   "ref": "2:63",
+   "find": "pou nou ka pye",
+   "replace": "pou nou ka gen pyete",
+   "rule": "kontni: 'pye' (foot) is a truncation of 'pyete'.",
+   "severity": "medium",
+   "id": "c01.28"
+  },
+  {
+   "ref": "2:66",
+   "find": "moun ki paye yo",
+   "replace": "moun ki gen pyete yo",
+   "rule": "kontni: 'moun ki paye yo' means 'those who paid'.",
+   "severity": "high",
+   "id": "c01.29"
+  },
+  {
+   "ref": "2:68",
+   "find": "fè sa Yo kòmande",
+   "replace": "fè sa yo kòmande",
+   "rule": "ponktiyasyon: Capital 'Yo' looks like a divine pronoun in the plural ('do what They command you').",
+   "severity": "low",
+   "id": "c01.30"
+  },
+  {
+   "ref": "2:72",
+   "find": "akizasyon an sou lòt",
+   "replace": "akizasyon youn sou lòt",
+   "rule": "kontni: 'youn sou lòt' (one another) was garbled to 'an sou lòt', which loses the mutual-accusation sense of 'iddara'tum'.",
+   "severity": "medium",
+   "id": "c01.31"
+  },
+  {
+   "ref": "2:75",
+   "find": "espere sèvitè Allah, menm jan ak moun sa yo (Jwif yo) pou nou kwè tankou yo?",
+   "replace": "espere, sèvitè Allah, ke moun sa yo (Jwif yo) ap kwè menm jan ak nou?",
+   "rule": "kontni: The meaning is reversed.",
+   "severity": "high",
+   "id": "c01.32"
+  },
+  {
+   "ref": "2:80",
+   "find": "kèk jou ki konsa",
+   "replace": "kèk jou ki konte",
+   "rule": "kontni: 'kèk jou ki konsa' ('some days that are like that') garbles 'ayyaman ma'dudah' (a few numbered/counted days).",
+   "severity": "medium",
+   "id": "c01.34"
+  },
+  {
+   "ref": "2:84",
+   "find": "angajman de nou pa fè",
+   "replace": "angajman ak nou pou nou pa fè",
+   "rule": "kontni: 'angajman de nou' is a French calque ('de vous').",
+   "severity": "medium",
+   "id": "c01.35"
+  },
+  {
+   "ref": "2:85",
+   "find": "nou ede yo nan peche ak agresyon",
+   "replace": "nou kolabore kont yo nan peche ak agresyon",
+   "rule": "kontni: The referent is reversed.",
+   "severity": "high",
+   "id": "c01.36"
+  },
+  {
+   "ref": "2:86",
+   "find": "aprè a. konsa, chatiman moun as yo",
+   "replace": "aprè a; konsa, chatiman moun sa yo",
+   "rule": "kontni: 'moun as yo' is a typo for 'moun sa yo', and the full stop plus lowercase 'konsa' splits one sentence.",
+   "severity": "medium",
+   "id": "c01.37"
+  },
+  {
+   "ref": "2:87",
+   "find": "Èske ou menm, chak fwa yon mesaje te pote yon bagay kontrè ak dezi ou yo, ou vin arogan? Ou nye kèk ladan yo epi ou touye lòt yo.",
+   "replace": "Èske nou menm, chak fwa yon mesaje te pote yon bagay kontrè ak dezi nou yo, nou vin arogan? Nou nye kèk ladan yo epi nou touye lòt yo.",
+   "rule": "kontni: The Arabic addresses the Children of Israel in the plural (ja'akum, anfusukum, istakbartum), but the current text uses singular 'ou'.",
+   "severity": "medium",
+   "id": "c01.38"
+  },
+  {
+   "ref": "2:88",
+   "find": "yon ti kwayan tou piti",
+   "replace": "yon ti kwayans tou piti",
+   "rule": "kontni: 'kwayan' means 'a believer' (a person), not 'belief/faith'.",
+   "severity": "medium",
+   "id": "c01.40"
+  },
+  {
+   "ref": "2:91",
+   "find": "opera an nou te touye",
+   "replace": "oparavan nou te touye",
+   "rule": "kontni: 'opera an' is a dictation artifact for 'oparavan' (before, 'min qabl');",
+   "severity": "medium",
+   "id": "c01.41"
+  },
+  {
+   "ref": "2:93",
+   "find": "Kè yo te boule ak mefyans konsènan ti bèf la (objè adorasyon yo a).",
+   "replace": "Kè yo te tranpe ak lanmou pou ti bèf la (objè adorasyon yo a), akoz enkredilite yo.",
+   "rule": "kontni: The meaning is inverted and a clause is missing.",
+   "severity": "high",
+   "id": "c01.42"
+  },
+  {
+   "ref": "2:93",
+   "find": "yon alyans avèk ou epi nou te leve Mòn Sinayi sou ou, lè nou te di: «Kenbe fèm nan sa Nou te ba ou a",
+   "replace": "yon alyans avèk nou epi Nou te leve Mòn Sinayi sou nou, lè Nou te di: «Kenbe fèm nan sa Nou te ba nou a",
+   "rule": "kontni: Singular 'ou' is used for the plural Children of Israel (-kum), and the divine 'We' is lowercase ('nou te leve', 'nou te di').",
+   "severity": "medium",
+   "id": "c01.43"
+  },
+  {
+   "ref": "2:93",
+   "find": "Ala move dekrè nou te bay dapre lafwa nou an",
+   "replace": "Ala move bagay lafwa nou an kòmande nou fè",
+   "rule": "kontni: 'bi'sama ya'murukum bihi imanukum' means 'how wretched is what your faith commands you'.",
+   "severity": "medium",
+   "id": "c01.44"
+  },
+  {
+   "ref": "2:102",
+   "find": "pou li a! si sèlman",
+   "replace": "pou li a! Si sèlman",
+   "rule": "ponktiyasyon: The final exclamation starts with a lowercase letter after '!'.",
+   "severity": "low",
+   "id": "c01.45"
+  },
+  {
+   "ref": "2:104",
+   "find": "«nou pi renmen) (Ra'ina),",
+   "replace": "«Ra'ina (okipe nou)»,",
+   "rule": "kontni: The opening guillemet never closes and a stray ')' closes nothing.",
+   "severity": "medium",
+   "id": "c01.46"
+  },
+  {
+   "ref": "2:104",
+   "find": "epi koute. Epi tande!",
+   "replace": "epi koute!",
+   "rule": "kontni: 'wasma'u' (and listen) appears once in the Arabic but is rendered twice ('epi koute.",
+   "severity": "medium",
+   "id": "c01.47"
+  },
+  {
+   "ref": "2:109",
+   "find": "akoz jalouzi yo. E menm aprè verite a fin parèt klè pou yo?",
+   "replace": "akoz jalouzi yo, menm aprè verite a fin parèt klè pou yo.",
+   "rule": "ponktiyasyon: The full stop and question mark split one Arabic clause ('min ba'di ma tabayyana lahum al-haqq') into a stray rhetorical question fragment, ",
+   "severity": "low",
+   "id": "c01.48"
+  },
+  {
+   "ref": "2:111",
+   "find": "E Yo di:",
+   "replace": "E yo di:",
+   "rule": "ponktiyasyon: Capital 'Yo' (the Jews and Christians) looks like a divine pronoun, which risks attributing their claim to Allah.",
+   "severity": "low",
+   "id": "c01.49"
+  },
+  {
+   "ref": "2:119",
+   "find": "kòm, yon pòtè",
+   "replace": "kòm yon pòtè",
+   "rule": "ponktiyasyon: Stray comma between 'kòm' and its complement breaks the phrase 'as a bringer of good tidings'.",
+   "severity": "low",
+   "id": "c02.1"
+  },
+  {
+   "ref": "2:125",
+   "find": "yon kote pou moun ekzile a tout sekirite",
+   "replace": "yon kote ki an sekirite",
+   "rule": "kontni: Arabic 'amnan' means the House is a place of security;",
+   "severity": "medium",
+   "id": "c02.2"
+  },
+  {
+   "ref": "2:126",
+   "find": "Se Senyè a di a Abraham:",
+   "replace": "Senyè a di Abraham:",
+   "rule": "kontni: 'Se Senyè a di a Abraham' is ungrammatical Creole (stray 'Se' and 'di a');",
+   "severity": "medium",
+   "id": "c02.3"
+  },
+  {
+   "ref": "2:136",
+   "find": "desandan l'yo (al-asbat),e nan",
+   "replace": "desandan l yo (al-asbat), e nan",
+   "rule": "ponktiyasyon: Glued 'l'yo' and missing space after comma (',e').",
+   "severity": "low",
+   "id": "c02.4"
+  },
+  {
+   "ref": "2:136",
+   "find": "bay pwofèt, yo ki soti",
+   "replace": "bay pwofèt yo ki soti",
+   "rule": "ponktiyasyon: Comma splits 'pwofèt yo', so 'yo ki soti nan Senyè yo' reads as a new subject ('they who come from their Lord') instead of 'what was given t",
+   "severity": "low",
+   "id": "c02.5"
+  },
+  {
+   "ref": "2:145",
+   "find": "E youn nan nou p ap swiv",
+   "replace": "E youn nan yo p ap swiv",
+   "rule": "kontni: Wrong referent: Arabic 'ba`duhum' = some of THEM (People of the Book) do not follow each other's qibla;",
+   "severity": "high",
+   "id": "c02.6"
+  },
+  {
+   "ref": "2:162",
+   "find": "pou yo,e menm yon tipoz yo p ap jwenn",
+   "replace": "pou yo, e menm yon ti poz yo p ap jwenn.",
+   "rule": "ponktiyasyon: Missing space after comma (',e'), glued 'tipoz' (ti poz), and the verse ends with no full stop.",
+   "severity": "low",
+   "id": "c02.7"
+  },
+  {
+   "ref": "2:163",
+   "find": "yon sèl grenn bon Dye",
+   "replace": "yon sèl grenn Dye",
+   "rule": "non: 'bon Dye' adds 'good' not in the Arabic ('your god is one God') and reads as 'Bondye', which the house convention excludes.",
+   "severity": "medium",
+   "id": "c02.8"
+  },
+  {
+   "ref": "2:164",
+   "find": "mouri et nan",
+   "replace": "mouri, e nan",
+   "rule": "kontni: French word 'et' in place of Creole 'e'.",
+   "severity": "medium",
+   "id": "c02.9"
+  },
+  {
+   "ref": "2:167",
+   "find": "aksyon yo, kote y'ap regrèt pou tèt",
+   "replace": "aksyon yo kòm regrè sou yo",
+   "rule": "kontni: 'kote y'ap regrèt pou tèt' is truncated/ungrammatical ('regret for head');",
+   "severity": "medium",
+   "id": "c02.10"
+  },
+  {
+   "ref": "2:168",
+   "find": "lòm!ki ankò vivan sou tè sa, manje sa ki lisit",
+   "replace": "lòm! Manje nan sa ki sou tè a, ki lisit",
+   "rule": "kontni: Arabic says 'eat of what is on the earth, lawful and good';",
+   "severity": "medium",
+   "id": "c02.11"
+  },
+  {
+   "ref": "2:173",
+   "find": "ii entèdi pou nou: Viana",
+   "replace": "Li entèdi pou nou: vyann",
+   "rule": "kontni: Autocorrect garble: 'ii' for 'Li' (He, Allah) and 'Viana' for 'vyann' (meat).",
+   "severity": "medium",
+   "id": "c02.12"
+  },
+  {
+   "ref": "2:175",
+   "find": "Moun ki kache sa Allah fè desann nan Liv la, e ki vann li pou yon ti pri — moun sa yo p ap manje nan vant yo anyen sof Dife. E Allah p ap pale ak yo Jou Rezirèksyon an, ni Li p ap pirifye yo; e y'ap gen yon chatiman douloure.",
+   "replace": "Se moun sa yo ki echanje bon chemen pou egareman, e padon pou chatiman. Ala pasyans yo genyen pou andire Dife a!",
+   "rule": "kontni: CURRENT is a verbatim duplicate of 2:174;",
+   "severity": "high",
+   "id": "c02.13"
+  },
+  {
+   "ref": "2:179",
+   "find": "(revanj)",
+   "replace": "(qisas)",
+   "rule": "kontni: Glossing qisas (legal equal retribution) as '(revanj)' = revenge misrepresents the ruling.",
+   "severity": "medium",
+   "id": "c02.14"
+  },
+  {
+   "ref": "2:179",
+   "find": "ô ou fèt intèlijan, konsa ou pral atenn pyete (respekte e krent Allah)",
+   "replace": "O nou menm moun ki gen bon konprann, konsa nou pral atenn pyete (respekte e krent Allah).",
+   "rule": "kontni: 'ô ou fèt intèlijan' is garbled ('O you were born intelligent') and singular, whereas the Arabic addresses 'O people of understanding' (plur",
+   "severity": "medium",
+   "id": "c02.15"
+  },
+  {
+   "ref": "2:182",
+   "find": "[volontè ou involotè]",
+   "replace": "[volontè oswa envolontè]",
+   "rule": "kontni: French 'ou' (= or) reads as Creole 'you', and 'involotè' is not a word.",
+   "severity": "medium",
+   "id": "c02.16"
+  },
+  {
+   "ref": "2:189",
+   "find": "yon aksyon pye",
+   "replace": "lapyete",
+   "rule": "kontni: 'aksyon pye' is garbled: 'pye' is 'foot' in Creole (French 'pieux' intended);",
+   "severity": "medium",
+   "id": "c02.17"
+  },
+  {
+   "ref": "2:189",
+   "find": "kesyon nouvèl lin yo",
+   "replace": "kesyon sou nouvèl lin yo",
+   "rule": "kontni: Missing preposition: 'poze w kesyon nouvèl lin yo' needs 'sou' (ask you ABOUT the new moons).",
+   "severity": "low",
+   "id": "c02.18"
+  },
+  {
+   "ref": "2:193",
+   "find": "pa gen asosyon ankò",
+   "replace": "pa gen asosyasyon ankò",
+   "rule": "kontni: 'asosyon' is not a word (truncated 'asosyasyon', the shirk rendering used in 2:191).",
+   "severity": "medium",
+   "id": "c02.19"
+  },
+  {
+   "ref": "2:196",
+   "find": "E ale fè Pelerinaj",
+   "replace": "E konplete Pelerinaj",
+   "rule": "kontni: Arabic 'atimmu' = complete [the Hajj and Umrah];",
+   "severity": "low",
+   "id": "c02.20"
+  },
+  {
+   "ref": "2:197",
+   "find": "nou konnen byeni",
+   "replace": "nou konnen byen",
+   "rule": "kontni: 'byeni' is not a word (typo for 'byen').",
+   "severity": "medium",
+   "id": "c02.21"
+  },
+  {
+   "ref": "2:198",
+   "find": "Men,lè",
+   "replace": "Men, lè",
+   "rule": "ponktiyasyon: Missing space after comma.",
+   "severity": "low",
+   "id": "c02.22"
+  },
+  {
+   "ref": "2:200",
+   "find": "songe invoke Allah menm jan nou te konn invoke papa nou yo, oswa ak yon invokasyon ki pi fò toujou",
+   "replace": "sonje Allah menm jan nou te konn sonje papa nou yo, oswa menm pi plis pase sa",
+   "rule": "kontni: Autocorrect garble: 'songe' and English 'invoke' are not Creole.",
+   "severity": "medium",
+   "id": "c02.23"
+  },
+  {
+   "ref": "2:204",
+   "find": "genyen nan yo pawòl yo fè ou plezi",
+   "replace": "gen youn ki pawòl li fè ou plezi",
+   "rule": "kontni: Ungrammatical: 'genyen nan yo pawòl yo fè ou plezi' lacks a relative and switches plural->singular ('li') mid-verse;",
+   "severity": "medium",
+   "id": "c02.24"
+  },
+  {
+   "ref": "2:213",
+   "find": "(relijyon). apre sa",
+   "replace": "(relijyon); apre sa",
+   "rule": "ponktiyasyon: Full stop followed by lowercase 'apre' breaks the sentence mid-thought.",
+   "severity": "low",
+   "id": "c02.25"
+  },
+  {
+   "ref": "2:215",
+   "find": "Di:[-yo]:",
+   "replace": "Di [yo]:",
+   "rule": "ponktiyasyon: Garbled punctuation 'Di:[-yo]:' (double colon, stray hyphen).",
+   "severity": "low",
+   "id": "c02.26"
+  },
+  {
+   "ref": "2:220",
+   "find": "melanje ak yo pa yo",
+   "replace": "melanje afè nou ak pa yo",
+   "rule": "kontni: 'melanje ak yo pa yo' is garbled;",
+   "severity": "medium",
+   "id": "c02.27"
+  },
+  {
+   "ref": "2:220",
+   "find": "Li Gen Sajès».",
+   "replace": "Li Gen Sajès.",
+   "rule": "ponktiyasyon: The quotation already closes after '[nan religyon an] »';",
+   "severity": "low",
+   "id": "c02.28"
+  },
+  {
+   "ref": "2:230",
+   "find": "yon pèp ki konprann",
+   "replace": "yon pèp ki konprann.",
+   "rule": "ponktiyasyon: Verse ends without a closing full stop.",
+   "severity": "low",
+   "id": "c03.1"
+  },
+  {
+   "ref": "2:233",
+   "find": "E Manman yo, k'ap bay pitit yo tete, pou de ane konplè. pou moun",
+   "replace": "E manman yo ka bay pitit yo tete pou de ane konplè, pou moun",
+   "rule": "kontni: The opening is not a sentence: the relative 'k´ap bay' leaves 'manman yo' with no predicate, and a full stop then cuts the clause before the",
+   "severity": "medium",
+   "id": "c03.2"
+  },
+  {
+   "ref": "2:239",
+   "find": "toutan ma han",
+   "replace": "apye",
+   "rule": "kontni: 'toutan ma han' is not Creole (looks like a dictation artifact).",
+   "severity": "high",
+   "id": "c03.3"
+  },
+  {
+   "ref": "2:240",
+   "find": "Pwisan, e Sajès",
+   "replace": "Pwisan, Saj",
+   "rule": "kontni: 'e Sajès' ('and Wisdom') is a broken attribute phrase.",
+   "severity": "medium",
+   "id": "c03.4"
+  },
+  {
+   "ref": "2:243",
+   "find": "pifò nan nou pa rekonesan",
+   "replace": "pifò moun pa rekonesan",
+   "rule": "kontni: The Arabic says 'akthar an-nas' (most of the people), but the text says 'pifò nan nou' (most of you/us), which narrows the referent from man",
+   "severity": "low",
+   "id": "c03.5"
+  },
+  {
+   "ref": "2:246",
+   "find": "n ou pa ta goumen",
+   "replace": "nou pa ta goumen",
+   "rule": "kontni: Broken token 'n ou' should be 'nou'.",
+   "severity": "medium",
+   "id": "c03.6"
+  },
+  {
+   "ref": "2:247",
+   "find": "pase l. e li pa menm",
+   "replace": "pase l, e li pa menm",
+   "rule": "ponktiyasyon: A full stop splits the objection mid-clause and is followed by a lowercase 'e'.",
+   "severity": "low",
+   "id": "c03.7"
+  },
+  {
+   "ref": "2:248",
+   "find": "sè ke Kès la",
+   "replace": "se ke Kès la",
+   "rule": "kontni: 'sè' means 'sister' in Creole;",
+   "severity": "medium",
+   "id": "c03.8"
+  },
+  {
+   "ref": "2:248",
+   "find": "te kite. zanj yo",
+   "replace": "te kite, zanj yo",
+   "rule": "ponktiyasyon: A full stop mid-sentence is followed by a lowercase 'zanj'.",
+   "severity": "low",
+   "id": "c03.9"
+  },
+  {
+   "ref": "2:251",
+   "find": "kenbe kèk moun ak respè pa mwayen sou lòt",
+   "replace": "kenbe kèk moun an respè pa mwayen lòt",
+   "rule": "kontni: 'kenbe ...",
+   "severity": "medium",
+   "id": "c03.10"
+  },
+  {
+   "ref": "2:255",
+   "find": "viv pou kont san Li",
+   "replace": "viv pou kont Li san Li",
+   "rule": "kontni: 'viv pou kont san Li' is missing the possessive that 'pou kont' requires.",
+   "severity": "medium",
+   "id": "c03.11"
+  },
+  {
+   "ref": "2:255",
+   "find": "Li konn tout pase nou epi Li konn fiti nou",
+   "replace": "Li konn tout pase yo epi Li konn fiti yo",
+   "rule": "kontni: Wrong referent.",
+   "severity": "medium",
+   "id": "c03.12"
+  },
+  {
+   "ref": "2:255",
+   "find": "Pi Gran an (al-'Azim)",
+   "replace": "Pi Gran an (al-'Azim).",
+   "rule": "ponktiyasyon: Ayat al-Kursi ends without a closing full stop.",
+   "severity": "low",
+   "id": "c03.13"
+  },
+  {
+   "ref": "2:259",
+   "find": "e tankou yon dezè, Li di:",
+   "replace": "e tankou yon dezè, li di:",
+   "rule": "kontni: Mid-sentence capital 'Li' is used for the man passing the ruined town.",
+   "severity": "low",
+   "id": "c03.14"
+  },
+  {
+   "ref": "2:259",
+   "find": "janw te ye",
+   "replace": "jan w te ye",
+   "rule": "kontni: Glued token 'janw' should be 'jan w'.",
+   "severity": "medium",
+   "id": "c03.15"
+  },
+  {
+   "ref": "2:259",
+   "find": "Allah di non!: «Okontrè",
+   "replace": "Allah di: «Non, okontrè",
+   "rule": "ponktiyasyon: 'Allah di non!: «Okontrè' has stacked '!:' and leaves 'non' outside the quotation it belongs to (Arabic 'qala bal').",
+   "severity": "low",
+   "id": "c03.16"
+  },
+  {
+   "ref": "2:267",
+   "find": "pou nou bay. Alòske nou menm",
+   "replace": "pou nou bay, alòske nou menm",
+   "rule": "ponktiyasyon: A full stop splits the sentence, leaving 'Alòske ...' as a dangling subordinate fragment.",
+   "severity": "low",
+   "id": "c03.17"
+  },
+  {
+   "ref": "2:273",
+   "find": "(pou chèche lavi), Yon moun",
+   "replace": "(pou chèche lavi). Yon moun",
+   "rule": "ponktiyasyon: A comma is followed by a capitalised new sentence 'Yon moun inyoran'.",
+   "severity": "low",
+   "id": "c03.18"
+  },
+  {
+   "ref": "2:275",
+   "find": "ka kenbe sa li te deja pase, e li ka repoze sou Allah",
+   "replace": "ka kenbe sa ki te deja pase, e ka li repoze sou Allah",
+   "rule": "kontni: Two meaning slips.",
+   "severity": "high",
+   "id": "c03.19"
+  },
+  {
+   "ref": "2:279",
+   "find": "yon gè k'ap soti",
+   "replace": "yon lagè k'ap soti",
+   "rule": "kontni: 'gè' is not 'war' in Creole (it reads as 'gay/merry').",
+   "severity": "medium",
+   "id": "c03.20"
+  },
+  {
+   "ref": "2:281",
+   "find": "vè Allah. Kote, chak nanm",
+   "replace": "vè Allah, kote chak nanm",
+   "rule": "ponktiyasyon: A full stop leaves 'Kote, chak nanm ...' as a fragment beginning with 'where'.",
+   "severity": "low",
+   "id": "c03.22"
+  },
+  {
+   "ref": "3:14",
+   "find": "Nou anbeli pou lèzòm",
+   "replace": "Yo anbeli pou lèzòm",
+   "rule": "kontni: The Arabic 'zuyyina' is passive ('has been made attractive'), as are EN and FR.",
+   "severity": "medium",
+   "id": "c03.23"
+  },
+  {
+   "ref": "3:15",
+   "find": "pirifye,e ak",
+   "replace": "pirifye, e ak",
+   "rule": "ponktiyasyon: Missing space after the comma glues 'pirifye,e'.",
+   "severity": "low",
+   "id": "c03.24"
+  },
+  {
+   "ref": "3:17",
+   "find": "moun ki di: «O Senyè nou! Nou kwè; padonnen peche nou yo, e pwoteje nou kont chatiman Dife a»,",
+   "replace": "moun ki pasyan yo, moun ki di verite yo, moun ki obeyisan yo, moun ki depanse [nan chemen Allah] yo, e moun ki mande padon anvan douvanjou yo (lè bajou).",
+   "rule": "kontni: DUPLICATE VERSE: CURRENT repeats 3:16 ('moun ki di: «...",
+   "severity": "high",
+   "id": "c03.25",
+   "resolves": "fd3630af-bed1-4034-8c23-4033118b9ee2"
+  },
+  {
+   "ref": "3:49",
+   "find": "resisite te moun mouri yo",
+   "replace": "resisite moun mouri yo",
+   "rule": "kontni: Stray 'te' in 'resisite te moun mouri yo' breaks the clause.",
+   "severity": "medium",
+   "id": "c03.26",
+   "resolves": "d8664f8d-7911-4d43-a9db-458c135f2798"
+  },
+  {
+   "ref": "3:52",
+   "find": "e n temwaye ke",
+   "replace": "e temwaye ke",
+   "rule": "kontni: The Arabic 'wa-shhad bi-anna muslimun' is an imperative to Jesus ('and bear witness that we are Muslims'), as in EN/FR.",
+   "severity": "medium",
+   "id": "c03.27"
+  },
+  {
+   "ref": "3:54",
+   "find": "infidèl yo",
+   "replace": "enfidèl yo",
+   "rule": "kontni: 'infidèl' is the French spelling, not a Creole word.",
+   "severity": "medium",
+   "id": "c03.28"
+  },
+  {
+   "ref": "3:55",
+   "find": "vi prezan ou",
+   "replace": "lavi prezan ou",
+   "rule": "kontni: 'vi' in Creole means sight or view;",
+   "severity": "medium",
+   "id": "c03.29"
+  },
+  {
+   "ref": "3:83",
+   "find": "ke li bon, oswa ke li mal",
+   "replace": "ak bon kè oswa pa fòs",
+   "rule": "kontni: 'tawʿan wa karhan' means 'willingly or unwillingly'.",
+   "severity": "high",
+   "id": "c04.1"
+  },
+  {
+   "ref": "3:180",
+   "find": "E pa kite »Kant a moun ki kenbe avèk avaris sa Allah ba yo kòm gras Li, pa dwe panse",
+   "replace": "E kanta moun ki kenbe avèk avaris sa Allah ba yo kòm gras Li, yo pa dwe panse",
+   "rule": "kontni: Two constructions are merged here: a leftover 'E pa kite', a stray closing guillemet (after a non-breaking space) that closes nothing, the b",
+   "severity": "high",
+   "id": "c04.2",
+   "resolves": "9e4ce070-0516-4965-8039-7151422ce6bf"
+  },
+  {
+   "ref": "3:79",
+   "find": "e ou etidye l",
+   "replace": "e nou etidye l",
+   "rule": "kontni: Both verbs are 'you (pl.)': 'you teach the Book and you study it'.",
+   "severity": "medium",
+   "id": "c04.3"
+  },
+  {
+   "ref": "3:73",
+   "find": "E Allah gras Vas",
+   "replace": "E gras Allah vas",
+   "rule": "kontni: 'E Allah gras Vas' is ungrammatical because Allah and 'gras' sit side by side with no link, so a reader stumbles.",
+   "severity": "medium",
+   "id": "c04.4"
+  },
+  {
+   "ref": "3:64",
+   "find": "Swa temwen",
+   "replace": "Temwaye",
+   "rule": "kontni: 'Swa temwen' is a phonetic calque of French 'Soyez témoins'.",
+   "severity": "medium",
+   "id": "c04.5"
+  },
+  {
+   "ref": "3:140",
+   "find": "blé si",
+   "replace": "blesi",
+   "rule": "kontni: The broken token 'blé si' should be 'blesi' (wound).",
+   "severity": "medium",
+   "id": "c04.6",
+   "resolves": "4d743faf-f42e-428b-97cc-bec7bccbae3f"
+  },
+  {
+   "ref": "3:140",
+   "find": "touche e enmi yan tou",
+   "replace": "touche ènmi yo tou",
+   "rule": "kontni: 'touche e enmi yan tou' is garbled: a stray 'e' and the non-word 'yan'.",
+   "severity": "medium",
+   "id": "c04.7",
+   "resolves": "4d743faf-f42e-428b-97cc-bec7bccbae3f"
+  },
+  {
+   "ref": "3:151",
+   "find": "Allahak",
+   "replace": "Allah ak",
+   "rule": "ponktiyasyon: The divine Name is glued to the next word ('Allahak').",
+   "severity": "medium",
+   "id": "c04.8",
+   "resolves": "e947a896-7cd8-44b6-b9ad-715e22c310a3"
+  },
+  {
+   "ref": "3:177",
+   "find": "mefyans",
+   "replace": "enkredilite",
+   "rule": "kontni: 'mefyans' means distrust/suspicion (French 'méfiance'), not kufr (disbelief), so the exchange 'faith for disbelief' becomes 'faith for mistr",
+   "severity": "medium",
+   "id": "c04.9"
+  },
+  {
+   "ref": "3:140",
+   "find": "kwèyo",
+   "replace": "kwè yo",
+   "rule": "ponktiyasyon: Glued words: 'kwèyo' should be 'kwè yo'.",
+   "severity": "low",
+   "id": "c04.10",
+   "resolves": "4d743faf-f42e-428b-97cc-bec7bccbae3f"
+  },
+  {
+   "ref": "3:116",
+   "find": "k'ap moun Dife a",
+   "replace": "ki moun Dife a",
+   "rule": "kontni: 'k'ap' (progressive 'ap') cannot take the noun phrase 'moun Dife a', so 'se yo menm k'ap moun Dife a' is ungrammatical.",
+   "severity": "low",
+   "id": "c04.11",
+   "resolves": "f9ee3529-333a-4712-9549-b6c3c535690d"
+  },
+  {
+   "ref": "3:106",
+   "find": "figi yo ki va vin nwasi yo",
+   "replace": "figi yo va vin nwasi yo",
+   "rule": "kontni: The stray second 'ki' ('moun ki figi yo ki va vin nwasi yo') makes the relative clause ungrammatical ('whose faces').",
+   "severity": "low",
+   "id": "c04.12"
+  },
+  {
+   "ref": "3:95",
+   "find": "Se Allah di verite",
+   "replace": "Se Allah ki di verite",
+   "rule": "kontni: A subject cleft needs 'ki' in Creole.",
+   "severity": "low",
+   "id": "c04.13"
+  },
+  {
+   "ref": "3:122",
+   "find": "pèdi kouraj! pandan",
+   "replace": "pèdi kouraj, pandan",
+   "rule": "ponktiyasyon: An exclamation mark breaks the sentence mid-clause, and 'pandan' continues in lowercase.",
+   "severity": "low",
+   "id": "c04.14"
+  },
+  {
+   "ref": "3:123",
+   "find": "pou Allah. pou nou",
+   "replace": "pou Allah, pou nou",
+   "rule": "ponktiyasyon: A full stop falls mid-clause before the purpose clause, which continues in lowercase ('Allah.",
+   "severity": "low",
+   "id": "c04.15",
+   "resolves": "1f794077-74f9-4c48-9bef-36a7398697a8"
+  },
+  {
+   "ref": "3:159",
+   "find": "zafè yo, Apre sa",
+   "replace": "zafè yo. Apre sa",
+   "rule": "ponktiyasyon: A comma stands where a sentence break belongs, since the next word is capitalized ('zafè yo, Apre sa').",
+   "severity": "low",
+   "id": "c04.16",
+   "resolves": "c375ab15-4a84-41b1-9e94-f3d27809c574"
+  },
+  {
+   "ref": "3:173",
+   "find": "ak yo» sa te ogmante",
+   "replace": "ak yo». Men sa te ogmante",
+   "rule": "ponktiyasyon: The quote closes and the narrative runs straight on with no sentence break ('ak yo» sa te ogmante').",
+   "severity": "low",
+   "id": "c04.17"
+  },
+  {
+   "ref": "3:174",
+   "find": "favè, San okenn",
+   "replace": "favè, san okenn",
+   "rule": "ponktiyasyon: A capital 'S' appears mid-sentence after a comma ('favè, San okenn mal').",
+   "severity": "low",
+   "id": "c04.18"
+  },
+  {
+   "ref": "3:72",
+   "find": "(kite relijyon yo),",
+   "replace": "(kite relijyon yo)».",
+   "rule": "ponktiyasyon: The opening guillemet is never closed.",
+   "severity": "low",
+   "id": "c04.19",
+   "resolves": "fbde3ade-1dac-4e4a-bfbd-f171355c565d"
+  },
+  {
+   "ref": "3:181",
+   "find": "ansanm ak moun yo te touye, yo te touye pwofèt yo san rezon",
+   "replace": "ansanm ak jan yo te touye pwofèt yo san rezon",
+   "rule": "kontni: The Arabic says Allah will record 'their killing of the prophets'.",
+   "severity": "medium",
+   "id": "c05.1"
+  },
+  {
+   "ref": "3:185",
+   "find": "ki rate lwen Dife a",
+   "replace": "ki rale lwen Dife a",
+   "rule": "kontni: 'rate' (to miss/fail) is a typo for the draft's 'rale' (drawn away).",
+   "severity": "medium",
+   "id": "c05.2"
+  },
+  {
+   "ref": "3:200",
+   "find": "Pran pasyan,",
+   "replace": "Pran pasyans,",
+   "rule": "kontni: 'Pran pasyan' is broken Creole: 'pasyan' is the adjective.",
+   "severity": "medium",
+   "id": "c05.3"
+  },
+  {
+   "ref": "4:12",
+   "find": "(kalala) vin eritye,",
+   "replace": "(kalala) mouri e kite eritaj,",
+   "rule": "kontni: This reverses the kalala ruling.",
+   "severity": "high",
+   "id": "c05.5"
+  },
+  {
+   "ref": "4:23",
+   "find": "antre ankontan ak yo",
+   "replace": "antre ankontak ak yo",
+   "rule": "kontni: 'ankontan' is a broken token (a typo of 'ankontak').",
+   "severity": "medium",
+   "id": "c05.6"
+  },
+  {
+   "ref": "4:25",
+   "find": "pèmisyon mèt yo (Walid),",
+   "replace": "pèmisyon mèt yo,",
+   "rule": "non: The gloss '(Walid)' is the wrong Arabic word.",
+   "severity": "medium",
+   "id": "c05.7"
+  },
+  {
+   "ref": "4:34",
+   "find": "—ekatew de yo",
+   "replace": "— konseye yo [dabò]",
+   "rule": "kontni: The first step, fa-'izuhunna (advise/admonish them), is gone.",
+   "severity": "high",
+   "id": "c05.8"
+  },
+  {
+   "ref": "4:43",
+   "find": "(bwè alkòl ou droge)",
+   "replace": "(bwè alkòl oswa dwoge)",
+   "rule": "kontni: 'ou' in the gloss is French 'or'.",
+   "severity": "medium",
+   "id": "c05.9"
+  },
+  {
+   "ref": "4:44",
+   "find": "— chwazi egareman",
+   "replace": "— yo chwazi egareman",
+   "rule": "kontni: The draft's 'y'ap achte' was replaced by a bare 'chwazi' with no subject.",
+   "severity": "medium",
+   "id": "c05.10"
+  },
+  {
+   "ref": "4:49",
+   "find": "tèt yo pye",
+   "replace": "tèt yo pi",
+   "rule": "kontni: 'pye' (foot) is an autocorrect of 'pi' (pure).",
+   "severity": "medium",
+   "id": "c05.11"
+  },
+  {
+   "ref": "4:74",
+   "find": "chemin Allah",
+   "replace": "chemen Allah",
+   "rule": "kontni: 'chemin' is French autocorrect.",
+   "severity": "medium",
+   "id": "c05.13"
+  },
+  {
+   "ref": "4:84",
+   "find": "Averite Allah",
+   "replace": "Anverite Allah",
+   "rule": "kontni: 'Averite' is not a word: the 'n' of 'Anverite' was dropped.",
+   "severity": "medium",
+   "id": "c05.14"
+  },
+  {
+   "ref": "4:88",
+   "find": "ipokrit yo? Pandan Allah fè yo tounen dèyè [nan enkredilite] akoz sa yo fè.",
+   "replace": "ipokrit yo, pandan Allah fè yo tounen dèyè [nan enkredilite] akoz sa yo fè?",
+   "rule": "ponktiyasyon: The question mark was moved to mid-sentence, which leaves 'Pandan Allah fè yo tounen dèyè...",
+   "severity": "low",
+   "id": "c05.15"
+  },
+  {
+   "ref": "4:89",
+   "find": "pa kwè ya, pou nou vin menm jan ak yo! pa pran",
+   "replace": "pa kwè, pou nou vin menm jan ak yo! Konsa, pa pran",
+   "rule": "ponktiyasyon: There is a stray token 'ya' after 'kwè'.",
+   "severity": "low",
+   "id": "c05.16"
+  },
+  {
+   "ref": "4:91",
+   "find": "(yo vle konba nou)",
+   "replace": "(yo vle konbat nou)",
+   "rule": "kontni: 'konba' is the noun ('a combat'), so '(yo vle konba nou)' reads awkwardly as 'they want our combat'.",
+   "severity": "low",
+   "id": "c05.17"
+  },
+  {
+   "ref": "4:101",
+   "find": "a,se pa yon pêche",
+   "replace": "a, se pa yon peche",
+   "rule": "kontni: Missing space after the comma, and 'pêche' is French orthography (French 'fishing/peach'), not the Creole word 'peche' (sin).",
+   "severity": "medium",
+   "id": "c06.1"
+  },
+  {
+   "ref": "4:101",
+   "find": "si nou redis priyè a",
+   "replace": "si nou redwi priyè a",
+   "rule": "kontni: 'redis' is not a Creole word (likely autocorrect from French 'réduis');",
+   "severity": "medium",
+   "id": "c06.2"
+  },
+  {
+   "ref": "4:116",
+   "find": "pa padonnen moun ki asosye",
+   "replace": "pa padonnen pou yo asosye",
+   "rule": "kontni: The Arabic (an yushraka bihi) says Allah does not forgive the act of associating partners with Him;",
+   "severity": "medium",
+   "id": "c06.4"
+  },
+  {
+   "ref": "4:123",
+   "find": "ni de swè nou, ni de swè Moun Liv la",
+   "replace": "ni de swèt nou, ni de swèt Moun Liv la",
+   "rule": "kontni: 'swè' in Creole means 'sweat', not 'wish' ('swèt').",
+   "severity": "medium",
+   "id": "c06.5"
+  },
+  {
+   "ref": "4:128",
+   "find": "pè mari li rejè oswa endiferan",
+   "replace": "pè de mari li rejè oswa endiferans",
+   "rule": "kontni: Dropping 'de' and changing 'endiferans' to the adjective 'endiferan' leaves an ungrammatical clause ('fears her husband rejection or indiffe",
+   "severity": "low",
+   "id": "c06.6"
+  },
+  {
+   "ref": "4:148",
+   "find": "di move pawòl, sof",
+   "replace": "di move pawòl an piblik, sof",
+   "rule": "kontni: 'al-jahr' (saying it publicly/aloud) is the head of the clause and was removed.",
+   "severity": "medium",
+   "id": "c06.7"
+  },
+  {
+   "ref": "4:154",
+   "find": "pòt tou an protènan",
+   "replace": "pòt la antan n'ap pwostène",
+   "rule": "kontni: 'pòt tou an protènan' is garbled: a stray 'tou' in place of the article, and 'an protènan' is a French gerund ('en prosternant'), not Creole",
+   "severity": "medium",
+   "id": "c06.8"
+  },
+  {
+   "ref": "4:170",
+   "find": "tout sa ki nan syèl yo ye ak sou tè a",
+   "replace": "tout sa ki nan syèl yo ak sou tè a",
+   "rule": "kontni: A stray 'ye' in the middle of the phrase ('what is in the heavens IS and on the earth') makes it ungrammatical.",
+   "severity": "low",
+   "id": "c06.9"
+  },
+  {
+   "ref": "4:176",
+   "find": "sa ki te décrète a",
+   "replace": "sa ki te dekrete a",
+   "rule": "kontni: 'décrète' is French orthography (é/è), not a Creole spelling.",
+   "severity": "medium",
+   "id": "c06.10"
+  },
+  {
+   "ref": "5:6",
+   "find": "[ak yon ben-y]",
+   "replace": "[ak yon beny]",
+   "rule": "ponktiyasyon: Broken token 'ben-y': the Creole word for bath is 'beny' with no hyphen.",
+   "severity": "low",
+   "id": "c06.11"
+  },
+  {
+   "ref": "5:25",
+   "find": "sou frèm nan",
+   "replace": "sou frè m nan",
+   "rule": "ponktiyasyon: 'frèm' has the possessive 'm' glued onto 'frè' (my brother).",
+   "severity": "low",
+   "id": "c06.14"
+  },
+  {
+   "ref": "5:41",
+   "find": "Pa pran la lapenn",
+   "replace": "Pa pran lapenn",
+   "rule": "kontni: Stray 'la' before 'lapenn' (dictation artifact): 'pran la lapenn'.",
+   "severity": "low",
+   "id": "c06.15"
+  },
+  {
+   "ref": "5:41",
+   "find": "nan lavi aprè a, e gen pou yo, yon gwo chatiman",
+   "replace": "nan lavi aprè a, gen pou yo yon gwo chatiman",
+   "rule": "ponktiyasyon: Stray 'e' and comma after 'lavi aprè a' attach 'the Hereafter' to the disgrace clause.",
+   "severity": "low",
+   "id": "c06.16"
+  },
+  {
+   "ref": "5:55",
+   "find": "ki prostène tèt atè",
+   "replace": "ki bese tèt yo",
+   "rule": "kontni: Arabic 'wa hum raki'un' means they bow (ruku');",
+   "severity": "medium",
+   "id": "c07.1"
+  },
+  {
+   "ref": "5:56",
+   "find": "k'ap \n gen viktorye.",
+   "replace": "k'ap genyen viktwa.",
+   "rule": "kontni: A stray line break splits the sentence, and 'gen viktorye' (have victorious) is ungrammatical Creole for 'will be the predominant'.",
+   "severity": "medium",
+   "id": "c07.2"
+  },
+  {
+   "ref": "5:59",
+   "find": "pifò nan nou, se moun dezobeyisan",
+   "replace": "pifò nan nou [Moun Liv yo] se moun dezobeyisan",
+   "rule": "kontni: Right after 'nou kwè' (we believe), 'pifò nan nou' reads naturally as 'most of US are disobedient', so the believers seem to condemn themsel",
+   "severity": "low",
+   "id": "c07.3"
+  },
+  {
+   "ref": "5:60",
+   "find": "nan plas yo ya a,",
+   "replace": "nan plas yo,",
+   "rule": "kontni: 'ya a' is a stray, non-Creole token, probably a dictation artifact (maybe for 'ye a'), and the reader stumbles on it.",
+   "severity": "medium",
+   "id": "c07.4"
+  },
+  {
+   "ref": "5:62",
+   "find": "Kòm se move bagay sa yo t'ap fè a!",
+   "replace": "Ala move bagay yo t'ap fè!",
+   "rule": "kontni: 'Kòm se move bagay sa yo t'ap fè a!' calques French 'comme c'est mauvais'.",
+   "severity": "medium",
+   "id": "c07.5"
+  },
+  {
+   "ref": "5:68",
+   "find": "Tora a,ak Levanjil",
+   "replace": "Tora a, ak Levanjil",
+   "rule": "ponktiyasyon: Missing space after the comma glues two words together: 'a,ak'.",
+   "severity": "low",
+   "id": "c07.6"
+  },
+  {
+   "ref": "5:72",
+   "find": "». pandan Mesi a",
+   "replace": "», pandan Mesi a",
+   "rule": "ponktiyasyon: A full stop after the closing guillemet cuts the sentence in two, leaving a fragment that starts with lowercase 'pandan' (while the Messiah ",
+   "severity": "low",
+   "id": "c07.8"
+  },
+  {
+   "ref": "5:89",
+   "find": "nou te gen fè entansyon pou akonpli",
+   "replace": "nou te fè entansyon pou akonpli",
+   "rule": "kontni: 'nou te gen fè entansyon' stacks two verbs (gen + fè), which is ungrammatical.",
+   "severity": "medium",
+   "id": "c07.10"
+  },
+  {
+   "ref": "5:91",
+   "find": "jete trayizan ak rayisman",
+   "replace": "jete lènmiti ak rayisman",
+   "rule": "kontni: Arabic 'al-'adawah' means enmity;",
+   "severity": "high",
+   "id": "c07.11"
+  },
+  {
+   "ref": "5:95",
+   "find": "moun onèt flab pami nou",
+   "replace": "moun onèt e fyab pami nou",
+   "rule": "kontni: 'flab' is not a Creole word, most likely autocorrect of 'fyab' (reliable).",
+   "severity": "medium",
+   "id": "c07.12"
+  },
+  {
+   "ref": "5:97",
+   "find": "nou menm lòm. ansanm",
+   "replace": "nou menm lòm; ansanm",
+   "rule": "ponktiyasyon: A full stop mid-sentence, followed by lowercase 'ansanm', cuts the sacred months, offerings and garlands off from 'Allah te fè...' and leave",
+   "severity": "low",
+   "id": "c07.13"
+  },
+  {
+   "ref": "5:110",
+   "find": "‹Sa se klèman lamaji».",
+   "replace": "‹Sa se klèman lamaji›».",
+   "rule": "ponktiyasyon: The inner quotation opened with ‹ is never closed before the outer ».",
+   "severity": "low",
+   "id": "c07.14"
+  },
+  {
+   "ref": "6:25",
+   "find": "moun vin ki koute ou",
+   "replace": "moun ki vin koute ou",
+   "rule": "kontni: Word order is scrambled: 'moun vin ki koute ou' is ungrammatical.",
+   "severity": "medium",
+   "id": "c07.15"
+  },
+  {
+   "ref": "6:54",
+   "find": "vèsè yo (Kor'an) Nou yo",
+   "replace": "vèsè Nou yo (Kor'an)",
+   "rule": "kontni: The imam's insertion left a doubled determiner, 'vèsè yo (Kor'an) Nou yo', which is ungrammatical.",
+   "severity": "low",
+   "id": "c08.1"
+  },
+  {
+   "ref": "6:57",
+   "find": "pa de pan de mwen",
+   "replace": "pa depann de mwen",
+   "rule": "kontni: 'de pan' is a broken token for 'depann' (depend).",
+   "severity": "medium",
+   "id": "c08.2"
+  },
+  {
+   "ref": "6:58",
+   "find": "sa ou vle akselere a",
+   "replace": "sa nou vle akselere a",
+   "rule": "kontni: Wrong addressee.",
+   "severity": "medium",
+   "id": "c08.3"
+  },
+  {
+   "ref": "6:59",
+   "find": "enkoni. pa gen moun",
+   "replace": "enkoni; pa gen moun",
+   "rule": "ponktiyasyon: A full stop is followed by a lowercase 'pa', so the sentence breaks mid-thought.",
+   "severity": "low",
+   "id": "c08.4"
+  },
+  {
+   "ref": "6:71",
+   "find": "n'ap tounen n'ap tounen dèyè",
+   "replace": "n'ap tounen dèyè",
+   "rule": "kontni: Dictation duplicate: 'n'ap tounen' appears twice in a row.",
+   "severity": "medium",
+   "id": "c08.5"
+  },
+  {
+   "ref": "6:71",
+   "find": "‹Vin jwenn nou!»",
+   "replace": "‹Vin jwenn nou!›»",
+   "rule": "ponktiyasyon: The inner quotation ‹Vin jwenn nou is opened but never closed.",
+   "severity": "low",
+   "id": "c08.6"
+  },
+  {
+   "ref": "6:71",
+   "find": "(Rabbil Alamiin).",
+   "replace": "(Rabbil Alamiin),",
+   "rule": "ponktiyasyon: The verse ends in a full stop, but 6:72 continues the same command in lowercase ('e pou nou fè priyè a...",
+   "severity": "low",
+   "id": "c08.7"
+  },
+  {
+   "ref": "6:116",
+   "find": "y'ap fè nou pèdi",
+   "replace": "y'ap fè ou pèdi",
+   "rule": "kontni: Wrong referent.",
+   "severity": "medium",
+   "id": "c08.8"
+  },
+  {
+   "ref": "6:124",
+   "find": "an sektèt",
+   "replace": "an sekrè",
+   "rule": "kontni: 'sektèt' is not a Creole word.",
+   "severity": "medium",
+   "id": "c08.10"
+  },
+  {
+   "ref": "6:129",
+   "find": "pou sa yo te vin posede (pwopriyetè)",
+   "replace": "pou sa yo te konn akeri",
+   "rule": "kontni: 'bimā kānū yaksibūn' means 'for what they used to earn' (their deeds).",
+   "severity": "high",
+   "id": "c08.11"
+  },
+  {
+   "ref": "6:129",
+   "find": "otorite sou lòt moun,",
+   "replace": "otorite sou lòt moun ki enjis,",
+   "rule": "kontni: The Arabic says some wrongdoers are set over other wrongdoers ('ba'ḍa aẓ-ẓālimīna ba'ḍan';",
+   "severity": "medium",
+   "id": "c08.12"
+  },
+  {
+   "ref": "6:148",
+   "find": "n'ap sèlman ap manti",
+   "replace": "nou sèlman ap manti",
+   "rule": "kontni: The progressive marker is doubled ('n'ap ...",
+   "severity": "low",
+   "id": "c08.13"
+  },
+  {
+   "ref": "6:158",
+   "find": "tann? (Èske",
+   "replace": "tann? Èske",
+   "rule": "ponktiyasyon: An opening parenthesis before 'Èske' is never closed.",
+   "severity": "low",
+   "id": "c08.14",
+   "resolves": "964cab87-f758-49b0-9cf6-e201f56bdd95"
+  },
+  {
+   "ref": "7:7",
+   "find": "ak konesans yo;",
+   "replace": "ak konesans;",
+   "rule": "kontni: 'ak konesans yo' makes it 'with THEIR knowledge';",
+   "severity": "medium",
+   "id": "c09.1"
+  },
+  {
+   "ref": "7:7",
+   "find": "absan!.",
+   "replace": "absan!",
+   "rule": "ponktiyasyon: Double terminal punctuation '!.' at verse end.",
+   "severity": "low",
+   "id": "c09.2"
+  },
+  {
+   "ref": "7:28",
+   "find": "yon ak imoral",
+   "replace": "yon zak imoral",
+   "rule": "kontni: 'ak' is 'and/with', not 'act' (zak).",
+   "severity": "medium",
+   "id": "c09.3"
+  },
+  {
+   "ref": "7:28",
+   "find": "kòmande ak imoral",
+   "replace": "kòmande zak imoral",
+   "rule": "kontni: Same garble in the second clause: 'Allah pa kòmande ak imoral' reads 'Allah does not command and immoral'.",
+   "severity": "medium",
+   "id": "c09.4"
+  },
+  {
+   "ref": "7:29",
+   "find": "kreye nou kòmanman nan",
+   "replace": "kreye nou nan kòmansman an",
+   "rule": "kontni: 'kòmanman nan' is not a word;",
+   "severity": "medium",
+   "id": "c09.5"
+  },
+  {
+   "ref": "7:30",
+   "find": "gwoup meritè",
+   "replace": "gwoup merite",
+   "rule": "kontni: 'meritè' is not a Creole word (typo for the verb 'merite', 'deserved').",
+   "severity": "low",
+   "id": "c09.6"
+  },
+  {
+   "ref": "7:32",
+   "find": "(bijou objè pou kay…)",
+   "replace": "(bèl rad, bijou, objè pou kay)",
+   "rule": "kontni: The parenthetical gloss reads like an unfinished dictation note: 'bijou objè' has no separator and it trails off with '…'.",
+   "severity": "low",
+   "id": "c09.7"
+  },
+  {
+   "ref": "7:33",
+   "find": "agrees yon",
+   "replace": "agresyon",
+   "rule": "kontni: 'agrees yon' is English autocorrect of 'agresyon' (al-baghy, 'oppression/aggression without right').",
+   "severity": "medium",
+   "id": "c09.8"
+  },
+  {
+   "ref": "7:68",
+   "find": "yon bon konseye nou dwe fè mwen konfyans",
+   "replace": "yon bon konseye nou ka fè konfyans",
+   "rule": "kontni: Arabic 'nasihun amin' describes a trustworthy adviser.",
+   "severity": "low",
+   "id": "c09.9"
+  },
+  {
+   "ref": "7:76",
+   "find": "nan sa nou kwè a",
+   "replace": "nan sa nou [kwayan yo] kwè a",
+   "rule": "kontni: Ambiguous 'nou' makes the arrogant say 'we ourselves do not believe in what WE believe', a self-contradiction.",
+   "severity": "medium",
+   "id": "c09.10"
+  },
+  {
+   "ref": "7:96",
+   "find": "te fè ya",
+   "replace": "te fè a",
+   "rule": "kontni: 'ya' is not a valid determiner after 'fè'.",
+   "severity": "medium",
+   "id": "c09.11"
+  },
+  {
+   "ref": "7:140",
+   "find": "pandan ke Li ki prefere",
+   "replace": "pandan ke se Li ki prefere",
+   "rule": "kontni: The 'se' was dropped from 'se Li ki prefere nou'.",
+   "severity": "medium",
+   "id": "c10.1"
+  },
+  {
+   "ref": "7:146",
+   "find": "M'ap detounen siy Mwen yo, de moun k'ap fè ògèy",
+   "replace": "M'ap detounen de siy Mwen yo moun k'ap fè ògèy",
+   "rule": "kontni: Wrong referent.",
+   "severity": "medium",
+   "id": "c10.2"
+  },
+  {
+   "ref": "7:161",
+   "find": "byenfè Nou se moun",
+   "replace": "byenfè Nou sou moun",
+   "rule": "kontni: 'se' is a slip for 'sou', which breaks the last sentence ('We will increase Our favour IS those who do good').",
+   "severity": "medium",
+   "id": "c10.3"
+  },
+  {
+   "ref": "7:168",
+   "find": "(sou dwat chemen yan)",
+   "replace": "(sou chemen dwat la)",
+   "rule": "kontni: The added gloss '(sou dwat chemen yan)' copies the French word order of 'droit chemin' and uses 'yan', which is not a determiner for 'chemen",
+   "severity": "low",
+   "id": "c10.4"
+  },
+  {
+   "ref": "7:203",
+   "find": "mwen.[vèsè",
+   "replace": "mwen. [Vèsè",
+   "rule": "ponktiyasyon: There is no space after the full stop, so the bracket gloss is glued to the previous sentence.",
+   "severity": "low",
+   "id": "c10.5"
+  },
+  {
+   "ref": "11:3",
+   "find": "Senyè nou an pardon",
+   "replace": "Senyè nou an padon",
+   "rule": "kontni: 'pardon' is the French spelling that came in with the edit.",
+   "severity": "medium",
+   "id": "c10.6"
+  },
+  {
+   "ref": "11:13",
+   "find": "Oswa yo di eske:",
+   "replace": "Oswa èske yo di:",
+   "rule": "kontni: The interrogative 'am' was moved after the verb ('yo di eske:'), so the line now reads 'they say whether: He invented it?'.",
+   "severity": "medium",
+   "id": "c10.7"
+  },
+  {
+   "ref": "11:13",
+   "find": "nenpòt tout sa nou vle (pou n mande èd)",
+   "replace": "nenpòt moun nou kapab (pou n mande èd)",
+   "rule": "kontni: 'nenpòt tout sa' stacks two quantifiers, and 'poun' is 'pou n' glued together.",
+   "severity": "medium",
+   "id": "c10.8"
+  },
+  {
+   "ref": "11:55",
+   "find": "repi! (pa bon poz).",
+   "replace": "repi!",
+   "rule": "kontni: Stray non-scripture text '(pa bon poz)' is appended to the verse.",
+   "severity": "medium",
+   "id": "c11.1"
+  },
+  {
+   "ref": "11:122",
+   "find": "Nou men, tou,",
+   "replace": "Nou menm tou,",
+   "rule": "kontni: 'Nou men, tou' is a dictation slip for 'Nou menm tou' (we too).",
+   "severity": "medium",
+   "id": "c11.2"
+  },
+  {
+   "ref": "11:35",
+   "find": "Oswa yo di (sou Mouhammad): «Eske li envante l»?",
+   "replace": "Oswa èske yo di (sou Mouhammad): «Li envante l»?",
+   "rule": "kontni: The interrogative 'am' (Or do they say...?) was moved inside the quotation.",
+   "severity": "medium",
+   "id": "c11.3"
+  },
+  {
+   "ref": "11:61",
+   "find": "(ak apèl)",
+   "replace": "(apèl yo)",
+   "rule": "kontni: The gloss '(ak apèl)' calques Hamidullah's 'aux appels' with the wrong preposition.",
+   "severity": "low",
+   "id": "c11.4"
+  },
+  {
+   "ref": "11:60",
+   "find": "peri,ki",
+   "replace": "peri, ki",
+   "rule": "ponktiyasyon: The space after the comma is missing, so the words run together ('peri,ki').",
+   "severity": "low",
+   "id": "c11.5"
+  },
+  {
+   "ref": "11:67",
+   "find": "lakay yo,,",
+   "replace": "lakay yo,",
+   "rule": "ponktiyasyon: Double comma at the end of the verse, which continues into 11:68.",
+   "severity": "low",
+   "id": "c11.6"
+  },
+  {
+   "ref": "11:95",
+   "find": "yo.Madyan",
+   "replace": "yo. Madyan",
+   "rule": "ponktiyasyon: The space after the full stop is missing, so the two sentences are glued ('yo.Madyan').",
+   "severity": "low",
+   "id": "c11.7"
+  },
+  {
+   "ref": "3:87",
+   "find": "ansanm ap sou yo,",
+   "replace": "ansanm, sou yo,",
+   "rule": "kontni: stray «ap» (audit note)",
+   "severity": "medium",
+   "id": "ann.3:87",
+   "resolves": "f7489295-ae38-440d-8d88-bf927b193b68"
+  },
+  {
+   "ref": "3:92",
+   "find": "tanke nou pa depanse",
+   "replace": "toutotan nou pa depanse",
+   "rule": "kontni: «tanke» not Creole (audit note)",
+   "severity": "medium",
+   "id": "ann.3:92",
+   "resolves": "f485ce76-c723-4bd4-bac9-248f256c2334"
+  },
+  {
+   "ref": "4:156",
+   "find": "e akoz enkredilite yo",
+   "replace": "E [Nou modi yo] akoz enkredilite yo",
+   "rule": "kontni: verse starts mid-sentence; Saheeh bracket (audit note)",
+   "severity": "medium",
+   "id": "ann.4:156",
+   "resolves": "7ed440bc-b4ec-4b82-a500-0a2ada1a4661"
+  },
+  {
+   "ref": "6:154",
+   "find": "(Nan Jou jijman Dènye a)",
+   "replace": "(nan Jou Rezirèksyon an)",
+   "rule": "non: canonical Jou Rezirèksyon an (audit note)",
+   "severity": "low",
+   "id": "ann.6:154",
+   "resolves": "b8ad08ea-5800-4313-918f-c4d83f2bded7"
+  },
+  {
+   "ref": "2:276",
+   "find": "enterè (riba) uzirye epi",
+   "replace": "enterè (riba) epi",
+   "rule": "kontni: stray non-word «uzirye»",
+   "severity": "low",
+   "id": "own.2:276"
+  }
+ ]
+}
