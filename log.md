@@ -1119,3 +1119,21 @@ speeches (verified), 6 heuristic "unnoted" triggers. TEMPLATE_SURAH_DRAFT.md §2
 
 **Still open (sheikh/editor):** `siy` vs `vèsè` for recited āyāt (approved text itself mixed, ~96/24);
 ṣadr `kè`/`lestomak`; aprè/apre-type pairs; `Oswa èske` for *am* (he kept it 9 of 12 times — left as is).
+
+## 2026-09-26 — Surahs 29–31 drafted (al-ʿAnkabūt, ar-Rūm, Luqmān) + pre-reviewed
+
+The sheikh is in 12 (20/111 approved; 15 of those 20 unchanged from the draft). 163 new ayat drafted, one surah per
+drafting agent, each working from TEMPLATE_SURAH_DRAFT.md, a model draft file and a source pack per ayah (AR, Saheeh,
+Hamidullah, plus the sheikh's approved wording and the pre-reviewed 13–28 wording wherever the Arabic overlaps —
+63 of 163 ayat had a parallel). Pre-lint with the audit's own rules (0 findings), loaded as v1, then an
+independent reviewer per surah: 29 → 5 fixes (29:32–33 tense — the angels speak *before* the destruction, so
+`l'ap pami moun ki pral estèmine yo`; 29:25, 29:38, 29:7 to approved wording), 30 → 2 (30:30 fitra clause moved
+out of the gloss; 30:54 al-Qadīr), 31 → 0. The 30 review surfaced that the sheikh renders al-Qadīr as **Kapab**
+(4:133, 4:149); aligned drafts 16:70, 22:39, 25:54 too and added it to TEMPLATE §2.
+Batch `scripts/data/consistency/2026-09-26-drafts-29-31-review.json` (10 verses, v2).
+
+Flagged for the sheikh (Creole notes attached): 29:2, 3, 8, 14, 45, 46, 69 · 30:2–4 (ar-Rūm = «Women yo (ar-Rum,
+Bizanten yo)», ghulibat reading), 27, 30 (fitra), 39 (riba), 47 · 31:6 (lahw al-hadith), 12 (Loukman), 13, 14,
+15, 32, 34. Four-layer audit `--status any` on 29–31: structural 0, mechanical 0, terminology 0; only heuristic
+`unnoted:predestination` (6) and two length candidates (30:13, 30:27 — checked, complete).
+Next to draft: Surah 32 (as-Sajda, 30 ayat).

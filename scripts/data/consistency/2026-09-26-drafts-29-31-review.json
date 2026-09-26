@@ -1,0 +1,78 @@
+{
+  "batch": "2026-09-26-drafts-29-31-review",
+  "reason": "Surahs 29–31 new drafts: independent pre-review fixes; al-Qadir aligned to the approved «Kapab» in 16:70, 22:39, 25:54",
+  "minSurah": 13,
+  "maxSurah": 31,
+  "edits": [
+    {
+      "ref": "29:32",
+      "find": "li te pami moun ki te estèmine yo",
+      "replace": "l'ap pami moun ki pral estèmine yo",
+      "rule": "review s29.0 kontni/medium",
+      "why": "Wrong tense. The angels say this to Abraham before the destruction, but the past-tense form copied from the 7:83 narration ('li te pami moun ki te estèmine yo') says she has already perished. Here kānat marks a decree ('she is to be', Saheeh; 'sera', Hamidullah), so the locked phrase should take the future."
+    },
+    {
+      "ref": "29:33",
+      "find": "li te pami moun ki te estèmine yo",
+      "replace": "l'ap pami moun ki pral estèmine yo",
+      "rule": "review s29.1 kontni/medium",
+      "why": "Same tense problem as 29:32. The angels promise Lot that he will be saved, so the destruction is still to come, yet 'li te pami moun ki te estèmine yo' says his wife has already perished. The approved angel speech at 11:81 also uses the future ('ap frape li tou')."
+    },
+    {
+      "ref": "29:25",
+      "find": "refij nou ap Dife a",
+      "replace": "refij nou se Dife a",
+      "rule": "review s29.2 non/low",
+      "why": "'refij nou ap Dife a' puts the future marker 'ap' before a noun predicate, which reads awkwardly. The same nominal Arabic (maʾwā…an-nār) is approved as 'refij yo se Dife a' (3:151, 5:72, 10:8)."
+    },
+    {
+      "ref": "29:38",
+      "find": "te fè aksyon yo parèt bèl nan je yo",
+      "replace": "te anbeli zèv yo pou yo",
+      "rule": "review s29.3 non/low",
+      "why": "Parallel wording. 'wa zayyana lahumu ash-shayṭānu aʿmālahum' is the same Arabic as 8:48, which is approved as 'dyab la (shaytan) te anbeli zèv yo pou yo'. The approved corpus renders aʿmāl as 'zèv', not 'aksyon'."
+    },
+    {
+      "ref": "29:7",
+      "find": "efase peche yo sou yo",
+      "replace": "efase move zak yo",
+      "rule": "review s29.4 non/low",
+      "why": "Parallel wording. The approved corpus renders kaffara ʿanhum sayyiʾātihim as 'efase move zak yo' (3:195, 5:65; 8:29 'efase move zak nou yo'). The draft has 'efase peche yo sou yo'."
+    },
+    {
+      "ref": "30:30",
+      "find": "fitra Allah la (nati orijinal Li kreye lèzòm sou li a)",
+      "replace": "fitra Allah la (nati orijinal), ke Li kreye lèzòm sou li a",
+      "rule": "review s30.0 kontni/low",
+      "why": "The Arabic relative clause 'allati fatara an-nasa 'alayha' (upon which He created people) is placed inside the ( ) gloss together with 'nati orijinal'. In house typography ( ) is a removable gloss, so if the sheikh trims the gloss he drops Qur'anic content. Keep only the gloss in parentheses and put the clause in the text."
+    },
+    {
+      "ref": "30:54",
+      "find": "ki gen tout pouvwa",
+      "replace": "ki Kapab",
+      "rule": "review s30.1 non/low",
+      "why": "The Name al-Qadir is rendered 'ki gen tout pouvwa', taken from the unapproved draft 16:70. The approved 1-11 one-word form for the bare Name qadir is 'Kapab' (4:149 'Allah toujou Padonè, e Kapab'; 4:133 'toujou Kapab'). 'gen pouvwa sou tout bagay' is used only for 'ala kulli shay'in qadir. Align with the §2 one-word-per-Name pattern."
+    },
+    {
+      "ref": "16:70",
+      "find": "Allah Konnen, e Li gen tout pouvwa",
+      "replace": "Allah Konnen, Kapab",
+      "rule": "al-Qadir = Kapab (approved 4:133, 4:149)",
+      "why": "ʿalīmun qadīr; one word per Name, as the sheikh approved at 4:149."
+    },
+    {
+      "ref": "22:39",
+      "find": "Allah gen pouvwa pou ba yo laviktwa",
+      "replace": "Allah Kapab ba yo laviktwa",
+      "rule": "al-Qadir = Kapab (approved 4:133, 4:149)",
+      "why": "ʿalā naṣrihim la-qadīr; approved 4:133 «toujou Kapab fè sa»."
+    },
+    {
+      "ref": "25:54",
+      "find": "Senyè ou toujou gen tout pouvwa",
+      "replace": "Senyè ou toujou Kapab",
+      "rule": "al-Qadir = Kapab (approved 4:133, 4:149) (kana = toujou)",
+      "why": "wa kāna rabbuka qadīrā."
+    }
+  ]
+}
