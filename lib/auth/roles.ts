@@ -8,7 +8,15 @@ import { createServerClient } from "@/lib/supabase/server";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { AUTH_COOKIE_NAME, gateEnabled, verifyCookieDetailed } from "@/lib/auth/gate";
 import { getActorLabel } from "@/lib/auth/actor";
+import { recordAudit } from "@/lib/audit";
 import type { RoleName } from "@/types/database";
+
+/**
+ * Roles that may change data. Everyone EXCEPT `viewer`. Read-only viewers
+ * (the volunteer commenters) are authenticated and can read + create
+ * discussion-note comments, but must never pass a write guard.
+ */
+export const WRITE_ROLES: RoleName[] = ["admin", "reviewer", "translator"];
 
 export interface SessionInfo {
   userId: string | null;
@@ -44,7 +52,9 @@ async function getSharedGateSession(): Promise<SessionInfo | null> {
     const roles: RoleName[] =
       role === "a"
         ? ["admin", "reviewer", "translator"]
-        : ["reviewer", "translator"];
+        : role === "v"
+          ? ["viewer"]
+          : ["reviewer", "translator"];
     return {
       userId: null,
       email: "shared-gate@local",
@@ -113,4 +123,41 @@ export async function requireRole(...roles: RoleName[]): Promise<SessionInfo> {
     throw new Error(`Forbidden — requires one of: ${roles.join(", ")}`);
   }
   return session;
+}
+
+/** True iff the current session may change data (not a read-only viewer). */
+export async function hasWriteAccess(): Promise<boolean> {
+  return hasRole(...WRITE_ROLES);
+}
+
+/** Throws unless the current session may change data. */
+export async function requireWriteAccess(): Promise<SessionInfo> {
+  return requireRole(...WRITE_ROLES);
+}
+
+/**
+ * Short-circuit guard for server actions that return a result object.
+ * Returns `null` when the caller may write; otherwise returns a
+ * `{ ok: false, message }` deny (and audits the blocked attempt) that the
+ * action should return immediately.
+ *
+ *   const denied = await denyIfNoWriteAccess("glossary_add");
+ *   if (denied) return denied;
+ */
+export async function denyIfNoWriteAccess(
+  auditAction?: string,
+): Promise<{ ok: false; message: string } | null> {
+  if (await hasWriteAccess()) return null;
+  if (auditAction) {
+    await recordAudit({
+      actorId: null,
+      action: `${auditAction}_denied`,
+      objectType: "auth",
+      metadata: { reason: "viewer_read_only" },
+    });
+  }
+  return {
+    ok: false,
+    message: "Read-only access — viewers cannot make changes.",
+  };
 }

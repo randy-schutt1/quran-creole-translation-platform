@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { recordAudit } from "@/lib/audit";
+import { denyIfNoWriteAccess } from "@/lib/auth/roles";
 import { saveBookConfig } from "@/lib/book/config";
 import { normalizeBookConfig, type BookConfig } from "@/lib/book/types";
 
@@ -11,6 +12,8 @@ export interface SaveBookResult {
 }
 
 export async function saveBookConfigAction(config: BookConfig): Promise<SaveBookResult> {
+  const denied = await denyIfNoWriteAccess("book_config_save");
+  if (denied) return denied;
   const normalized = normalizeBookConfig(config);
   const result = await saveBookConfig(normalized);
 

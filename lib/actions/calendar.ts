@@ -8,6 +8,7 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { denyIfNoWriteAccess } from "@/lib/auth/roles";
 
 export type CalendarEventTypeKey =
   | "review_session"
@@ -50,6 +51,8 @@ export interface CalendarResult {
 export async function createCalendarEvent(
   input: CreateCalendarEventInput,
 ): Promise<CalendarResult> {
+  const denied = await denyIfNoWriteAccess("calendar_event_create");
+  if (denied) return denied;
   if (!input.title?.trim()) return { ok: false, message: "Title is required." };
   if (!input.startTime) return { ok: false, message: "Start time is required." };
 
@@ -103,6 +106,8 @@ export async function createCalendarEvent(
 export async function createMilestone(
   input: CreateMilestoneInput,
 ): Promise<CalendarResult> {
+  const denied = await denyIfNoWriteAccess("milestone_create");
+  if (denied) return denied;
   if (!input.title?.trim()) return { ok: false, message: "Title is required." };
 
   if (!SUPABASE_ENABLED) {

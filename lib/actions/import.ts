@@ -23,6 +23,7 @@ import { revalidatePath } from "next/cache";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
 import { createServiceRoleClient } from "@/lib/supabase/server";
 import { recordAudit } from "@/lib/audit";
+import { denyIfNoWriteAccess } from "@/lib/auth/roles";
 import { parseBulkImportRows, type BulkImportParseMode, type ParsedBulkImportRow } from "@/lib/import-parser";
 import { generateWithOpenRouter } from "@/lib/ai/openrouter";
 import { resolveAITextGenerationConfig } from "@/lib/ai/provider";
@@ -78,6 +79,8 @@ interface InternalWriteInput extends ImamImportInput {
 async function writeTranslationVersion(
   input: InternalWriteInput,
 ): Promise<ImamImportResult> {
+  const denied = await denyIfNoWriteAccess(input.auditAction);
+  if (denied) return denied;
   // Basic validation
   if (!input.surahNumber || input.surahNumber < 1 || input.surahNumber > 114) {
     return { ok: false, message: "Surah number must be between 1 and 114." };
@@ -358,6 +361,10 @@ ${input.rawText}`,
 }
 
 export async function bulkImportTranslations(input: BulkImportInput): Promise<BulkImportResult> {
+  const denied = await denyIfNoWriteAccess("bulk_import");
+  if (denied) {
+    return { ...denied, mappedCount: 0, savedCount: 0, failedCount: 0, errors: [] };
+  }
   const rawText = input.rawText.trim();
   if (!rawText) {
     return { ok: false, message: "Paste or upload translation text first.", mappedCount: 0, savedCount: 0, failedCount: 0, errors: [] };
