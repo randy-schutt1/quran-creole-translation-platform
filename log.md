@@ -1008,3 +1008,7 @@ Randy/the sheikh rather than another annotation.
 
 **Corpus-wide cleanup candidates (not annotated):** `pap` 13× (all Surah 2) vs `p ap` 240×;
 `nwayaj` (10:90) vs verb `neye`; `sa ki nan kè` vs `sa ki nan lestomak` (see Surah 8 entry).
+
+**Follow-up:** Randy accepted all nine Surah 10 notes — applied via RPC as 10 new versions (10:28
+and 10:29 both edited for the one nou/nou note), annotations resolved. Re-audit A/B/C clean;
+`Bondye` gone from Surah 10 (still at 4:5, 6:116, 114:3 — policy question open).
