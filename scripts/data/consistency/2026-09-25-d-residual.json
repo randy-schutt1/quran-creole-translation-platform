@@ -1,0 +1,129 @@
+{
+ "batch": "2026-09-25-d-residual",
+ "reason": "Corpus consistency: residual spellings found on the post-pass rescan",
+ "maxSurah": 11,
+ "edits": [
+  {
+   "ref": "2:26",
+   "find": "e demèm Li gide anpil nan yo",
+   "replace": "e Li gide anpil nan yo tou",
+   "rule": "French «de même»"
+  },
+  {
+   "ref": "2:51",
+   "find": "[an adoran yon lòt bagay ke Allah]",
+   "replace": "[lè nou adore yon lòt bagay apa de Allah]",
+   "rule": "garbled bracket «an adoran»"
+  },
+  {
+   "ref": "2:57",
+   "find": "lama-n ak lèkay (al-salwâ):- «",
+   "replace": "lamàn ak lèkay (as-salwa): «",
+   "rule": "lamàn (7:160); transliteration; stray «:-»"
+  },
+  {
+   "ref": "2:118",
+   "find": "oswa pouki yon siy",
+   "replace": "oswa poukisa yon siy",
+   "rule": "poukisa (26×)"
+  },
+  {
+   "ref": "2:187",
+   "find": "(As-Siyâm)",
+   "replace": "(As-Siyam)",
+   "rule": "French circumflex"
+  },
+  {
+   "ref": "2:222",
+   "find": "(manstriasyon)",
+   "replace": "(menstriyasyon)",
+   "rule": "spelling"
+  },
+  {
+   "ref": "3:88",
+   "find": "tipoz",
+   "replace": "ti poz",
+   "rule": "ti poz (2:162)",
+   "word": true
+  },
+  {
+   "ref": "3:100",
+   "find": "(infidèl)",
+   "replace": "(enfidèl)",
+   "rule": "enfidèl (3:54)"
+  },
+  {
+   "ref": "3:110",
+   "find": "ki janmè parèt",
+   "replace": "ki janm parèt",
+   "rule": "janm"
+  },
+  {
+   "ref": "3:141",
+   "find": "(atravè epwèv)",
+   "replace": "(atravè eprèv)",
+   "rule": "eprèv"
+  },
+  {
+   "ref": "4:95",
+   "find": "Allah pwomèt chaken pi bon",
+   "replace": "Allah pwomèt chak moun pi bon",
+   "rule": "garbled «chaken» (wa kullan)"
+  },
+  {
+   "ref": "4:147",
+   "find": "Pouki sa,",
+   "replace": "Poukisa,",
+   "rule": "poukisa (26×)"
+  },
+  {
+   "ref": "6:43",
+   "find": "Pouki sa yo",
+   "replace": "Poukisa yo",
+   "rule": "poukisa (26×)"
+  },
+  {
+   "ref": "6:58",
+   "find": "te depan de mwen",
+   "replace": "te depann de mwen",
+   "rule": "depann"
+  },
+  {
+   "ref": "6:87",
+   "find": "gide yo nan dwat chemen yan",
+   "replace": "gide yo sou chemen dwat la",
+   "rule": "chemen dwat la (1:6, 7:168)"
+  },
+  {
+   "ref": "7:26",
+   "find": "ak bokou bèl bijou",
+   "replace": "ak anpil bèl bijou",
+   "rule": "anpil (corpus form)"
+  },
+  {
+   "ref": "7:33",
+   "find": "okenn pwèv sou li",
+   "replace": "okenn prèv sou li",
+   "rule": "prèv"
+  },
+  {
+   "ref": "9:109",
+   "find": "bati mezon li",
+   "replace": "bati kay li",
+   "rule": "French «maison»",
+   "all": true
+  },
+  {
+   "ref": "10:90",
+   "find": "lè nwayaj la te sezi l",
+   "replace": "lè li t'ap neye",
+   "rule": "French «noyade» (open cleanup item)"
+  },
+  {
+   "ref": "1:7",
+   "find": "ni chimen moun",
+   "replace": "ni chemen moun",
+   "rule": "chemen (the 1:7 repair reintroduced chimen)"
+  }
+ ]
+}

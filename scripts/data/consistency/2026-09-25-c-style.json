@@ -639,55 +639,7 @@
    "replace": "Allah byen Enfòme sou sa",
    "rule": "C4 al-Khabir",
    "group": "C4"
-  },
-  {
-   "ref": "3:29",
-   "find": "kache sa ki nan kè nou",
-   "replace": "kache sa ki nan lestomak nou",
-   "rule": "C5 sadr = lestomak",
-   "group": "C5"
-  },
-  {
-   "ref": "3:118",
-   "find": "sa kè yo kache",
-   "replace": "sa yo kache nan lestomak yo",
-   "rule": "C5 sadr = lestomak",
-   "group": "C5"
-  },
-  {
-   "ref": "3:119",
-   "find": "konnen sa ki nan kè yo",
-   "replace": "konnen sa ki nan lestomak yo",
-   "rule": "C5 sadr = lestomak",
-   "group": "C5"
-  },
-  {
-   "ref": "3:154",
-   "find": "teste sa ki nan kè nou",
-   "replace": "teste sa ki nan lestomak nou",
-   "rule": "C5 sadr = lestomak (qalb stays kè)",
-   "group": "C5"
-  },
-  {
-   "ref": "3:154",
-   "find": "konnen sa ki nan kè yo",
-   "replace": "konnen sa ki nan lestomak yo",
-   "rule": "C5 sadr = lestomak",
-   "group": "C5"
-  },
-  {
-   "ref": "4:90",
-   "find": "ak kè yo sere",
-   "replace": "ak lestomak yo sere",
-   "rule": "C5 sadr = lestomak",
-   "group": "C5"
-  },
-  {
-   "ref": "5:7",
-   "find": "konnen sa ki nan kè nou",
-   "replace": "konnen sa ki nan lestomak nou",
-   "rule": "C5 sadr = lestomak",
-   "group": "C5"
   }
- ]
+ ],
+ "deferred": "C5 (sadr = lestomak in 3:29, 3:118, 3:119, 3:154, 4:90, 5:7) left as-is by decision 2026-09-25 — editor/sheikh to settle"
 }

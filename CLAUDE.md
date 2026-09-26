@@ -108,6 +108,14 @@ If a write updates one but not the other, the two views **disagree**: a verse th
   spelled, conventionally perfect — and was a duplicate of 3:16 with the real content missing.
   Only reading each ayah against the stored EN/FR references finds that class of defect. Do the
   meaning pass; don't let a green lint stand in for it.
+- ⚠️ **Every approved surah needs the verse-by-verse meaning pass, not just the lint.** Until
+  2026-09-25 it had only been done for 8–10; the corpus pass that day found ~200 meaning defects in 1–7
+  and 11 (two more duplicated verses, 2:175 and 3:17; reversed referents; dropped clauses). Run it on
+  every surah the sheikh finishes.
+- Accepted notes and corpus-wide consistency changes are applied with
+  `node scripts/apply-text-edits.mjs --file scripts/data/consistency/<batch>.json` (dry-run default,
+  `--commit`, `--only 2:49,3:17`). Edits are exact find→replace data, reviewed before commit; each verse
+  becomes one new append-only version through the RPC. Set `maxSurah` below the surah the sheikh is in.
 - ⚠️ **JavaScript `\b` is ASCII-only.** In Creole text an accented letter creates a false word
   boundary (`/\b[nlkmtyws] ap\b/` matches inside `lòt ap`). Any new text rule must use the
   Unicode lookarounds (`LB`/`RB`/`uword`) in `audit-surah.mjs`, never bare `\b`.

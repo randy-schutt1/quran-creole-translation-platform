@@ -1012,3 +1012,65 @@ Randy/the sheikh rather than another annotation.
 **Follow-up:** Randy accepted all nine Surah 10 notes — applied via RPC as 10 new versions (10:28
 and 10:29 both edited for the one nou/nou note), annotations resolved. Re-audit A/B/C clean;
 `Bondye` gone from Surah 10 (still at 4:5, 6:116, 114:3 — policy question open).
+
+## 2026-09-25 — Corpus consistency pass, Surahs 1–11 (editor handoff prep)
+
+**Live status on arrival:** 1–11 fully approved (Surah 11 finished; not yet audited); **sheikh in 12**
+(5/111 approved) — Surah 12 untouched. Randy's ask: make everything the imam has approved consistent
+enough to hand to a copy-editor, and report the recurring issues. Report page (private):
+https://claude.ai/artifact/AH9DFXHg1vpRjWksH57Mam
+
+**Gap found:** the verse-by-verse meaning pass only began at Surah 8. Surahs 1–7 (and 11) had only the
+mechanical lint, which is why 3:17 sat as a duplicate of 3:16 since August and why 2:175 was a verbatim
+copy of 2:174. Today: 11 parallel reviewers read every ayah of 1–7 and 11 against Arabic/Saheeh/Hamidullah
+(~217 findings), each verified against the stored AI draft; plus a corpus-wide vocabulary scan (approved
+words that occur in no AI draft = imam-introduced noise) and Arabic-anchored term checks.
+
+**New tool:** `scripts/apply-text-edits.mjs` — applies a reviewed JSON of exact find→replace edits to
+approved verses (new append-only versions via the RPC, `audit_logs` action `text_edit_applied`, optional
+annotation resolution, `maxSurah` ceiling, dry-run default). Edit sets live in `scripts/data/consistency/`.
+
+**Applied (360 distinct verses; drift check 0 desynced after each batch):**
+- `audit-surah --commit` on 2 and 11 — 12 verses (curly apostrophes, bracket spacing, oken/pròp).
+- `a-orthography` — 164 verses, meaning-neutral: D2 regressions (tap/pap/pat/poun/baw), minority
+  spellings → house form (chimen, avan, pli, bòn zèv, kolè, zorèy, gro, padone), foreign-keyboard
+  spellings (group, têt, règle, akóde, (ou blé), nenpòl kèl), names (**Mèsi→Mesi** = Messiah at 5:72/75,
+  Zakari→Zakariya, Thamoud→Tamoud, La Mèk→Lamèk, Taghut→Taghout), quotation close `.»`→`».` (house form,
+  391:67), `!».`→`!»`, sentence-boundary fixes.
+- `b-meaning` — 177 verses (Randy: apply all). 17 high: duplicated verses **2:175, 3:17** restored; reversed
+  referents **2:75, 2:85, 2:145, 2:93**; dropped clauses **1:7** (second group "those astray"), **2:49**
+  (vivan), **4:34** (faʿiẓūhunna — was «ekatew de yo»); **4:12** kalala reversed (from the AI draft);
+  **2:66** paye→pyete, **2:239** «toutan ma han», **2:275**, **3:83**, **3:180**, **5:91** trayizan→lènmiti,
+  **6:129**. Held (not changed): 2:62 `pami` and 2:87 `Sentespri` — posted as questions.
+- `c-style` — 68 verses (Randy: C1–C4): **Mouhammad** only (was Muhammad ×9 / Mohammad ×7);
+  **dyab la (shaytan)** (was Satan (Chaytan) / dyab la (Satan)); **Bondye** removed at 4:5, 6:116;
+  **one word per divine Name** — Padonè (al-Ghafūr), Plen Mizèrikòd (ar-Raḥīm), Saj (al-Ḥakīm),
+  byen Enfòme (al-Khabīr), sevè nan chatiman, rapid nan fè kont, Diy pou lwanj.
+- `d-residual` — 20 verses from the post-pass rescan (demèm, an adoran, lama-n, pouki, infidèl, janmè,
+  epwèv, chaken, depan, dwat chemen yan, bokou, pwèv, mezon, **nwayaj** at 10:90).
+
+**Deferred by decision:** C5 *ṣadr* — `kè` in 3–5 (3:29, 3:118, 3:119, 3:154, 4:90, 5:7) vs `lestomak` in
+6–11. 3:154 now reads «teste sa ki nan kè nou… pirifye sa ki nan kè nou» (breasts and hearts merged).
+Editor/sheikh to settle.
+
+**Notes for the sheikh:** 19 annotations by `Odit konsistans 1–11 (25 sept.)` — 17 «CHANJE (konfime
+tanpri)» on the high-severity repairs + 2 «KESYON» (2:62, 2:87); files
+`scripts/data/audit-findings/consistency-surah-{1..6}.json`. 21 older open notes closed by the edits.
+Still open from before: 3:103 (lowercase `dife` is correct — "a pit of fire"; can be closed), 9:50, 9:52.
+
+**Post-pass verification:** four-layer audit on 1–11 → structural clean, no mechanical findings (2:229
+`nan nan` is correct); no `.»`, curly quotes, Mèsi, Muhammad/Mohammad, Satan, Padonnen-as-attribute left;
+approved words absent from every AI draft 212 → 124 (remaining are legitimate Creole or the sheikh's
+deliberate forms: mekreyan, asosyatè, fakilte, profan, akontre, aleprèv).
+
+**Recurring patterns (for the drafting side):** (1) the imam's edits occasionally replace a verse with its
+neighbour — read every verse, don't trust a green lint; (2) `nou`/`ou`/`yo` slips reverse meaning (~30);
+(3) phone autocorrect/dictation injects English/French and wrong-but-real Creole words (Mèsi, gè, sè,
+paye, swè, trayizan); (4) divine-Name wording drifts by surah; (5) AI-draft errors can be approved
+unchanged (4:12, 4:123).
+
+**Follow-up — drafts drifted too:** drafts 13–28 (not approved, not touched) carry `Padonnen` ×10
+(14, 22, 24, 25, 27, 28), `Ki Gen Mizèrikòd` / `Sila ki Gen Mizèrikòd la` ×15 (24, 26–28) and `Pisan` ×13
+(22, 26, 27; corpus is `Pwisan`). Align them to the Name list before the sheikh reaches them.
+Editor's-call orthography left as-is (both valid): aprè/apre 128/77, vrè/vre, esplike/eksplike,
+remèt/renmèt, Hajj/pelerinaj.
