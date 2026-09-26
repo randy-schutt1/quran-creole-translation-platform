@@ -976,3 +976,35 @@ complete (9:93 is his tightened rewrite, meaning intact).
 `profan/profane` (9:37), `(asosyatè)` gloss after `mouchrikin` (9:4, 6, 17, 28, 36, 113 — his
 recurring move; fold into drafts), `Ou pa bezwen tris` (9:40), `fèmte` for *ghilẓa* (9:123),
 `(ou moun k'ap jene yo)` for *as-sā'iḥūn* (9:112).
+
+**Follow-up:** Randy accepted six Surah 9 notes (9:3, 12, 43, 70, 104, 126) — applied via RPC,
+annotations resolved; 9:50 (`ya l`) and 9:52 (`nou/nou`) left open for the sheikh. Re-audit A/B/C
+clean. (9:70 note corrected: `enjistis` is 94× in 87 approved verses; the earlier "92" was a
+substring verse count.)
+
+## 2026-09-25 — Surah 10 (Yunus) audited (sheikh finished 2026-09-18)
+
+**Four-layer audit:** A clean. B: 5 mechanical committed (spaced proclitics 10:11/10:98, curly
+apostrophes, `(Kor'an)Li` spacing, `sa !`); **`Bondye` at 10:104** (high). C: same. D: sihr/qadar
+flags on the Moses–magicians verses and 10:25/10:107 — wording exact, no change; short-vs-Saheeh
+candidates complete.
+
+**Meaning pass (all 109; 23 imam edits):** 9 annotations (`surah-10.json`):
+- 10:11 `kontni` — rewrite lost the conditional consequence ("their term would already be ended")
+  and *yaʿmahūn*. Note: the **AI draft here was also garbled** (v4), as was 10:12's (`dout ak
+  ipokrizi` for *ḍurr*) — the imam was repairing bad drafts, not polishing good ones.
+- 10:12 `kontni` — lost "to the transgressors"; `rele nou` → `Nou` (divine).
+- 10:98 `kontni` — `chastisman` (1×) vs `chatiman` (131×); `lavi desann la` vs `lavi monden an` (42×);
+  added `anpil`; gloss `(Yinous la)` → `(Younous)` (ou-transliteration like Houd/Mouhammad).
+- 10:104 `non` — `(sèl grenn Bondye)`.
+- 10:38 `kontni` — `rele nenpòt saw vle pou èd nou pap kapab` broken + adds "you won't be able".
+- 10:29 (+10:28) `kontni` — nou/nou ambiguity (same class as 9:52, 28:55).
+- 10:4 `resisiste` → `resisite`; 10:51 `trota` → `twò ta`; 10:10 `priyè yo ap:` → `se:`.
+
+**Open policy question — `Bondye`:** approved text has it at 4:5 `Bondye (Allah)`, 6:116 `(Bondye a)`
+(annotation open since 09-05, not acted on), 10:104, 114:3 `Bondye moun yo` (*ilāh an-nās*). The
+sheikh keeps reaching for it as a gloss; the house rule says `Allah` only. Needs a decision from
+Randy/the sheikh rather than another annotation.
+
+**Corpus-wide cleanup candidates (not annotated):** `pap` 13× (all Surah 2) vs `p ap` 240×;
+`nwayaj` (10:90) vs verb `neye`; `sa ki nan kè` vs `sa ki nan lestomak` (see Surah 8 entry).
