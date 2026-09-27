@@ -1,0 +1,134 @@
+{
+  "batch": "2026-09-26-drafts-35-38-review",
+  "reason": "Surahs 35–38 new drafts: independent pre-review fixes (approved-parallel wording, referent clarity, word choice)",
+  "minSurah": 35,
+  "maxSurah": 38,
+  "edits": [
+    {
+      "ref": "35:4",
+      "find": "tout zafè ap retounen",
+      "replace": "tout bagay ap retounen",
+      "rule": "review s35.0 non/low",
+      "why": "Parallel wording. The Arabic is the same as wa ila Allahi turja'u al-umur, which the sheikh approved as 'E se vè Allah tout bagay ap retounen' at 2:210 and 3:109. Only 8:44 uses 'zafè'. The draft's own note says it has the same Arabic as 2:210 but uses the 22:76 wording instead."
+    },
+    {
+      "ref": "35:8",
+      "find": "Allah Konnen sa y'ap fè",
+      "replace": "Allah konnen sa y'ap fè",
+      "rule": "review s35.1 non/low",
+      "why": "Parallel wording. The same construction (inna Allaha 'alimun bima yaf'alun) is approved at 10:36 as 'Allah konnen sa y'ap fè' with a lowercase verb, and the earlier draft 24:41 matches it. This is 'knows what they do', not the standalone Name. It follows the rule for bima ta'maluna basir, where 'wè' is lowercase."
+    },
+    {
+      "ref": "35:10",
+      "find": "se li ki leve l",
+      "replace": "se li ki leve yo",
+      "rule": "review s35.2 kontni/low",
+      "why": "Referent clarity. 'Pawòl ki bon yo' is plural, so the singular 'l' in 'se li ki leve l' has no clear antecedent. The reader cannot tell what the good deed raises. 'Yo' points back to the good words, which is the majority reading given in the draft's own note (the deed raises the speech; Ibn Abbas, Hasan) and in Saheeh."
+    },
+    {
+      "ref": "35:18",
+      "find": "okenn moun k'ap pote chay p ap pote chay yon lòt",
+      "replace": "okenn moun p ap pote chay yon lòt",
+      "rule": "review s35.3 non/low",
+      "why": "Parallel wording. The Arabic wa la taziru waziratun wizra ukhra is the same as 6:164, which the sheikh approved as 'okenn moun p ap pote chay yon lòt'. The draft's note cites 6:164 but keeps a different wording. If the change is made, the note's quoted phrase should be updated to match."
+    },
+    {
+      "ref": "35:24",
+      "find": "ak verite a, kòm",
+      "replace": "ak laverite kòm",
+      "rule": "review s35.4 non/low",
+      "why": "Parallel wording. The Arabic inna arsalnaka bil-haqqi bashiran wa nadhiran is the same as 2:119, which is approved as 'Nou voye ou ak laverite kòm yon pòtè bòn nouvèl e yon avètisè'. The note says the draft matches 2:119, but it reads 'ak verite a, kòm'."
+    },
+    {
+      "ref": "35:25",
+      "find": "ak Ekriti yo (zubur), ak Liv ki bay limyè a",
+      "replace": "ak Sòm yo (Zabur), ak Liv ki klere a",
+      "rule": "self approved-parallel",
+      "why": "bil-bayyināti wa-z-zuburi wa-l-kitābi al-munīr is word-for-word the Arabic of approved 3:184, where the sheikh wrote «ak Sòm yo (Zabur), ak Liv ki klere a»."
+    },
+    {
+      "ref": "35:39",
+      "find": "fè nou ranplasan",
+      "replace": "fè nou kòm ranplasan",
+      "rule": "review s35.5 non/low",
+      "why": "Parallel wording. The Arabic huwa alladhi ja'alakum khala'ifa (fi) al-ard is the same as 6:165, which is approved as 'se Li ki fè nou kòm ranplasan (khala'if) sou tè a'. The note cites 6:165, but the draft leaves out 'kòm'."
+    },
+    {
+      "ref": "35:42",
+      "find": "sèmante nan non Allah, ak sèman yo ki pi solid",
+      "replace": "fè sèman pi solid yo nan non Allah",
+      "rule": "review s35.6 non/low",
+      "why": "Parallel wording. The Arabic wa aqsamu billahi jahda aymanihim is the same as 6:109, approved as 'fè sèman pi solid yo nan non Allah', and 5:53 has the same wording. The draft instead uses the earlier-draft form from 16:38, although its note cites 6:109."
+    },
+    {
+      "ref": "35:43",
+      "find": "lòt bagay ke",
+      "replace": "yon lòt bagay sof",
+      "rule": "review s35.7 non/low",
+      "why": "Parallel wording and a French calque. The Arabic fa-hal yanzuruna illa is approved as 'èske y'ap tann yon lòt bagay sof' at 7:53 and 10:102; the Arabic of 10:102 is nearly identical, and 2:210 has 'anyen lòt pase'. 'Lòt bagay ke' calques the French 'autre chose que'."
+    },
+    {
+      "ref": "36:22",
+      "find": "se vè Li y'ap fè nou retounen",
+      "replace": "se vè Li n'ap retounen",
+      "rule": "review s36.1 non/low",
+      "why": "wa ilayhi turjaʿūn is word-for-word the Arabic of approved 10:56 and 11:34 (also 2:245), where the sheikh wrote 'se vè Li n'ap retounen'. In 11:34 the setting is the same: a man addressing his people. The draft's own note cites 10:56 and 11:34 but uses different wording."
+    },
+    {
+      "ref": "36:41",
+      "find": "zansèt yo",
+      "replace": "desandan yo",
+      "rule": "review s36.0 kontni/medium",
+      "why": "dhurriyyatahum literally means 'their descendants/offspring' (Hamidullah: descendance). 'zansèt yo' writes Saheeh's interpretive 'forefathers' into the text itself. The approved corpus renders dhurriyya as 'desandan' every time (2:124, 3:34, 6:84, 7:172) and keeps it distinct from ābāʾ = 'zansèt', even inside one verse (6:87, 7:173). This draft already uses 'zansèt yo' for ābāʾ at 36:6. Keeping the literal word also leaves open the other mainstream reading (their offspring carried in ships, cf. 36:42-43). The existing TAFSIR note already gives the forefathers / Noah's-ark reading and needs no change."
+    },
+    {
+      "ref": "36:81",
+      "find": "pa Kapab kreye",
+      "replace": "pa gen pouvwa pou kreye",
+      "rule": "review s36.3 non/low",
+      "why": "qādir ʿalā an + verb is 'gen pouvwa pou' in approved 6:37 and 6:65. Per §2, capital 'Kapab' is the Name form for al-Qadīr standing alone. Here it reads as a Name used as a verb. The note's justification (16:70, 22:39) refers to the bare Name, not to this construction."
+    },
+    {
+      "ref": "36:83",
+      "find": "se vè Li y'ap fè nou retounen",
+      "replace": "se vè Li n'ap retounen",
+      "rule": "review s36.2 non/low",
+      "why": "wa ilayhi turjaʿūn again: the approved wording is 'se vè Li n'ap retounen' (10:56, 11:34, 2:245). Change it together with 36:22 so the refrain stays identical within the surah."
+    },
+    {
+      "ref": "37:91",
+      "find": "dye yo a",
+      "replace": "dye yo",
+      "rule": "review s37.0 non/medium",
+      "why": "The Arabic ālihatihim is plural ('their gods'). In Creole, 'dye yo a' can only mean 'their god', one god with the singular determiner. That also clashes with the plural 'nou' Abraham uses to address the idols in the same verse and in 37:92. Dropping the stray singular 'a' gives the plural reading, as in 'dye nou yo' at 37:36."
+    },
+    {
+      "ref": "37:107",
+      "find": "rachte l",
+      "replace": "rachte l (pitit la)",
+      "rule": "review s37.1 kontni/low",
+      "why": "The last 'l' before this verse is Abraham ('Nou te rele l: «O Abraham!»' at 37:104). So 'Nou te rachte l' reads as 'We ransomed him (Abraham)', but the one ransomed with the ram is the son. This is the father/son pronoun switch the brief warns about. A short gloss prevents a rewrite from flipping it. The verse has no other clarifier."
+    },
+    {
+      "ref": "37:144",
+      "find": "nan vant li",
+      "replace": "nan vant li (pwason an)",
+      "rule": "review s37.2 kontni/low",
+      "why": "In 'li t'ap rete nan vant li', both pronouns are 'li'. The natural Creole reading is 'he would have stayed in his own belly', but the belly is the fish's (Saheeh 'its belly'). One gloss removes the ambiguity. The verse has no other clarifier."
+    },
+    {
+      "ref": "38:41",
+      "find": "ak fatig ak soufrans",
+      "replace": "ak mizè ak soufrans",
+      "rule": "review s38.0 non/low",
+      "why": "Hafs reads bi-nuṣbin (affliction, distress: Saheeh 'hardship', Hamidullah 'détresse'), not naṣab (tiredness). The approved corpus uses 'fatig' for naṣab (9:120), so 'fatig' makes Job's affliction sound like tiredness."
+    },
+    {
+      "ref": "38:75",
+      "find": "ki kwè yo siperyè",
+      "replace": "ki konsidere tèt yo siperyè",
+      "rule": "review s38.1 non/low",
+      "why": "In this corpus 'moun ki kwè yo' is the fixed phrase for 'the believers', so 'pami moun ki kwè yo siperyè yo' first reads as 'among the believers…' in a verse about Iblis. The reader has to backtrack. al-ʿālīn = those who hold themselves high (Hamidullah: 'te considères-tu parmi les hauts placés')."
+    }
+  ]
+}
