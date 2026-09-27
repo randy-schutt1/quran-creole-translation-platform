@@ -1137,3 +1137,27 @@ Bizanten yo)», ghulibat reading), 27, 30 (fitra), 39 (riba), 47 · 31:6 (lahw a
 15, 32, 34. Four-layer audit `--status any` on 29–31: structural 0, mechanical 0, terminology 0; only heuristic
 `unnoted:predestination` (6) and two length candidates (30:13, 30:27 — checked, complete).
 Next to draft: Surah 32 (as-Sajda, 30 ayat).
+
+## 2026-09-26 — Surahs 32–34 drafted (as-Sajda, al-Aḥzāb, Sabaʾ) + pre-reviewed
+
+The sheikh is still in 12 (20/111 approved); 32–34 had no segments. 157 new ayat drafted with the 29–31 recipe:
+one drafting agent per surah from a source pack (AR, Saheeh, Hamidullah + approved 1–12 and pre-reviewed 13–31
+wording wherever the Arabic overlaps — 34 of 157 ayat had a parallel), pre-lint with the audit's own rules
+(1 finding: 33:41 `anpil anpil`, kept — the Arabic adds *dhikran*; now shielded in `repeated-word` like
+`pitit pitit`), loaded as v1, then an independent reviewer per surah: 32 → 2 (32:17 `kache pou yo` read as
+"hidden *from* them" → `rezève an kachèt pou yo`; 32:24 both patience and certainty inside *lammā*),
+33 → 12 (all approved-parallel wording for identical Arabic: 33:19/30 `E sa, pou Allah, se fasil`, 33:17/65
+`ni pwotektè ni sekourè`, 33:39 `Kontab`, 33:53 `fè Pwofèt la mal` per 9:61, 33:7, 9, 58, 70, 71), 34 → 2
+(34:26 `[tou de bò yo]` so "between us" is not read as "between you"; 34:50 `Li Tande, Li byen Pwòch`).
+Batch `scripts/data/consistency/2026-09-26-drafts-32-34-review.json` (15 verses, v2). The recurring refrains are
+now a row in TEMPLATE §2.
+
+Flagged for the sheikh (Creole notes attached): 32:4 (istawā), 5, 9, 11, 13, 15, 21, 23 (liqāʾih readings), 29 ·
+33:4–6, 26, 28–37 (the Prophet's wives; 33:37 Zayd/Zaynab, weak reports rejected in the note), 40 (khātam
+an-nabiyyīn), 43, 49–53, 55–57, 59 (jalābīb), 61, 72 (al-amāna) · 34:10–14 (David, Solomon, the jinn), 21, 23, 26
+(al-Fattāḥ = `Gran Jij la` — not yet a fixed Name), 28. Open term choices for him: al-Fattāḥ; `koalisyon yo
+(al-Ahzab)`; `alye nou (mawali nou)` 33:5; `madanm Pwofèt la`; 32:9 `Se piti nou rekonesan` (23:78) vs his 7:10
+`Se yon ti pati nan nou ki rekonesan` for the same Arabic.
+Four-layer audit `--status any` on 32–34: structural 0, mechanical 0, terminology 0; four length candidates
+(33:38, 33:41, 34:35, 34:41 — checked, complete).
+Next to draft: Surah 35 (Fāṭir, 45 ayat).

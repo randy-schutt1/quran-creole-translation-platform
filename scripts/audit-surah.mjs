@@ -220,8 +220,9 @@ const REPORT_MECHANICAL = [
     // NB: was /\b(\p{L}{3,})\s+\1\b/ — ASCII \b made "fèmen men" (9:67) match
     // as "men men". Unicode lookarounds, same fix as the other rules.
     re: new RegExp(`${LB}(\\p{L}{3,})\\s+\\1${RB}`, "giu"),
-    // "pitit pitit" = grandchildren (16:72) — a real Creole compound, not a typo.
-    shield: [/pitit pitit/gi],
+    // "pitit pitit" = grandchildren (16:72) — a real Creole compound, not a typo;
+    // "anpil anpil" = intensive reduplication (33:41, dhikran kathiran).
+    shield: [/pitit pitit/gi, /anpil anpil/gi],
   },
   // ── House-style locks of 2026-09-25 (TEMPLATE_SURAH_DRAFT.md §2), applied to all of 1–11
   // and to drafts 13–28. Report-only: the fix depends on the Arabic Name pair and its connector.

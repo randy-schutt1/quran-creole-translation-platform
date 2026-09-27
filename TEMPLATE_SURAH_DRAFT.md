@@ -61,6 +61,7 @@ never `current`, never `approved`. The imam refines and approves.
 | *kun fa-yakūn* | **«Fèt», epi li fèt** | approved 2:117, 3:59, 6:73 |
 | *al-ghābirīn* (Lot's wife) | **moun ki te estèmine yo** | the sheikh's own edit at 7:83 |
 | *yaʿlamu mā bayna aydīhim wa mā khalfahum* | **Li konn tout pase yo epi Li konn fiti yo** | as approved at 2:255 |
+| Recurring refrains (approved 1–11) | *wa kāna dhālika ʿalā Allāhi yasīrā* = **E sa, pou Allah, se fasil** (4:30, 4:169) · *kafā billāhi ḥasībā* = **Allah sifi kòm Kontab** (4:6) · *bimā taʿmalūna baṣīr* = **Allah wè sa n'ap fè** (lowercase `wè`; `Wè tout bagay` only in the Name pair) · *lā yajidūna … waliyyan wa lā naṣīrā* = **yo p ap jwenn, apa de Allah, ni pwotektè ni sekourè** (4:173) · *qawlan sadīdā* = **pawòl ki jis** (4:9) · *fāza fawzan ʿaẓīmā* = **reyisi yon gwo reyisit** (4:73) · *mīthāqan ghalīẓā* = **angajman solanèl** (4:21) · *yuʾdhūna an-nabiyy* = **fè Pwofèt la mal** (9:61; with Allah as object use `ofanse`) · mahr = **dòt (mahr)** (4:24–25) | aligned in drafts 32–34 on 2026-09-26 |
 | Quotation close | **».** (period outside); `?»` / `!»` take no extra period; nested **‹ ›** | 391:67 in the corpus before the 2026-09-25 pass |
 | angels Jibril/Mikal | **Jibril (Gabriel)**, **Mikal** | |
 | hanif | **dwat (hanif)** | + note: "vire nèt soti nan fo dye pou monoteyis pi" |
