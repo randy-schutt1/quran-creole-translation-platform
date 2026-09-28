@@ -1,0 +1,246 @@
+{
+  "batch": "2026-09-28-drafts-39-42-review",
+  "reason": "Surahs 39–42 new drafts: independent pre-review fixes (approved-parallel wording, 42:51 subject, referent clarity); 13:37, 14:47, 20:113, 22:74 aligned to the sheikh’s 12:2 / 3:4 / 6:91 wording",
+  "minSurah": 13,
+  "maxSurah": 42,
+  "edits": [
+    {
+      "ref": "13:37",
+      "find": "yon lwa an arab",
+      "replace": "yon lwa an [lang] arab",
+      "rule": "sheikh edit 12:2",
+      "why": "Same construction as 12:2 (anzalnāhu … ʿarabiyyan); the sheikh marks «lang» as a sense insertion there."
+    },
+    {
+      "ref": "14:47",
+      "find": "Allah Pwisan, e Li se Mèt Vanjans lan",
+      "replace": "Allah Pwisan, se Li ki gen pouvwa pou pini",
+      "rule": "sheikh edit 3:4",
+      "why": "ʿazīzun dhū intiqām: the sheikh replaced the AI «Mèt vanjans» with «se Li ki gen pouvwa pou pini» at 3:4 (and 5:95 approved the same); he does not use «vanjans» for Allah."
+    },
+    {
+      "ref": "20:113",
+      "find": "yon Kor'an an arab",
+      "replace": "yon Kor'an an [lang] arab",
+      "rule": "sheikh edit 12:2",
+      "why": "Same Arabic (anzalnāhu qurʾānan ʿarabiyyan) as 12:2, where the sheikh edited the draft to «yon Kor'an an [lang] arab» on 2026-09-25."
+    },
+    {
+      "ref": "22:74",
+      "find": "Yo pa estime Allah nan vrè valè Li",
+      "replace": "Yo pa t apresye Allah nan jis valè Li",
+      "rule": "self approved-parallel",
+      "why": "Same Arabic as approved 6:91 and 39:67 (mā qadarū Allāha ḥaqqa qadrihi)."
+    },
+    {
+      "ref": "39:6",
+      "find": "Konsa, kijan nou detounen konsa?",
+      "replace": "Alò, kijan nou detounen konsa?",
+      "rule": "review s39.1 non/low",
+      "why": "Parallel wording. fa-annā tuṣrafūn is the same Arabic as 10:32. There the sheikh edited the AI's 'Konsa, kijan nou detounen konsa?' to 'Alò, kijan nou detounen konsa?', which also removes the doubled 'konsa'. The note cites 10:32 but quotes the pre-edit form."
+    },
+    {
+      "ref": "39:11",
+      "find": "mwen resevwa lòd pou m adore",
+      "replace": "yo kòmande m pou m adore",
+      "rule": "review s39.2 non/low",
+      "why": "Parallel wording. The first-person umirtu is approved as 'yo kòmande m / yo kòmande mwen' in every case (6:14, 6:163, 10:72, 10:104). 'Resevwa lòd' appears only for third-person umirū (4:60, 9:31). 'qul innī umirtu an …' is word for word 6:14: 'Di: «Anverite, yo kòmande m pou m …'."
+    },
+    {
+      "ref": "39:12",
+      "find": "e mwen resevwa lòd pou m se",
+      "replace": "e yo kòmande m pou m se",
+      "rule": "review s39.3 non/low",
+      "why": "Parallel wording. wa umirtu (li-)an akūna … is the same as approved 10:72 ('e yo kòmande mwen pou m …') and 6:14. Use the approved verb, as in 39:11."
+    },
+    {
+      "ref": "39:37",
+      "find": "Pwisan, Mèt vanjans la?",
+      "replace": "Pwisan, e se pa Li ki gen pouvwa pou pini?",
+      "rule": "review s39.0 non/medium",
+      "why": "ʿazīzun dhū intiqām is the same Arabic as 3:4 and 5:95. At 3:4 the sheikh changed the AI's 'Allah Pwisan, Mèt vanjans la' to 'Allah Pwisan, se Li ki gen pouvwa pou pini', and 5:95 is approved the same way. So he has rejected 'vanjans' for Allah. The draft's note wrongly says 'Mèt vanjans la' is the approved 3:4 wording; the note needs updating too."
+    },
+    {
+      "ref": "39:42",
+      "find": "Li kenbe sa Li deja",
+      "replace": "Li kenbe sa yo Li deja",
+      "rule": "review s39.4 non/low",
+      "why": "Grammar and clarity. The singular 'sa' is followed by a plural resumptive 'pou yo', so 'Li kenbe sa Li deja dekrete lanmò pou yo' can be misread as 'He keeps what He decreed: death for them'. The Arabic allatī means the souls. The same verse already says 'sa yo ki pa mouri', so the plural 'sa yo' matches it and says clearly that the souls are held."
+    },
+    {
+      "ref": "39:65",
+      "find": "zèv ou ap vin anile",
+      "replace": "zèv ou ap pèdi tout valè",
+      "rule": "review s39.5 non/low",
+      "why": "Parallel wording. ḥabiṭa ʿamal ('deeds become worthless') is approved as 'zèv … pèdi tout valè' in 3:22, 5:5, 5:53, 7:147, 9:17 and 9:69. The closest parallel, the shirk conditional at 6:88, reads 't'ap pèdi tout valè'. No approved verse uses 'anile' for this Arabic."
+    },
+    {
+      "ref": "39:66",
+      "find": "e se pou ou pami moun ki rekonesan yo",
+      "replace": "e fè pati moun ki rekonesan yo",
+      "rule": "review s39.6 non/low",
+      "why": "Parallel wording. wa kun mina ash-shākirīn is word for word the end of approved 7:144, 'e fè pati moun ki rekonesan yo'. 'se pou ou pami' is also the missing-verb pattern (pou … pami → fè pati) listed as a recurring defect in TEMPLATE §8."
+    },
+    {
+      "ref": "39:67",
+      "find": "E yo pa estime Allah nan vrè valè Li",
+      "replace": "E yo pa t apresye Allah nan jis valè Li",
+      "rule": "self approved-parallel",
+      "why": "mā qadarū Allāha ḥaqqa qadrihi = approved 6:91 «yo pa t apresye Allah nan jis valè Li»."
+    },
+    {
+      "ref": "39:72",
+      "find": "ala move kay pou moun k'ap fè ògèy yo!",
+      "replace": "ala move kote pou moun k'ap fè ògèy yo rete!",
+      "rule": "review s39.7 non/low",
+      "why": "Parallel wording. biʾsa mathwā … is approved at 3:151 as 'E ala move kote pou moun k'ap fè enjistis yo rete!'. This surah's own 39:32 and 39:60 also render mathwā as 'yon kote … rete'. The earlier-draft 'move kay' (16:29) differs from the approved line, so the approved form should win. 16:29 and 40:76 carry the same phrase."
+    },
+    {
+      "ref": "39:74",
+      "find": "moun k'ap travay byen yo",
+      "replace": "moun k'ap fè byen yo",
+      "rule": "review s39.8 non/low",
+      "why": "Parallel wording. niʿma ajru al-ʿāmilīn is the same Arabic as 3:136. There the sheikh edited the AI's 'moun k'ap travay byen yo' to 'moun k'ap fè byen yo'. The note cites 3:136 but quotes the pre-edit form."
+    },
+    {
+      "ref": "39:75",
+      "find": "Senyè tout mond yo",
+      "replace": "Senyè lemonn yo",
+      "rule": "self approved-parallel",
+      "why": "rabb al-ʿālamīn is «Senyè lemonn yo» in 11 approved verses (incl. 10:10, the same closing praise); «Senyè tout mond yo» only at 1:2."
+    },
+    {
+      "ref": "40:2",
+      "find": "Allah, Pwisan an, Konnen an,",
+      "replace": "Allah, Sila a ki Pwisan, ki Konnen,",
+      "rule": "self approved-parallel",
+      "why": "al-ʿAzīz al-ʿAlīm after a genitive is approved at 6:96 as «Sila a ki Pwisan, ki Konnen»; «Konnen an» as a definite Name is not Creole usage."
+    },
+    {
+      "ref": "40:7",
+      "find": "Sila yo ki pote Twòn nan (zanj yo)",
+      "replace": "Sila yo (zanj yo) ki pote Twòn nan",
+      "rule": "review s40.0 kontni/low",
+      "why": "The gloss (zanj yo) comes right after the object 'Twòn nan', so it can be read as glossing the Throne rather than the bearers. Place it after 'Sila yo', as Hamidullah does with 'Ceux (les Anges)' and as the house rule does for glosses after the pronoun."
+    },
+    {
+      "ref": "40:64",
+      "find": "Senyè tout mond yo",
+      "replace": "Senyè lemonn yo",
+      "rule": "review s40.1 non/low",
+      "why": "The ending fa-tabāraka Allāhu rabbu al-ʿālamīn is the same Arabic as 7:54 ('Beni se Allah, Senyè lemonn yo'). The approved corpus uses 'Senyè lemonn yo' for rabb al-ʿālamīn (11 verses, against 'tout mond yo' only at 1:2), and 39:75 has already been aligned to it. Drafts 13–38 use 'lemonn' 22 times."
+    },
+    {
+      "ref": "40:65",
+      "find": "Senyè tout mond yo",
+      "replace": "Senyè lemonn yo",
+      "rule": "review s40.2 non/low",
+      "why": "al-ḥamdu lillāhi rabbi al-ʿālamīn is the same closing praise as approved 10:10 and as 39:75, which has already been aligned to 'Senyè lemonn yo'. Use the majority approved form so 39:75 and 40:65 read the same."
+    },
+    {
+      "ref": "40:66",
+      "find": "Senyè tout mond yo",
+      "replace": "Senyè lemonn yo",
+      "rule": "review s40.3 non/low",
+      "why": "rabb al-ʿālamīn after 'submit to' is the same phrase as 6:71 ('soumèt bay Senyè lemonn yo'). Use the majority approved form 'Senyè lemonn yo'."
+    },
+    {
+      "ref": "41:9",
+      "find": "Sa se Senyè tout mond yo",
+      "replace": "Sa se Senyè lemonn yo",
+      "rule": "self approved-parallel",
+      "why": "rabb al-ʿālamīn = «Senyè lemonn yo» in 11 approved verses; same alignment as 39:75 and 40:64–66."
+    },
+    {
+      "ref": "41:11",
+      "find": "Li monte (istawa) vè syèl la",
+      "replace": "Li fikse vè syèl la",
+      "rule": "self approved-parallel",
+      "why": "thumma istawā ilā as-samāʾ is the same Arabic as approved 2:29, where the sheikh wrote «epi Li fikse vè syèl la» (no gloss)."
+    },
+    {
+      "ref": "41:22",
+      "find": "E nou pa t konn kache tèt nou",
+      "replace": "E nou (mekreyan yo) pa t konn kache tèt nou",
+      "rule": "review s41.0 kontni/low",
+      "why": "The Arabic is second person throughout 41:22-23 (kuntum, zanantum, rabbikum): the disbelievers are being rebuked. But 41:21 just had the skins say 'nou' = we, and with no marker the unglossed 'nou ... Senyè nou an ... detwi nou' of 41:22-23 reads just as naturally as the damned's own first-person confession ('we did not hide... we thought... our Lord... we became losers'). One gloss on the first 'nou' fixes the whole span."
+    },
+    {
+      "ref": "41:34",
+      "find": "lènmitye",
+      "replace": "lènmiti",
+      "rule": "review s41.1 non/low",
+      "why": "The approved corpus renders al-'adawa as 'lènmiti' (5:64, 5:91, same Arabic word). 'lènmitye' appears nowhere else in the corpus. In this verse, which is about enmity turning into friendship, it is also one vowel away from 'lanmitye' (friendship), so a reader could take it the wrong way."
+    },
+    {
+      "ref": "41:38",
+      "find": "moun ki bò kote Senyè ou yo",
+      "replace": "tout sa ki bò kote Senyè ou yo",
+      "rule": "review s41.2 non/low",
+      "why": "The Arabic phrase 'alladhina 'inda rabbika' is the same as in 7:206, where the sheikh approved 'tout sa ki bò kote Senyè ou yo (zanj yo)'. The draft's own note cites 7:206 but changes the wording."
+    },
+    {
+      "ref": "42:7",
+      "find": "(La Mèk)",
+      "replace": "(Lamèk)",
+      "rule": "review s42.8 non/low",
+      "why": "Proper name not in house form. li-tundhira umm al-qurā wa man ḥawlahā is identical to approved 6:92, where the sheikh changed the AI's '(La Mèk)' to '(Lamèk)'. He did the same at 3:96. 'Lamèk' is used in all 5 approved occurrences and in the drafts 14:35, 16:112, 28:57 and others."
+    },
+    {
+      "ref": "42:10",
+      "find": "se vè Li mwen retounen",
+      "replace": "se vè Li mwen ap retounen",
+      "rule": "review s42.4 non/low",
+      "why": "ʿalayhi tawakkaltu wa ilayhi unīb is identical to approved 11:88, where the sheikh added 'ap' to the AI draft: «Se sou Li mwen mete konfyans mwen, e se vè Li mwen ap retounen». The note cites 11:88 but the draft keeps the pre-edit wording."
+    },
+    {
+      "ref": "42:12",
+      "find": "Li konnen tout bagay",
+      "replace": "Li Konnen tout bagay",
+      "rule": "review s42.6 non/low",
+      "why": "inna(hu) … bi-kulli shayʾin ʿalīm is «Anverite, Allah Konnen tout bagay» in approved 8:75, 9:115 and 4:32 (capital Konnen with inna). Draft 29:62 does the same after the same rizq sentence. Lowercase occurs only in the wa-huwa/wa-Allāhu forms (2:29, 2:282)."
+    },
+    {
+      "ref": "42:15",
+      "find": "Pou nou (kwayan yo), zèv pa nou; e pou nou (lòt yo), zèv pa nou.",
+      "replace": "Aksyon pa nou pou nou, aksyon pa ou pou ou.",
+      "rule": "review s42.3 non/low",
+      "why": "(wa) lanā aʿmālunā wa lakum aʿmālukum is the same Arabic as approved 2:139. There the sheikh replaced the AI's repeated 'nou' with «aksyon pa nou pou nou, aksyon pa ou pou ou», his own way of separating 'we' from 'you'. The draft instead carries two glosses. «Senyè nou tout» already matches 2:139. The attached note's remark about the glosses would need a matching tweak."
+    },
+    {
+      "ref": "42:22",
+      "find": "pè pou sa yo te akeri",
+      "replace": "pè [konsekans] sa yo te akeri",
+      "rule": "review s42.2 kontni/low",
+      "why": "Creole 'pè pou X' reads 'afraid for X' (anxious on its behalf), so the line can be read as the wrongdoers worrying about what they acquired (their gains). The Arabic means fearful of [the consequences of] what they earned, which the following 'li (sanksyon an)' assumes. 42:18 renders the same mushfiq as 'pè l', with no 'pou'."
+    },
+    {
+      "ref": "42:23",
+      "find": "afeksyon akoz lyen fanmi an",
+      "replace": "afeksyon nan lyen fanmi an",
+      "rule": "review s42.1 kontni/medium",
+      "why": "'akoz' (because of) moves Saheeh's bracketed interpretation into the text. It commits to reading (1) (Ibn Abbas: regard for the kinship between us) and rules out reading (2) (love for the Prophet's kin), but the attached note says the text keeps the Arabic form without choosing. 'nan' mirrors fī and leaves the choice to the note."
+    },
+    {
+      "ref": "42:24",
+      "find": "Li konnen sa ki nan lestomak yo",
+      "replace": "Li Konnen sa ki nan lestomak yo",
+      "rule": "review s42.5 non/low",
+      "why": "innahu ʿalīmun bi-dhāti ṣ-ṣudūr is word-for-word approved 8:43 and 11:5, «Anverite, Li Konnen sa ki nan lestomak yo», with capital Konnen. The drafts 35:38 and 39:7 use the same form. This occurrence deviates from the refrain."
+    },
+    {
+      "ref": "42:48",
+      "find": "Nou pa voye ou (Mouhammad) sou yo kòm gadyen",
+      "replace": "Nou pa t voye ou (Mouhammad) kòm gadyen pou yo",
+      "rule": "review s42.7 non/low",
+      "why": "fa-mā arsalnāka ʿalayhim ḥafīẓā is identical to approved 4:80, «Nou pa t voye ou kòm gadyen pou yo»: past 'pa t' and 'kòm gadyen pou yo'. The (Mouhammad) gloss is kept."
+    },
+    {
+      "ref": "42:51",
+      "find": "E li pa posib pou Allah pale ak okenn moun,",
+      "replace": "E li pa posib pou okenn moun ke Allah ta pale avè l,",
+      "rule": "review s42.0 kontni/high",
+      "why": "The Arabic (mā kāna li-basharin an yukallimahu Allāh) puts the restriction on the human: 'it is not for any human that Allah should speak to him except…'. The draft makes Allah the subject of 'pa posib', which reads 'it is not possible for Allah to speak with anyone', a limit on Allah's ability in a verse the draft itself flags as aqida. Approved 3:79 renders the same mā kāna li-basharin an as «Li pa posib pou yon moun …»."
+    }
+  ]
+}

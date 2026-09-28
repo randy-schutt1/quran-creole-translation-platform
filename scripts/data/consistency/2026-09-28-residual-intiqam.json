@@ -1,0 +1,15 @@
+{
+  "batch": "2026-09-28-residual-intiqam",
+  "reason": "Draft 15:79 aligned to the sheikh's approved 7:136 for fa-ntaqamnā minhum (no «vanjans» for Allah)",
+  "minSurah": 13,
+  "maxSurah": 42,
+  "edits": [
+    {
+      "ref": "15:79",
+      "find": "Nou te pran vanjans sou yo",
+      "replace": "Nou te pran reparasyon sou yo",
+      "rule": "approved-parallel 7:136",
+      "why": "fa-ntaqamnā minhum is approved at 7:136 as «Konsa, Nou te pran reparasyon sou yo»; together with his 3:4 edit, the sheikh does not use «vanjans» for Allah's action."
+    }
+  ]
+}
