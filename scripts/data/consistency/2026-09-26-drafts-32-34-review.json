@@ -1,0 +1,120 @@
+{
+  "batch": "2026-09-26-drafts-32-34-review",
+  "reason": "Surahs 32–34 new drafts: independent pre-review fixes (approved-parallel wording, referent clarity)",
+  "minSurah": 32,
+  "maxSurah": 34,
+  "edits": [
+    {
+      "ref": "32:17",
+      "find": "sa ki kache pou yo",
+      "replace": "sa ki rezève an kachèt pou yo",
+      "rule": "review s32.0 non/low",
+      "why": "In Creole 'kache pou [moun]' normally means 'hide from someone', so 'sa ki kache pou yo' reads as 'what is hidden from them'. The Arabic (mā ukhfiya lahum) means what is hidden away, reserved FOR them (Hamidullah: ce qu'on a réservé pour eux)."
+    },
+    {
+      "ref": "32:24",
+      "find": "pasyans; e yo te gen",
+      "replace": "pasyans e yo te gen",
+      "rule": "review s32.1 kontni/low",
+      "why": "The Arabic puts both patience and certainty under lammā ('when they were patient and [when] they were certain of Our signs'; Hamidullah the same). The semicolon splits the certainty off into a separate statement, so it is no longer part of the condition for being made leaders."
+    },
+    {
+      "ref": "33:7",
+      "find": "angajman solid",
+      "replace": "angajman solanèl",
+      "rule": "review s33.0 non/low",
+      "why": "Parallel wording: mithaqan ghaliza is approved as 'angajman solanèl' (4:21) and 'angajman irevokab' (4:154, the identical clause wa akhadhna minhum mithaqan ghaliza). 'Solid' matches neither. 'Solanèl' also matches Saheeh and Hamidullah for this verse (solemn / solennel)."
+    },
+    {
+      "ref": "33:9",
+      "find": "toujou Wè sa n'ap fè",
+      "replace": "toujou wè sa n'ap fè",
+      "rule": "review s33.1 non/low",
+      "why": "Parallel wording: bima ta'maluna basir is approved as 'Allah wè sa n'ap fè' with a lowercase 'wè' in all 8 occurrences (2:110, 2:233, 2:237, 2:265, 3:156 …). The capitalized 'Wè' Name form is used only in the pair 'Tande, Wè tout bagay'."
+    },
+    {
+      "ref": "33:17",
+      "find": "yo p ap jwenn pou tèt yo, apa de Allah, okenn pwotektè ni okenn sekourè",
+      "replace": "yo p ap jwenn, apa de Allah, ni pwotektè ni sekourè",
+      "rule": "review s33.2 non/low",
+      "why": "Parallel wording: wa la yajiduna lahum min duni Allahi waliyyan wa la nasira is word-for-word the same Arabic as approved 4:173 ('E yo p ap jwenn, apa de Allah, ni pwotektè ni sekourè'; also 4:123). The draft's note cites 2:107, which has different Arabic."
+    },
+    {
+      "ref": "33:19",
+      "find": "E sa toujou fasil pou Allah.",
+      "replace": "E sa, pou Allah, se fasil.",
+      "rule": "review s33.3 non/low",
+      "why": "Parallel wording: wa kana dhalika 'ala Allahi yasira is the identical Arabic of approved 4:30 and 4:169, both 'E sa, pou Allah, se fasil.'"
+    },
+    {
+      "ref": "33:30",
+      "find": "E sa toujou fasil pou Allah.",
+      "replace": "E sa, pou Allah, se fasil.",
+      "rule": "review s33.4 non/low",
+      "why": "Parallel wording: this is the same refrain as 33:19 (wa kana dhalika 'ala Allahi yasira). Approved 4:30 and 4:169 read 'E sa, pou Allah, se fasil.'"
+    },
+    {
+      "ref": "33:39",
+      "find": "Sila k'ap fè kont",
+      "replace": "Kontab",
+      "rule": "review s33.5 non/low",
+      "why": "Parallel wording: wa kafa billahi hasiba is the identical Arabic of approved 4:6 ('E Allah sifi kòm Kontab.'), and the earlier draft 17:14 also uses 'kontab'. The 21:47 cited in the note has different Arabic (kafa bina)."
+    },
+    {
+      "ref": "33:53",
+      "find": "sa te konn fè Pwofèt la lapenn",
+      "replace": "sa te konn fè Pwofèt la mal",
+      "rule": "review s33.6 non/low",
+      "why": "Parallel wording: yu'dhi an-nabiyya uses the same verb and object as approved 9:61 (yu'dhuna an-nabiyya), which the sheikh rendered 'fè Pwofèt la mal'."
+    },
+    {
+      "ref": "33:53",
+      "find": "fè Mesaje Allah la lapenn",
+      "replace": "fè Mesaje Allah la mal",
+      "rule": "review s33.7 non/low",
+      "why": "Parallel wording: an tu'dhu rasula Allahi uses the same verb and object as approved 9:61 (yu'dhuna rasula Allahi), which reads 'fè Mesaje Allah la mal'."
+    },
+    {
+      "ref": "33:58",
+      "find": "yo chaje tèt yo ak yon kalomni ak yon peche klè",
+      "replace": "yo pran sou yo yon kalomni ak yon peche evidan",
+      "rule": "review s33.8 non/low",
+      "why": "Parallel wording: fa-qadi ihtamalu buhtanan wa ithman mubina is the same Arabic as approved 4:112 ('li pran sou li yon kalomni ak yon peche evidan'); 4:20 also has 'kalomni e peche evidan'. The draft's own note says it matches 4:112, but the wording differs."
+    },
+    {
+      "ref": "33:65",
+      "find": "yo p ap jwenn okenn pwotektè ni okenn sekourè",
+      "replace": "yo p ap jwenn ni pwotektè ni sekourè",
+      "rule": "review s33.9 non/low",
+      "why": "Parallel wording: la yajiduna waliyyan wa la nasira is the same phrase as 33:17 and approved 4:173/4:123 ('ni pwotektè ni sekourè'). Keep it identical to the corrected 33:17."
+    },
+    {
+      "ref": "33:70",
+      "find": "di pawòl ki dwat",
+      "replace": "di pawòl ki jis",
+      "rule": "review s33.10 non/low",
+      "why": "Parallel wording: qawlan sadida (after the taqwa command) is approved at 4:9 as 'di pawòl ki jis'."
+    },
+    {
+      "ref": "33:71",
+      "find": "li jwenn yon gwo reyisit",
+      "replace": "li reyisi yon gwo reyisit",
+      "rule": "review s33.11 non/low",
+      "why": "Parallel wording: faza fawzan 'azima (verb plus cognate object) is approved at 4:73 (afuza fawzan 'azima) as 'reyisi yon gwo reyisit'. The notes' 5:119 and 9:72 cite the noun phrase al-fawz al-'azim, which is different Arabic."
+    },
+    {
+      "ref": "34:26",
+      "find": "rasanble nou tout;",
+      "replace": "rasanble nou tout [tou de bò yo];",
+      "rule": "review s34.0 kontni/low",
+      "why": "In 34:24-25 a bare 'nou' always means 'you' (the glossed one means 'we'), and 'Senyè nou an' has just meant 'your Lord' in 34:23. So 34:26 can read 'your Lord will gather you all, then judge between you'. The Arabic (baynanā) means both parties, the Prophet's side and theirs, and a short bracket keeps that."
+    },
+    {
+      "ref": "34:50",
+      "find": "e Li Pwòch",
+      "replace": "Li byen Pwòch",
+      "rule": "review s34.1 non/low",
+      "why": "The Arabic 'innahu samīʿun qarīb' has no wa, so the connector 'e' goes against the §2 rule that connectors follow the Arabic. For qarīb as a divine attribute, the sheikh approved 'byen Pwòch' at 11:61, as the draft's own note says."
+    }
+  ]
+}
