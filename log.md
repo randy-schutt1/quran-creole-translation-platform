@@ -1219,3 +1219,23 @@ Saheeh), 43, 45, 46 (barzakh), 55, 60, 85 · 41:9–12 (days of creation), 17, 2
 Four-layer audit `--status any` on 39–42: structural 0, mechanical 0, terminology 0; 9 length candidates, checked,
 complete. Files == DB for all 486 touched verses; all still `ai_drafted`, none current.
 Next to draft: Surah 43 (az-Zukhruf, 89 ayat).
+
+## 2026-09-29 — Surahs 43–46 drafted (az-Zukhruf, ad-Dukhān, al-Jāthiya, al-Aḥqāf) + pre-reviewed
+
+The sheikh is at 99/111 in 12 (audit of 12 due when he marks it done; noted so far: curly `’` in `Y’ap`/`k’ap`,
+a double space in 12:92, `mizerikòd` unaccented at 12:87, interpretive glosses he added at 12:68 and 12:75).
+Approved-corpus export refreshed (1,695 verses) and handed to the agents as `approved.txt` (not the repo's AI
+draft files). 220 new ayat, one drafting agent per surah, fixed cross-surah forms in the brief (`Ha, Mim.`,
+`Pa Liv ki klè a!`, 45:2 = 46:2 = 39:1), pre-lint 0, v1 loaded, independent reviewers: 43 → 6, 44 → 4, 45–46 → 6,
+plus 2 spelling fixes (`padone` → `padonnen`, 43:89, 46:16). The high one: **43:33** — a double negative reversed
+the verse ("were it not that people would *not* become one community"). Others: 43:61 *fa-lā tamtarunna* is a
+command (`pa nan dout sou li`, = 11:17) and "follow me" is the Prophet's (`[di, O Mouhammad]`); 46:9 `Mwen pa yon
+nouvo kalite [mesaje]` / `sa ki pral rive m`; 46:31 full forgiveness in the text, Hamidullah's "some" in the note;
+44:54 `Houri (fanm Paradi ki klere ak bote)` (`blan` read as skin colour); 44:9, 43:83 `amize tèt yo` (6:91).
+Batch `2026-09-29-drafts-43-46-review.json` (15 verses, v2).
+Flagged for the sheikh (37): 43:4, 15, 19, 20, 36, 55, 57–59, 61, 81 (conditional "if the Most Merciful had a
+son" — alternative readings in the note), 84, 86, 88 · 44:3, 4, 10, 16, 18, 43, 45, 49, 54 · 45:14, 18, 23, 24,
+34 · 46:9, 10, 15, 21, 29–32, 35.
+Audit `--status any` 43–46: structural/mechanical/terminology 0; 13 length candidates checked, complete.
+Files == DB for all 220; all `ai_drafted`, none current.
+Next to draft: Surah 47 (Muḥammad, 38 ayat).

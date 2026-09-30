@@ -1,0 +1,134 @@
+{
+  "batch": "2026-09-29-drafts-43-46-review",
+  "reason": "Surahs 43–46 new drafts: independent pre-review fixes (43:33 reversed double negative, 43:61 command/speaker, 46:9 wording, approved-parallel wording)",
+  "minSurah": 43,
+  "maxSurah": 46,
+  "edits": [
+    {
+      "ref": "43:15",
+      "find": "yo fè pou Li yon pati",
+      "replace": "yo bay Li yon pati",
+      "rule": "review s43.4 non/low",
+      "why": "'yo fè pou Li yon pati' reads as 'they did/made a part for Him' and hides the sense of ascribing. Approved 6:136 (same ja'alū li-…) uses 'yo bay Allah yon pòsyon'."
+    },
+    {
+      "ref": "43:17",
+      "find": "sa li bay Sila",
+      "replace": "sa li atribye bay Sila",
+      "rule": "review s43.5 kontni/low",
+      "why": "bimā ḍaraba lil-Raḥmān mathalan = what he ascribes to the Most Merciful as a likeness; 'sa li bay … kòm egzanp' reads as 'what he gives as an example'. 'atribye' matches 43:16/43:18 and keeps the sense."
+    },
+    {
+      "ref": "43:33",
+      "find": "lèzòm pa t vin [tout]",
+      "replace": "lèzòm ta vin [tout]",
+      "rule": "review s43.0 kontni/high",
+      "why": "Double negative flips the condition: 'si se pa t pou lèzòm pa t vin yon sèl kominote' = 'were it not that people would NOT become one community'. Arabic lawlā an yakūna an-nāsu ummatan wāḥida = were it not that people WOULD become one community."
+    },
+    {
+      "ref": "43:61",
+      "find": "pa gen okenn dout sou li (Lè a)",
+      "replace": "pa nan dout sou li (Lè a)",
+      "rule": "review s43.1 kontni/medium",
+      "why": "fa-lā tamtarunna bihā is a command ('so do not doubt it'); 'pa gen okenn dout sou li' reads as a statement ('there is no doubt about it'). Approved 11:17 uses the imperative 'pa nan dout sou li'."
+    },
+    {
+      "ref": "43:61",
+      "find": "e swiv mwen. Sa se chemen dwat la.",
+      "replace": "e [di, O Mouhammad]: «Swiv mwen. Sa se chemen dwat la».",
+      "rule": "review s43.2 kontni/low",
+      "why": "'swiv mwen' (lowercase) comes right after 'li (Jezi)', so a reader takes Jesus as the speaker. In this verse Allah speaks ('Nou'), and 'follow me' is the Prophet's words ([say, O Muhammad]: follow me — Ibn Kathir, at-Tabari, as the note says). Mark the speaker."
+    },
+    {
+      "ref": "43:83",
+      "find": "e amize yo",
+      "replace": "e amize tèt yo",
+      "rule": "review s43.3 non/low",
+      "why": "'amize yo' reads as 'amuse them' (transitive). yal'abū = they play/amuse themselves; approved 6:91 has 'y'ap amize tèt yo'."
+    },
+    {
+      "ref": "43:89",
+      "find": "Konsa, padone yo",
+      "replace": "Konsa, padonnen yo",
+      "rule": "spelling",
+      "why": "House spelling «padonnen» (46× approved, «padone» 0×)."
+    },
+    {
+      "ref": "44:9",
+      "find": "y'ap amize yo",
+      "replace": "y'ap amize tèt yo",
+      "rule": "review s44.0 non/medium",
+      "why": "yal'abun is reflexive 'amusing themselves'; bare 'y'ap amize yo' reads 'they are amusing them (others)'. The sheikh's approved 6:91 renders the same verb 'y'ap amize tèt yo'."
+    },
+    {
+      "ref": "44:15",
+      "find": "(enkredil yo)",
+      "replace": "(mekreyan yo)",
+      "rule": "review s44.2 non/low",
+      "why": "House term for the disbelievers is 'mekreyan'. 'Enkredil' as a noun for people does not occur in the approved corpus (0 uses of 'enkredil yo'). 'Nan enkredilite' for the state is fine."
+    },
+    {
+      "ref": "44:54",
+      "find": "Houri (fanm ki blan klere)",
+      "replace": "Houri (fanm Paradi ki klere ak bote)",
+      "rule": "review s44.1 non/medium",
+      "why": "The gloss 'fanm ki blan klere' will read to a Haitian audience as 'bright-white (i.e. white-skinned) women' because 'blan' also means a white person or foreigner. Hur here means radiantly beautiful and pure; the wide eyes ('in) are already given by 'gwo bèl je'. The attached note uses the same wording and should be aligned too."
+    },
+    {
+      "ref": "44:58",
+      "find": "Konsa, Nou fè l (Kor'an an)",
+      "replace": "Konsa, Nou sèlman fè l (Kor'an an)",
+      "rule": "review s44.3 non/low",
+      "why": "Same Arabic (fa-innama yassarnahu bi-lisanika) as 19:97, whose pre-reviewed draft renders innama as 'sèlman'. Aligning keeps the restrictive particle, and Hamidullah also has 'ne ... qu'afin'."
+    },
+    {
+      "ref": "45:11",
+      "find": "nan pinisyon ki pi terib la (rijz)",
+      "replace": "nan pi move kalite pinisyon",
+      "rule": "review s45-46.4 non/low",
+      "why": "'adhābun min rijzin alīm is the same Arabic as 34:5, whose pre-reviewed draft reads 'yon chatiman douloure, nan pi move kalite pinisyon'. The draft here is heavier ('nan pinisyon ki pi terib la (rijz)') and adds a definite article the Arabic does not have."
+    },
+    {
+      "ref": "46:9",
+      "find": "yon bagay nouvo",
+      "replace": "yon nouvo kalite [mesaje]",
+      "rule": "review s45-46.0 non/medium",
+      "why": "bid'an min ar-rusul is rendered 'yon bagay nouvo' (a new thing): it calls the Prophet a 'thing', and the phrase is vague. The sense is 'not something unprecedented, of a new kind, among the messengers' (Ibn Kathir: I am not the first messenger)."
+    },
+    {
+      "ref": "46:9",
+      "find": "sa y'ap fè avè m, ni avèk nou",
+      "replace": "sa ki pral rive m, ni sa ki pral rive nou",
+      "rule": "review s45-46.1 kontni/low",
+      "why": "The Arabic passive mā yuf'alu bī wa lā bikum ('what will be done with me or with you', by Allah's decree) becomes 'sa y'ap fè avè m', which a reader can take as 'what THEY (the disbelievers) will do to me and to you'."
+    },
+    {
+      "ref": "46:9",
+      "find": "Mwen swiv sèlman sa yo revele ban mwen",
+      "replace": "Mwen sèlman swiv sa yo revele ban mwen",
+      "rule": "review s45-46.2 non/low",
+      "why": "in attabi'u illā mā yūḥā ilayya is the same Arabic as approved 6:50, 7:203 and 10:15, which all read 'Mwen sèlman swiv sa yo revele ban mwen'."
+    },
+    {
+      "ref": "46:16",
+      "find": "(Nou padone yo)",
+      "replace": "(Nou padonnen yo)",
+      "rule": "spelling",
+      "why": "House spelling «padonnen» (46× approved, «padone» 0×)."
+    },
+    {
+      "ref": "46:28",
+      "find": "yo te disparèt devan yo",
+      "replace": "yo te disparèt lwen yo",
+      "rule": "review s45-46.5 non/low",
+      "why": "ḍallū 'anhum is rendered 'disparèt lwen yo' in approved 6:24 and 10:30. Here 'disparèt devan yo' says they vanished in front of them rather than away from them."
+    },
+    {
+      "ref": "46:31",
+      "find": "padone nou kèk nan peche nou yo",
+      "replace": "padonnen nou peche nou yo",
+      "rule": "review s45-46.3 kontni/low",
+      "why": "yaghfir lakum min dhunūbikum is rendered 'kèk nan peche nou yo' (some of your sins). That follows Hamidullah, but in the main text it reads as partial forgiveness. The same Arabic at 14:10 (earlier draft) is 'padonnen nou peche nou yo'. The attached note already covers the 'une partie' reading. (house spelling «padonnen».)"
+    }
+  ]
+}
