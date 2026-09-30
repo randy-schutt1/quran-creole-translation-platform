@@ -1239,3 +1239,19 @@ son" — alternative readings in the note), 84, 86, 88 · 44:3, 4, 10, 16, 18, 4
 Audit `--status any` 43–46: structural/mechanical/terminology 0; 13 length candidates checked, complete.
 Files == DB for all 220; all `ai_drafted`, none current.
 Next to draft: Surah 47 (Muḥammad, 38 ayat).
+
+## 2026-09-29 — Surahs 47–51 drafted (Muḥammad, al-Fatḥ, al-Ḥujurāt, Qāf, adh-Dhāriyāt) + pre-reviewed
+
+190 new ayat, same recipe (one drafting agent per surah; packs from the DB export of approved text + drafts
+13–46; fixed forms in the brief: 50:1 `Qaf. Pa Kor'an an ki gen glwa a!`, 51:1–4 `Mwen sèmante sou … ak sou …`,
+every *yā ayyuhā alladhīna āmanū* in 49 = `O nou menm ki kwè!`), pre-lint 0, v1 loaded, three independent
+reviewers: 47–48 → 2, 49–50 → 2, 51 → 6. Fixes: 48:10 `Se men Allah ki anwo men yo` (literal; "Men Allah…" read
+as "But Allah…"), 48:15 and 49:14 we/you referents (`Nou menm (Bedwen yo), nou …`, `Nou menm, nou poko kwè`),
+51:58 Names out of the `Sila ki … la` form, 51:48 `e ala byen Nou prepare l!` (not a pseudo-Name `Preparatè`),
+51:49 `an koup` (6:143; `pè` also = fear), 51:35/41/59, 50:40 `pwostènasyon`.
+Batch `2026-09-29-drafts-47-51-review.json` (10 verses, v2).
+Flagged (38, Creole notes): 47:4, 15, 19, 20, 31, 35, 38 · 48:1, 2, 10, 18, 25–27, 29 · 49:1–6, 9–14 · 50:16–18,
+30, 35, 38 · 51:19, 47, 50, 56, 58.
+Audit `--status any` 47–51: structural/mechanical/terminology 0; 13 length candidates checked, complete.
+Files == DB for all 190; all `ai_drafted`, none current.
+Next to draft: Surah 52 (aṭ-Ṭūr, 49 ayat).

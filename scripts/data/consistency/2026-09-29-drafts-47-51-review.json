@@ -1,0 +1,78 @@
+{
+  "batch": "2026-09-29-drafts-47-51-review",
+  "reason": "Surahs 47–51 new drafts: independent pre-review fixes (48:10 literal hand, 48:15/49:14 we/you referents, 51:58 Name form, wording)",
+  "minSurah": 47,
+  "maxSurah": 51,
+  "edits": [
+    {
+      "ref": "48:10",
+      "find": "Men Allah anwo men yo.",
+      "replace": "Se men Allah ki anwo men yo.",
+      "rule": "review s47-48.0 kontni/medium",
+      "why": "Sentence-initial «Men Allah anwo men yo» reads first as the conjunction 'But Allah is above their hands', so the literal 'hand of Allah' (yadu Allah) that the translator note insists on is lost for most readers. A cleft makes 'men' unambiguously the noun."
+    },
+    {
+      "ref": "48:15",
+      "find": "Nou p ap janm vin avè nou",
+      "replace": "Nou menm (Bedwen yo), nou p ap janm vin avè nou",
+      "rule": "review s47-48.1 kontni/medium",
+      "why": "In the Prophet's reply «Nou p ap janm vin avè nou» (lan tattabi'unā = 'you will never follow us'), nou/nou can equally read 'WE will never come with YOU', reversing who is barred. One bracket fixes the subject (the Bedouin reply «se jalou nou jalou nou» has the same nou/nou but context carries it). Reworded to the house gloss form «Nou menm (Bedwen yo), nou …»."
+    },
+    {
+      "ref": "49:14",
+      "find": "Di: «Nou poko kwè;",
+      "replace": "Di: «Nou menm, nou poko kwè;",
+      "rule": "review s49-50.0 kontni/low",
+      "why": "Right after the bedouins' «Nou kwè» ('we believe'), the Prophet's reply «Nou poko kwè» (lam tu'minu = 'YOU have not believed') reads as 'we have not yet believed', which muddles who says what before 'men di pito: ‹Nou soumèt›'. Marking the 'you' removes the ambiguity."
+    },
+    {
+      "ref": "50:40",
+      "find": "prostènasyon yo",
+      "replace": "pwostènasyon yo",
+      "rule": "review s49-50.1 non/low",
+      "why": "'prostènasyon' is a French-leaning spelling; the Creole form used across the other drafts is 'pwostènasyon'."
+    },
+    {
+      "ref": "51:35",
+      "find": "ladan l (vil yo)",
+      "replace": "ladan l (vil la)",
+      "rule": "review s51.3 kontni/low",
+      "why": "Singular 'ladan l' (Arabic fiha, 'in it') is glossed with the plural '(vil yo)', which does not agree; 51:36–37 continue with 'ladan l' for the same town."
+    },
+    {
+      "ref": "51:41",
+      "find": "van steril la",
+      "replace": "van esteril la",
+      "rule": "review s51.4 non/low",
+      "why": "'steril' is a French-style spelling. 51:29 in this chunk and the earlier drafts (19, 22, 42) all use Creole 'esteril'."
+    },
+    {
+      "ref": "51:48",
+      "find": "e ki ekselan Preparatè Nou ye!",
+      "replace": "e ala byen Nou prepare l!",
+      "rule": "review s51.2 non/medium",
+      "why": "'ki ekselan Preparatè Nou ye' is an awkward calque, and the capital P makes 'Preparatè' look like a new Divine Name. fa-ni'ma al-mahidun is an exclamation of praise for how well the earth was spread (FR: 'de quelle excellente façon Nous l'avons nivelée'). A natural Creole exclamation keeps the meaning."
+    },
+    {
+      "ref": "51:49",
+      "find": "Nou kreye de pè (koup)",
+      "replace": "Nou kreye [yo] an koup",
+      "rule": "review s51.1 non/medium",
+      "why": "'de pè' reads as 'two pairs' (and 'pè' also means fear/priest); zawjayn means each thing was created as a pair. The approved corpus uses 'an koup' (6:143)."
+    },
+    {
+      "ref": "51:58",
+      "find": "se Allah ki Sila k'ap bay pwovizyon an (ar-Razzaq), Mèt fòs la, Sila ki Solid la (al-Matin)",
+      "replace": "se Allah ki Bay pwovizyon (ar-Razzaq), ki Mèt fòs la, ki Solid (al-Matin)",
+      "rule": "review s51.0 non/medium",
+      "why": "Name rendering uses the 'Sila ki … la' form that §2 excludes and does not follow the 'se Allah ki X, ki Y' syntax for inna Allaha huwa …; the three Names should each be short, capitalized, and joined by 'ki' like the approved 11:66 'se Senyè ou ki Fò, Pwisan'."
+    },
+    {
+      "ref": "51:59",
+      "find": "se pou yo pa mande M prese [l]",
+      "replace": "se pou yo pa mande M pou l prese rive",
+      "rule": "review s51.5 non/low",
+      "why": "'mande M prese [l]' is clumsy, and a reader could take it as 'ask Me to hurry'. The chunk's own phrasing for yasta'jilun at 51:14 (and 46:24) is 'mande pou l prese rive'."
+    }
+  ]
+}
