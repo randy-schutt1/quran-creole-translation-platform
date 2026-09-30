@@ -123,6 +123,11 @@ If a write updates one but not the other, the two views **disagree**: a verse th
   differs from the DB. Then `node scripts/load-creole-drafts.mjs <file> --reason <batch> --model <id>`
   appends the revised drafts as new `ai_generated` versions (run loads in the background — many files
   exceed the 2-minute shell limit). Load after each batch; a second batch on an unloaded file is refused.
+- ⚠️ **`scripts/data/translations/surah-0NN*.json` for approved surahs (1–12…) are the ORIGINAL AI drafts,
+  not the sheikh's text.** His approved wording lives only in the DB (`translation_current` / `is_current`).
+  Never quote or copy from those files as "approved" — give drafting/review agents an export of the approved
+  text from the DB instead. 2026-09-28: three Surah 39 draft notes cited superseded AI wording as approved
+  (3:4 «Mèt vanjans», which he had replaced with «se Li ki gen pouvwa pou pini»; 10:32; 3:136).
 - Before the sheikh reaches a drafted surah, give it the same meaning pass (read against AR/EN/FR +
   the approved parallels) — AI-draft errors he approves unchanged are the hardest to catch later.
   2026-09-26 pre-review of 13–28: ~180 fixes, 3 of them outright reversals (16:20, 25:3, 27:60).

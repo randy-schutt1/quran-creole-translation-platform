@@ -1186,3 +1186,72 @@ Open choices for him: oath form `Pa Kor'an an …` (36:2, 38:1) vs `Mwen sèmant
 Four-layer audit `--status any` on 35–38: structural 0, mechanical 0, terminology 0; 18 length candidates
 (terse Arabic or speeches continuing into the next verse — all checked, complete).
 Next to draft: Surah 39 (az-Zumar, 75 ayat).
+
+## 2026-09-28 — Surahs 39–42 drafted (az-Zumar, Ghāfir, Fuṣṣilat, ash-Shūrā) + pre-reviewed
+
+The sheikh is in 12 (61/111 approved, up from 20). His new edits since 09-26 are light (12:13–41: word choices
+like `chemiz → rad`, `pifò lèzòm pa konnen sa`); the one that recurs in this batch is 12:2 `yon Kor'an an [lang]
+arab`, now used at 39:28, 41:3, 42:7 and aligned in drafts 13:37, 20:113. Corpus export refreshed (1,657 approved
+verses incl. 61 of 12) before building the packs. 267 new ayat, same recipe as 29–38: one drafting agent per
+surah (74 ayat had an approved/draft parallel), cross-surah fixed forms set in the brief (`Ha, Mim.`, the 39:1/40:2
+"revelation of the Book" frame), pre-lint 0, v1 loaded, independent reviewer per surah: 39 → 9, 40 → 4, 41 → 3,
+42 → 9, plus 9 of mine. The high one: **42:51** read "it is not possible for *Allah* to speak to anyone" — the
+Arabic limits the human (*mā kāna li-basharin*); now built like approved 3:79. Others: 42:23 `afeksyon nan lyen
+fanmi an` (neutral between the readings), 42:15 = his 2:139 `aksyon pa nou pou nou, aksyon pa ou pou ou`, 41:22
+`(mekreyan yo)`, 41:34 `lènmiti` (not `lènmitye`, one vowel from `lanmitye` "friendship"), 41:11 = 2:29 `Li fikse
+vè syèl la`, 40:2 = 6:96 `Sila a ki Pwisan, ki Konnen`, `Senyè lemonn yo` (39:75, 40:64–66, 41:9; 11× approved).
+Batch `2026-09-28-drafts-39-42-review.json` (34 verses) + `2026-09-28-residual-intiqam.json` (15:79 `pran
+reparasyon`, = 7:136).
+
+**Stale-source defect found and closed.** Three 39 draft notes cited as "approved" wording the sheikh had
+replaced (3:4 `Mèt vanjans` → his `se Li ki gen pouvwa pou pini`; 10:32; 3:136): the drafting agents had read
+`scripts/data/translations/surah-001…012*.json`, which are the ORIGINAL AI drafts, not his text. A check of all 201
+"(apwouve)" quotes in the 13–42 notes against the DB found only those three (37:38 cites a weak example but uses
+his majority form). Fixed the three texts + notes and the same `vanjans` at 14:47 and 15:79; CLAUDE.md now warns
+about the files; briefs point agents to a DB export of the approved text instead. TEMPLATE §2 gains a third
+refrains row.
+
+Flagged for the sheikh (56, Creole notes): 39:3, 7, 23, 42, 44, 53, 65, 67–69 (grip and right hand, literal; the
+Horn), 71–75 · 40:7, 10, 11, 15, 28–37 (the believer of Pharaoh's family; 40:35 placed as Allah's comment per
+Saheeh), 43, 45, 46 (barzakh), 55, 60, 85 · 41:9–12 (days of creation), 17, 20–22, 30, 34, 37–38 (sajda), 44 ·
+42:5, 7, 11 (*laysa ka-mithlihi shayʾ*), 13, 15, 23, 38, 40, 51, 52. Open for him: al-mawadda reading (42:23),
+41:41 completion `[y'ap resevwa pinisyon yo]`, 41:10 *sawāʾan lis-sāʾilīn*, 40:43 *laysa lahu daʿwa*.
+Four-layer audit `--status any` on 39–42: structural 0, mechanical 0, terminology 0; 9 length candidates, checked,
+complete. Files == DB for all 486 touched verses; all still `ai_drafted`, none current.
+Next to draft: Surah 43 (az-Zukhruf, 89 ayat).
+
+## 2026-09-29 — Surahs 43–46 drafted (az-Zukhruf, ad-Dukhān, al-Jāthiya, al-Aḥqāf) + pre-reviewed
+
+The sheikh is at 99/111 in 12 (audit of 12 due when he marks it done; noted so far: curly `’` in `Y’ap`/`k’ap`,
+a double space in 12:92, `mizerikòd` unaccented at 12:87, interpretive glosses he added at 12:68 and 12:75).
+Approved-corpus export refreshed (1,695 verses) and handed to the agents as `approved.txt` (not the repo's AI
+draft files). 220 new ayat, one drafting agent per surah, fixed cross-surah forms in the brief (`Ha, Mim.`,
+`Pa Liv ki klè a!`, 45:2 = 46:2 = 39:1), pre-lint 0, v1 loaded, independent reviewers: 43 → 6, 44 → 4, 45–46 → 6,
+plus 2 spelling fixes (`padone` → `padonnen`, 43:89, 46:16). The high one: **43:33** — a double negative reversed
+the verse ("were it not that people would *not* become one community"). Others: 43:61 *fa-lā tamtarunna* is a
+command (`pa nan dout sou li`, = 11:17) and "follow me" is the Prophet's (`[di, O Mouhammad]`); 46:9 `Mwen pa yon
+nouvo kalite [mesaje]` / `sa ki pral rive m`; 46:31 full forgiveness in the text, Hamidullah's "some" in the note;
+44:54 `Houri (fanm Paradi ki klere ak bote)` (`blan` read as skin colour); 44:9, 43:83 `amize tèt yo` (6:91).
+Batch `2026-09-29-drafts-43-46-review.json` (15 verses, v2).
+Flagged for the sheikh (37): 43:4, 15, 19, 20, 36, 55, 57–59, 61, 81 (conditional "if the Most Merciful had a
+son" — alternative readings in the note), 84, 86, 88 · 44:3, 4, 10, 16, 18, 43, 45, 49, 54 · 45:14, 18, 23, 24,
+34 · 46:9, 10, 15, 21, 29–32, 35.
+Audit `--status any` 43–46: structural/mechanical/terminology 0; 13 length candidates checked, complete.
+Files == DB for all 220; all `ai_drafted`, none current.
+Next to draft: Surah 47 (Muḥammad, 38 ayat).
+
+## 2026-09-29 — Surahs 47–51 drafted (Muḥammad, al-Fatḥ, al-Ḥujurāt, Qāf, adh-Dhāriyāt) + pre-reviewed
+
+190 new ayat, same recipe (one drafting agent per surah; packs from the DB export of approved text + drafts
+13–46; fixed forms in the brief: 50:1 `Qaf. Pa Kor'an an ki gen glwa a!`, 51:1–4 `Mwen sèmante sou … ak sou …`,
+every *yā ayyuhā alladhīna āmanū* in 49 = `O nou menm ki kwè!`), pre-lint 0, v1 loaded, three independent
+reviewers: 47–48 → 2, 49–50 → 2, 51 → 6. Fixes: 48:10 `Se men Allah ki anwo men yo` (literal; "Men Allah…" read
+as "But Allah…"), 48:15 and 49:14 we/you referents (`Nou menm (Bedwen yo), nou …`, `Nou menm, nou poko kwè`),
+51:58 Names out of the `Sila ki … la` form, 51:48 `e ala byen Nou prepare l!` (not a pseudo-Name `Preparatè`),
+51:49 `an koup` (6:143; `pè` also = fear), 51:35/41/59, 50:40 `pwostènasyon`.
+Batch `2026-09-29-drafts-47-51-review.json` (10 verses, v2).
+Flagged (38, Creole notes): 47:4, 15, 19, 20, 31, 35, 38 · 48:1, 2, 10, 18, 25–27, 29 · 49:1–6, 9–14 · 50:16–18,
+30, 35, 38 · 51:19, 47, 50, 56, 58.
+Audit `--status any` 47–51: structural/mechanical/terminology 0; 13 length candidates checked, complete.
+Files == DB for all 190; all `ai_drafted`, none current.
+Next to draft: Surah 52 (aṭ-Ṭūr, 49 ayat).

@@ -29,7 +29,7 @@
     { "ayah_number": 76, "creole": "E anverite, yo (vil sa yo) sou yon chemen ki toujou la.", "confidence": 0.9, "flag_for_imam": false },
     { "ayah_number": 77, "creole": "Anverite, nan sa gen yon siy pou kwayan yo.", "confidence": 0.92, "flag_for_imam": false },
     { "ayah_number": 78, "creole": "E moun Rakbwa a (Ayka — pèp Madyan) te moun k'ap fè enjistis [tou],", "notes": "«Ashab al-Ayka» = pèp Chouayb / Madyan (gade 7:85, 11:84). Glòs la nesesè pou lektè a fè lyen an.", "confidence": 0.88, "flag_for_imam": true },
-    { "ayah_number": 79, "creole": "konsa Nou te pran vanjans sou yo. E anverite, yo tou de [vil yo] sou yon gran chemen klè.", "confidence": 0.89, "flag_for_imam": false },
+    { "ayah_number": 79, "creole": "konsa Nou te pran reparasyon sou yo. E anverite, yo tou de [vil yo] sou yon gran chemen klè.", "confidence": 0.89, "flag_for_imam": false },
     { "ayah_number": 80, "creole": "E anverite, moun al-Hijr yo (Tamoud) te trete Mesaje yo kòm mantè.", "notes": "Sourat la pran non li nan «al-Hijr» — kote Tamoud te rete (Mada'in Salih). Glòs (Tamoud) nesesè.", "confidence": 0.9, "flag_for_imam": true },
     { "ayah_number": 81, "creole": "E Nou te ba yo siy Nou yo, men yo t'ap vire do ba yo.", "confidence": 0.91, "flag_for_imam": false },
     { "ayah_number": 82, "creole": "E yo te konn taye kay nan mòn yo, an sekirite.", "confidence": 0.91, "flag_for_imam": false },
