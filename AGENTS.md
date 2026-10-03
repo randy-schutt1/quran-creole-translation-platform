@@ -35,8 +35,8 @@ speed. Treat every translation row as precious.
   text; `scripts/push-quran-batches.mjs` splits it into `supabase/migrations/chunks/` for the MCP and
   `scripts/seed-quran-push.mjs` pushes it over `SUPABASE_DB_URL`. Per log.md, 0008 was applied 2026-07-10 and 0009
   via the SQL editor on 2026-07-15. Record every apply in log.md.
-- **Deploy:** Vercel; merges to `main` go to production (log.md 2026-07-10). Whether the Git ↔ Vercel link still
-  auto-deploys after `origin` moved to `randy-schutt1` is (unverified).
+- **Deploy:** Vercel; merges to `main` go to production — verified 2026-10-03: PR #9's merge commit `dba0aa0`
+  deployed as environment *Production* via the GitHub ↔ Vercel integration (branch pushes get *Preview* deployments).
 
 ## Architecture
 
@@ -157,5 +157,5 @@ in `0007` after the live function drifted). It atomically demotes the old `is_cu
 - Other references: [`IMAM_GUIDE.md`](IMAM_GUIDE.md), [`SECURITY.md`](SECURITY.md), `01_`–`03_*_REQUIREMENTS.md`,
   [`docs/BUILD_SPEC.md`](docs/BUILD_SPEC.md) (original build spec), `CHANGELOG.md`, `BUILD_NOTES.md`,
   `DATA_SOURCE_NOTES.md`, `scripts/data/{TRANSLATION,REVIEW}_GUIDE.md`.
-- **As of 2026-10-03:** drafts 39–51 merged to `main` (PR #8); branch `feat/drafts-52-onward` holds drafts 52–77
-  (drafted + pre-reviewed, loaded as `ai_drafted`). 1–13 approved; 78–114 are the older Juz Amma drafts (`awaiting_review`).
+- **As of 2026-10-03:** drafts 39–51 (PR #8) and 52–77 (PR #9) merged to `main`
+  and deployed; all drafted + pre-reviewed, loaded as `ai_drafted`. 1–13 approved; 78–114 are the older Juz Amma drafts (`awaiting_review`).
