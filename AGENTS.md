@@ -1,1004 +1,161 @@
-# AGENTS.md  
-# Haitian Creole Qur’an Meanings Translation Review Platform
-
-**Purpose:** This file instructs any AI coding agent, builder, assistant, or automation tool how to operate inside this project folder.  
-**Applies To:** Codex, Claude Code, ChatGPT, Cursor, Antigravity, Windsurf, Replit Agent, or any other AI-assisted development environment.  
-**Project Type:** Internal web application for Qur’an meanings translation review, approval, versioning, and export.  
-**Primary Standard:** Build exactly from the approved requirements and approved UI designs. Do not visually improvise.
-
----
-
-## 1. Project Mission
-
-This project is a secure internal platform for producing, reviewing, approving, preserving, and exporting a Haitian Creole translation of the meanings of the Qur’an.
-
-The platform must support:
-
-- Arabic Qur’an source text
-- Haitian Creole AI draft generation
-- Human scholarly review
-- Reviewer edits
-- Approval workflow
-- Version history and diff tracking
-- Glossary and terminology governance
-- Discussion notes and decision logs
-- Calendar milestones
-- Export generation
-- Admin controls
-- Mobile reviewer workflow
-
-This is not a generic translation app.  
-This is not a marketing website.  
-This is not a casual content editor.
-
-This is a sacred-text review workflow platform. Treat accuracy, restraint, traceability, and preservation as first-class requirements.
-
----
-
-## 2. Non-Negotiable Build Principle
-
-The approved design must be followed exactly.
-
-The platform must use the visual direction:
-
-```text
-Option 1 — Enterprise Blue Command Center
-```
-
-This means:
-
-- Deep Haitian blue sidebar
-- Clean white main workspace
-- Professional enterprise dashboard layout
-- Haitian red accents only for urgent or revision states
-- Gold/green accents only for approved, locked, or final states
-- Clear typography
-- Large readable Arabic text
-- Clean reviewer workflow
-- Minimal clutter
-- Calm scholarly feel
-- Mobile-friendly reviewer flow
-
-Do not redesign the product.  
-Do not change the visual identity.  
-Do not replace the layout with a different theme.  
-Do not introduce a new color system.  
-Do not make it look like a generic SaaS template.
-
-Use the approved design screenshots as the source of visual truth.
-
----
-
-## 3. Required Source Files to Read First
-
-Before writing code, editing code, generating components, creating schemas, or making implementation decisions, read the following files in this order:
-
-```text
-01_BUSINESS_REQUIREMENTS.md
-02_FUNCTIONAL_REQUIREMENTS.md
-03_TECHNICAL_REQUIREMENTS.md
-AGENTS.md
-```
-
-If file names differ slightly, locate the equivalent files by title:
-
-```text
-Business Requirements
-Functional Requirements
-Technical Requirements
-AGENTS.md
-```
-
-The requirements documents are authoritative.
-
-If a design image and a requirement seem to conflict:
-
-1. Preserve the business/functional intent.
-2. Preserve the approved visual direction.
-3. Choose the least destructive implementation.
-4. Document the tradeoff in the build notes.
-
----
-
-## 4. Approved Design References
-
-The project folder contains approved UI design images. Their names may include the following:
-
-```text
-dashboard
-surah library
-surah review workspace
-review queue
-ai drafts workspace
-version history diff view
-approved surah reader view
-glossary terminology control
-discussion notes decision log
-calendar milestones
-exports
-admin settings
-mobile reviewer view
-```
-
-Treat these images as approved references.
-
-### Design Matching Rules
-
-For every page:
-
-- Match layout structure.
-- Match visual hierarchy.
-- Match spacing style.
-- Match sidebar placement.
-- Match card-based structure.
-- Match color usage.
-- Match professional tone.
-- Match page intent.
-- Match key UI sections.
-- Match buttons, filters, tables, cards, and status areas as closely as possible.
-
-Do not create a different design unless explicitly instructed by the project owner.
-
----
-
-## 5. Page Build List
-
-Build the application around the approved page set:
-
-```text
-Dashboard / Command Center
-Surah Library
-Surah Review Workspace
-Review Queue
-AI Drafts Workspace
-Version History / Diff View
-Approved Surah Reader View
-Glossary / Terminology Control
-Discussion Notes / Decision Log
-Calendar / Milestones
-Exports
-Admin / Settings
-Mobile Reviewer View
-```
-
-Recommended app routes:
-
-```text
-/dashboard
-/surahs
-/surahs/[surahId]
-/review-queue
-/ai-drafts
-/version-history
-/approved
-/approved/[surahId]
-/glossary
-/discussion-notes
-/calendar
-/exports
-/admin
-```
-
----
-
-## 6. Visual Identity Requirements
-
-Use the following design tokens unless the project owner provides a final design system file.
-
-```text
-Primary Blue: #00209F
-Deep Navy: #001B5E
-Haitian Red: #D21034
-Approval Green: #15803D
-Warning Orange: #D97706
-Gold: #D4AF37
-Background: #F7F9FC
-Card: #FFFFFF
-Primary Text: #0F172A
-Secondary Text: #475569
-Border: #E2E8F0
-```
-
-### Status Color Rules
-
-```text
-Not Started = Gray
-AI Drafted = Blue
-Awaiting Review = Orange
-In Review = Blue
-Needs Revision = Red
-Needs Discussion = Purple
-Approved = Green
-Final Locked = Gold
-Published = Deep Blue / Gold
-```
-
-### Typography
-
-Use clean modern typography for English/Haitian Creole text.
-
-Recommended:
-
-```text
-Inter
-Geist
-System UI
-```
-
-Use a readable Arabic font for Arabic text.
-
-Recommended:
-
-```text
-Amiri
-Noto Naskh Arabic
-Scheherazade New
-```
-
-Arabic text must be:
-
-- Right-to-left
-- Large enough for comfortable reading
-- Visually respected
-- Not compressed into small table cells when in reader/review mode
-
----
-
-## 7. Technical Stack Direction
-
-Use the stack defined in the technical requirements unless explicitly changed.
-
-Recommended stack:
-
-```text
-Next.js
-React
-TypeScript
-Tailwind CSS
-shadcn/ui
-Supabase
-PostgreSQL
-Supabase Auth
-Supabase Storage
-OpenAI/OpenRouter API
-Vercel
-GitHub
-```
-
-Do not switch to a different stack without explicit approval.
-
-Avoid:
-
-- Plain HTML-only build
-- WordPress
-- No-code-only implementation
-- Unstructured Firebase-only document design unless explicitly approved
-- Visual-only prototype with no path to real backend
-
----
-
-## 8. Sacred Text Governance Rules
-
-This platform deals with the meanings of the Qur’an. Follow these rules strictly.
-
-### 8.1 Arabic Source Text
-
-- Arabic Qur’an source text must be protected.
-- Arabic source text must not be casually editable.
-- Any future Arabic source correction must be admin-only and audit-logged.
-- Do not fabricate Qur’an text.
-- Use reliable imported source data.
-
-### 8.2 AI Role
-
-AI may:
-
-- Generate draft Haitian Creole translations
-- Suggest alternative wording
-- Flag possible glossary inconsistencies
-- Flag possible omissions/additions
-- Provide reviewer notes
-- Suggest terminology issues
-
-AI must not:
-
-- Approve translations
-- Lock final content
-- Publish final text
-- Override imam/reviewer edits
-- Change Arabic source text
-- Silently replace human-approved text
-
-### 8.3 Human Approval
-
-Final authority belongs to qualified human review.
-
-The system must preserve this flow:
-
-```text
-Arabic Source → AI Draft → Human Review → Version History → Approval → Final Lock → Export
-```
-
----
-
-## 9. Versioning Rules
-
-Never overwrite meaningful translation history.
-
-Every meaningful edit must create a new version.
-
-Required behavior:
-
-- AI draft creates a version.
-- Human edit creates a version.
-- Imported translation creates a version.
-- Restored old version creates a new version.
-- Approval links to a specific version.
-- Diff view compares versions.
-- Locked content cannot be edited without unlock.
-
-Do not implement translation editing as a simple single mutable text field without version records.
-
----
-
-## 10. Approval and Locking Rules
-
-Segments and surahs must support status transitions.
-
-Segment statuses:
-
-```text
-not_started
-ai_drafted
-awaiting_review
-in_review
-needs_revision
-needs_discussion
-approved
-approved_pending_lock
-final_locked
-published
-```
-
-Surah statuses:
-
-```text
-not_started
-ai_drafted
-in_review
-needs_revision
-approved
-final_locked
-published
-```
-
-Final locked content requires:
-
-- Admin unlock to edit
-- Unlock reason
-- Audit log
-- Reapproval before final lock again
-
----
-
-## 11. Required Data Model Concepts
-
-At minimum, the implementation must account for:
-
-```text
-users / profiles
-roles
-surahs
-ayahs
-segments
-translation_versions
-current_translation
-review_comments
-approvals
-glossary_terms
-glossary_usage
-ai_suggestions
-discussion_notes
-calendar_events
-milestones
-exports
-audit_logs
-settings
-attachments
-```
-
-Use the technical requirements file as the source of truth for database schema.
-
-Do not simplify the data model in a way that breaks:
-
-- Version history
-- Approvals
-- Glossary control
-- Auditability
-- Export readiness
-- Reviewer workflow
-
----
-
-## 12. Implementation Phasing
-
-Build in controlled phases.
-
-### Phase 1 — Static UI From Approved Designs
-
-Goal: match the approved screenshots with mock/sample data.
-
-Build:
-
-```text
-Dashboard
-Surah Library
-Surah Review Workspace
-Review Queue
-AI Drafts Workspace
-Version History / Diff View
-Approved Surah Reader View
-Glossary / Terminology Control
-Discussion Notes / Decision Log
-Calendar / Milestones
-Exports
-Admin / Settings
-Mobile Reviewer View
-```
-
-Do not start backend complexity before the UI shell and design direction are stable.
-
-### Phase 2 — Data Model and Supabase
-
-Implement:
-
-```text
-Supabase project connection
-Auth
-Profiles
-Roles
-Surahs
-Ayahs
-Segments
-Translation versions
-Comments
-Approvals
-Glossary
-Audit logs
-Seed data
-```
-
-### Phase 3 — Core Review Workflow
-
-Implement:
-
-```text
-Open surah
-View Arabic
-View AI draft
-Edit Haitian Creole
-Save new version
-Add comments
-Approve
-Needs revision
-Reject
-View diff
-View approved reader
-```
-
-### Phase 4 — AI Integration
-
-Implement:
-
-```text
-Generate draft
-Regenerate segment
-Review uploaded translation
-Check glossary consistency
-Store AI suggestions
-Send to review queue
-```
-
-### Phase 5 — Exports
-
-Implement:
-
-```text
-Export approved surah
-Export selected surahs
-Export glossary
-Export CSV/JSON
-Export PDF/DOCX if feasible
-Record export history
-```
-
-### Phase 6 — Admin Hardening
-
-Implement:
-
-```text
-User management
-Role management
-Settings
-Audit log viewer
-Lock/unlock workflow
-Backups
-Security hardening
-```
-
----
-
-## 13. Frontend Implementation Standards
-
-### 13.1 Component Structure
-
-Use reusable components.
-
-Required component categories:
-
-```text
-Layout
-Navigation
-Dashboard
-Surah
-Review
-Versioning
-Glossary
-Calendar
-Exports
-Admin
-Mobile
-Shared UI
-```
-
-Recommended components:
-
-```text
-AppShell
-Sidebar
-TopHeader
-PageHeader
-KpiCard
-StatusBadge
-ProgressBar
-DataTable
-SearchInput
-FilterDropdown
-ArabicTextBlock
-TranslationEditor
-AIDraftCard
-ReviewActionButtons
-DiffViewer
-ApprovalStamp
-GlossaryTable
-DecisionLogTable
-MilestoneCalendar
-ExportPanel
-AdminSettingsCard
-MobileReviewCard
-```
-
-### 13.2 shadcn/ui Usage
-
-Use shadcn/ui components for:
-
-```text
-Button
-Card
-Badge
-Dialog
-Dropdown
-Tabs
-Table
-Input
-Textarea
-Select
-Toast
-Sheet
-Popover
-Calendar
-```
-
-Customize them to match the approved design.
-
-Do not leave default shadcn styling if it visually conflicts with the approved design.
-
----
-
-## 14. Backend Implementation Standards
-
-### 14.1 Supabase
-
-Use Supabase for:
-
-```text
-Database
-Authentication
-Storage
-RLS
-Server-side privileged operations
-```
-
-### 14.2 API Layer
-
-Use Next.js API routes or server actions for:
-
-```text
-AI calls
-Export generation
-Admin operations
-Role changes
-Locked content operations
-Import processing
-```
-
-### 14.3 Server-Side Only Secrets
-
-Never expose these to the browser:
-
-```text
-SUPABASE_SERVICE_ROLE_KEY
-OPENAI_API_KEY
-OPENROUTER_API_KEY
-ANTHROPIC_API_KEY
-EXPORT_SIGNING_SECRET
-```
-
-Only variables prefixed with `NEXT_PUBLIC_` can be used client-side.
-
----
-
-## 15. Required Environment Variables
-
-Use a `.env.example` file with:
-
-```env
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-OPENAI_API_KEY=
-OPENROUTER_API_KEY=
-ANTHROPIC_API_KEY=
-EXPORT_SIGNING_SECRET=
-```
-
-Do not commit real secrets.
-
----
-
-## 16. AI Integration Standards
-
-Create an internal AI service abstraction.
-
-Do not scatter direct provider calls throughout the app.
-
-Recommended files:
-
-```text
-lib/ai/provider.ts
-lib/ai/openai.ts
-lib/ai/openrouter.ts
-lib/ai/prompts.ts
-lib/ai/schemas.ts
-```
-
-AI outputs must be structured JSON where possible.
-
-Store:
-
-```text
-provider
-model
-prompt_version
-input_payload
-output_payload
-suggested_text
-confidence
-created_at
-```
-
-AI prompt files should be versioned.
-
-Recommended:
-
-```text
-translation-draft-v1.md
-translation-review-v1.md
-glossary-check-v1.md
-meaning-check-v1.md
-readability-check-v1.md
-theological-warning-v1.md
-```
-
----
-
-## 17. Quality Bar
-
-The build must feel:
-
-- Professional
-- Calm
-- Scholarly
-- Enterprise-grade
-- Easy for a non-technical imam
-- Durable
-- Traceable
-- Respectful of sacred text
-
-The build must not feel:
-
-- Generic
-- Flashy
-- Distracting
-- Toy-like
-- Overly decorative
-- Like a marketing landing page
-- Like an unfinished prototype
-- Like a random SaaS dashboard unrelated to Qur’an review
-
----
-
-## 18. Design Fidelity Rules
-
-When implementing a page from a design image:
-
-1. Identify the matching approved image.
-2. Recreate the layout structure first.
-3. Recreate navigation/sidebar.
-4. Recreate main cards/tables/forms.
-5. Recreate statuses and badges.
-6. Recreate spacing and hierarchy.
-7. Recreate color use.
-8. Recreate mobile responsiveness.
-9. Only then wire to mock or real data.
-
-Do not skip visual fidelity.
-
-If exact pixel matching is not feasible, preserve the visual system and structure closely.
-
----
-
-## 19. Responsive Design Rules
-
-The platform must support:
-
-```text
-Desktop
-Tablet
-Mobile
-```
-
-Desktop is primary for admin/review work.
-
-Mobile is primary for quick reviewer approval and comments.
-
-Mobile reviewer view must prioritize:
-
-```text
-Arabic text
-AI draft
-Final translation editor
-Comment box
-Approve / Needs Revision buttons
-Progress context
-```
-
-Avoid dense tables on mobile.
-
-Convert tables to cards.
-
----
-
-## 20. Accessibility Requirements
-
-Implement basic accessibility:
-
-- Keyboard navigability
-- Visible focus states
-- Labels on inputs
-- ARIA labels for icon-only buttons
-- Good contrast
-- Do not rely only on color for status
-- Readable font sizes
-- RTL support for Arabic
-- Text scaling where practical
-
----
-
-## 21. Testing Expectations
-
-At minimum, test or manually verify:
-
-```text
-Dashboard loads
-Sidebar navigation works
-Surah Library filters/search works
-Surah Review Workspace displays Arabic and Haitian Creole fields
-Saving translation creates version
-Approval updates status
-Needs revision updates status
-Diff view shows changes
-Approved Reader displays final approved text
-Glossary add/edit works
-Discussion note creation works
-Calendar milestone display works
-Export page creates export request
-Admin settings page renders
-Mobile reviewer view is usable
-Permissions block unauthorized actions
-Locked content cannot be edited directly
-```
-
-If automated testing is added, prioritize:
-
-```text
-Permission checks
-Status transitions
-Version creation
-Diff generation
-AI response parsing
-Export payload creation
-```
-
----
-
-## 22. Documentation Requirements
-
-Maintain or create these docs:
-
-```text
-README.md
-SETUP.md
-DATABASE_SCHEMA.md
-AI_PROMPTS.md
-DEPLOYMENT.md
-SECURITY.md
-EXPORTS.md
-USER_ROLES.md
-BUILD_NOTES.md
-```
-
-Update `BUILD_NOTES.md` whenever:
-
-- A major implementation decision is made
-- A tradeoff is chosen
-- A requirement is deferred
-- A design cannot be matched exactly
-- A dependency is added
-- A known limitation is introduced
-
----
-
-## 23. Build Notes Requirement
-
-Create or maintain:
-
-```text
-BUILD_NOTES.md
-```
-
-Every agent must document:
-
-```text
-What was changed
-Why it was changed
-Files modified
-Requirements referenced
-Design image referenced
-Known issues
-Next recommended step
-```
-
-This prevents future agents from losing context.
-
----
-
-## 24. Do Not Do These Things
-
-Do not:
-
-- Ignore the approved design images.
-- Invent a new UI style.
-- Replace the blue command center design.
-- Build only backend without matching UI.
-- Build only UI without a path to backend.
-- Remove version history.
-- Remove approvals.
-- Remove glossary control.
-- Remove audit logs.
-- Allow AI to approve translations.
-- Make Arabic text casually editable.
-- Hardcode secrets.
-- Expose service role keys.
-- Make all users admins.
-- Store final translation only as one mutable field.
-- Export unapproved content as final.
-- Use random placeholder Islamic text where actual Qur’an data is required.
-- Fabricate ayahs.
-- Treat this as a generic CRUD app.
-
----
-
-## 25. Handling Uncertainty
-
-If a requirement is unclear:
-
-1. Search the requirements docs.
-2. Search this `AGENTS.md`.
-3. Inspect the approved design image.
-4. Choose the most conservative interpretation.
-5. Preserve sacred-text governance.
-6. Document the assumption in `BUILD_NOTES.md`.
-
-Do not invent major behavior without documentation.
-
-If a decision affects:
-
-- Approval authority
-- Qur’an source text
-- Version history
-- Exported final text
-- User roles/security
-- AI behavior
-
-then pause and document the decision clearly before implementation.
-
----
-
-## 26. MVP Acceptance Criteria
-
-The MVP is acceptable only if:
-
-1. The UI matches the approved Option 1 visual direction.
-2. All major approved pages exist.
-3. Sidebar navigation works.
-4. Surah Library exists.
-5. Surah Review Workspace exists.
-6. Review Queue exists.
-7. AI Drafts Workspace exists, even if initially mocked.
-8. Version History / Diff View exists.
-9. Approved Surah Reader View exists.
-10. Glossary / Terminology Control exists.
-11. Discussion Notes / Decision Log exists.
-12. Calendar / Milestones exists.
-13. Exports page exists.
-14. Admin / Settings exists.
-15. Mobile Reviewer View exists.
-16. Translation edits can create versions.
-17. Approval flow is represented.
-18. Locked/final state is represented.
-19. Arabic text displays correctly.
-20. Haitian Creole text displays clearly.
-21. The build does not visually drift from the approved designs.
-
----
-
-## 27. Final Build Instruction
-
-Build with restraint.
-
-The goal is not to impress with unnecessary features.
-
-The goal is to faithfully implement the approved platform:
-
-```text
-A Haitian Creole Qur’an meanings translation review and approval system
-```
-
-The product must preserve:
-
-```text
-clarity
-accuracy
-traceability
-review discipline
-human approval
-sacred-text respect
-design fidelity
-long-term maintainability
-```
-
-Follow the requirements.  
-Follow the designs.  
-Document decisions.  
-Do not improvise the product identity.
+# AGENTS.md — Haitian Creole Qur'an Meanings Translation Review Platform
+
+Project guide for any coding agent (Claude Code loads it through `CLAUDE.md`). Read this before touching
+translation data or the review workflow. Workspace-wide rules live in `~/projects/CLAUDE.md` and
+`~/projects/apps/CLAUDE.md`; this file is the app-specific layer.
+**Before running or writing anything in `scripts/`, read [`scripts/CLAUDE.md`](scripts/CLAUDE.md)** — script
+catalog, dry-run and RPC rules, and the surah audit / drafting workflow.
+
+## Purpose
+
+A private, staff-facing **review workbench** for producing a Haitian Creole translation of the meanings of the
+Qur'an. An imam/sheikh (the qualified reviewer) reads the Arabic, an AI draft is generated per ayah, and the imam
+accepts, edits, or rewrites it. Approved ayat compile into a book (reader, exports, book-builder). This is
+**sacred-text governance software** — data integrity and an auditable, append-only history matter more than raw
+speed. Treat every translation row as precious.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `./start.sh` | Forge Portal entry. `npm install` if `node_modules` is missing, then `npx next dev -p ${PORT:-3017}` → http://localhost:3017 |
+| `npm run dev` | Plain `next dev` — serves **http://localhost:3000** unless `PORT` is set. Use `./start.sh` for 3017. |
+| `npm run build` / `npm run start` | Production build / `next start` (port 3000 unless `PORT`). |
+| `npm run typecheck` | `tsc --noEmit` |
+| `npm run lint` | `eslint .` (flat config over `next/core-web-vitals` + `next/typescript`) |
+| `npm run test` | Node's built-in runner: `node --experimental-strip-types --test tests/*.test.ts` — needs Node ≥ 22.6 |
+| `npm run test:e2e` | Playwright on `tests/e2e/`; starts `PORT=3017 npm run dev` itself unless `PLAYWRIGHT_BASE_URL` is set |
+| `npm run test:e2e:install` | One-time `playwright install chromium` |
+| `npm run seed:demo` | Seeds the **separate public read-only demo** Supabase project. Reads `DEMO_SUPABASE_URL` / `DEMO_SUPABASE_SERVICE_ROLE_KEY` only (never `.env.local`); pass `-- --yes`. See [`docs/demo-mode.md`](docs/demo-mode.md). |
+
+- **Migrations** (`supabase/migrations/0001`–`0009`, schema `quran_ht`): there is **no migration command** in
+  `package.json`. Apply by hand, in numeric order, against the live project — Supabase SQL editor,
+  `psql "$SUPABASE_DB_URL" -f …`, `supabase db push`, or the Supabase MCP `apply_migration`
+  ([`supabase/README.md`](supabase/README.md) documents the options but only tables 0001–0004). 0005 is the Qur'an
+  text; `scripts/push-quran-batches.mjs` splits it into `supabase/migrations/chunks/` for the MCP and
+  `scripts/seed-quran-push.mjs` pushes it over `SUPABASE_DB_URL`. Per log.md, 0008 was applied 2026-07-10 and 0009
+  via the SQL editor on 2026-07-15. Record every apply in log.md.
+- **Deploy:** Vercel; merges to `main` go to production (log.md 2026-07-10). Whether the Git ↔ Vercel link still
+  auto-deploys after `origin` moved to `randy-schutt1` is (unverified).
+
+## Architecture
+
+- **Stack:** Next.js 15 (App Router, RSC, Server Actions; `next ^15.1.4`, 15.5.18 installed) · React 18 · Supabase
+  (Postgres, schema `quran_ht`) · Tailwind 3 + Radix/shadcn-style UI written inline · Vercel AI SDK (`ai` 6) +
+  OpenRouter for drafts · `@react-pdf/renderer` / `docx` for exports · optional `@vercel/blob` export storage.
+- `app/(app)/…` — authenticated app pages (dashboard, surahs workspace, review-queue, read, book, exports, admin,
+  ai-drafts, glossary, calendar, version-history, …). `app/m/review` — mobile review. `app/api/**` and
+  `app/(app)/**/route.ts` — exports. `app/login` — gate.
+- `lib/actions/*` — server actions (the write side). `lib/db/*` — read side. `lib/ai/*` — draft generation
+  (prompts in `lib/ai/prompts.ts`, versions tracked in [`AI_PROMPTS.md`](AI_PROMPTS.md)). `lib/book/*` — book
+  compilation. `lib/reference/*` — French (Hamidullah) + English (Saheeh Intl) reference toggles.
+  `lib/exports/*` — export renderers. `lib/demo/*` — read-only demo mode. `lib/mock/*` — offline mock data.
+- `components/shared/ayah-workbench.tsx` — the imam's main edit surface. `save-draft-form.tsx`,
+  `review-action-buttons.tsx` — the other write entry points.
+- `scripts/*.mjs` — standalone Node maintenance/seed tools on the service-role client via `scripts/_supabase.mjs`.
+  They bypass server-action guarantees — see [`scripts/CLAUDE.md`](scripts/CLAUDE.md).
+- `supabase/migrations/` — schema, RLS, RPCs. `types/database.ts` — hand-authored DB types
+  (re-gen notes: `scripts/verify-types.md`). `tests/` — node unit tests + `tests/e2e/`.
+
+### Auth & modes
+
+- **Shared-password gate** (`middleware.ts` + `lib/auth/gate.ts`), not per-user Supabase auth. Because the gate
+  doesn't authenticate to Supabase, the data layer reads via the **service-role client** — so `SUPABASE_ENABLED`
+  requires the service-role key, not just the anon key (see `lib/supabase/config.ts`).
+- **Three gate passwords → three cookie roles** (`rolePasswordMatches` in `lib/auth/gate.ts`): `ADMIN_PASSWORD`→`"a"`,
+  `APP_PASSWORD`→`"u"` (reviewer/translator), `VOLUNTEER_PASSWORD`→`"c"` (comment-only volunteer).
+  `VOLUNTEER_PASSWORD` is only honored when distinct from the other two. `getSharedGateSession` maps `"c"`→`["commenter"]`.
+- **`commenter` role = read + add discussion notes, nothing else.** Because the shared gate uses the service-role
+  client (RLS is bypassed), the security boundary is the **app-layer `requireRole`/`hasRole` guard on every mutation
+  action**, NOT RLS. When adding any new write action/route, gate it with `hasRole(...)` excluding `"commenter"`
+  (translation writes, AI, glossary, book, calendar, exports all do). Only `createDiscussion` includes `"commenter"`
+  (and reader annotations — `createAnnotation` in `lib/actions/annotations.ts`, migration 0009). The sidebar/header
+  slim down for `"c"` via `getGateRole()`.
+- **Mock mode:** when Supabase env is absent, `lib/db/*` returns mock data and server actions no-op the DB write but
+  still call `recordAudit()`, so flows are exercisable offline. Mock session has all roles (`hasRole` returns `true`
+  in mock mode, so guards don't block offline).
+- Roles: `admin`, `reviewer`, `translator`, `commenter` (`lib/auth/roles.ts`), mirrored by RLS `auth_has_role()`.
+
+### Data model (the part that bites)
+
+Tables live in schema `quran_ht`. The translation chain: `surahs → ayahs → segments → translation_versions`
+(+ denorm `translation_current`).
+
+- **`segments`** — one per ayah (the default "whole-ayah" segment is `segment_number = 1`). Holds `status`.
+- **`translation_versions`** — **append-only** (trigger `trg_translation_versions_append_only` blocks UPDATE of
+  text/version_number/segment_id/source_type/created_by/created_at). Every edit = a new row. `source_type` ∈
+  `ai_generated | human_edit | restored | imported`. Partial unique index
+  `translation_versions_one_current_per_segment` allows **at most one `is_current = true` per segment**.
+- **`translation_current`** — denormalized pointer/cache: `(segment_id, current_version_id, current_text, status)`.
+
+## Conventions
+
+- **Branch** for anything touching the schema, the review workflow, or bulk data. Direct-to-main only for
+  typos/docs/one-line fixes (per `~/projects/apps/CLAUDE.md`).
+- Prefer editing translation data through the **app / RPC**, not ad-hoc SQL, so history + both tables stay right.
+- AI output is only ever a draft: never current, never approved, never locked (see [`AI_PROMPTS.md`](AI_PROMPTS.md)).
+- New surah drafts follow the house style in [`TEMPLATE_SURAH_DRAFT.md`](TEMPLATE_SURAH_DRAFT.md), derived from
+  [`SHEIKH_STYLE_FEEDBACK_2026-06.md`](SHEIKH_STYLE_FEEDBACK_2026-06.md).
+- New UI reads over the whole corpus must page through `lib/db/fetch-all.ts` (stable `.order()` required).
+- Secrets live in `.env.local` (gitignored). `.env.example` is the template.
+- Keep the running work log in `log.md` (see Current state).
+
+## Decisions
+
+- Recorded in [`DECISION_LOG.md`](DECISION_LOG.md) — e.g. Next.js 15 + Tailwind 3 instead of 16 + 4, shadcn-style
+  components written inline (no CLI), AI may assist but must not approve, segment-level review.
+- Shared-password gate + service-role reads instead of per-user Supabase Auth (small internal review group;
+  [`SECURITY.md`](SECURITY.md) notes broad use should move to per-user roles).
+- Locked translation conventions (sheikh, 2026-06-28): **D1** prophet/proper names French-only; **D2** apostrophe
+  contractions (`n'ap`, `l'ap`, …) except `p ap` and `tè a` stay spaced. Full list + fixed terminology in
+  [`TEMPLATE_SURAH_DRAFT.md`](TEMPLATE_SURAH_DRAFT.md).
+- New drafts are written in-session (no API cost) and loaded with `scripts/load-creole-drafts.mjs`.
+
+## Gotchas
+
+### ⚠️ TWO sources of truth for "the current translation" — keep them in sync
+
+This is the #1 footgun and the root of the "verses reverted" class of bugs:
+
+| View | Reads | Via |
+|---|---|---|
+| Reader / book / surah list / progress | `translation_current.current_text` | `lib/db/reader.ts` |
+| Per-ayah workbench + version history | `translation_versions.is_current` | `lib/db/segment.ts` (`resolveSegmentForAyah`) |
+
+If a write updates one but not the other, the two views **disagree**: a verse the imam approved shows as
+"reverted"/unapproved in the workbench while still showing (possibly stale) text in the reader.
+
+**Rule: every "make this version current" write — app or script — MUST go through the RPC
+`set_current_translation_version(p_segment_id, p_version_id, p_status, p_updated_by)`** (migration `0006`, re-created
+in `0007` after the live function drifted). It atomically demotes the old `is_current`, promotes the new one, upserts
+`translation_current`, and sets `segments.status`. App paths that already do this correctly: `lib/actions/import.ts`
+(`saveTranslationDraft`), `lib/actions/ai.ts` (`promoteAIDraftToReview`), `lib/actions/translation.ts`.
+
+### Other gotchas
+
+- **Local = production data.** `.env.local` points at the real Supabase project (HANDOFF.md; `scripts/seed-lib.mjs`
+  header), which other personal apps share (`quran_ht` isolates this app's tables).
+- Script-level hazards — draft JSON files are not the sheikh's approved text, JavaScript `\b` is ASCII-only in
+  Creole, `repair-current-flags.mjs --write` can demote the imam's edit — are in [`scripts/CLAUDE.md`](scripts/CLAUDE.md).
+- `AUTH_COOKIE_SECRET` is required in production — `lib/auth/gate.ts` refuses to sign/verify cookies with the dev
+  fallback when `NODE_ENV=production`. Rotating it signs everyone out.
+- The Supabase SQL editor's `search_path` is `public`: schema-qualify functions in migrations
+  (`quran_ht.auth_has_role`). `quran_ht` must be in the project's Exposed Schemas or PostgREST won't see it.
+- PostgREST caps selects at ~1000 rows; unpaginated corpus reads silently truncate (see `lib/db/fetch-all.ts`).
+- The reference PDFs (`Clear Quran.pdf`, `standard1-quran.pdf`, `fr_Noble_Coran_…pdf`) are **gitignored, not
+  committed** — they exist only locally. `scripts/gen-clear-quran-*.mjs` need `Clear Quran.pdf` at the repo root.
+- `BLOB_READ_WRITE_TOKEN` (optional Vercel Blob storage in `app/api/export/route.ts`) is not in `.env.example`.
+- `next.config.mjs` externalizes `@react-pdf/renderer` and `docx`; bundling them breaks PDF rendering (React #31).
+- Env names: see `.env.example` (Supabase URL/anon/service-role, `APP_PASSWORD`, `ADMIN_PASSWORD`,
+  `VOLUNTEER_PASSWORD`, `AUTH_COOKIE_SECRET`, `OPENROUTER_API_KEY`, `AI_*`, `NEXT_PUBLIC_DEMO_MODE`, feature flags).
+
+## Current state
+
+- **Read [`log.md`](log.md) for current work.** Its header says reverse-chronological, but **the newest entries are
+  at the bottom** (latest: 2026-09-29, Surahs 47–51 drafted + pre-reviewed).
+- [`HANDOFF.md`](HANDOFF.md) is a **historical** 2026-05-20 handoff (stale; banner at its top lists what changed).
+- Other references: [`IMAM_GUIDE.md`](IMAM_GUIDE.md), [`SECURITY.md`](SECURITY.md), `01_`–`03_*_REQUIREMENTS.md`,
+  [`docs/BUILD_SPEC.md`](docs/BUILD_SPEC.md) (original build spec), `CHANGELOG.md`, `BUILD_NOTES.md`,
+  `DATA_SOURCE_NOTES.md`, `scripts/data/{TRANSLATION,REVIEW}_GUIDE.md`.
+- **As of 2026-10-03:** drafts 39–51 merged to `main` (PR #8, 2026-09-30); this docs reorg (AGENTS.md →
+  `docs/BUILD_SPEC.md`, new AGENTS.md / `scripts/CLAUDE.md`, HANDOFF.md redaction) committed directly to `main`.

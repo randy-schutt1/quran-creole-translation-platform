@@ -1,5 +1,15 @@
 # Handoff — Haitian Creole Qur'an Translation Platform
 
+> **Historical handoff dated 2026-05-20 — stale in places (Next version, AI drafts, paths, GitHub account). Current state: [`log.md`](./log.md).**
+> Stale points (checked 2026-09-30):
+> - **Next version:** says Next.js 16 / React 19; `package.json` is `next ^15.1.4` (15.5.18 installed) with `react ^18.3.1`.
+> - **AI drafts:** listed as "not yet wired"; drafting is live (`lib/ai/*`, `lib/actions/ai.ts`, `/ai-drafts`). Exports now generate PDF/DOCX (`app/api/export/route.ts`), not just a `pending` row.
+> - **Paths:** `cd` lines use `~/projects/apps/quran-creole-translation-platform`; the repo is now `~/projects/apps/Islamic Apps/quran-creole-translation-platform`.
+> - **GitHub account:** says `abdarrazzaq981/…`; `origin` is now `github.com/randy-schutt1/quran-creole-translation-platform`.
+> - **Auth:** one shared password is now three (`ADMIN_PASSWORD` / `APP_PASSWORD` / `VOLUNTEER_PASSWORD` → roles), and `AUTH_COOKIE_SECRET` is required in production.
+> - **Content:** "only Al-Fatihah has translations" — many surahs are now approved or drafted (see `log.md`).
+> - The login password that used to be written below was removed; it is still in git history and should be rotated.
+
 **Date:** 2026-05-20
 **Status:** Live on Vercel. Imam can log in and import translations today.
 
@@ -12,7 +22,7 @@
 
 ## Login credential
 
-- **Password:** `imam-quran-2026`
+- **Password:** not stored here — it is the `APP_PASSWORD` value in the Vercel env / `.env.local` (removed from this doc 2026-09-30).
 - Set in Vercel env var `APP_PASSWORD`. Change it before sharing widely:
   ```bash
   vercel env rm APP_PASSWORD production --yes
@@ -65,7 +75,7 @@ Without it, the imam will see "SUPABASE_SERVICE_ROLE_KEY is not set" when he tri
 ## How the imam uses it
 
 1. Open https://quran-creole-translation-platform.vercel.app
-2. Enter password `imam-quran-2026`.
+2. Enter the shared password (the `APP_PASSWORD` value — see Vercel env / `.env.local`).
 3. Click **Imam Import** in the sidebar (second item).
 4. Pick a surah (1–114) and ayah number. The Arabic source appears.
 5. Paste the Haitian Creole translation in the big text box.
