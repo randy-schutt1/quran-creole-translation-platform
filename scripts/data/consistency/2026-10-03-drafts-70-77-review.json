@@ -1,0 +1,96 @@
+{
+  "batch": "2026-10-03-drafts-70-77-review",
+  "reason": "Surahs 70–77 new drafts: independent pre-review fixes (70:7 Nou (Allah), 70:11 ransom, 74:22 mare figi, 75:1 bare lā uqsimu, 76:30 mashīʾa literal, 76:9 givers' we/you, 76:29 = 73:19, konplo)",
+  "minSurah": 70,
+  "maxSurah": 77,
+  "edits": [
+    {
+      "ref": "70:7",
+      "find": "men Nou menm, Nou wè l byen pre.",
+      "replace": "men Nou (Allah), Nou wè l byen pre.",
+      "rule": "review s70-72 non/medium",
+      "why": "They/We contrast (70:6-7): 'Nou menm' is the corpus marker for you-plural, so read aloud it can be heard as 'but you see it near'. Per the batch rule for divine-side contrasts (56:59/64/69/72), gloss Nou (Allah)."
+    },
+    {
+      "ref": "70:11",
+      "find": "peye ranson pou tèt li kont chatiman jou sa a, ak pitit li yo,",
+      "replace": "peye ranson pou tèt li kont chatiman jou sa a, lè l livre pitit li yo,",
+      "rule": "review s70-72 kontni/medium",
+      "why": "'peye ranson pou tèt li ..., ak pitit li yo' can be read as ransoming himself AND his children; the Arabic (bi-banīhi) is that he would hand over his children as the ransom (Hamidullah 'en livrant ses enfants'). 70:12-14 continue the list with 'ak …'."
+    },
+    {
+      "ref": "70:38",
+      "find": "gen espwa pou yo fè l antre nan",
+      "replace": "gen espwa pou l antre nan",
+      "rule": "review s70-72 kontni/low",
+      "why": "Impersonal 'pou yo fè l antre' sits right after 'chak moun nan yo', so 'yo' reads as the disbelievers themselves getting him in. Saheeh 'aspire to enter'; simpler and unambiguous."
+    },
+    {
+      "ref": "72:23",
+      "find": "kote y'ap rete pou toutan, pou tout tan.",
+      "replace": "kote y'ap rete pou toutan.",
+      "rule": "review s70-72 konsistans/low",
+      "why": "khālidīna fīhā abadā is approved as 'kote y'ap rete pou toutan' (4:169; cf. 9:63 'kote l'ap rete pou toutan'); the doubled 'pou toutan, pou tout tan' has no approved precedent.",
+      "note": "Aliyen ak 4:169 (apwouve): «kote y'ap rete pou toutan» = khalidina fiha abada."
+    },
+    {
+      "ref": "74:22",
+      "find": "e figi l vin di",
+      "replace": "e li mare figi l",
+      "rule": "review s73-75 konsistans/medium",
+      "why": "'di' (hard) reads aloud as 'say' (TEMPLATE §2/§8, cf. 9:73 ghilaz = rèd); 'mare figi' is the natural Creole for scowling and matches 75:24 'figi ki mare'."
+    },
+    {
+      "ref": "75:1",
+      "find": "Ebyen non!",
+      "replace": "Non!",
+      "rule": "review s73-75 konsistans/medium",
+      "why": "In the fixed form (56:75, 69:38, 70:40) 'Ebyen' renders the fa- of fa-la uqsimu; 75:1 is bare la uqsimu and opens the surah, so 'Ebyen' has no source here. Dropping it also lets 75:2's 'Ebyen non!' carry its wa, mirroring Hamidullah ('Non !... Je jure' / 'Mais non !, Je jure').",
+      "note": "Revizyon: «Ebyen» nan 56:75, 69:38, 70:40 tradui «fa» (fa-la uqsimu); 75:1 kòmanse san «fa», kidonk «Non!» sèlman. Nan 75:2, «Ebyen non!» tradui «wa la uqsimu» (oswa «E non!» si Cheikh la prefere)."
+    },
+    {
+      "ref": "75:33",
+      "find": "lògèy",
+      "replace": "ògèy",
+      "rule": "review s73-75 konsistans/low",
+      "why": "Approved spelling is 'ògèy' (17x in approved 1-13, 0x 'lògèy'); 74:23 in the same batch already uses 'ògèy'."
+    },
+    {
+      "ref": "76:9",
+      "find": "nan men nou [menm].",
+      "replace": "nan men nou [menm ki nan bezwen yo].",
+      "rule": "review s76-77 kontni/medium",
+      "why": "Both sides of the givers' speech are 'nou'; '[menm]' does not disambiguate, so 'nan men nou' can be heard as 'from us'. Mark the recipients the same way as earlier in the verse (60:4 rule)."
+    },
+    {
+      "ref": "76:20",
+      "find": "lè ou gade lòtbò a,",
+      "replace": "lè ou gade la [nan Paradi],",
+      "rule": "review s76-77 kontni/low",
+      "why": "thamma = 'there [in Paradise]' (Saheeh). Haitian 'lòtbò' commonly means 'abroad / overseas', which a reader may take literally."
+    },
+    {
+      "ref": "76:29",
+      "find": "pran yon chemen vè Senyè li",
+      "replace": "pran yon chemen ki mennen vè Senyè li",
+      "rule": "review s76-77 konsistans/low",
+      "why": "Same Arabic as 73:19 (inna hādhihi tadhkira, fa-man shāʾa ittakhadha ilā rabbihi sabīlā), which in this batch reads 'pran yon chemen ki mennen vè Senyè li'; the two must be identical.",
+      "note": "= 73:19 (menm arab, menm tèks)."
+    },
+    {
+      "ref": "76:30",
+      "find": "E nou pa ka vle [anyen], sof si Allah vle.",
+      "replace": "E nou menm, nou pa vle [anyen], sof si Allah vle.",
+      "rule": "review s76-77 kontni/medium",
+      "why": "Mashīʾa verse: the Arabic is 'you do not will except that Allah wills' (Saheeh); 'pa ka vle' adds 'cannot', which can read as denying human will/capacity (jabr). Also 'E nou' sits right after the divine 'lè Nou vle' of 76:28 — 'nou menm' marks it as you-plural when read aloud.",
+      "note": "Revizyon: tèks la mete «nou pa vle … sof si Allah vle» mo pou mo (Saheeh); «pa ka vle» (Hamidullah) ta ka sanble l nye volonte/kapasite lòm. Si Cheikh la chwazi youn nan de fòm yo, 81:29 (menm arab) dwe swiv li."
+    },
+    {
+      "ref": "77:39",
+      "find": "si nou gen yon manèv, ebyen, fè manèv nou kont Mwen!",
+      "replace": "si nou gen yon konplo, ebyen, fè konplo nou kont Mwen!",
+      "rule": "review s76-77 konsistans/low",
+      "why": "kayd / kīdūn is 'konplo / konplote' in the sheikh's approved 7:195, 11:55, 12:5 and in drafts 52:42, 86:15; 'manèv' is not used for this root anywhere in the corpus."
+    }
+  ]
+}

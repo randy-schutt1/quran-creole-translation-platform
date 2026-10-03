@@ -1,0 +1,206 @@
+{
+  "surah_number": 76,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Èske pa t pase sou lòm yon peryòd nan tan an, kote li pa t menm yon bagay yo te ka mansyone?",
+      "notes": "Hal ata: «hal» isit vle di «qad» (vrèman) dapre Ibn Abbas, al-Farra ak Ibn Kathir — se yon kesyon ki afime: wi, te gen yon tan kote lòm pa t egziste e pa t koni. Bouyon an kenbe fòm kesyon an jan Saheeh ak Hamidullah fè. Al-insan = Adan, oswa chak moun anvan li fòme.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Anverite, Nou kreye lòm ak yon gout espèm ki melanje (noutfa amshaj), pou Nou teste l; e Nou fè l [yon kreyati] ki tande, ki wè.",
+      "notes": "Amshaj = melanj likid gason an ak likid fi a (Ibn Abbas, Ibn Kathir); kèk di tou: etap devlopman li yo. «Tande, wè» isit pale de lòm, se pa Non Allah yo, kidonk an miniskil.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Anverite, Nou montre l chemen an: swa li rekonesan, swa li engra.",
+      "notes": "Hadaynahu as-sabil = Nou montre l chemen an (gidans ki fè konnen, bayan), pa gidans ki fè l aksepte (tawfiq). Lòm chwazi — menm sans ak 90:10 (bouyon). Kafour = engra / mekreyan (fòm entansif).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Anverite, Nou prepare pou moun ki pa kwè yo chenn, kolye fè, ak yon Dife ki Flanbe (Sa'ir).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Anverite, moun ki dwat yo (al-abrar) ap bwè nan yon koup [diven] ki melanje ak Kafour (kanf),",
+      "notes": "Kafour = kanf; dapre Moujahid ak Ibn Kathir, se non yon sous nan Paradi (76:6), ki gen frechè ak bon odè kanf — se pa kanf lemonn nan. Diven Paradi a pa menm ak diven ki entèdi sou tè a: li pa sou moun, li pa bay tèt fè mal (56:19; gade 37:47). Entèdiksyon diven (khamr) nan lavi sa a rete jan li ye (5:90).",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "— yon sous kote sèvitè Allah yo ap bwè; y'ap fè l jayi, jayi an abondans [nenpòt kote yo vle].",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Yo akonpli ve (pwomès solanèl) yo, e yo pè yon Jou ki gen yon mal k'ap gaye toupatou.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "E yo bay manje, malgre lanmou yo genyen pou li, bay malere a, òfelen an ak kaptif la,",
+      "notes": "'Ala houbbihi = malgre yo renmen manje a e yo bezwen l (Ibn Kathir, majorite; menm fòm ak 2:177, apwouve); kèk di: pou lanmou Allah. Asir = kaptif, menm si li pa Mizilman (Ibn Abbas, Ibn Kathir).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "[E yo di]: «Se sèlman pou Figi Allah (Wajh Allah) n'ap ba nou [ki nan bezwen yo] manje; nou pa vle ni rekonpans ni remèsiman nan men nou [menm ki nan bezwen yo].",
+      "notes": "Wajh Allah = Figi Allah: yon atribi nou afime jan li ye, san tawil; sa vle di tou yo fè l pou chache agreman Allah sèlman (= 2:272, apwouve). Nan pawòl yo, «nou» se moun k'ap bay manje yo; [ ] make moun ki resevwa yo.",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Anverite, nou pè, nan men Senyè nou, yon Jou ki fè figi moun mare (sevè), e ki plen angwas».",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Konsa, Allah pwoteje yo kont mal Jou sa a, e Li fè yo resevwa yon klète [sou figi yo] ak lajwa.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "E Li rekonpanse yo, pou sa yo te andire ak pasyans, ak yon Jaden (Paradi) ak [rad an] swa.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Y'ap apiye ladan l sou kabann ki dekore; yo p ap wè ladan l ni solèy [k'ap boule], ni fredi [k'ap jele].",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "E lonbraj li yo ap bese toupre sou yo, e grap fwi li yo ap pandye ba nèt [pou yo ka keyi yo fasil].",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "E y'ap fè sikile bò kote yo veso an ajan ak gode ki [klè] tankou kristal —",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "kristal fèt an ajan, yo te mezire [kontni] yo byen egzat.",
+      "notes": "Ajan ki transparan tankou vè: yon bagay ki pa egziste sou tè a (Ibn Abbas). Qaddarouha: sèvitè yo mezire bwason an egzakteman selon swaf moun k'ap bwè yo, ni plis ni mwens (Ibn Kathir); oswa se moun k'ap bwè yo ki te detèmine l nan dezi yo.",
+      "confidence": 0.84,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "E y'ap ba yo bwè ladan l yon koup [diven] ki melanje ak Zanjabil (jenjanm),",
+      "notes": "Zanjabil = jenjanm; Arab yo te renmen melanje bwason ak li. Ibn Kathir: yon fwa melanj lan se Kafour ki fre (76:5), yon lòt fwa Zanjabil ki chofe. Diven Paradi a pa menm ak diven ki entèdi sou tè a: li pa sou moun, li pa bay tèt fè mal (56:19; gade 37:47). Entèdiksyon diven (khamr) nan lavi sa a rete jan li ye (5:90).",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "[ki soti nan] yon sous ladan l ki rele Salsabil (dlo dous ki koule fasil).",
+      "notes": "Salsabil = non sous la; sans li: bwason ki dous e ki desann fasil nan gòj (Moujahid, Qatada, Ibn Kathir). Transliterasyon kenbe kòm non pwòp.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "E jèn gason ki rete jèn pou toutan ap sikile bò kote yo; lè ou wè yo, w'ap panse se pèl ki gaye.",
+      "notes": "Fòm nan swiv 56:17 (bouyon). «Ou» isit se nenpòt moun k'ap gade.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "E lè ou gade la [nan Paradi], w'ap wè delis ak yon wayòm ki vas.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Sou kò yo ap gen rad vèt an swa fen ak an bwokad; e y'ap dekore yo ak braslè an ajan; e Senyè yo ap ba yo bwè yon bwason ki pi (ki pirifye).",
+      "notes": "Rad vèt an swa fen ak an bwokad = 18:31 (bouyon). 18:31, 22:23 ak 35:33 pale de braslè lò; isit se ajan: Paradi gen tou de (Ibn Kathir). Tahour = pi e ki pirifye moun ki bwè l.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "[Y'ap di yo]: «Anverite, sa a se yon rekonpans pou nou, e efò nou te fè a rekonèt [bò kote Allah]».",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Anverite, se Nou menm ki fè Kor'an an desann sou ou (Mouhammad), tikras pa tikras.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Konsa, pran pasyans pou desizyon Senyè ou a, e pa obeyi okenn pami yo, ni moun k'ap fè peche, ni moun ki engra.",
+      "notes": "Premye pati a = 68:48 (bouyon). Ibn Kathir: «pechè a» = moun ki fè sa ki mal nan aksyon l, «engra a» = moun ki mekreyan nan kè l.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "creole": "E sonje non Senyè ou nan maten ak nan aswè,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "e nan [yon pati] nan nwit la, pwostène devan Li, e glorifye L pandan yon long [pati nan] nwit la.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Anverite, [mekreyan] sa yo renmen [lavi] imedya a (lavi monden an), e yo kite dèyè yo yon Jou ki lou.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "creole": "Se Nou ki kreye yo, e Nou ranfòse estrikti kò yo; e lè Nou vle, Nou ranplase yo nèt ak lòt moun ki tankou yo.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Anverite, sa a se yon rapèl. Konsa, nenpòt moun ki vle, se pou l pran yon chemen ki mennen vè Senyè li.",
+      "notes": "AKIDA (qadar): lòm gen yon volonte reyèl («nenpòt moun ki vle») — men 76:30 di volonte sa a soumèt anba volonte Allah. Fòm nan swiv 25:57 (bouyon). = 73:19 (menm arab, menm tèks).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 30,
+      "creole": "E nou menm, nou pa vle [anyen], sof si Allah vle. Anverite, Allah toujou Konnen, Saj.",
+      "notes": "AKIDA (qadar): mot pou mot «nou pa vle sof si Allah vle»; «pa ka» swiv Hamidullah («vous ne saurez vouloir») ak 81:29 (bouyon). Ahl as-Sunna: lòm vle e chwazi vrèman, men anyen pa rive deyò volonte Allah — ni Jabriya ni Qadariya. «Allah toujou Konnen, Saj» = 4:11 (apwouve). Revizyon: tèks la mete «nou pa vle … sof si Allah vle» mo pou mo (Saheeh); «pa ka vle» (Hamidullah) ta ka sanble l nye volonte/kapasite lòm. Si Cheikh la chwazi youn nan de fòm yo, 81:29 (menm arab) dwe swiv li.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Li fè nenpòt moun Li vle antre nan mizèrikòd Li; e moun k'ap fè enjistis yo — Li prepare pou yo yon chatiman douloure.",
+      "notes": "AKIDA (machi'a): mizèrikòd Li se yon favè Li bay moun Li vle; chatiman an se pou enjistis yo te chwazi. Premye pati a = 42:8 (bouyon); «chatiman douloure» = 4:18 (apwouve).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    }
+  ]
+}

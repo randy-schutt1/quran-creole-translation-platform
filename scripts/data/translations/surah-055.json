@@ -1,0 +1,489 @@
+{
+  "surah_number": 55,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Sila ki Gen Anpil Mizèrikòd la (Ar-Rahman),",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "creole": "anseye Kor'an an.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Li kreye lòm,",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Li aprann li kijan pou l eksprime tèt li klèman.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Solèy la ak lalin nan [ap mache] dapre yon kalkil egzak.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "E zetwal yo ak pyebwa yo pwostène [devan Li].",
+      "notes": "An-najm: kèk mufassir di se zetwal yo; lòt (Ibn Abbas, Tabari) di se plant ki pa gen tij, an kontras ak pyebwa yo. Draft la swiv Saheeh ak Hamidullah (zetwal); kenbe oswa chanje?",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 7,
+      "creole": "E syèl la, Li leve l byen wo, e Li etabli balans lan,",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "pou nou pa depase limit nan balans lan.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "E peze ak jistis, e pa fè moun pèdi nan balans lan.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "E tè a, Li etann li pou kreyati yo:",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "ladan l gen fwi, ak pye palmis ki gen grap [dat] yo nan anvlòp,",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "ak grenn ki gen pay yo, ak plant ki santi bon.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "notes": "Pawòl la adrese bay de gwoup: nou de a = jinn yo ak moun yo (ath-thaqalan, 55:31). Refren sa a repete 31 fwa nan sourat la (13, 16, 18 … 77); menm tèks egzak chak fwa. Alā' = byenfè (= 7:69, 7:74 apwouve: byenfè Allah yo); kadhdhaba = demanti.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Li kreye lòm ak yon ajil sèk ki sonnen tankou krich tè kwit.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "E Li kreye jinn yo ak yon flanm dife san lafimen.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "[Li se] Senyè de lès yo e Senyè de lwès yo.",
+      "notes": "De lès ak de lwès: kote solèy leve ak kote li kouche nan ete ak nan ivè (Ibn Kathir). Kenbe literal; ajoute yon ti glòs si li nesesè.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Li lage de lanmè yo pou yo rankontre;",
+      "notes": "De lanmè: dlo dous ak dlo sale (= 25:53). Yo rankontre men yo pa melanje.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 20,
+      "creole": "ant yo de a, gen yon baryè (barzakh), ni youn ni lòt pa depase l.",
+      "notes": "Barzakh = baryè Allah mete ant de lanmè yo, ke youn pa depase sou lòt (= 23:100 pou barzakh).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Se nan yo de a pèl ak koray soti.",
+      "notes": "Minhuma = soti nan yo de a. Kèk mufassir di pèl ak koray soti sèlman nan dlo sale; men tèks la di nan yo de a (paske yo rankontre, oswa se youn nan yo, Ibn Kathir). Kenbe literal.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "E se pou Li bato yo ki leve [vwal yo] wo sou lanmè a, tankou mòn.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Tout moun ki sou li [sou tè a] ap peri.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "creole": "E Figi Senyè ou a, ki gen Majeste ak Onè, ap rete.",
+      "notes": "Wajh (Figi) se yon atribi Allah: kenbe literal, san ta'wil, san konpare ak kreyati (= 2:115 ak 13:22 apwouve: Figi Allah). Dhu al-jalali wa al-ikram = ki gen Majeste ak Onè; menm fòm nan 55:78.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 28,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Tout sa ki nan syèl yo ak sou tè a ap mande Li [bezwen yo]. Chak jou, Li [ap akonpli] yon zafè.",
+      "notes": "Kulla yawmin huwa fi sha'n: chak jou Li bay lavi ak lanmò, Li padonnen, Li soulaje, Li leve yon pèp e Li bese yon lòt (Ibn Kathir). Sa pa vle di Allah chanje, ni Li fatige: se zafè Li fè rive dapre desizyon Li ki la deja.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 30,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Byento N'ap okipe nou [pou regle kont nou], O nou de gwoup ki gen pwa yo!",
+      "notes": "Sanafrughu lakum: se yon menas/avètisman (Jou Jijman an), pa vle di Allah okipe ak yon lòt bagay kounye a (Ibn Kathir). Ath-thaqalan = jinn yo ak lèzòm.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 32,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "creole": "O kominote jinn yo ak lèzòm! Si nou kapab travèse limit syèl yo ak tè a pou nou soti, ebyen travèse! Nou p ap ka travèse sof ak yon pouvwa [ki soti nan Allah].",
+      "notes": "Kontèks la se Jou Jijman an: pèsonn p ap ka chape anba kòmandman Allah (Ibn Kathir). Sultan = pouvwa / otorite ki soti nan Allah. Pa mete entèpretasyon vwayaj nan lespas nan tèks la.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 34,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "creole": "Y'ap voye sou nou de a yon flanm dife ak lafimen [oswa kwiv fonn], e nou p ap ka defann tèt nou.",
+      "notes": "Nuhas: de opinyon (lafimen oswa kwiv fonn), se poutèt sa toulede la. Tantasiran = defann tèt nou / jwenn sekou.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 36,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "creole": "E lè syèl la va fann, e li va vin wouj tankou wòz, tankou lwil [k'ap fonn] —",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 38,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "creole": "Jou sa a, yo p ap mande ni lòm ni jinn kesyon sou peche li.",
+      "notes": "Sanble kontredi 15:92 (N'ap kesyone yo tout). Mufassir yo di: yo p ap mande yo pou yo konnen (Allah deja konnen), men y'ap kesyone yo pou repwòch; oswa se nan diferan moman Jou a.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 40,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 41,
+      "creole": "Y'ap rekonèt kriminèl yo pa mak yo, epi y'ap sezi yo pa cheve devan tèt yo ak pa pye yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 42,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 43,
+      "creole": "Sa a se Lanfè (Jahannam), sa kriminèl yo te konn demanti a.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 44,
+      "creole": "Y'ap fè ale vini ant li menm ak yon dlo bouyi ki rive nan dènye degre chalè.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 46,
+      "creole": "E pou moun ki te gen krent pou lè l'ap kanpe devan Senyè li, gen de jaden [nan Paradi] —",
+      "notes": "Maqam rabbihi = lè l'ap kanpe devan Senyè li pou jijman (= 79:40 draft). De jaden: dapre Ibn Kathir, 46–61 se pou moun ki pi pre Allah yo (al-muqarrabun), e 62–77 se de jaden pi ba pou moun ki sou bò dwat yo (ashab al-yamin).",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 47,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 48,
+      "creole": "[de jaden] ki gen anpil branch [ki gaye].",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 49,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 50,
+      "creole": "Nan yo de a, gen de sous k'ap koule.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 51,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 52,
+      "creole": "Nan yo de a, gen de kalite nan chak fwi.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 53,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 54,
+      "creole": "Y'ap apiye sou kabann ki gen doubli fèt an bwokad swa; e fwi de jaden yo pandye ba, toupre men yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 55,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 56,
+      "creole": "Ladan yo, gen fanm ki kenbe je yo [sou mari yo sèlman], ke okenn lòm ni okenn jinn pa t janm touche anvan [mari] yo.",
+      "notes": "Bagay envizib (ghayb): kenbe literal. Qasirat at-tarf = fanm ki pa gade lòt moun sof mari yo (= 37:48 draft). Mo jinn nan isit la montre jinn kwayan yo ap antre nan Paradi tou (Ibn Kathir). Pa t touche = pa t gen relasyon avè yo; mwen chwazi yon fòmilasyon diskrè; tcheke l.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 57,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 58,
+      "creole": "Yo tankou wibi ak koray.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 59,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 60,
+      "creole": "Èske gen yon lòt rekonpans pou byen, sof byen?",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 61,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 62,
+      "creole": "E pi ba pase yo de a [nan nivo], gen de [lòt] jaden —",
+      "notes": "Min dunihima = pi ba pase yo nan nivo (Saheeh, Ibn Kathir); kèk mufassir di 'apa de yo'. Gade nòt 55:46.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 63,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 64,
+      "creole": "[de jaden] vèt fonse.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 65,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 66,
+      "creole": "Nan yo de a, gen de sous k'ap jayi.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 67,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 68,
+      "creole": "Nan yo de a, gen fwi, pye palmis ak grenad.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 69,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 70,
+      "creole": "Ladan yo, gen fanm ki bon e ki bèl.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 71,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 72,
+      "creole": "Houri (fanm Paradi ki klere ak bote), ki rezève [pou mari yo] anndan tant yo.",
+      "notes": "Houri (= 44:54 draft): bagay envizib, kenbe literal. Maqsurat fi al-khiyam = rezève / kache anndan tant yo, pou mari yo sèlman.",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 73,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 74,
+      "creole": "Okenn lòm ni okenn jinn pa t janm touche yo anvan [mari] yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 75,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 76,
+      "creole": "Y'ap apiye sou kousen vèt ak bèl tapi ki byen travay.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 77,
+      "creole": "Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 78,
+      "creole": "Beni se non Senyè ou a, ki gen Majeste ak Onè.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    }
+  ]
+}

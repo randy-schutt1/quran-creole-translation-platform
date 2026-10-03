@@ -1,0 +1,129 @@
+{
+  "surah_number": 73,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "O ou menm ki vlope nan rad ou!",
+      "notes": "Se Pwofèt la (Mouhammad) Allah ap rele konsa — yon apèl ak dousè, lè li te vlope nan rad li (nan kòmansman revelasyon an). Fòm fiks batch la; 74:1 = 'O ou menm ki kouvri ak rad ou!'.",
+      "confidence": 0.93,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Leve kanpe [pou priye] lannwit lan, sof yon ti pati [ladan l] —",
+      "notes": "Fiqh: priyè lannwit (qiyam al-layl) te obligatwa pou Pwofèt la (ak konpayon yo, dapre Aïcha nan Mouslim) nan kòmansman; aprè sa, 73:20 te vin soulaje obligasyon an ('resite sa ki fasil'). Pou Ouma a jodi a, se yon sounna ki fòtman rekòmande (tahajjoud).",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "creole": "mwatye ladan l, oswa diminye l yon ti kras,",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "oswa ajoute sou li; e resite Kor'an an ak tartil (tou dousman, mo pa mo, byen klè).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Anverite, Nou pral fè desann sou ou yon pawòl ki lou (ki gen gwo pwa).",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Anverite, leve [pou priye] nan lannwit pi efikas pou [kè a ak lang lan] mache ansanm, e li pi apwopriye pou pawòl [resitasyon an].",
+      "notes": "'Nashi'at al-layl': tafsir divize — leve [pou priye] nan lannwit (Ibn Abbas), lè lannwit yo, oswa priyè lannwit lan menm. 'Kè a ak lang lan mache ansanm' = Saheeh; verifye fòmilasyon an.",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Anverite, lajounen, ou gen anpil okipasyon ki pran tan.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "E sonje non Senyè ou a, e konsakre tèt ou nèt pou Li, yon konsakrasyon total.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "[Li se] Senyè lès ak lwès la; pa gen okenn divinite apa de Li. Konsa, pran Li kòm Garan (responsab zafè ou).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "E gen pasyans sou sa y'ap di, e kite yo sou kote yon bèl fason (san repwòch).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "E kite M [regle zafè] moun ki demanti yo, moun ki gen lavi alèz yo; e ba yo yon ti delè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Anverite, bò kote Nou, gen [pou yo] chenn ki lou ak Lanfè (Jahim),",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "ak yon manje ki kole nan gòj, ak yon chatiman douloure —",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Jou tè a ak mòn yo pral tranble, e mòn yo pral tounen yon pil sab k'ap koule.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Anverite, Nou (Allah) te voye kot nou menm yon Mesaje ki se temwen sou nou, menm jan Nou te voye yon mesaje kot Farawon.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Men Farawon dezobeyi mesaje a; konsa, Nou te sezi l yon sezi ki te lou e ki te kraze l.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Alò, kijan nou menm, si nou pa kwè, nou pral pwoteje tèt nou kont yon Jou ki pral fè timoun yo vin cheve blan?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Syèl la pral fann akoz li (Jou sa a). Pwomès Li toujou akonpli.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Anverite, sa a se yon rapèl. Konsa, nenpòt moun ki vle, se pou l pran yon chemen ki mennen vè Senyè li.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Anverite, Senyè ou konnen ke ou (Mouhammad) kanpe [nan priyè] prèske de tyè nan lannwit lan, [oswa] mwatye l, [oswa] yon tyè l, ansanm ak yon gwoup nan moun ki avè ou yo. E se Allah ki detèmine [longè] lannwit lan ak lajounen an. Li konnen ke nou menm [kwayan yo] p ap ka kenbe l [jan sa dwe fèt], e Li aksepte repantans nou (Li soulaje nou). Konsa, resite sa ki fasil [pou nou] nan Kor'an an. Li konnen ke pral gen pami nou moun ki malad, ak lòt k'ap vwayaje sou tè a pou chèche [yon pati] nan gras Allah, ak lòt k'ap goumen nan chemen Allah. Konsa, resite sa ki fasil ladan l. E fè priyè nou (As-Salat), bay zakat (charite obligatwa), e prete Allah yon bon prè. E nenpòt byen nou fè se pou tèt nou, n'ap jwenn li bò kote Allah — li pi bon, e rekonpans li pi gran. E mande Allah padon. Anverite, Allah Padonè, Plen Mizèrikòd.",
+      "notes": "Ayah règleman: Allah soulaje obligasyon priyè lannwit 73:2–4 la ('resite sa ki fasil'). Lekti Hafs: 'nisfahu wa thuluthahu' = [oswa] mwatye l, [oswa] yon tyè l (lòt lekti: mwens pase mwatye l ak yon tyè l). 'Fa-taba alaykum' = Li aksepte repantans nou, kòm 2:187 (apwouve) — isit sa vle di soulajman. 'Nenpòt byen nou fè se pou tèt nou, n'ap jwenn li bò kote Allah' = 2:110 (apwouve); 'prete Allah yon bon prè' = 2:245 (apwouve); 'Allah Padonè, Plen Mizèrikòd' = 9:5 (apwouve). Verifye chak pati.",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    }
+  ]
+}

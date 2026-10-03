@@ -1,0 +1,86 @@
+{
+  "batch": "2026-10-03-drafts-60-69-review",
+  "reason": "Surahs 60–69 new drafts: independent pre-review fixes (60:4 Abraham's we/you, 64:7 passive, 66:6/66:10, 67:16–17 = 7:97, 68:32 = 9:59, Lout in 53:53/69:9)",
+  "minSurah": 52,
+  "maxSurah": 69,
+  "edits": [
+    {
+      "ref": "53:53",
+      "find": "(vil pèp Lot la)",
+      "replace": "(vil pèp Lout la)",
+      "rule": "review s68-69 non/medium",
+      "why": "Approved spelling is Lout (6:86, 7:80, 11:70–89, 9×); Lot appears nowhere in approved text. Same slip as 69:9."
+    },
+    {
+      "ref": "60:4",
+      "find": "nou dezavwe nou [menm k'ap adore zidòl yo], ansanm ak sa n'ap adore apa de Allah yo. Nou rejte nou; e lènmi ak rayisman parèt ant nou ak nou pou toutan, jiskaske nou vin kwè",
+      "replace": "nou dezavwe nou [pèp nou an], ansanm ak sa nou [pèp la] ap adore apa de Allah yo. Nou rejte nou; e lènmiti ak rayisman parèt ant nou menm ak nou [pèp la] pou toutan, jiskaske nou [pèp la] vin kwè",
+      "rule": "review s60-64 kontni/high",
+      "why": "In Abraham's speech 'we' and 'you' are both bare 'nou': 'sa n'ap adore apa de Allah' reads aloud as 'what WE worship besides Allah', 'ant nou ak nou' is unreadable, and 'jiskaske nou vin kwè' reads as 'until WE believe'. Each 'you' (the idolaters) is now glossed [pèp la]; also 'lènmi' (an enemy) -> 'lènmiti' (enmity, ʿadāwa, TEMPLATE §2).",
+      "note": "Revizyon: nan pawòl Abraham ak moun avè l yo, «nou» san gloz = yo menm (kwayan yo); «nou [pèp nou an]» / «nou [pèp la]» = pèp idolat yo a (gloz anvan an «[menm k'ap adore zidòl yo]» retire). «Lènmiti» (ʿadawa), pa «lènmi»."
+    },
+    {
+      "ref": "61:14",
+      "find": "Se pou nou sipòtè Allah",
+      "replace": "Se pou nou vin sipòtè Allah",
+      "rule": "review s60-64 non/low",
+      "why": "kūnū (be) needs a verb before the noun predicate in Creole; approved 3:79 renders kūnū with 'Vin …'. Without it the clause reads as a garbled 'sipòte' verb."
+    },
+    {
+      "ref": "64:7",
+      "find": "n'ap resisite, sètènman!",
+      "replace": "y'ap resisite nou, sètènman!",
+      "rule": "review s60-64 kontni/medium",
+      "why": "latubʿathunna is passive 'you will surely be resurrected'; inside the Prophet's quote bare 'n'ap resisite' reads as 'WE will be resurrected'. 'y'ap resisite nou' makes 'nou' the object (= you) and matches the following 'y'ap enfòme nou'."
+    },
+    {
+      "ref": "66:6",
+      "find": "zanj ki di, ki sevè",
+      "replace": "zanj ki rèd, ki sevè",
+      "rule": "review s65-67 kontni/medium",
+      "why": "ghilāẓ: 'ki di' reads naturally as 'who say'. Use 'rèd', the same root the sheikh approved for wa-ghluẓ at 9:73 (= 66:9, 'rèd avèk yo')."
+    },
+    {
+      "ref": "66:10",
+      "find": "men yo te trayi yo;",
+      "replace": "men yo te trayi [mari] yo;",
+      "rule": "review s65-67 kontni/medium",
+      "why": "fa-khānatāhumā: the wives betrayed the two prophets. 'yo te trayi yo' right after 'sèvitè Nou yo' can be heard as the righteous servants betraying the women; [mari] fixes who betrayed whom."
+    },
+    {
+      "ref": "67:16",
+      "find": "an sekirite pou Sila ki nan syèl la pa fè",
+      "replace": "an sekirite ke Sila ki nan syèl la p ap fè",
+      "rule": "review s65-67 konsistans/medium",
+      "why": "a-amintum an …: approved 7:97–98 (and drafts 16:45, 17:68) use 'santi … an sekirite ke … p ap'. 'pou … pa fè' can read as purpose ('so that He does not')."
+    },
+    {
+      "ref": "67:17",
+      "find": "an sekirite pou Sila ki nan syèl la pa voye",
+      "replace": "an sekirite ke Sila ki nan syèl la p ap voye",
+      "rule": "review s65-67 konsistans/medium",
+      "why": "Same construction as 67:16; aligned to approved 7:97–98."
+    },
+    {
+      "ref": "67:20",
+      "find": "ki ta ka yon lame",
+      "replace": "ki ta ka vin yon lame",
+      "rule": "review s65-67 konsistans/low",
+      "why": "§8 recurring defect: 'ka' needs a verb ('ka vin')."
+    },
+    {
+      "ref": "68:32",
+      "find": "n'ap tounen ak espwa",
+      "replace": "dezi nou ye",
+      "rule": "review s68-69 konsistans/medium",
+      "why": "innā ilā rabbinā rāghibūn has the same Arabic as approved 9:59 (innā ilā Allāhi rāghibūn = 'anverite, se vè Allah dezi nou ye'); use his wording. 'n'ap tounen ak espwa' also drifts from 'desirous' to 'returning with hope'."
+    },
+    {
+      "ref": "69:9",
+      "find": "(vil pèp Lot la)",
+      "replace": "(vil pèp Lout la)",
+      "rule": "review s68-69 non/medium",
+      "why": "The sheikh's approved spelling of Lot is 'Lout' (6:86, 7:80, 11:70, 11:77, 11:81, 11:89: 'pèp Lout la'); 'Lot' appears nowhere in approved or earlier drafts."
+    }
+  ]
+}

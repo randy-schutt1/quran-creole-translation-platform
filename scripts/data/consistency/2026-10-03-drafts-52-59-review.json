@@ -1,0 +1,200 @@
+{
+  "batch": "2026-10-03-drafts-52-59-review",
+  "reason": "Surahs 52–59 new drafts: independent pre-review fixes (56:59/64/69/72 divine Nou vs you, 57:14 and 59:16 speaker, 52:32 lespri→entèlijans, 53:44 = 2:258, 59:9 Kay la→peyi a, alā inna = Ebyen wi)",
+  "minSurah": 52,
+  "maxSurah": 59,
+  "edits": [
+    {
+      "ref": "52:2",
+      "find": "Liv ki ekri",
+      "replace": "Liv ki ekri,",
+      "rule": "review s52-53 ponktiyasyon/low",
+      "why": "The oath list 52:1–6 ends each item with a comma; 52:2 is missing it."
+    },
+    {
+      "ref": "52:32",
+      "find": "se lespri yo ki kòmande yo",
+      "replace": "se entèlijans yo ki kòmande yo",
+      "rule": "review s52-53 kontni/medium",
+      "why": "aḥlāmuhum = their minds/intellects. In Haitian Creole 'lespri yo' reads first as 'the spirits' (lwa), giving 'is it the spirits that command them' — a misleading reading; 'entèlijans yo' (Hamidullah: leur raison) is unambiguous."
+    },
+    {
+      "ref": "53:9",
+      "find": "yon distans de longè ark",
+      "replace": "yon distans ki egal ak de longè ark",
+      "rule": "review s52-53 kontni/low",
+      "why": "After 'distans', 'de' is read as the French preposition ('a distance of bow-length') and the number two (qāba qawsayn) is lost; 'ki egal ak de' makes 'two' explicit."
+    },
+    {
+      "ref": "53:44",
+      "find": "se Li ki fè mouri, e ki bay lavi",
+      "replace": "se Li ki bay lanmò, e ki bay lavi",
+      "rule": "review s52-53 konsistans/medium",
+      "why": "amāta wa aḥyā: the approved corpus renders this pair 'bay lavi … bay lanmò' (2:258, 3:156, 7:158, 9:116, 10:56); 'fè mouri' with no object is also incomplete Creole. Arabic order (death, then life) kept."
+    },
+    {
+      "ref": "53:45",
+      "find": "Li kreye koup la",
+      "replace": "Li kreye de [eleman] koup la",
+      "rule": "review s52-53 kontni/low",
+      "why": "'koup la' (the couple) can be read as one specific pair (Adam and Hawwa), who were not created from a sperm-drop (53:46); az-zawjayn = the two mates/kinds — Hamidullah 'les deux éléments de couple'."
+    },
+    {
+      "ref": "54:2",
+      "find": "yon maji k'ap pase",
+      "replace": "yon maji ki p ap dire",
+      "rule": "review s54-55 kontni/medium",
+      "why": "In everyday Creole «k'ap pase» reads as 'that is happening / going on' (sa k'ap pase?), not 'passing, short-lived'; «ki p ap dire» carries the Saheeh/Hamidullah sense (passing / éphémère) unambiguously.",
+      "note": "Revizyon: «k'ap pase» ranplase pa «ki p ap dire», paske lektè a ta ka konprann «k'ap pase» kòm «k'ap fèt kounye a»."
+    },
+    {
+      "ref": "54:12",
+      "find": "E Nou te fè sous dlo",
+      "replace": "e Nou te fè sous dlo",
+      "rule": "review s54-55 ponktiyasyon/low",
+      "why": "54:11 ends with a comma and 54:12 continues the same sentence (wa-fajjarnā); the approved corpus starts such continuation ayat with lowercase «e» (3:49, 9:15, 4:157)."
+    },
+    {
+      "ref": "56:35",
+      "find": "Nou kreye yo (fanm yo) yon kreyasyon",
+      "replace": "Nou kreye yo (fanm yo) nan yon kreyasyon",
+      "rule": "review s56 kontni/medium",
+      "why": "'kreye yo yon kreyasyon nouvo' reads as a double object ('created for them a new creation'); 'nan yon kreyasyon nouvo' = 'in a new creation', the approved 13:5 phrasing."
+    },
+    {
+      "ref": "56:59",
+      "find": "oswa se Nou menm ki Kreyatè a",
+      "replace": "oswa se Nou (Allah) ki Kreyatè a",
+      "rule": "review s56 kontni/high",
+      "why": "'se nou menm … oswa se Nou menm' differ only by a capital: read aloud it is 'is it you … or is it you'. Gloss the divine speaker (TEMPLATE §8, cf. 16:66 draft 'Nou (Allah)')."
+    },
+    {
+      "ref": "56:60",
+      "find": "lanmò pami nou,",
+      "replace": "lanmò pami nou [lèzòm],",
+      "rule": "review s56 kontni/medium",
+      "why": "After the divine 'Se Nou ki…', bare 'pami nou' reads as 'among Us'; '[lèzòm]' fixes the referent (= baynakum, among you)."
+    },
+    {
+      "ref": "56:64",
+      "find": "oswa se Nou menm ki fè l pouse",
+      "replace": "oswa se Nou (Allah) ki fè l pouse",
+      "rule": "review s56 kontni/high",
+      "why": "Both halves are identical except for a capital ('se nou menm ki fè l pouse, oswa se Nou menm ki fè l pouse'): aloud the verse's contrast you/We disappears. Gloss the divine speaker."
+    },
+    {
+      "ref": "56:65",
+      "find": "e nou ta rete sezi",
+      "replace": "e nou menm, nou ta rete sezi",
+      "rule": "review s56 kontni/medium",
+      "why": "After two divine 'Nou', 'e nou ta rete sezi' reads as 'We would remain amazed'; 'nou menm' marks the switch to the people (fa-ẓaltum)."
+    },
+    {
+      "ref": "56:69",
+      "find": "oswa se Nou menm ki fè l desann",
+      "replace": "oswa se Nou (Allah) ki fè l desann",
+      "rule": "review s56 kontni/high",
+      "why": "Same you/We collapse as 56:64 — the two halves differ only by a capital. Gloss the divine speaker."
+    },
+    {
+      "ref": "56:70",
+      "find": "poukisa nou pa rekonesan",
+      "replace": "poukisa nou menm, nou pa rekonesan",
+      "rule": "review s56 kontni/low",
+      "why": "After 'Si Nou te vle, Nou ta…', mark the switch to 'you' (fa-lawlā tashkurūn), as in 56:57 'nou menm'."
+    },
+    {
+      "ref": "56:72",
+      "find": "oswa se Nou menm ki fè l parèt",
+      "replace": "oswa se Nou (Allah) ki fè l parèt",
+      "rule": "review s56 kontni/high",
+      "why": "Same you/We ambiguity as 56:59/64/69; gloss the divine speaker so the series reads consistently."
+    },
+    {
+      "ref": "56:89",
+      "find": "ebyen [pou li gen]",
+      "replace": "ebyen [li gen]",
+      "rule": "review s56 konsistans/low",
+      "why": "'[pou li gen]' reads as 'so that he has'; '[li gen]' matches the mirror verse 56:93 'ebyen [li gen] yon akèy'."
+    },
+    {
+      "ref": "57:3",
+      "find": "Premye a ak Dènye a",
+      "replace": "Premye a (Al-Awwal) ak Dènye a (Al-Akhir)",
+      "rule": "review s57-59 non/low",
+      "why": "Unlocked Name proposals carry the Arabic in parentheses everywhere else in this batch (Az-Zahir, Al-Batin, 59:23-24); the gloss also blocks the pejorative noun reading of 'dènye' ('a vile person')."
+    },
+    {
+      "ref": "57:3",
+      "find": "E Li Konnen tout bagay.",
+      "replace": "E Li konnen tout bagay.",
+      "rule": "review s57-59 konsistans/low",
+      "why": "Same Arabic as approved 2:29 (wa huwa bi-kulli shay'in 'alim), which the sheikh wrote with lowercase 'konnen'."
+    },
+    {
+      "ref": "57:14",
+      "find": "Y'ap reponn: «Wi",
+      "replace": "[Kwayan yo] ap reponn: «Wi",
+      "rule": "review s57-59 kontni/medium",
+      "why": "Two consecutive 'Y'ap' clauses with different subjects (hypocrites call, believers answer); without naming the answerer, the following 'nou te mete tèt nou nan tantasyon' can be read as the believers confessing about themselves. Saheeh brackets both speakers."
+    },
+    {
+      "ref": "58:18",
+      "find": "Atansyon! Anverite",
+      "replace": "Ebyen wi! Anverite",
+      "rule": "review s57-59 konsistans/low",
+      "why": "alā inna = 'Ebyen wi!' in the sheikh's approved majority (11:5, 10:62; 9 approved vs 1 'Atansyon')."
+    },
+    {
+      "ref": "58:19",
+      "find": "Atansyon! Anverite",
+      "replace": "Ebyen wi! Anverite",
+      "rule": "review s57-59 konsistans/low",
+      "why": "alā inna = 'Ebyen wi!' in the sheikh's approved majority (11:5, 10:62; 9 approved vs 1 'Atansyon')."
+    },
+    {
+      "ref": "58:22",
+      "find": "se yo menm ki moun ki reyisi yo",
+      "replace": "se yo menm ki moun k'ap reyisi yo",
+      "rule": "review s57-59 konsistans/low",
+      "why": "hum al-muflihun = approved 9:88 'se yo menm ki moun k'ap reyisi yo', the form 59:9 in this batch already uses."
+    },
+    {
+      "ref": "58:22",
+      "find": "Atansyon! Anverite",
+      "replace": "Ebyen wi! Anverite",
+      "rule": "review s57-59 konsistans/low",
+      "why": "alā inna = 'Ebyen wi!' in the sheikh's approved majority (11:5, 10:62; 9 approved vs 1 'Atansyon')."
+    },
+    {
+      "ref": "59:9",
+      "find": "nan Kay la (Medin)",
+      "replace": "nan peyi a (Medin)",
+      "rule": "review s57-59 konsistans/medium",
+      "why": "'Kay la' is the locked/approved form for the Ka'aba (2:125, 8:35); using it for ad-dar (Medina) invites a misreading. Hamidullah: 'installés dans le pays'.",
+      "note": "Revizyon: «Kay la» chanje an «peyi a» (Hamidullah: le pays) pou pa konfonn ak Kay la (Ka'aba)."
+    },
+    {
+      "ref": "59:14",
+      "find": "Yo p ap konbat nou tout ansanm",
+      "replace": "Yo tout ansanm p ap konbat nou",
+      "rule": "review s57-59 kontni/low",
+      "why": "jami'an qualifies 'they' (all of them together; Hamidullah 'Tous ne vous combattront'); 'nou tout ansanm' reads as 'all of you together'."
+    },
+    {
+      "ref": "59:16",
+      "find": "lafwa, li di: «Anverite",
+      "replace": "lafwa, dyab la di: «Anverite",
+      "rule": "review s57-59 kontni/medium",
+      "why": "After 'lè moun nan fin rejte lafwa', the bare 'li di' most naturally refers to the man, so the disavowal and 'mwen pè Allah' would be put in the man's mouth; it is Satan who speaks (= 8:48)."
+    },
+    {
+      "ref": "59:23",
+      "find": "Sen an (al-Quddus)",
+      "replace": "Sila ki Sen an (al-Quddus)",
+      "rule": "review s57-59 non/medium",
+      "why": "Standalone 'Sen an' reads to a Haitian reader as 'the Saint' (Sen Pyè, popular-religion 'sen'); 'Sila ki Sen an' keeps the adjectival 'the Holy One' and matches the 'Sila ki Bay…' pattern used for the other unlocked Names.",
+      "note": "Revizyon: «Sen an» poukont li ka li kòm «yon sen» (Sen Pyè…); mwen mete «Sila ki Sen an». Atansyon tou: «Dominatè» ka sonnen negatif an kreyòl (moun ki domine lòt) — sheikh la deside (lòt chwa: Toupisan an)."
+    }
+  ]
+}

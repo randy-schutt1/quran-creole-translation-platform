@@ -1,0 +1,181 @@
+{
+  "surah_number": 71,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Anverite, Nou te voye Noe bay pèp li a, [Nou di l]: «Avèti pèp ou a, anvan yon chatiman douloure vin tonbe sou yo».",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Li di: «O pèp mwen! Anverite, mwen se pou nou yon moun k'ap avèti klèman,",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "pou nou adore Allah, pou nou gen lakrentif pou Li, e pou nou obeyi mwen.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "[Konsa], L'ap padonnen nou peche nou yo, e L'ap ba nou delè jiska yon tèm fikse. Anverite, tèm Allah [fikse a], lè li rive, li p ap retade — si sèlman nou te konnen!»",
+      "notes": "Tèm (ajal): Noe pwomèt yo delè jiska yon tèm fikse si yo kwè, men tèm Allah fikse a p ap janm retade. Tafsir (Ibn Kathir) eksplike sa nan kad desten (qadar) Allah deja konnen an; verifye fòmilasyon an.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Li di: «O Senyè mwen! Anverite, mwen te rele pèp mwen an lannwit kou lajounen.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Men apèl mwen an pa t ogmante yo anyen sof kouri pi lwen [laverite].",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "E anverite, chak fwa mwen rele yo pou Ou ka padonnen yo, yo mete dwèt yo nan zòrèy yo, yo kouvri tèt yo ak rad yo, yo fè tèt di, e yo fè ògèy, yon gwo ògèy.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Apre sa, mwen te rele yo byen fò, devan tout moun.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Apre sa, mwen te pale ak yo ouvètman, e mwen te pale ak yo an sekrè, an prive.",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Mwen te di [yo]: ‹Mande Senyè nou an padon; anverite, Li toujou Padonè.",
+      "notes": "Ghaffar se fòm entansif la (Sila ki padonnen anpil, tout tan); mwen mete 'Padonè' dapre règ yon mo pou chak Non — konfime si Sheikh la vle make entansite a. Mande padon ak fwi li yo (71:10–12) = menm tèm ak 11:52 (apwouve); fraz lapli a (71:11) pran mo 11:52 yo.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 11,
+      "creole": "L'ap voye anpil lapli ki sot nan syèl la sou nou,",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "e L'ap ogmante nou richès ak pitit, e L'ap ba nou jaden, e L'ap ba nou rivyè.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Kisa nou genyen ki fè nou pa bay Allah respè ak grandè Li merite a,",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "pandan Li te kreye nou etap pa etap?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Èske nou pa wè kijan Allah kreye sèt syèl, youn sou lòt,",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "e Li mete lalin nan ladan yo kòm yon limyè, e Li mete solèy la kòm yon lanp?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "E Allah fè nou soti nan tè a, Li fè nou pouse tankou plant.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Apre sa, L'ap fè nou retounen ladan l, e L'ap fè nou soti [ladan l] yon lòt fwa.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "E Allah fè tè a pou nou tankou yon tapi ki etale,",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "pou nou ka swiv ladan l chemen ki laj›».",
+      "confidence": 0.91,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Noe di: «O Senyè mwen! Anverite, yo dezobeyi mwen, e yo swiv moun ke richès yo ak pitit yo pa t ogmante yo anyen sof pèt.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "E yo te fè yon konplo, yon konplo ki gran anpil.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "creole": "E yo di: ‹Pa janm abandone divinite nou yo; pa janm abandone Wadd, ni Souwa, ni Yagout, ni Ya'ouk, ni Nasr›.",
+      "notes": "Senk zidòl pèp Noe a, an transliterasyon: Wadd, Souwa, Yagout, Ya'ouk, Nasr. Dapre Ibn Abbas (Boukhari), se te non moun ki te dwat nan pèp Noe a; aprè lanmò yo, moun te fè estati yo, epi pita yo te vin adore yo; non yo te pase bay kèk tribi arab. Konfime òtograf non yo.",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 24,
+      "creole": "E yo deja egare anpil moun. E [O Senyè mwen], pa ogmante moun k'ap fè enjistis yo anyen sof egareman».",
+      "notes": "Priyè Noe kont moun k'ap fè enjistis yo: tafsir di li te fè l aprè Allah te fè l konnen pèsonn lòt p ap kwè ankò (11:36, apwouve). 'Yo deja egare anpil moun': sijè a se chèf yo (oswa zidòl yo, dapre Hamidullah).",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Akoz peche yo, yo te neye, epi yo te fè yo antre nan yon Dife; e yo pa t jwenn pou tèt yo, apa de Allah, okenn sekourè.",
+      "notes": "Zafè envizib: 'yo te neye, epi yo te fè yo antre nan yon Dife' — fa- (imedyatman). Ibn Kathir ak lòt mufassir itilize ayah sa a kòm prèv chatiman nan tonm nan (barzakh) anvan Jou Rezirèksyon an. Isit se Allah k'ap rakonte, pa Noe.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 26,
+      "creole": "E Noe di: «O Senyè mwen! Pa kite sou tè a, pami moun ki pa kwè yo, okenn moun ki rete sou li.",
+      "notes": "Priyè Noe kont moun ki pa kwè yo (dayyar = okenn moun ki rete sou tè a). Li te fè l sèlman aprè Allah te revele l pèsonn lòt nan pèp li a p ap kwè (11:36, apwouve); se pa yon pèmisyon jeneral pou fè priyè konsa kont moun.",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Anverite, si Ou kite yo, y'ap egare sèvitè Ou yo, e yo p ap fè pitit sof [pitit] ki imoral, ki pa kwè ditou.",
+      "notes": "Noe pa t konnen envizib la pou kont li — se Allah ki te fè l konnen sa (11:36, apwouve). 'Fajir kaffar' = moun ki imoral, ki pa kwè ditou (kaffar se fòm entansif).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 28,
+      "creole": "O Senyè mwen! Padonnen mwen, ak paran mwen yo, ak tout moun ki antre lakay mwen antan l se kwayan, ak kwayan yo, gason kou fi. E pa ogmante moun k'ap fè enjistis yo anyen sof destriksyon».",
+      "notes": "Paran Noe: tafsir di yo te kwayan. 'Kay mwen' = lakay li (kèk di: mosk li, oswa bato a). 'Kwayan yo, gason kou fi' = fòm 9:71–72 (apwouve). Fen priyè kont moun k'ap fè enjistis yo: menm kontèks ak 71:24/26.",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    }
+  ]
+}

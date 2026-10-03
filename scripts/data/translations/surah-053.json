@@ -1,0 +1,428 @@
+{
+  "surah_number": 53,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Mwen sèmante sou zetwal la, lè l'ap desann [pou l disparèt],",
+      "notes": "Fòm sèman an = 37:1, 51:1 (bouyon anvan). TAFSIR — an-najm = zetwal yo an jeneral, oswa Pleyad yo (ath-Thurayya — Moujahid); kèk di se pòsyon Kor'an an ki t'ap desann (Ibn Kathir). «Hawa» = lè l kouche, lè l desann nan orizon an.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "creole": "konpayon nou an (Mouhammad) pa pèdi chemen, ni li pa devye,",
+      "notes": "«Konpayon … (Mouhammad)» = 7:184 (apwouve). «Dalla» = egare pa inyorans; «ghawa» = konnen verite a men devye ekspre (Ibn Kathir) — Pwofèt la pwoteje kont toude.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "e li pa pale dapre dezi [pèsonèl] li.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Li (sa l di a) se sèlman yon revelasyon ki revele ba li,",
+      "notes": "«Li se sèlman…» = estrikti 7:184 (apwouve).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "se yon [zanj] ki gen anpil fòs (Jibril) ki enstwi l li,",
+      "notes": "AKIDA — «chadid al-qouwa» = Jibril (Gabriel), dapre Ibn Mas'oud, Aicha ak majorite egzejèt yo (Ibn Kathir); se konsa Saheeh ak Hamidullah tou. Konpare 81:20 «ki gen gwo fòs» (bouyon anvan).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 6,
+      "creole": "ki gen yon konstitisyon solid; epi li parèt kanpe dwat [nan vrè fòm li],",
+      "notes": "AKIDA — «fastawa» isit la se Jibril ki parèt kanpe nan vrè fòm zanj li (Ibn Kathir; Hamidullah: «sous sa forme réelle»), PA istawa Allah sou Twòn nan (7:54). Pa itilize fòm «Li etabli Li… (istawa)» isit la. «Dhou mirra» = fòs/konstitisyon solid (Qatada), oswa bèl aparans (Ibn Abbas).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 7,
+      "creole": "pandan li te nan orizon ki pi wo a.",
+      "notes": "Konpare 81:23 «li te wè l (zanj Jibril) nan orizon ki klè a» (bouyon anvan).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Apre sa, li pwoche, epi li desann vin pi pre,",
+      "notes": "AKIDA — vèsè 8–10: majorite (Aicha, Ibn Mas'oud — Boukhari, Mouslim) di se Jibril ki pwoche bò kote Pwofèt la. Gen yon rapò Charik nan Boukhari (hadith Mi'raj) ki atribiye «pwoche» a bay Allah; anpil savan kritike pawòl sa yo nan rapò Charik la. Tradiksyon an swiv majorite a (pwonon miniskil «li»); imam an konfime.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 9,
+      "creole": "jiskaske li te nan yon distans ki egal ak de longè ark (zam pou voye flèch), oswa pi pre toujou.",
+      "notes": "«Qaba qawsayn» = distans de ark. «Ark» (zam pou voye flèch) — imam an ka chwazi yon lòt mo kreyòl si li pi klè.",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Konsa, Li revele bay sèvitè Li a (Mouhammad) sa Li te revele a.",
+      "notes": "AKIDA — de lekti: (1) Allah revele bay sèvitè Li a (Mouhammad), atravè Jibril (Hamidullah: «Il révéla à Son serviteur»); (2) Jibril revele bay sèvitè Allah la sa li te revele a (Saheeh: «he revealed to His Servant»). Ibn Kathir site toude. Bouyon an kenbe «Li» majiskil (Allah kòm sous revelasyon an); si imam an pito lekti (2), ekri «li revele bay sèvitè Allah la».",
+      "confidence": 0.8,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Kè [Pwofèt la] pa t bay manti sou sa li te wè a.",
+      "notes": "AKIDA — Ibn Abbas: li te wè l ak kè l (Mouslim). Aicha: se Jibril li te wè, nan vrè fòm li (Boukhari, Mouslim); Pwofèt la di sou Allah: «Se yon limyè; kijan mwen ta wè L?» (Mouslim). Pa presize nan tèks la.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 12,
+      "creole": "Èske n'ap diskite avè l sou sa li wè a?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "E anverite, li te wè l (Jibril) yon lòt fwa, nan yon lòt desant,",
+      "notes": "AKIDA — «li te wè l»: Jibril nan vrè fòm li, dezyèm fwa (lannwit Mi'raj la). Aicha: «Mwen te mande Pwofèt la sou sa, li di: se Jibril» (Mouslim). Glòs (Jibril) swiv majorite a; imam an konfime.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 14,
+      "creole": "bò Pye Sidra ki nan Limit Final la (Sidrat al-Muntaha),",
+      "notes": "GHAYB — sidr = yon pyebwa jijib (Hamidullah: jujubier/lotus). Sidrat al-Muntaha = pyebwa ki nan setyèm syèl la, kote tout sa ki monte soti anba ak tout sa ki desann soti anwo rive fini (hadith Mi'raj — Mouslim; Ibn Kathir). Pa devlope pi lwen pase sa.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 15,
+      "creole": "bò kote l gen Jaden Refij la (Jannat al-Ma'wa, Paradi a).",
+      "notes": "«Al-Ma'wa» = refij, kote pou rete. «Jaden Refij … (Jannat al-Ma'wa)» = 32:19 (bouyon anvan).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "lè pye Sidra a te kouvri ak sa ki te kouvri l la.",
+      "notes": "GHAYB — Arab la kite l vag. Hadith (Mouslim): papiyon an lò; lòt rapò: limyè, zanj. Tradiksyon an kenbe menm imaj vag la, san detay.",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Je [Pwofèt la] pa t devye, ni li pa t depase limit.",
+      "notes": "«Pa t devye» = li pa t gade adwat ni agoch; «pa t depase limit» = li pa t gade pi lwen pase sa yo te pèmèt li (Ibn Kathir).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Asireman, li te wè kèk nan pi gwo siy Senyè li yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Ebyen, kisa nou panse de al-Lat ak al-'Uzza,",
+      "notes": "AKIDA — fo divinite moun Arabi yo anvan Islam: al-Lat (wòch blan nan Taif — Thaqif), al-'Uzza (pye bwa ak tanp nan Nakhla — Kouraych), Manat (wòch nan Moushallal, toupre Koudayd — Aws ak Khazraj) (Ibn Kathir). Non yo kenbe an Arab. Istwa «gharaniq» yo rakonte sou vèsè sa yo pa otantik (Ibn Kathir: tout chèn yo pa solid) — tradiksyon an pa fè okenn alizyon.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 20,
+      "creole": "ak Manat, twazyèm nan, yon lòt [ankò]?",
+      "notes": "Wè nòt 53:19. «Al-oukhra» = lòt la, kèk di: ki pi ba (Hamidullah: «cette troisième autre»).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Èske se pou nou menm pitit gason, e pou Li pitit fi?",
+      "notes": "Kontèks: yo te di zanj yo (ak divinite sa yo) se pitit fi Allah, pandan yo menm te rayi gen pitit fi (Ibn Kathir). Konpare 16:57, 37:149 (bouyon anvan).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Si se konsa, sa se yon pataj ki pa jis!",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Yo (divinite sa yo) se sèlman non nou envante, nou menm ak zansèt nou yo, ke Allah pa fè desann okenn prèv pou yo. Yo pa swiv anyen sof sipozisyon ak sa nanm [yo] anvi, pandan gid la deja vin jwenn yo soti nan Senyè yo.",
+      "notes": "Premye pati a = 12:40 (apwouve): «non nou envante, nou menm ak zansèt nou yo, ke Allah pa fè desann okenn prèv pou yo». «Yo pa swiv anyen sof sipozisyon» = 10:36, 10:66 (apwouve). Chanjman «nou» → «yo» se nan Arab la (iltifat).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Oswa èske lòm ap jwenn tout sa li swete?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Paske se pou Allah lavi aprè a ak premye [lavi a].",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "E konbyen zanj ki nan syèl yo, ki entèsesyon yo p ap sèvi anyen ditou, sof aprè Allah fin bay pèmisyon pou moun Li vle, e ke Li aksepte.",
+      "notes": "AKIDA — entèsesyon (chafa'a) gen de kondisyon: pèmisyon Allah pou sa k'ap entèsede a, ak satisfaksyon Li pou moun yo entèsede pou li a (Ibn Kathir). Konpare 20:109, 21:28 (bouyon anvan); 2:255 (apwouve).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Anverite, moun ki pa kwè nan lavi aprè a, y'ap bay zanj yo non fanm.",
+      "notes": "«Moun ki pa kwè nan lavi aprè a» = 6:113 (apwouve). Konpare 43:19 (bouyon anvan).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "creole": "E yo pa gen okenn konesans sou sa. Yo pa swiv anyen sof sipozisyon; e anverite, sipozisyon p ap sèvi anyen kont verite a.",
+      "notes": "= 10:36 (apwouve): «sipozisyon p ap sèvi anyen kont verite a».",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Konsa, detounen de moun ki vire do bay rapèl Nou an, e ki pa vle anyen sof lavi monden an.",
+      "notes": "«Detounen de yo» = 4:63 (apwouve); «lavi monden an» = 6:70 (apwouve).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "creole": "Se la konesans yo rive. Anverite, Senyè ou konnen pi byen kiyès ki egare de chemen Li a, e se Li ki konnen pi byen kiyès ki gide.",
+      "notes": "Dezyèm pati a = 6:117 (apwouve), menm Arab prèske mo pou mo.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "creole": "E se pou Allah tou sa ki nan syèl yo ak tou sa ki sou tè a, pou Li ka peye moun ki fè mal yo dapre sa yo te fè, e pou Li rekonpanse moun ki fè byen yo ak [rekonpans] ki pi bon an.",
+      "notes": "«E se pou Allah tou sa ki nan syèl yo ak tou sa ki sou tè a» = 4:126 (apwouve). «Al-housna» = pi bon rekonpans lan, sètadi Paradi (Ibn Kathir).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "creole": "Moun ki evite gwo peche yo ak imoralite yo, sof ti fòt yo (al-lamam). Anverite, Senyè ou gen yon padon ki vas. Li konnen nou pi byen, depi lè Li te fè nou soti nan tè a, e lè nou te anbriyon nan vant manman nou. Konsa, pa vante tèt nou kòm moun ki pi; se Li ki konnen pi byen kiyès ki gen lakrentif pou Li.",
+      "notes": "FIQH/AKIDA — «al-lamam» = ti peche yo (saghair), oswa yon fòt yon moun tonbe ladan l yon fwa epi li repanti san l pa kontinye (Ibn Abbas; Ibn Kathir). Hadith Ibn Abbas (Boukhari): «Mwen pa wè anyen ki pi sanble ak lamam pase sa Abou Hourayra rakonte…» (zina je ak lang). Sa pa pèmisyon pou fè ti peche — se eksepsyon «sof» la ki koupe (moun ki evite gwo peche yo ka tonbe nan ti fòt). «Gwo peche yo ak imoralite yo» = 42:37 (bouyon anvan); «evite gwo peche yo» = 4:31 (apwouve).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 33,
+      "creole": "Ebyen, èske ou wè moun ki vire do a,",
+      "notes": "TAFSIR — kèk di se al-Walid ibn al-Moughira oswa yon lòt notab Kouraych (Ibn Kathir); vèsè a jeneral.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 34,
+      "creole": "ki bay yon ti kras, epi li sispann bay?",
+      "notes": "«Akda» = sispann bay, tankou moun k'ap fouye ki tonbe sou wòch epi li pa ka kontinye (Ibn Kathir).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "creole": "Èske li gen konesans envizib la, kifè li wè [sa k'ap rive]?",
+      "notes": "«Envizib la» (al-ghayb) = 6:50, 11:31 (apwouve).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "creole": "Oswa èske yo pa t enfòme l de sa ki nan fèy [revelasyon] Moyiz yo,",
+      "notes": "Souhouf = fèy, ekriti ki te revele bay Moyiz ak Abraham. Konpare 87:19 (bouyon anvan) — imam an aliyen fòm non yo (D1: Moyiz, Abraham).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "creole": "ak [fèy] Abraham, ki te akonpli [tout angajman l] nèt:",
+      "notes": "«Waffa» = li akonpli tout sa yo te kòmande l, li transmèt tout mesaj la (Ibn Kathir). Lis sa ki nan fèy yo kòmanse nan 38 jiska 54.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 38,
+      "creole": "ke okenn moun p ap pote chay yon lòt,",
+      "notes": "= 6:164 (apwouve): «okenn moun p ap pote chay yon lòt».",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "creole": "e ke lòm p ap gen anyen sof sa li te fè efò pou li,",
+      "notes": "FIQH/AKIDA — Prensip jistis la: chak moun jwenn rezilta pwòp efò l. Men dapre hadith otantik yo, priyè (dou'a), charite (sadaqa), ak hajj/dèt yo peye pou yon mò rive jwenn li — pa kòm dwa li, men pa favè Allah (Ibn Kathir). Chafi'i dedwi nan vèsè sa a ke rekonpans lekti Kor'an pa rive jwenn mò a; lòt savan (Ahmad, Hanafi) di li rive. Kèk (Ibn Abbas) di vèsè a anile/espesifye pa 52:21. Tradiksyon an kenbe tèks la literal.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 40,
+      "creole": "e ke efò li a pral parèt [devan l],",
+      "notes": "«Sawfa youra» = pasif: y'ap fè l wè l / l'ap parèt Jou Jijman an (Hamidullah: «lui sera présenté»).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 41,
+      "creole": "apre sa, y'ap rekonpanse l pou li ak rekonpans ki pi konplè a,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 42,
+      "creole": "e ke se vè Senyè ou destinasyon final la,",
+      "notes": "«Destinasyon final la» = 35:18 (bouyon anvan). Al-mountaha = fen tout bagay, retou final la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 43,
+      "creole": "e ke se Li ki fè [moun] ri, e ki fè [moun] kriye,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 44,
+      "creole": "e ke se Li ki bay lanmò, e ki bay lavi,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "creole": "e ke Li kreye de [eleman] koup la — mal la ak femèl la —",
+      "notes": "«Zawjayn» = an koup (6:143, apwouve); isit «koup la — mal la ak femèl la».",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 46,
+      "creole": "apati yon gout espèm, lè li ejakile.",
+      "notes": "«Gout espèm» = 16:4, 36:77 (bouyon anvan). «Toumna» = lè li soti/ejakile (Hamidullah), oswa lè li detèmine (kèk egzejèt).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 47,
+      "creole": "e ke se sou Li dezyèm kreyasyon an ye,",
+      "notes": "Dezyèm kreyasyon an = rezirèksyon an (Ibn Kathir). «Sou Li» = se Li ki pran l sou kont Li (Saheeh: «[incumbent] upon Him»).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 48,
+      "creole": "e ke se Li ki fè [moun] rich, e ki ba yo byen pou yo posede,",
+      "notes": "«Aqna» = Li bay byen ki dire (kapital, bèt) (Moujahid), oswa Li satisfè (Ibn Abbas) — Ibn Kathir site toude.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 49,
+      "creole": "e ke se Li ki Senyè zetwal Siryis la (ash-Shi'ra),",
+      "notes": "Ash-Shi'ra = Siryis, yon zetwal yon gwoup Arab (Khouza'a) te konn adore (Ibn Kathir). Vèsè a fè konnen se Allah ki Senyè l, li menm se yon kreyati.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 50,
+      "creole": "e ke Li te detwi ansyen [pèp] Aad la,",
+      "notes": "«Aad al-oula» = premye Aad la, pèp Houd (Ibn Kathir). Non «Aad» = 7:65 (apwouve).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 51,
+      "creole": "ak Tamoud — e Li pa t kite [okenn nan yo] —",
+      "notes": "«Tamoud» = 7:73 (apwouve).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 52,
+      "creole": "ak pèp Noe anvan [yo]. Anverite, yo menm te pi enjis e pi rebèl [pase yo tout].",
+      "notes": "«Pèp Noe anvan [yo]» = 51:46 (bouyon anvan).",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 53,
+      "creole": "Ak vil yo te chavire yo (vil pèp Lout la) — Li te fè yo tonbe [soti anwo],",
+      "notes": "«Vil yo te chavire yo» = 9:70 (apwouve). «Ahwa» = Li leve yo epi Li lage yo tonbe (Ibn Kathir); konpare 11:82 «Nou te mete [vil la] tèt anba» (apwouve).",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 54,
+      "creole": "epi Li kouvri yo ak sa Li te kouvri yo a.",
+      "notes": "Sa ki kouvri yo a = lapli wòch ajil di (11:82, apwouve) — Arab la kite l vag pou fè krent.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 55,
+      "creole": "Alò, [O moun], kiyès nan byenfè Senyè ou yo w'ap mete an dout?",
+      "notes": "«Byenfè … yo» (ala') = 7:69, 7:74 (apwouve). Isit «ou» sengilye = chak moun ([O moun] = 4:79, apwouve). Menm estrikti ak refren 55 «Alò, kiyès nan byenfè Senyè nou de a n'ap demanti?» (bouyon 55, doub); isit vèb la se «tatamara» = mete an dout.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 56,
+      "creole": "Sila a (Mouhammad) se yon avètisè parèy ak avètisè ki te vin anvan yo.",
+      "notes": "«Hadha» = Pwofèt la (Saheeh, Ibn Kathir); kèk di se Kor'an an.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 57,
+      "creole": "Sa ki pwòch la (Lè a) vin pi pwòch.",
+      "notes": "«Al-azifa» = Lè a, Jou Jijman an (Hamidullah: «l'Imminente»).",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 58,
+      "creole": "Pa gen pèsonn, apa de Allah, ki ka retire l [oswa fè konnen lè l].",
+      "notes": "«Kachifa» = ki ka retire l/anpeche l (Saheeh: «remover»), oswa ki ka devwale lè l (Hamidullah: «dévoiler») — Ibn Kathir site toude; [ ] kenbe toude.",
+      "confidence": 0.84,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 59,
+      "creole": "Èske se pawòl sa a (Kor'an an) k'ap fè nou sezi?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 60,
+      "creole": "E n'ap ri, e nou pa kriye,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 61,
+      "creole": "pandan nou distrè nan ògèy [ak divètisman]?",
+      "notes": "«Samidoun» = distrè, neglijan, ògeye (Moujahid); Ibn Abbas: y'ap chante (nan dyalèk Yemen) — Ibn Kathir. Hamidullah: «absorbés par votre distraction».",
+      "confidence": 0.84,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 62,
+      "creole": "Konsa, pwostène devan Allah, e adore [Li].",
+      "notes": "FIQH — VÈSÈ PWOSTÈNASYON (sajda tilawa) — trèzyèm sajda nan Kor'an an (7:206, 13:15, 16:50, 17:109, 19:58, 22:18, 22:77, 25:60, 27:25/26, 32:15, 38:24, 41:38, 53:62). Ibn Abbas: Pwofèt la te pwostène nan an-Najm, e Mizilman yo ak asosyatè yo te pwostène avè l (Boukhari). Zayd ibn Thabit te resite l devan Pwofèt la san l pa pwostène (Boukhari) — majorite: sajda tilawa sounna, pa obligatwa (Hanafi: wajib). Malik (opinyon ki pi koni): pa gen sajda nan sourat kout yo (moufassal). Mak la dwe parèt nan mizanpaj final la. «Pwostène devan Allah» = 41:37 (bouyon anvan).",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    }
+  ]
+}
