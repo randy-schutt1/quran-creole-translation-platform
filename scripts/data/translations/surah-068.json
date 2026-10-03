@@ -1,0 +1,322 @@
+{
+  "surah_number": 68,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Noun. Mwen sèmante sou plim nan ak sou sa [zanj yo] ekri a!",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Gras a favè Senyè ou, ou (Mouhammad) pa yon moun fou.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "E anverite, gen pou ou yon rekonpans ki p ap janm fini.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "E anverite, ou gen yon moralite ki gran anpil.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Konsa, ou pral wè, e yo menm tou pral wè,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "kiyès pami nou [de bò yo] ki se moun ki fou a.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Anverite, Senyè ou konnen pi byen kiyès ki egare de chemen Li a, e se Li ki konnen pi byen moun ki gide yo.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Konsa, pa obeyi moun ki demanti yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Yo ta renmen pou ou fè konsesyon [avè yo], pou yo menm tou yo fè konsesyon [avè ou].",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "E pa obeyi okenn moun ki fè sèman san rete, [moun] ki meprizab,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "ki toujou ap denigre moun, k'ap mache fè tripotay toupatou,",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "ki anpeche byen, ki depase limit, ki chaje peche,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "ki brital, e anplis de sa, ki pa gen orijin legitim (zanim),",
+      "notes": "Zanim: Saheeh 'illegitimate pretender', Hamidullah 'bâtard'; lòt mofasir (Ibn Abbas) eksplike l kòm moun ki koni pou mechanste l, tankou yon bèt ki gen yon mak. Sheikh chwazi fòm ki pi bon an.",
+      "confidence": 0.78,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 14,
+      "creole": "paske li gen richès ak pitit gason,",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "lè yo resite vèsè Nou yo ba li, li di: «[Sa se] lejand ansyen yo».",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "N'ap make l sou mizo li.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Anverite, Nou te teste yo [moun Lamèk yo], menm jan Nou te teste pwopriyetè jaden an, lè yo te sèmante pou yo rekòlte fwi li byen bonè nan maten,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "san yo pa fè okenn eksepsyon [pou yo di: «Si Allah vle»].",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Konsa, yon malè ki soti nan Senyè ou te pase sou li (jaden an) pandan yo t'ap dòmi.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Epi li te vin tankou [yon jaden] yo fin rekòlte nèt.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Epi, nan maten, yo te rele youn lòt:",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "[Yo t'ap di:] «Ale bonè nan plantasyon nou, si nou vle rekòlte [fwi yo]».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Konsa, yo pati, pandan y'ap pale tou ba youn ak lòt:",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "[Yo t'ap di youn lòt:] «Fòk okenn pòv pa antre ladan l jodi a pou vin jwenn nou».",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "creole": "E yo te pati bonè, byen detèmine [pou yo anpeche pòv yo jwenn anyen], [konvenki] yo te gen pouvwa [fè sa].",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Men lè yo te wè l (jaden an), yo di: «Anverite, nou pèdi chemen nou!",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Non, okontrè, nou se moun ki prive [de tout bagay]!»",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "creole": "Sa ki te pi jis (pi rezonab) pami yo a di: «Èske mwen pa t di nou: ‹Poukisa nou pa glorifye [Allah]?›»",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Yo [tout] di: «Glwa a Senyè nou! Anverite, nou te moun k'ap fè enjistis».",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "creole": "Epi yo vire youn sou lòt, ap repwoche youn lòt.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Yo di: «Malè pou nou! Anverite, nou te moun ki depase limit.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "creole": "Petèt Senyè nou va ba nou yon [jaden] ki pi bon pase li an ranplasman. Anverite, se vè Senyè nou dezi nou ye».",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "creole": "Se konsa chatiman an ye [nan lavi sa a]. E chatiman lavi aprè a pi gran, si sèlman yo te konnen!",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 34,
+      "creole": "Anverite, moun ki gen lakrentif pou Allah yo ap jwenn, bò kote Senyè yo, Jaden Plezi yo (Paradi).",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "creole": "Alò, èske Nou (Allah) ta trete moun ki soumèt yo (Mizilman yo) tankou kriminèl yo?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "creole": "Kisa nou genyen? Kijan n'ap jije konsa?",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "creole": "Oswa èske nou gen yon liv kote n'ap etidye",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 38,
+      "creole": "ke anverite, nou va jwenn ladan l tout sa nou chwazi?",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "creole": "Oswa èske nou menm gen sèman Nou (Allah) te fè ba nou, ki valab jiska Jou Rezirèksyon an, [ki garanti] ke nou va jwenn tout sa nou deside?",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 40,
+      "creole": "[O Mouhammad], mande yo: kiyès pami yo ki garan pou sa?",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 41,
+      "creole": "Oswa èske yo gen asosye? Ebyen, se pou yo pote asosye yo, si yo se moun ki di verite.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 42,
+      "creole": "Jou kote janm nan (saq) ap vin dekouvri, e kote y'ap rele [moun ki pa kwè yo] pou yo pwostène, men yo p ap kapab,",
+      "notes": "Atribi diven: kenbe 'janm nan (saq)' literal, san ta'wil. Hadith Abou Sa'id al-Khoudri (Boukhari, tafsir sourat al-Qalam; Mouslim): Senyè nou an ap dekouvri janm Li, chak kwayan ak kwayant ap pwostène devan Li, men moun ki te konn pwostène pou moun wè yo p ap kapab, do yo ap rete rèd tankou yon sèl plak. Ahl as-Sunna afime l san konparezon (tashbih) e san di kijan (takyif). Ibn Abbas eksplike l tou kòm 'gravite jou sa a' (Hamidullah: les horreurs). Konfime fòm nan.",
+      "confidence": 0.75,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 43,
+      "creole": "Je yo ap bese, e imilyasyon ap kouvri yo. E [nan lavi sa a], yo te konn resevwa apèl pou yo pwostène, pandan yo te an bòn sante.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 44,
+      "creole": "Konsa, [O Mouhammad], kite Mwen [regle zafè] moun ki demanti pawòl sa a (Kor'an an). N'ap mennen yo tikras pa tikras vè pèdisyon yo, pa chemen yo pa konnen.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "creole": "E M'ap ba yo yon delè. Anverite, plan Mwen an solid.",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 46,
+      "creole": "Oswa èske ou (Mouhammad) ap mande yo yon peman, kifè yo anba chay yon dèt ki lou?",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 47,
+      "creole": "Oswa èske se yo ki gen [konesans] envizib la, kifè y'ap ekri l?",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 48,
+      "creole": "Konsa, pran pasyans pou desizyon Senyè ou a, e pa fè tankou moun pwason an (Jonas), lè li te rele [Senyè li] pandan li te toufe anba chagren.",
+      "notes": "Jonas (= 4:163, 6:86, 10:98, apwouve). Ismat pwofèt yo: 'pa fè tankou' vize enpasyans li lè l te kite pèp li anvan pèmisyon Allah (21:87, 37:140); tradiksyon an pa dwe sanble l'ap meprize pwofèt la. 'Rele' = dou'a li nan vant pwason an (21:87).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 49,
+      "creole": "Si se pa t paske yon favè ki soti nan Senyè li te vin jwenn li, li t'ap vin jete sou yon tè vid, pandan li t'ap merite repwòch.",
+      "notes": "37:145 di li te jete sou tè vid la; tafsir (Ibn Kathir): san favè a, li t'ap jete la pandan li merite repwòch; ak favè a, li te jete la men san repwòch. Tradiksyon an kenbe 'pandan li t'ap merite repwòch' kòm kondisyon an.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 50,
+      "creole": "Men Senyè li te chwazi l, e Li te mete l pami moun ki dwat yo.",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 51,
+      "creole": "E anverite, moun ki pa kwè yo prèske fè ou glise tonbe ak je yo lè yo tande Rapèl la (Kor'an an), e yo di: «Anverite, li fou!»",
+      "notes": "Lekti move je: Ibn Kathir ak lòt mofasir di vèsè sa a montre move je (al-'ayn) se yon reyalite, ak pèmisyon Allah (hadith: Move je se verite, Boukhari ak Mouslim); lòt yo li l kòm gade plen rayisman. 'Ak je yo' rete literal pou de lekti yo rete louvri.",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 52,
+      "creole": "Men li (Kor'an an) se sèlman yon rapèl pou lemonn yo.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    }
+  ]
+}

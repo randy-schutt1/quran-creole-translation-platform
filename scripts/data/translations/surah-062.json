@@ -1,0 +1,78 @@
+{
+  "surah_number": 62,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Tout sa ki nan syèl yo ak tout sa ki sou tè a ap glorifye Allah, Wa a (al-Malik), Sila ki Sen an (al-Quddus), Pwisan an, Saj la.",
+      "notes": "Non yo = fòm 59:23 (bouyon). Tan prezan «ap glorifye» pou *yusabbihu* (diferan de 61:1 *sabbaha*).",
+      "confidence": 0.92,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Se Li ki voye nan mitan moun ki pa konn li ni ekri yo (al-oummiyyin, Arab yo) yon Mesaje ki soti nan mitan yo menm, k'ap resite vèsè (siy) Li yo ba yo, k'ap pirifye yo, e k'ap anseye yo Liv la ak sajès, malgre anvan yo te nan yon egareman total (klè).",
+      "notes": "Al-oummiyyin: «moun ki pa konn li ni ekri» = fòm 7:157 (apwouve, al-oummi); Hamidullah ak 3:75 (apwouve) bay «moun ki pa gen Liv» (Arab yo). Rès vèsè a = 3:164 (apwouve).",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "creole": "E [Li voye l tou bay] lòt moun pami yo ki poko vin jwenn yo (jenerasyon ki gen pou vini aprè yo). E se Li ki Pwisan, ki Saj.",
+      "notes": "Glòs la swiv tafsir (Ibn Kathir, Tabari): tout moun ki gen pou antre nan Islam aprè yo, Arab kou pa Arab (adis Salman al-Farisi nan Bukhari).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Sa se favè Allah; Li bay li a nenpòt moun Li vle. E Allah se Mèt gran favè a.",
+      "confidence": 0.94,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Egzanp moun yo te konfye Tora a pou yo pote l, epi ki pa t pote l [ann aplikasyon], se tankou egzanp yon bourik k'ap pote gwo liv sou do l. Ala move egzanp pèp ki demanti vèsè (siy) Allah yo! E Allah pa gide pèp k'ap fè enjistis la.",
+      "notes": "Konparezon an rete literal (bourik ki pote liv san li pa konprann sa ki ladan yo); li kritike moun ki pa aplike Tora a, se pa Tora a menm. Mo «pote» repete pou kenbe jwèt mo arab la (hummilu / lam yahmiluha / yahmilu).",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Di: «O nou menm ki Jwif! Si nou pretann se nou ki alye Allah yo (awliya), apa de tout lòt moun, ebyen swete lanmò, si nou se moun ki di laverite».",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Men yo p ap janm swete l, akoz sa men yo te fè anvan. E Allah konnen moun k'ap fè enjistis yo.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Di: «Anverite, lanmò n'ap kouri pou li a, li gen pou l rankontre nou. Apre sa, y'ap fè nou retounen vè Sila ki Konnen sa ki envizib ak sa ki vizib la, e L'ap enfòme nou sou sa nou te konn fè».",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "O nou menm ki kwè! Lè yo fè apèl (adhan) pou priyè (As-Salat) nan jou Jumu'a (Vandredi) a, ale [san reta] pou sonje Allah, e kite komès. Sa pi bon pou nou, si sèlman nou te konnen.",
+      "notes": "Fiqh: «fas'aw» = ale ak serye, san pèdi tan, pa kouri (adis: mache ak kalm pou ale nan priyè); «sonje Allah» = khutba a ak priyè Jumu'a a; «kite komès» = vann ak achte entèdi depi apèl la. Jumu'a glose (Vandredi) premye fwa. | Entèdiksyon komès la: depi apèl ki fèt lè imam nan chita sou minbar la, epi pou moun ki oblije asiste Jumu'a sèlman (opinyon fouqaha yo).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Epi lè priyè a fini, gaye sou tè a, e chèche nan favè Allah; e sonje Allah anpil, pou nou ka reyisi.",
+      "notes": "Fiqh: lòd «gaye» ak «chèche» isit la se yon pèmisyon (ibaha) aprè entèdiksyon an, se pa yon obligasyon. Fen vèsè a = 8:45 (apwouve).",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 11,
+      "creole": "E [yon fwa], lè yo te wè yon komès oswa yon amizman, yo te kouri al jwenn li, e yo kite ou (Mouhammad) kanpe (pandan ou t'ap fè khutba a). Di: «Sa ki bò kote Allah pi bon pase amizman ak komès. E Allah se pi bon nan bay pwovizyon».",
+      "notes": "Kontèks (Bukhari, Muslim): yon karavàn machandiz te rive pandan khutba Jumu'a a, e pifò moun te soti; glòs «(pandan ou t'ap fè khutba a)» se tafsir. «Pi bon nan bay pwovizyon» = 5:114 (apwouve).",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    }
+  ]
+}

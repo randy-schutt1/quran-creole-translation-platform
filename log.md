@@ -1289,3 +1289,32 @@ Audit `--status any` 52–59: structural/mechanical/terminology 0; Layer D 25 (l
 terse Arabic or sentences running across verses; 52:15/57:21/58:21 keyword hits, no doctrine at stake).
 Files == DB for all 415; all `ai_drafted`, none current.
 Next to draft: Surah 60 (al-Mumtaḥana, 13 ayat).
+
+## 2026-10-03 — Surahs 60–69 drafted (al-Mumtaḥana → al-Ḥāqqa) + pre-reviewed
+
+Export refreshed (still 1,750 approved; 1–13). 225 new ayat, same recipe; packs had a parallel for 108. Seven
+drafting agents (60 · 61–62 · 63–64 · 65–66 · 67 · 68 · 69); the brief carried this morning's lessons (jinn, Noe,
+`Ebyen wi!`, `Nou (Allah)` wherever divine "We" meets "you", named speakers) and fixed forms: 61:1 = 59:1, 62:1/64:1
+`… ap glorifye Allah`, 62:1 Names = the 59:23 draft forms, **66:9 = approved 9:73** (both verified by script), 68:1
+oath, 69:3 = the Juz Amma *wa mā adrāka* pattern. Pre-lint: 67:7 `l ap` → `l'ap`; 66:12 gloss `(Jibril)` →
+`(Gabriel)` (approved 2:97–98, and 66:4 in the same surah). v1 loaded; three reviewers: 60–64 → 3, 65–67 → 5,
+68–69 → 2, plus 53:53 (`Lot` → `Lout`, the same slip as 69:9 — the 52–59 review missed it). The high one: **60:4**
+— in Abraham's speech "we" and "you" were both a bare `nou` («sa n'ap adore apa de Allah» heard as "what *we*
+worship"); the idolaters are now `nou [pèp nou an]`. Medium: 64:7 passive `y'ap resisite nou`; 66:6 `zanj ki rèd`
+(`ki di` = "who say"); 66:10 `trayi [mari] yo`; 67:16–17 `an sekirite ke … p ap` (= 7:97–98); 68:32 = 9:59 `dezi nou
+ye`. Notes fixed by hand: 66:1 source (honey story Bukhari/Muslim; Māriya report an-Nasāʾī, al-Ḥākim), 62:9 (trade
+banned from the call made when the imam sits on the minbar, for those obliged), 61:5 typo.
+Batch `2026-10-03-drafts-60-69-review.json` (11 verses incl. 53:53, v2). TEMPLATE §2 gains a fifth refrains row.
+
+Flagged for the sheikh (66, Creole notes): 60:1, 4, 7–13 · 61:5, 6 (Ahmad), 14 · 62:1–3, 5, 9–11 (Jumu'a) · 63:1, 7, 8
+· 64:9, 14–16 · 65:1, 2, 4, 6, 7, 11, 12 (divorce rulings) · 66:1–6, 8–12 · 67:1, 5, 9, 14, 16–17 (*man fī s-samāʾ*,
+literal), 19, 30 · 68:13, 42 (*sāq*, literal + hadith), 48–49, 51 · 69:1, 5, 13, 17 (the Throne carried by eight),
+38, 40, 44–46. Open for him: 69:1 name of the Day (`Reyalite Inevitab la` / `Sa ki Dwe Rive a`), 69:45 *bil-yamīn*,
+69:40 the noble messenger = Mouhammad here (Jibril at 81:19), 64:14 `konjwen` vs `madanm`, 65:1 gloss of *fāḥisha
+mubayyina* (his 4:19 `(adiltè)` left out to keep both readings), 65:11 subject of *li-yukhrija*, 68:1 gloss `[zanj
+yo]`, 62:2 *al-ummiyyīn*. **On approved text, for him to rule on (not touched):** 3:52 `koz` (= `kòz`?) and its
+"we support *you*" vs the Arabic "Allah's supporters"; 5:92 / 64:12 `Mesaje Nou an` beside a `nou` = you; 9:9
+«Sa y'ap fè ya pa bon menm!» (58:15 drafted differently); Jibril vs Gabriel in drafts 19:17 / 21:91.
+Audit `--status any` 60–69: structural/mechanical/terminology 0; Layer D 9 (all checked complete).
+Files == DB for all 640 verses on the branch (52–69); all `ai_drafted`, none current.
+Next to draft: Surah 70 (al-Maʿārij, 44 ayat).

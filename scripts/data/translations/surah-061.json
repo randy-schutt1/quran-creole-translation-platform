@@ -1,0 +1,92 @@
+{
+  "surah_number": 61,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Tout sa ki nan syèl yo ak tout sa ki sou tè a glorifye Allah. E se Li ki Pwisan, ki Saj.",
+      "confidence": 0.95,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "creole": "O nou menm ki kwè! Poukisa n'ap di sa nou pa fè?",
+      "confidence": 0.93,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 3,
+      "creole": "Se yon bagay Allah rayi anpil, lè nou di sa nou pa fè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "Anverite, Allah renmen moun ki konbat nan chemen Li an ranje sere, kòmsi yo te yon bilding ki byen soude.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "E [sonje] lè Moyiz te di pèp li a: «O pèp mwen! Poukisa n'ap fè m mal, alòske nou konnen byen ke mwen se Mesaje Allah pou nou?» Konsa, lè yo devye, Allah fè kè yo devye. E Allah pa gide pèp dezobeyisan an.",
+      "notes": "Lòd la dwe rete: se yo ki devye anvan, epi Allah fè kè yo devye kòm konsekans (pa gen ta'wil). Fen vèsè a = 9:24 (apwouve).",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 6,
+      "creole": "E [sonje] lè Jezi, pitit Mari a, te di: «O pitit Izrayèl! Anverite, mwen se Mesaje Allah pou nou, pou konfime sa ki te vin anvan m nan Tora a, e pou anonse bòn nouvèl yon Mesaje k'ap vini aprè mwen, ki rele Ahmad». Men lè [Mesaje sa a] te vin jwenn yo ak prèv klè yo, yo di: «Sa se klèman maji».",
+      "notes": "Non «Ahmad» kenbe jan li ye (se youn nan non Pwofèt Mouhammad); pa ranplase l ak Mouhammad. «Lè [Mesaje sa a] te vin jwenn yo»: dapre Ibn Kathir ak Hamidullah se Ahmad; kèk mufassir di se Jezi. «Sa se klèman maji» = 10:76 (apwouve).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 7,
+      "creole": "E kiyès ki pi enjis pase moun ki envante manti sou Allah, pandan y'ap envite l nan Islam (soumisyon nèt a Allah)? E Allah pa gide pèp k'ap fè enjistis la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Yo vle etenn limyè Allah la ak bouch yo; men Allah ap konplete limyè Li a, menm si moun ki pa kwè yo pa vle sa.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Se Li ki voye Mesaje Li a ak gidans ak relijyon verite a, pou L fè li triyonfe sou tout lòt relijyon, menm si mouchrikin yo pa vle sa.",
+      "confidence": 0.96,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "O nou menm ki kwè! Èske Mwen ta montre nou yon komès ki ka sove nou anba yon chatiman douloure?",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Se pou nou kwè nan Allah ak nan Mesaje Li a, e pou nou lite ak byen nou ak lavi nou nan chemen Allah. Sa pi bon pou nou, si sèlman nou te konnen.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "[Si nou fè sa], L'ap padonnen peche nou yo, e L'ap fè nou antre nan Jaden kote rivyè ap koule anba yo, ak nan bèl kay nan Jaden Eden yo (jaden ki p ap janm fini). Sa se gwo reyisit la.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "E [L'ap ba nou] yon lòt [favè] nou renmen: yon sekou ki soti nan Allah ak yon viktwa ki pwòch. E bay kwayan yo bòn nouvèl.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "O nou menm ki kwè! Se pou nou vin sipòtè Allah, menm jan Jezi, pitit Mari a, te di disip yo (hawariyyun): «Kiyès ki sipòtè mwen pou kòz Allah?» Disip yo di: «Se nou k'ap sipòtè ou nan kòz Allah». Konsa, yon gwoup nan pitit Izrayèl yo te kwè, e yon [lòt] gwoup pa t kwè. Epi Nou (Allah) te ranfòse moun ki te kwè yo kont ènmi yo, e yo vin triyonfe.",
+      "notes": "Dyalòg la = 3:52 (apwouve), mo pou mo, eksepte «koz» → «kòz» (òtograf). Rès vèsè a gen «nahnu ansaru Allah» = «nou se sipòtè Allah»; nou kenbe fòm 3:52 la. «Disip yo (hawariyyun)» = 3:52, 5:111 (apwouve).",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    }
+  ]
+}
