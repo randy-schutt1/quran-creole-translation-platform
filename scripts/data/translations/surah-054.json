@@ -1,0 +1,343 @@
+{
+  "surah_number": 54,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Lè a vin pwoche, e lalin nan fann [an de].",
+      "notes": "Fann lalin nan: majorite eksegèt yo (Ibn Kathir, Tabari) ak hadith otantik (Bukhari, Mouslim) di se yon mirak ki te deja rive nan tan Pwofèt la (Mouhammad) nan Lamèk; se poutèt sa vèb la nan pase («fann»). Opinyon minorite: sa ap rive lè Lè a rive. «[an de]» swiv Saheeh.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 2,
+      "creole": "E si yo wè yon siy (mirak), yo vire do, e yo di: «[Sa se] yon maji ki p ap dire».",
+      "notes": "mustamirr gen de sans opoze nan tafsir: «k'ap pase / ki p ap dire» (Saheeh, Hamidullah) oswa «ki kontinye / ki fò». Nou swiv «k'ap pase»; imam la konfime. Revizyon: «k'ap pase» ranplase pa «ki p ap dire», paske lektè a ta ka konprann «k'ap pase» kòm «k'ap fèt kounye a».",
+      "confidence": 0.82,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "creole": "E yo te demanti, e yo te swiv dezi yo. Men chak zafè gen moman pou l rive e kote pou l rete.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 4,
+      "creole": "E anverite, kèk nouvèl te deja vin jwenn yo, ki gen ladan yo sa ki ta dwe anpeche yo [fè mal].",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 5,
+      "creole": "[Se] yon sajès ki rive nan pèfeksyon; men avètisman yo pa sèvi yo anyen.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Konsa, [O Mouhammad], vire do ba yo. Jou Sila k'ap rele a ap rele [moun] vè yon bagay terib,",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "je yo bese [nan imilyasyon], y'ap soti nan tonm yo kòmsi yo te krikèt ki gaye [toupatou],",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 8,
+      "creole": "y'ap kouri prese, kou yo lonje, vè Sila k'ap rele a. Moun ki pa kwè yo ap di: «Sa a se yon Jou difisil».",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 9,
+      "creole": "Anvan yo, pèp Noe te demanti [mesaje yo]. Konsa, yo te demanti sèvitè Nou an, e yo te di: «[Se] yon moun fou», e yo te repouse l ak menas.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Konsa, li te rele Senyè li: «Anverite, yo pi fò pase m; konsa, ban m sekou!»",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 11,
+      "creole": "Konsa, Nou te louvri pòt syèl la ak yon dlo ki t'ap vide [san rete],",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 12,
+      "creole": "e Nou te fè sous dlo pete toupatou nan tè a; epi dlo yo te rankontre dapre yon zafè ki te deja dekrete.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 13,
+      "creole": "E Nou te pote l sou yon [bato] ki fèt ak planch ak klou,",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 14,
+      "creole": "k'ap navige anba je Nou, kòm yon rekonpans pou sila yo te rejte a (Noe).",
+      "notes": "bi-a'yunina = «anba je Nou»: kenbe literal, san ta'wil (= 11:37, apwouve). «sila yo te rejte a» = Noe (li-man kana kufira).",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 15,
+      "creole": "E anverite, Nou te kite l (bato a) kòm yon siy. Alò, èske gen okenn moun ki pou pran rapèl?",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "E ala terib chatiman Mwen an ak avètisman Mwen yo te ye!",
+      "notes": "Refren 54:16/18/21/30, kopye mo pou mo; modèl «E ala terib chatiman Mwen an te ye!» (= 13:32, apwouve). Si imam la chanje l, chanje tout kat yo.",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 17,
+      "creole": "E anverite, Nou rann Kor'an an fasil pou [moun] sonje l e medite l. Alò, èske gen okenn moun ki pou pran rapèl?",
+      "notes": "Refren 54:17/22/32/40, kopye mo pou mo. li-dh-dhikr = pou moun sonje l (memorize, resite) e pran leson ladan l; muddakir = moun ki pran rapèl. Menm fen an nan 54:15 ak 54:51.",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Aad te demanti [mesaje yo a]. E ala terib chatiman Mwen an ak avètisman Mwen yo te ye!",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Anverite, Nou te voye sou yo yon van vyolan e glasyal, nan yon jou malè ki pa t sispann,",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "ki t'ap rache moun yo [atè], kòmsi yo te tij pye palmis rache ak rasin yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "creole": "E ala terib chatiman Mwen an ak avètisman Mwen yo te ye!",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "E anverite, Nou rann Kor'an an fasil pou [moun] sonje l e medite l. Alò, èske gen okenn moun ki pou pran rapèl?",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 23,
+      "creole": "Tamoud te demanti avètisman yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 24,
+      "creole": "Konsa, yo di: «Èske se yon sèl moun ki soti pami nou n'ap swiv? Anverite, si se konsa, nou ta nan egareman ak foli.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 25,
+      "creole": "Èske se sou li yo ta fè rapèl la (revelasyon an) desann, pami nou tout? Okontrè, li se yon gwo mantè ensolan».",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 26,
+      "creole": "Demen, y'ap konnen kiyès ki gwo mantè ensolan an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 27,
+      "creole": "Anverite, N'ap voye chamèl la kòm yon eprèv pou yo. Konsa, [O Salih], veye yo, e pran pasyans.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 28,
+      "creole": "E fè yo konnen ke dlo a separe ant yo [ak chamèl la]: chak [jou pou] bwè, se moun ki gen tou pa l la ki pou vini.",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 29,
+      "creole": "Men yo te rele konpayon yo a; li te oze [pran zam], e li te koupe jarèt [chamèl la].",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 30,
+      "creole": "E ala terib chatiman Mwen an ak avètisman Mwen yo te ye!",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 31,
+      "creole": "Anverite, Nou te voye sou yo yon sèl Kri, e yo te vin tankou zèb sèk kraze nan yon pak bèt.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 32,
+      "creole": "E anverite, Nou rann Kor'an an fasil pou [moun] sonje l e medite l. Alò, èske gen okenn moun ki pou pran rapèl?",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 33,
+      "creole": "Pèp Lout te demanti avètisman yo.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 34,
+      "creole": "Anverite, Nou te voye sou yo yon tanpèt wòch, sof fanmi Lout: Nou te sove yo nan dènye pati lannwit lan,",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 35,
+      "creole": "kòm yon byenfè ki soti bò kote Nou. Se konsa Nou rekonpanse moun ki rekonesan.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 36,
+      "creole": "E anverite, li (Lout) te avèti yo kont kout frap Nou, men yo te mete avètisman yo an dout [e yo te diskite sou yo].",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 37,
+      "creole": "E anverite, yo te mande l [lage] envite l yo [ba yo pou fè imoralite], epi Nou te efase je yo, [e Nou di]: «Konsa, goute chatiman Mwen an ak avètisman Mwen yo!»",
+      "notes": "Refren 54:37/39 kopye mo pou mo. rawaduhu 'an dayfihi = yo te vle l lage envite l yo ba yo (zanj yo nan fòm moun); «Nou te efase je yo» = yo te vin avèg nèt.",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 38,
+      "creole": "E anverite, granmaten, yon chatiman san rete te frape yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 39,
+      "creole": "«Konsa, goute chatiman Mwen an ak avètisman Mwen yo!»",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 40,
+      "creole": "E anverite, Nou rann Kor'an an fasil pou [moun] sonje l e medite l. Alò, èske gen okenn moun ki pou pran rapèl?",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 41,
+      "creole": "E anverite, avètisman yo te vin jwenn pèp Farawon an.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 42,
+      "creole": "Yo te demanti tout siy Nou yo; konsa, Nou te sezi yo jan yon [Senyè] Pwisan, ki gen tout pouvwa, sezi [moun].",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 43,
+      "creole": "Èske moun ki pa kwè pami nou yo (moun Lamèk yo) pi bon pase moun sa yo [ki te detwi]? Oswa èske nou gen yon iminite ki ekri nan Liv [revele] yo (az-Zubur)?",
+      "notes": "az-Zubur isit la = Liv ki te revele anvan yo (iminite ekri nan yo), pa sèlman Sòm yo; se poutèt sa nou pa itilize «Sòm yo (Zabur)» (3:184). Nan 54:52 menm mo a = rejis zèv yo. «nou» = moun Lamèk yo, pa Allah.",
+      "confidence": 0.83,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 44,
+      "creole": "Oswa èske y'ap di: «Nou se yon gwoup ini ki pral triyonfe»?",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 45,
+      "creole": "Byento, gwoup sa a pral kraze, e y'ap vire do [pou kouri].",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 46,
+      "creole": "Okontrè, se Lè a ki randevou yo; e Lè a pi terib e pi anmè.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 47,
+      "creole": "Anverite, kriminèl yo nan egareman ak foli.",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 48,
+      "creole": "Jou y'ap trennen yo sou figi yo nan Dife a, [y'ap di yo]: «Goute kontak Saqar (Lanfè)!»",
+      "confidence": 0.87,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 49,
+      "creole": "Anverite, Nou kreye tout bagay dapre yon desten ki byen mezire (qadar).",
+      "notes": "bi-qadar = dapre desten ak mezi Allah dekrete; vèsè sa a se youn nan prèv kwayans nan desten (al-qadar) (hadith Mouslim). Imam la konfime mo «desten».",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 50,
+      "creole": "E lòd Nou se yon sèl [pawòl], tankou yon bat je.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 51,
+      "creole": "E anverite, Nou te deja detwi pèp ki te menm jan ak nou menm (moun Lamèk yo). Alò, èske gen okenn moun ki pou pran rapèl?",
+      "confidence": 0.85,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 52,
+      "creole": "E tout sa yo te fè, li [ekri] nan rejis yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 53,
+      "creole": "E tout bagay, piti kou gwo, ekri [nan rejis la].",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 54,
+      "creole": "Anverite, moun ki gen lakrentif pou Allah yo ap nan Jaden (Paradi) ak rivyè,",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 55,
+      "creole": "nan yon plas onorab, bò kote yon Wa ki gen tout pouvwa.",
+      "confidence": 0.86,
+      "flag_for_imam": false
+    }
+  ]
+}

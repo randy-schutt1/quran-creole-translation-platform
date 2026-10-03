@@ -1,0 +1,148 @@
+{
+  "surah_number": 58,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "creole": "Anverite, Allah te tande pawòl fanm ki t'ap diskite avè ou (Mouhammad) konsènan mari li, e ki t'ap plenyen bay Allah. E Allah t'ap tande konvèsasyon nou toulède. Anverite, Allah Tande, Wè tout bagay.",
+      "confidence": 0.9,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 2,
+      "creole": "Moun pami nou ki deklare madanm yo entèdi pou yo tankou do manman yo (zihar) — fanm sa yo pa manman yo. Manman yo se sèlman fanm ki te fè yo. E anverite, y'ap di yon pawòl ki rayisab ak yon manti. E anverite, Allah Endiljan, Padonè.",
+      "notes": "Fiqh — zihar: lè yon mari di madanm li «Ou tankou do manman m pou mwen» pou l entèdi l pou tèt li (koutim epòk Jahiliya). Kor'an an di se yon pawòl ki rayisab ak yon manti; li pa yon divòs, men li mande yon ekspyasyon (58:3–4). Glòs zihar = bouyon 33:4. Kontèks (58:1): Khawla bint Tha'laba ak mari l Aws ibn as-Samit. «Endiljan, Padonè» = 4:43 (apwouve).",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 3,
+      "creole": "E moun ki fè zihar ak madanm yo, epi ki vle retounen sou sa yo te di a (pou yo reprann lavi konjigal) — alò [yo dwe] libere yon esklav anvan mari ak madanm nan touche youn lòt (relasyon konjigal). Se konsèy sa a yo ba nou. E Allah byen Enfòme sou sa n'ap fè.",
+      "notes": "Fiqh — ekspyasyon zihar, etap 1: libere yon esklav, anvan okenn kontak (= «libere yon esklav» 4:92, 5:89 apwouve). Sans «retounen sou sa yo te di a» diskite: vle reprann relasyon konjigal (Malik, Ahmad, Abu Hanifa), oswa kenbe l kòm madanm san divòse l touswit (Shafi'i). Fen vèsè a = 2:234 (apwouve).",
+      "confidence": 0.84,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 4,
+      "creole": "E nenpòt moun ki pa jwenn [mwayen pou sa] — alò [li dwe] fè jèn de mwa youn dèyè lòt, anvan mari ak madanm nan touche youn lòt. E nenpòt moun ki pa kapab [fè sa] — alò [li dwe] bay swasant moun nan bezwen manje. Sa se pou nou ka kwè nan Allah ak nan Mesaje Li a. E sa yo se limit Allah yo. E pou moun ki pa kwè yo, gen yon chatiman douloure.",
+      "notes": "Fiqh — lòd ekspyasyon an (kaffara) fikse, youn apre lòt: 1) libere yon esklav; 2) si li pa jwenn, jèn de mwa youn dèyè lòt san koupe (= 4:92 apwouve); 3) si li pa kapab, bay swasant moun nan bezwen manje (fòm 5:89 apwouve). Arab la mete «anvan yo touche youn lòt» pou etap 1 ak 2; pou etap 3 majorite ulama yo mande l anvan tou. «Sa yo se limit Allah yo» = 4:13 (apwouve).",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 5,
+      "creole": "Anverite, moun k'ap opoze Allah ak Mesaje Li a, yo pral vin imilye (kraze), menm jan moun ki te anvan yo te vin imilye. E Nou te deja fè desann vèsè (prèv) ki klè. E pou moun ki pa kwè yo, gen yon chatiman imilyan.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 6,
+      "creole": "Jou Allah ap resisite yo tout ansanm, epi L'ap enfòme yo de sa yo te fè. Allah te kenbe kont li (anrejistre l), pandan yo menm yo te bliye l. E Allah Temwen sou tout bagay.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 7,
+      "creole": "Èske ou pa wè ke Allah konnen sa ki nan syèl yo ak sa ki sou tè a? Pa gen konvèsasyon sekrè (najwa) ant twa moun san Li pa katriyèm yo, ni ant senk san Li pa sizyèm yo, ni mwens pase sa ni plis, san Li pa avèk yo, kèlkeswa kote yo ye. Apre sa, L'ap enfòme yo de sa yo te fè, nan Jou Rezirèksyon an. Anverite, Allah Konnen tout bagay.",
+      "notes": "ʿAqida — «Li avèk yo» (maʿiyya): kenbe literal, san ta'wil. Ibn Kathir ak Tabari (rapò Ibn Abbas, ad-Dahhak) esplike se ak konesans Li — Li tande yo e Li wè yo — pandan Li anwo kreyasyon Li; Saheeh ajoute «[in knowledge]». Mwen pa mete «[ak konesans Li]» nan tèks la; desizyon pou sheikh la. «Konvèsasyon sekrè» = 4:114 (apwouve). «Allah Konnen tout bagay» = 5:97 (apwouve).",
+      "confidence": 0.85,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 8,
+      "creole": "Èske ou pa wè moun ki te resevwa entèdiksyon pou konvèsasyon sekrè yo, epi apre sa yo retounen nan sa yo te entèdi yo a, e y'ap fè konvèsasyon sekrè nan peche, nan agresyon, ak nan dezobeyisans anvè Mesaje a? E lè yo vin jwenn ou, yo salye ou ak yon salitasyon Allah pa t salye ou ak li. E yo di nan tèt yo: «Poukisa Allah pa pini nou pou sa n'ap di a?» Lanfè (Jahannam) ase pou yo; y'ap boule ladan l. E ala move destinasyon!",
+      "notes": "Tafsir — se ipokrit yo ak kèk Jwif Medin ki t'ap pale an sekrè pou fè kwayan yo enkyete; yo te salye Pwofèt la ak «as-samu 'alayk» (lanmò sou ou) olye «as-salamu 'alayk» (Bukhari, Muslim — rapò Aisha). «Ala move destinasyon!» = 4:115, 8:16 (apwouve); «nan peche ak nan agresyon» = 5:2 (apwouve).",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 9,
+      "creole": "O nou menm ki kwè! Lè n'ap pale an sekrè ant nou, pa fè konvèsasyon sekrè nan peche, nan agresyon, ak nan dezobeyisans anvè Mesaje a; men fè konvèsasyon sekrè nan byen ak nan pyete. E gen lakrentif pou Allah, Sila a n'ap rasanble devan Li a.",
+      "notes": "Adab — konvèsasyon sekrè pa entèdi an jeneral: sa ki entèdi se sa ki nan peche, agresyon, ak dezobeyisans; sa ki nan byen ak pyete pèmèt (konp. 4:114). «Nan byen ak nan pyete» = 5:2; fen vèsè a = 5:96 mo pou mo (apwouve).",
+      "confidence": 0.9,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 10,
+      "creole": "Konvèsasyon sekrè a soti sèlman nan dyab la (shaytan), pou l ka fè moun ki kwè yo lapenn; men li p ap ka fè yo okenn mal, sof ak pèmisyon Allah. E se nan Allah pou kwayan yo mete konfyans yo.",
+      "notes": "Adab — konvèsasyon sekrè ipokrit yo te fè kwayan yo enkyete. Hadith: lè nou twa, de moun pa dwe pale an sekrè san twazyèm nan, paske sa fè l lapenn (Bukhari, Muslim). Fen vèsè a = 5:11, 3:122 (apwouve).",
+      "confidence": 0.89,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 11,
+      "creole": "O nou menm ki kwè! Lè yo di nou: «Fè plas nan asanble yo», fè plas; Allah ap fè plas pou nou. E lè yo di: «Leve», leve; Allah ap leve nan plizyè degre moun ki kwè pami nou yo ak moun ki resevwa konesans yo. E Allah byen Enfòme sou sa n'ap fè.",
+      "notes": "Adab/fiqh — fè plas pou lòt moun nan asanble (moske, leson, reyinyon). «Leve» = leve pou bay plas, oswa pou ale nan priyè, nan konba, oswa nan byen (Ibn Kathir). «Allah ap fè plas pou nou» — Hamidullah ajoute «(nan Paradi)»; tafsir yo di nan lavi sa a ak nan lavi aprè a, konsa mwen kite l jeneral.",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 12,
+      "creole": "O nou menm ki kwè! Lè nou vle pale an prive ak Mesaje a, bay yon charite anvan konvèsasyon prive nou an. Sa pi bon pou nou e pi pwòp. Men si nou pa jwenn [mwayen] — alò anverite, Allah Padonè, Plen Mizèrikòd.",
+      "notes": "Fiqh — lòd pou bay yon charite (sadaqa) anvan yon konvèsasyon prive ak Mesaje a; moun ki pa gen mwayen pa oblije. Dapre majorite mufassir yo, 58:13 te leve obligasyon sa a (naskh); Ali ibn Abi Talib se sèl moun ki te aplike l (Tabari, Tirmidhi). «Sa pi bon pou nou e pi pwòp» = 2:232 (apwouve).",
+      "confidence": 0.88,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 13,
+      "creole": "Èske nou te pè bay charite anvan konvèsasyon prive nou yo? Ebyen, piske nou pa t fè l, e Allah te aksepte repantans nou, alò fè priyè a (As-Salat), bay zakat la (charite obligatwa), e obeyi Allah ak Mesaje Li a. E Allah byen Enfòme sou sa n'ap fè.",
+      "notes": "Fiqh — soulajman: obligasyon charite 58:12 la leve; Allah aksepte repantans yo (Saheeh: «forgiven you»; Hamidullah: «accueilli votre repentir»), epi Li mande yo kenbe priyè, zakat, ak obeyisans. «Aksepte repantans nou» = 2:187; fen vèsè a = 3:153, 9:16 (apwouve).",
+      "confidence": 0.87,
+      "flag_for_imam": true
+    },
+    {
+      "ayah_number": 14,
+      "creole": "Èske ou pa wè moun ki pran kòm alye yon pèp Allah fache kont li? Yo pa fè pati nou, ni yo pa fè pati yo; e yo fè sèman sou manti, pandan yo konnen [se manti].",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 15,
+      "creole": "Allah prepare pou yo yon chatiman sevè. Anverite, sa yo te konn fè a pa bon menm!",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 16,
+      "creole": "Yo pran sèman [fo] yo kòm boukliye, konsa yo bloke [moun] soti nan chemen Allah. Alò, gen pou yo yon chatiman imilyan.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 17,
+      "creole": "Ni byen yo ni pitit yo p ap ka pwoteje yo kont pinisyon Allah menm yon ti kras. Se yo menm ki moun Dife a; y'ap rete ladan l pou toutan.",
+      "confidence": 0.92,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 18,
+      "creole": "Jou Allah ap resisite yo tout ansanm, y'ap sèmante devan Li menm jan yo sèmante devan nou, e y'ap panse yo kanpe sou yon bagay [solid]. Ebyen wi! Anverite, se yo menm ki mantè yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 19,
+      "creole": "Dyab la pran kontwòl sou yo, e li fè yo bliye sonje Allah. Moun sa yo se pati dyab la. Ebyen wi! Anverite, pati dyab la — se yo menm ki pèdan yo.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 20,
+      "creole": "Anverite, moun k'ap opoze Allah ak Mesaje Li a — moun sa yo pami moun ki pi imilye yo.",
+      "confidence": 0.89,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 21,
+      "creole": "Allah te ekri (dekrete): «Se Mwen menm ak mesaje Mwen yo ki gen pou genyen viktwa». Anverite, Allah Fò, Pwisan.",
+      "confidence": 0.88,
+      "flag_for_imam": false
+    },
+    {
+      "ayah_number": 22,
+      "creole": "Ou p ap jwenn yon pèp ki kwè nan Allah ak nan Dènye Jou a k'ap renmen moun ki opoze Allah ak Mesaje Li a, menm si se ta papa yo, oswa pitit gason yo, oswa frè yo, oswa moun nan fanmi (tribi) yo. Moun sa yo, Li ekri lafwa nan kè yo, e Li ranfòse yo ak yon espri ki soti nan Li. E L'ap fè yo antre nan Jaden kote rivyè ap koule anba yo, kote y'ap rete pou toutan. Allah kontan ak yo, e yo kontan ak Li. Moun sa yo se pati Allah la. Ebyen wi! Anverite, pati Allah la — se yo menm ki moun k'ap reyisi yo.",
+      "notes": "ʿAqida — al-wala' wa al-bara': kwayan pa renmen (pa fè alyans ak) moun ki opoze Allah ak Mesaje Li a, menm si se fanmi pwòch. «Yon espri ki soti nan Li» (bi-ruhin minhu) = fòs, limyè, ak sekou Li (Ibn Kathir, Tabari); kenbe literal. «Pati Allah la» = 5:56; «Allah kontan ak yo, e yo kontan ak Li» = 5:119, 9:100 (apwouve).",
+      "confidence": 0.86,
+      "flag_for_imam": true
+    }
+  ]
+}

@@ -1255,3 +1255,37 @@ Flagged (38, Creole notes): 47:4, 15, 19, 20, 31, 35, 38 · 48:1, 2, 10, 18, 25�
 Audit `--status any` 47–51: structural/mechanical/terminology 0; 13 length candidates checked, complete.
 Files == DB for all 190; all `ai_drafted`, none current.
 Next to draft: Surah 52 (aṭ-Ṭūr, 49 ayat).
+
+## 2026-10-03 — Surahs 52–59 drafted (aṭ-Ṭūr → al-Ḥashr) + pre-reviewed
+
+Live DB first: 1–13 now approved (1,750 verses; 12 and 13 complete), 14–51 drafted. Approved-corpus export
+refreshed from the DB and handed to the agents (not the repo's AI-draft JSON). 415 new ayat, same recipe: source
+pack per surah (AR/EN/FR + APPROVED/EARLIER-DRAFT parallels by Arabic bigram overlap; 93 ayat had one), one drafting
+agent per surah, fixed cross-surah forms in the brief (oath `Mwen sèmante sou … / ak sou …` = 37/51; 57:1 = 59:1;
+55's 31-fold refrain, 54's three refrains, 56:74 = 96 — all verified identical by script). Pre-lint 0 after one fix
+(55:46 `l ap` → `l'ap`) and a brief error of mine (`djinn` → the approved `jinn`, 9× in 55); v1 loaded; four
+independent reviewers (52–53 → 5, 54–55 → 2, 56 → 9, 57–59 → 8) plus 3 of mine (58:18/19/22 `Atansyon!` → the
+approved `Ebyen wi!` for *alā inna*). The high ones: **56:59/64/69/72** — in the *a-antum … am naḥnu* contrasts only
+a capital letter separated "you" from the divine "We" (`se nou menm ki … oswa se Nou menm ki …`); now `Nou (Allah)`.
+Medium: 52:32 `lespri yo` (reads "the spirits", lwa) → `entèlijans yo`; 53:44 `bay lanmò … bay lavi` (= 2:258);
+54:2 `maji ki p ap dire`; 56:35 (= 13:5), 56:60, 56:65 referents; 57:14 `[Kwayan yo] ap reponn`; 59:16 `dyab la di`
+(the bare `li` gave Satan's words to the man); 59:9 `peyi a (Medin)` (`Kay la` = Ka'aba); 59:23 `Sila ki Sen an`.
+Batch `2026-10-03-drafts-52-59-review.json` (27 edits, 25 verses, v2). Notes added to 52:23 / 56:18 (wine of Paradise
+≠ the forbidden khamr, 5:90) and 56:60 (qadar of death); 59:11 flagged (nou = we/you inside the hypocrites' promise).
+New forms are a fourth refrains row in TEMPLATE §2.
+
+Flagged for the sheikh (93, Creole notes): 52:4, 6, 21, 28, 35, 48 · 53:5–6, 8–11, 13–14, 16, 19–20, 26, 32, 39, 62
+(sajda) · 54:1 (splitting of the moon), 2, 14, 16, 17, 37, 43, 49 (qadar) · 55:6, 13, 17, 19–20, 22, 27 (wajh,
+literal), 29, 31, 33, 35, 39, 46, 56, 62, 72 · 56:8, 22, 35–37, 75–80 (56:79 both readings), 82–87, 91 · 57:3–4
+(istawa = 7:54), 13, 19, 22, 25, 27 (rahbaniyya), 29 · 58:2–4 (ẓihār), 7–13, 22 · 59:2, 5–11 (fayʾ = 8:41), 22–24.
+Open for him — **new divine-Name forms** (no approved precedent): al-Barr `Byenfetè` (52:28), al-Muqtadir `ki gen tout
+pouvwa` (54:42/55), dhū l-jalāli wa l-ikrām `ki gen Majeste ak Onè` (55:27/78), 57:3 `Premye a (Al-Awwal) … Kache a
+(Al-Batin)`, 59:23–24 (Wa a, Sila ki Sen an, Lapè a, Sila ki Bay sekirite a, Gadyen an, Dominatè a — may sound
+negative; alt. Toupisan an —, Majestye a, Kreyatè a, Sila ki Bay egzistans lan, Sila ki Bay fòm nan). Also: 53:10
+reading (Allah vs Jibril reveals), 53:9 word for "bow", 54:43 *az-Zubur* = earlier scriptures here (not Sòm yo),
+Saqar spelling (54:48), 56 group names `konpayon bò dwat/goch yo`, 56:61 (Saheeh "change your forms"), 55:6
+*an-najm* stars vs plants, ṣadr `kè` in 59:9/13 (still open corpus-wide), 58:15 vs approved 9:9 «ya pa bon menm».
+Audit `--status any` 52–59: structural/mechanical/terminology 0; Layer D 25 (length candidates all checked complete —
+terse Arabic or sentences running across verses; 52:15/57:21/58:21 keyword hits, no doctrine at stake).
+Files == DB for all 415; all `ai_drafted`, none current.
+Next to draft: Surah 60 (al-Mumtaḥana, 13 ayat).

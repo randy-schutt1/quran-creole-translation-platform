@@ -152,10 +152,10 @@ in `0007` after the live function drifted). It atomically demotes the old `is_cu
 ## Current state
 
 - **Read [`log.md`](log.md) for current work.** Its header says reverse-chronological, but **the newest entries are
-  at the bottom** (latest: 2026-09-29, Surahs 47–51 drafted + pre-reviewed).
+  at the bottom** (latest: 2026-10-03, Surahs 52–59 drafted + pre-reviewed).
 - [`HANDOFF.md`](HANDOFF.md) is a **historical** 2026-05-20 handoff (stale; banner at its top lists what changed).
 - Other references: [`IMAM_GUIDE.md`](IMAM_GUIDE.md), [`SECURITY.md`](SECURITY.md), `01_`–`03_*_REQUIREMENTS.md`,
   [`docs/BUILD_SPEC.md`](docs/BUILD_SPEC.md) (original build spec), `CHANGELOG.md`, `BUILD_NOTES.md`,
   `DATA_SOURCE_NOTES.md`, `scripts/data/{TRANSLATION,REVIEW}_GUIDE.md`.
-- **As of 2026-10-03:** drafts 39–51 merged to `main` (PR #8, 2026-09-30); this docs reorg (AGENTS.md →
-  `docs/BUILD_SPEC.md`, new AGENTS.md / `scripts/CLAUDE.md`, HANDOFF.md redaction) committed directly to `main`.
+- **As of 2026-10-03:** drafts 39–51 merged to `main` (PR #8); branch `feat/drafts-52-onward` holds drafts 52–59
+  (drafted + pre-reviewed, loaded as `ai_drafted`). 1–13 approved; next to draft: Surah 60.
