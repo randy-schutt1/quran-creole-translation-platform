@@ -1318,3 +1318,32 @@ yo]`, 62:2 *al-ummiyyīn*. **On approved text, for him to rule on (not touched):
 Audit `--status any` 60–69: structural/mechanical/terminology 0; Layer D 9 (all checked complete).
 Files == DB for all 640 verses on the branch (52–69); all `ai_drafted`, none current.
 Next to draft: Surah 70 (al-Maʿārij, 44 ayat).
+
+## 2026-10-03 — Surahs 70–77 drafted (al-Maʿārij → al-Mursalāt) + pre-reviewed
+
+Export refreshed (1,753 approved — the sheikh has started 14: 10/52 approved by the end of this batch; not touched).
+297 new ayat, same recipe; seven drafting agents (70 · 71+73 · 72 · 74 · 75 · 76 · 77). Fixed forms in the brief:
+77's refrain (10×, = 52:11 without *fa-*, verified identical), *lā uqsimu* = the 56:75 / 69:38 form, 73:1 / 74:1
+vocatives, 71 = approved 7:59 / 11:25 (71:2 is 11:25 word for word). Structure: 72:1–19 the Prophet's «…» with the jinn
+speech nested ‹…› to 72:15 and Allah resuming at 72:16 (`Nou (Allah)`); 71:5–20 Noe to Allah with his words to his
+people nested ‹…›. Pre-lint 0 (new rules: Lot, Jibril). v1 loaded; three reviewers, no high defects: 70–72 → 4,
+73–75 → 3, 76–77 → 5. Medium: 70:7 `Nou (Allah)` (`Nou menm` reads "you"); 70:11 the criminal would ransom himself
+*by handing over* his children (`lè l livre pitit li yo`, Hamidullah); 74:22 `li mare figi l` (`figi l vin di` → "say");
+75:1 bare *lā uqsimu* = `Non!` (no *fa-* for `Ebyen`); 76:9 the givers' `nou` vs the needy `nou [menm ki nan bezwen yo]`;
+76:30 *mashīʾa* literal `E nou menm, nou pa vle [anyen], sof si Allah vle` (`pa ka vle` can read as denying human will).
+Low: 70:38, 72:23 (= 4:169), 75:33 `ògèy`, 76:20 (`lòtbò` = abroad), 76:29 = 73:19, 77:39 `konplo` (7:195).
+Batch `2026-10-03-drafts-70-77-review.json` (12 verses, v2). TEMPLATE §2 gains a sixth refrains row.
+
+Flagged for the sheikh (74, Creole notes): 70:3–4 (fifty thousand years vs 32:5), 15, 19–22, 24–25, 29–31, 40, 43 ·
+71:4, 10, 23 (the five idols — spellings Wadd, Souwa, Yagout, Ya'ouk, Nasr), 24–28 · 72:1, 3–4, 6–9, 16, 18–23, 26–28
+(the unseen and the approved messenger) · 73:1, 2, 6, 20 (night prayer lightened) · 74:4, 5, 11, 17, 30–31 (the
+nineteen), 42, 48, 56 · 75:16–19, 22–23 (seeing the Lord, literal), 27 · 76:1, 3, 9 (*wajh*), 29–31 (*mashīʾa*) · 77:1,
+4, 11, 23, 32–33, 35–36, 48. Open for him: 72 quote nesting (‹› inside «»), 72:4 `(Iblis)`, 72:28 subject of
+*li-yaʿlama* (messenger vs Allah), 71:10 intensive *Ghaffār*, 75:2 `E non!` vs `Ebyen non!`, 76:30 `pa vle` vs `pa ka vle`
+(**81:29**, same Arabic, still `pa ka vle anyen` in the Juz Amma draft), 77:33 `chamo`, 70:4 numeral `(50 000)`.
+**Juz Amma (78–114) — found while drafting, for its own pass:** those drafts predate the house style (`k ap` unspaced,
+83:10), 78:6 writes the divine "We" lowercase (`Èske nou pa t fè tè a…` reads "you"), and 81:29 needs the 76:30 form.
+Audit `--status any` 70–77: structural/mechanical/terminology 0; Layer D 22 — two long quotations (71:5–20, 72:1–19,
+intended and verified), 20 length/keyword candidates all checked complete.
+Files == DB for all 937 verses on the branch (52–77); all `ai_drafted`, none current.
+Next: 52–77 is fully drafted. 78–114 have older Juz Amma drafts (`awaiting_review`) — a house-style pass is the next step.
