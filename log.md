@@ -1383,3 +1383,10 @@ for `post-audit-annotations.mjs`): 78:8 (how much `Nou (Allah)`), 78:23 *aḥqā
 Found outside Juz Amma, not touched: drafts 56:8–41 spell `goch` (→ `gòch`).
 **NOT loaded.** Step 3 needs a loader for `final/` that appends a new `ai_generated` version per changed ayah and makes
 it current through `set_current_translation_version` with status `awaiting_review` (not approved), then posts the flags.
+**Loaded 2026-10-09 ~02:58Z** with the new `scripts/load-juz-amma-revisions.mjs --write --reason "2026-10-08-juz-amma"`:
+363 writes, 0 failed — 349 ayat v1→v2 (new `ai_generated` version promoted through `set_current_translation_version`,
+status stays `awaiting_review`), 14 note-only updates on the current v1. Re-run = 0 to do (files == DB for all 564).
+27 flag annotations posted (`post-audit-annotations.mjs`, author «Revizyon Juz Amma (8 okt.)», 20 surahs).
+Re-audit `--status any` 78–114 on the DB: structural 0, mechanical 0, terminology 0; Layer D 50 length candidates
+(8 long, 42 short — the flagged ones were checked by the reviewers).
+Next: Surah 14 audit + meaning pass (the sheikh finished it); `goch` → `gòch` in drafts 56:8–41.
