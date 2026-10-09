@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "ki ranmase richès epi ki kontinye konte li [ankò e ankò].",
+      "creole": "ki ranmase richès epi ki konte li [ankò e ankò].",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Li panse richès li ap fè l viv pou tout tan.",
+      "creole": "Li panse richès li ap fè l viv pou toutan.",
       "notes": "",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Non! Asireman y'ap voye l jete nan Houtama a.",
+      "creole": "Non! Asireman y'ap voye l jete nan Houtama a (Lanfè).",
       "notes": "'Al-Hutama' = yon non pou Lanfè, dife ki kraze epi devore tout sa yo voye ladan l. Non Arab la kenbe epi eksplike nan ayah ki vin apre yo.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Epi kisa ki fè ou konnen kisa Houtama a ye?",
+      "creole": "E kisa ki fè ou konnen sa Houtama a ye?",
       "notes": "",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Se dife Allah la ki limen rèd,",
+      "creole": "Se Dife Allah la ki limen rèd,",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "nan kolòn ki long byen lonje [k'ap kenbe yo].",
+      "creole": "nan kolòn ki byen lonje.",
       "notes": "'Amad mumaddada' = poto/kolòn byen long. Egzejèt yo divize: kolòn dife ki lonje, oswa poto ki sere pòt Lanfè a sou yo.",
       "confidence": 0.76,
       "flag_for_imam": true,

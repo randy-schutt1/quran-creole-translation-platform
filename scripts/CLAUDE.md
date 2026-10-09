@@ -56,6 +56,10 @@ House style: [`../TEMPLATE_SURAH_DRAFT.md`](../TEMPLATE_SURAH_DRAFT.md) (from
   differs from the DB. Then `node scripts/load-creole-drafts.mjs <file> --reason <batch> --model <id>`
   appends the revised drafts as new `ai_generated` versions (run loads in the background — many files
   exceed the 2-minute shell limit). Load after each batch; a second batch on an unloaded file is refused.
+- ⚠️ **Juz Amma (78–114) is different:** imported (`import-juz-amma.mjs`) as ONE current `ai_generated` version,
+  status `awaiting_review` — already visible in the reader. Its source is `scripts/data/final/surah-NNN.json` (not
+  `translations/`, which holds the pre-review originals). Edit it with `apply-draft-edits.mjs` and `"dir": "final"` in
+  the batch; **never** load it with `load-creole-drafts.mjs` (non-current versions → the old text stays current).
 - ⚠️ **`scripts/data/translations/surah-0NN*.json` for approved surahs (1–12…) are the ORIGINAL AI drafts,
   not the sheikh's text.** His approved wording lives only in the DB (`translation_current` / `is_current`).
   Never quote or copy from those files as "approved" — give drafting/review agents an export of the approved
@@ -86,7 +90,7 @@ Default is read-only/dry-run unless the "Writes" column says otherwise.
 | `audit-surah.mjs` | Four-layer surah audit (above) | `--commit` (mechanical fixes via RPC) |
 | `post-audit-annotations.mjs` | Posts audit findings as reader annotations; never touches text | `--commit`; `--remove` |
 | `apply-text-edits.mjs` | Reviewed find→replace on **approved** segments (`data/consistency/*.json`) | `--commit` (via RPC) |
-| `apply-draft-edits.mjs` | Same edit shape on **draft** JSON files in `data/translations/` | `--write` (files only) |
+| `apply-draft-edits.mjs` | Same edit shape on **draft** JSON files in `data/translations/` (`"dir": "final"` → Juz Amma in `data/final/`) | `--write` (files only) |
 | `load-creole-drafts.mjs` | Loads in-session drafts as `ai_generated`, not current; refuses approved/locked; skips identical | **writes immediately — no dry-run** |
 | `seed-ai-drafts.mjs` | `<surah> <from> <to>`: OpenRouter drafts mirroring `requestAIDraft()`; skips ayahs already drafted | **writes immediately — no dry-run** |
 | `promote-drafts-to-review.mjs` | Makes the latest AI draft current with status `in_review` (not approved) | `--write` (via RPC) |

@@ -48,8 +48,8 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Jou sa a, moun yo va sòti an gwoup separe pou yo ka wè zèv yo (montre yo zèv yo).",
-      "notes": "ashtatan = an gwoup divize/separe. li-yuraw = pou yo montre yo zèv yo.",
+      "creole": "Jou sa a, moun yo va soti an gwoup separe, pou yo montre yo [rezilta] zèv yo.",
+      "notes": "ashtatan = an gwoup separe. li-yuraw = pou yo montre yo [rezilta] zèv yo.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Donk, nenpòt moun ki fè menm valè yon ti grenn pousyè byen, l'ap wè l.",
+      "creole": "Konsa, nenpòt moun ki fè menm valè yon ti grenn pousyè byen, l'ap wè l.",
       "notes": "mithqal dharra = pwa yon atòm / pi piti grenn ki genyen.",
       "confidence": 0.94,
       "flag_for_imam": false,

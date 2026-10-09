@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Sila ki fikse mezi (destine) tout bagay epi ki gide,",
+      "creole": "e Sila ki fikse mezi (destine) tout bagay epi ki gide,",
       "notes": "\"Qaddara fa-hada\" = Li detèmine/mezire chak bagay epi Li gide l nan wòl li.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Sila ki fè zèb (patiraj) la pouse,",
+      "creole": "e Sila ki fè zèb (patiraj) la pouse,",
       "notes": "\"Al-mar'a\" = patiraj / zèb bèt yo manje.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -48,8 +48,8 @@
     },
     {
       "ayah_number": 6,
-      "creole": "N ap fè ou li (Kowran an), epi ou p ap bliye l,",
-      "notes": "Adrese a Pwofèt la: Allah ap fè l resite Kowran an pou l pa bliye l.",
+      "creole": "Nou (Allah) pral fè ou (Mouhammad) resite [Kor'an an], e ou p ap bliye l,",
+      "notes": "Adrese a Pwofèt la: Allah ap fè l resite Kor'an an e Li pwoteje l pou l pa bliye l.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "sof sa Allah vle. Vrèman, Li konnen sa ki di aklè ak sa ki kache.",
+      "creole": "sof sa Allah vle. Anverite, Li konnen sa ki parèt aklè ak sa ki kache.",
       "notes": "Esepsyon an montre se volonte Allah ki kontwole tout bagay; gen diskisyon sou si gen anyen ki te abwoje, men sans literal la klè.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Epi N ap fasilite pou ou chemen ki pi fasil la (chemen byen an).",
+      "creole": "E Nou pral fasilite pou ou chemen ki pi fasil la (chemen byen an).",
       "notes": "\"Al-yusra\" = chemen ki pi fasil la (Islam / lavi byen). Allah ap fasilite pou Pwofèt la swiv li ak transmèt li.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "Donk bay rapèl la, si rapèl la ap itil.",
+      "creole": "Konsa, fè rapèl, si rapèl la itil.",
       "notes": "\"In nafa'at\" gen diskisyon: kèk di li vle di \"piske rapèl la itil\" (li toujou itil pou kwayan). Flage pou imam an.",
       "confidence": 0.78,
       "flag_for_imam": true,
@@ -120,7 +120,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Vrèman, moun ki pirifye tèt li (nanm li) reyisi,",
+      "creole": "Sètènman, moun ki pirifye tèt li (nanm li) reyisi,",
       "notes": "\"Tazakka\" = pirifye tèt ou (ak lafwa ak bon zèv); gen tafsir ki gen ladan l peye zakat.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -129,8 +129,8 @@
     },
     {
       "ayah_number": 15,
-      "creole": "epi ki sonje non Senyè li a, e ki fè lapriyè (Salat).",
-      "notes": "\"Salla\" = fè lapriyè (Salat). Premye glòz pou tèm nan nan sourat sa a.",
+      "creole": "epi ki sonje non Senyè li a, e ki fè priyè (As-Salat).",
+      "notes": "«Salla» = fè priyè (As-Salat).",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -138,7 +138,7 @@
     },
     {
       "ayah_number": 16,
-      "creole": "Men, nou pito (chwazi) lavi sou latè a,",
+      "creole": "Okontrè, nou pito lavi monden an,",
       "notes": "\"Ad-dunya\" = lavi sou latè/lavi ki la kounye a.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -147,8 +147,8 @@
     },
     {
       "ayah_number": 17,
-      "creole": "alòske lòt monn nan (Lakhira) pi bon e li dire pou tout tan.",
-      "notes": "\"Al-Akhira\" = lavi nan lòt monn / lapre lanmò.",
+      "creole": "alòske lavi aprè a pi bon, e li dire pi lontan.",
+      "notes": "«Al-Akhira» = lavi aprè a (lavi apre lanmò).",
       "confidence": 0.94,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -156,8 +156,8 @@
     },
     {
       "ayah_number": 18,
-      "creole": "Vrèman, sa (mesaj sa a) te deja nan premye liv yo,",
-      "notes": "\"As-suhuf al-ula\" = premye liv revelasyon yo (revelasyon ki te vini anvan).",
+      "creole": "Anverite, sa (mesaj sa a) te deja nan premye fèy [revelasyon] yo,",
+      "notes": "«As-suhuf al-ula» = premye fèy revelasyon yo (ekriti ki te vini anvan Kor'an an).",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "liv Abraham ak Moyiz yo.",
+      "creole": "fèy Abraham ak Moyiz yo.",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,

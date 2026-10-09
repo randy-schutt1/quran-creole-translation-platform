@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Li (resite), nan non Senyè ou, Li menm ki kreye,",
-      "notes": "Premye revelasyon an. \"Iqra\" = Li / Resite.",
+      "creole": "Resite (Iqra), nan non Senyè ou, Sila ki kreye a,",
+      "notes": "Premye vèsè ki te desann sou Pwofèt la, nan kav Hira. «Iqra» vle di ni li ni resite; Pwofèt la te reponn zanj Gabriel: «Mwen pa yon moun ki konn li».",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -12,16 +12,16 @@
     },
     {
       "ayah_number": 2,
-      "creole": "ki kreye lèzòm soti nan yon ti boul san ki kole.",
-      "notes": "'alaq = bagay ki kole / boul san ki tache (anbriyon byen bonè).",
+      "creole": "ki kreye lèzòm ak yon bagay ki kole (san kaye).",
+      "notes": "'alaq = bagay ki kole (san kaye): etap anbriyon an lè l kole nan matris la (gade 22:5, 23:14).",
       "confidence": 0.88,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "'alaq = bagay ki kole (boul san). Rann byen. Konsève."
     },
     {
       "ayah_number": 3,
-      "creole": "Li (resite)! Epi Senyè ou se Sila ki pi Jenere a,",
+      "creole": "Resite! E Senyè ou se Sila ki Pi Jenere a,",
       "notes": "al-akram = pi nòb/pi jenere.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "ki te montre (lèzòm) sèvi ak plim nan,",
+      "creole": "Sila ki te anseye pa mwayen plim nan,",
       "notes": "'allama bil-qalam = anseye pa mwayen plim nan (ekriti).",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "te montre lèzòm sa li pa t konnen.",
+      "creole": "te anseye lèzòm sa li pa t konnen.",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Non! Vrèman, lèzòm depase limit (rebele),",
+      "creole": "Non! Anverite, lèzòm depase limit (rebele),",
       "notes": "tagha = depase tout limit, vin awogan/rebèl.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Vrèman, se nan Senyè ou tout bagay ap retounen.",
+      "creole": "Anverite, se vè Senyè ou retou a ye.",
       "notes": "ar-ruj'a = retou final la (nan Allah).",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -84,8 +84,8 @@
     },
     {
       "ayah_number": 10,
-      "creole": "yon sèvitè lè l'ap fè lapriyè (Salat)?",
-      "notes": "Referans tradisyonèl: Abu Jahl ki t ap anpeche Pwofèt la priye.",
+      "creole": "yon sèvitè [Allah] lè l'ap fè priyè (As-Salat)?",
+      "notes": "Referans tradisyonèl: Abou Jahl ki t'ap anpeche Pwofèt la (Mouhammad) priye bò Kay la (Ka'aba).",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "oswa li t'ap kòmande pou gen lakrentif Allah (takwa)?",
+      "creole": "oswa li t'ap kòmande pou moun gen lakrentif pou Allah?",
       "notes": "at-taqwa = lakrentif/pyete devan Allah.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -129,7 +129,7 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Non! Si li pa sispann, vrèman, N ap rale l pa cheve devan tèt li (cheve fwon an),",
+      "creole": "Non! Si li pa sispann, anverite, Nou (Allah) pral rale l pa cheve devan tèt li (cheve fwon an),",
       "notes": "nasiya = cheve devan fwon an; imaj sezi yon moun pou rale l.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Donk se pou l rele gwoup zanmi l yo (asanble l).",
+      "creole": "Konsa, se pou l rele gwoup zanmi l yo (asanble l).",
       "notes": "nadi = asanble/konsèy moun li yo.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "N ap rele zanj gadyen Lanfè yo (az-Zabaniya).",
+      "creole": "Nou (Allah) pral rele zanj gadyen Lanfè yo (az-Zabaniya).",
       "notes": "az-Zabaniya = zanj ki dirije pinisyon nan Lanfè.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -165,8 +165,8 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Non! Pa obeyi l. Pwostène (bese tèt ou atè nan adorasyon) epi pwoche pre (Senyè ou).",
-      "notes": "Vèsè sajda (pwostènasyon). \"usjud\" = pwostène nan lapriyè.",
+      "creole": "Non! Pa obeyi l; men pwostène (bese tèt ou atè nan adorasyon), e pwoche pre [Allah].",
+      "notes": "Vèsè sajda: moun ki li l oswa ki tande l fè yon pwostènasyon (sajda tilawa). Pwofèt la te pwostène nan vèsè sa a (Mouslim). Majorite fakih yo di se sunna; Hanafi yo di se wajib.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",

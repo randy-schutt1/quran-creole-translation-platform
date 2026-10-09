@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Èske ou pa wè kijan Senyè ou te trete moun ki te gen elefan yo?",
-      "notes": "'Ashab al-fil' = lame Abraha ki te vin ak elefan pou detwi Kaaba a. Referans istorik byen koni.",
+      "creole": "Èske ou (Mouhammad) pa wè kijan Senyè ou te trete moun ki te vini ak elefan an?",
+      "notes": "'Ashab al-fil' = lame Abraha ki te vini ak elefan pou detwi Kay la (Ka'aba), ane Pwofèt la te fèt la. Referans istorik byen koni.",
       "confidence": 0.91,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "Èske li pa fè konplo yo a vire an gwo echèk?",
+      "creole": "Èske Li pa t fè konplo yo a vire an gwo echèk?",
       "notes": "'Tadlil' = pèdi, echwe, vin pou granmesi.",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Epi li voye sou yo gwoup zwazo an bann,",
+      "creole": "Epi Li voye sou yo gwoup zwazo an bann,",
       "notes": "'Tayran ababil' = bann zwazo ki vini youn dèyè lòt, an gwoup.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Konsa li fè yo tounen tankou pay rekòt ki fin manje.",
+      "creole": "Konsa Li fè yo tounen tankou pay bèt fin manje.",
       "notes": "'Asf ma'kul' = fèy/pay rekòt ki fin manje epi kraze. Imaj destriksyon total.",
       "confidence": 0.87,
       "flag_for_imam": false,

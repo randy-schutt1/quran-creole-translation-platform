@@ -4,7 +4,7 @@
     {
       "ayah_number": 1,
       "creole": "Èske ou wè moun ki demanti Jou Jijman an?",
-      "notes": "'Ad-din' isit la = Jou Jijman/rekonpans. Pifò egzejèt di se Jou Jijman/rekonpans la.",
+      "notes": "'Ad-din' isit la = Jou Jijman an / Rekonpans lan (pifò egzejèt).",
       "confidence": 0.85,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Konsa, malè pou moun k'ap fè lapriyè (Salat) yo,",
+      "creole": "Konsa, malè pou moun k'ap fè priyè yo (As-Salat),",
       "notes": "Atansyon: malè a vize moun ki fè lapriyè ak negliyans/ipokrizi, jan ayah 5-7 yo eksplike — pa lapriyè an jeneral.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "sa yo ki neglije lapriyè yo [yo pa pran l oserye],",
+      "creole": "sa yo ki neglije priyè yo (As-Salat) [yo pa pran l oserye],",
       "notes": "'Sahun 'an salatihim' = moun ki neglije lapriyè yo, ki kite l pase oswa ki pa pran l oserye.",
       "confidence": 0.87,
       "flag_for_imam": false,

@@ -4,7 +4,7 @@
     {
       "ayah_number": 1,
       "creole": "Lè èd Allah ak viktwa a rive,",
-      "notes": "'Al-fath' selon tafsir tradisyonèl = konkèt Lameka; rann kòm 'viktwa' jeneral.",
+      "notes": "'Al-fath' selon tafsir tradisyonèl = konkèt Lamèk; rann kòm 'viktwa' jeneral.",
       "confidence": 0.95,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -21,8 +21,8 @@
     },
     {
       "ayah_number": 3,
-      "creole": "lè sa a, fè glwa Senyè ou la ak louwanj, epi mande l padon. Anverite, Li toujou aksepte repantans (Li se Tawwab).",
-      "notes": "'Sabbih bihamdi' = glorifye avèk louwanj. 'Tawwab' = Sila a ki toujou aksepte repantans.",
+      "creole": "lè sa a, glorifye Senyè ou ak lwanj Li, epi mande L padon. Anverite, Li toujou Aksepte repantans.",
+      "notes": "'Sabbih bi-hamdi rabbika' = glorifye Senyè ou ak lwanj Li (menm fòm ak 15:98). 'Kana tawwaba' = Li toujou Aksepte repantans (at-Tawwab), jan sa apwouve nan 4:16. Ibn Abbas konprann sourat sa a kòm siy ki anonse lanmò Pwofèt la t'ap pwoche.",
       "confidence": 0.94,
       "flag_for_imam": false,
       "review_action": "kept",

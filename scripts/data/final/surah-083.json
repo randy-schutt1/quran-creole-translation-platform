@@ -4,7 +4,7 @@
     {
       "ayah_number": 1,
       "creole": "Malè pou moun k'ap twonpe nan mezi yo,",
-      "notes": "\"Al-mutaffifin\" = moun ki bay mwens nan mezi/pèz lè y ap vann. \"Wayl\" = malè/destriksyon.",
+      "notes": "\"Al-mutaffifin\" = moun ki bay mwens nan mezi/pèz lè y'ap vann. \"Wayl\" = malè/destriksyon.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -13,7 +13,7 @@
     {
       "ayah_number": 2,
       "creole": "moun ki, lè y'ap pran mezi nan men lòt moun, yo egzije tout sa ki dwe yo nèt,",
-      "notes": "Lè se yo k ap resevwa, yo mande mezi konplèt.",
+      "notes": "Lè se yo k'ap resevwa, yo mande mezi konplèt.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -48,8 +48,8 @@
     },
     {
       "ayah_number": 6,
-      "creole": "jou tout moun ap kanpe devan Senyè tout lemonn?",
-      "notes": "\"Rabb al-'alamin\" → Senyè tout lemonn, dapre estanda a.",
+      "creole": "jou tout moun ap kanpe devan Senyè lemonn yo?",
+      "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Men ki sa ki fè ou konnen sa Sijjin ye?",
+      "creole": "E kisa ki fè ou konnen sa Sijjin ye?",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -78,13 +78,13 @@
       "creole": "Se yon rejis ki ekri klè.",
       "notes": "\"Marqum\" = ekri/make byen klè.",
       "confidence": 0.89,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
     },
     {
       "ayah_number": 10,
-      "creole": "Malè, jou sa a, pou moun k'ap demanti yo,",
+      "creole": "Malè, jou sa a, pou moun ki demanti yo,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "moun k'ap demanti Jou Jijman an.",
+      "creole": "moun ki demanti Jou Jijman an.",
       "notes": "\"Yawm ad-Din\" → Jou Jijman an.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "Se sèlman tout moun ki depase limit, ki plen peche, ki demanti l.",
+      "creole": "E se sèlman tout moun ki depase limit, ki plen peche, ki demanti l.",
       "notes": "\"Mu'tad\" = transgresè; \"athim\" = pechè.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Lè yo resite siy nou yo ba li, li di: «Se istwa ansyen moun yo».",
+      "creole": "Lè yo resite vèsè Nou yo ba li, li di: «[Sa se] lejand ansyen yo».",
       "notes": "\"Asatir al-awwalin\" = kont/fab ansyen moun yo.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -129,8 +129,8 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Non! Anverite, jou sa a, y'ap separe ak [vizyon] Senyè yo, y'ap bare deyò.",
-      "notes": "\"Mahjubun\" = bare/kache—yo p ap gen privilèj wè Allah. Sa se yon pwen teyolojik enpòtan (prèv vizyon Allah pou kwayan yo). Mwen mete \"[vizyon]\" pou klè.",
+      "creole": "Non! Anverite, jou sa a, y'ap gen yon vwal ki separe yo ak Senyè yo [yo p ap wè L].",
+      "notes": "\"Mahjubun\" = yo bare dèyè yon vwal. Ahl as-Sounnah (ash-Shafi'i, Malik) pran ayah sa a kòm prèv ke kwayan yo ap wè Allah nan lavi aprè a (gade 75:22–23), pandan mekreyan yo p ap wè L.",
       "confidence": 0.84,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -138,7 +138,7 @@
     },
     {
       "ayah_number": 16,
-      "creole": "Apre sa, anverite, y'ap antre boule nan Dife a (Lanfè).",
+      "creole": "Apre sa, anverite, y'ap antre boule nan Lanfè a (Jahim).",
       "notes": "\"Al-Jahim\" = Dife a/Lanfè.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "Non! Anverite, rejis moun ki vètye yo nan Illiyin.",
+      "creole": "Non! Anverite, rejis moun ki dwat yo (al-abrar) nan Illiyin.",
       "notes": "\"Al-abrar\" = moun jis/vètye yo. \"Illiyyin\" se yon non pwòp—kite l transliterasyon. Verifye ak imam.",
       "confidence": 0.85,
       "flag_for_imam": true,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Men ki sa ki fè ou konnen sa Illiyin ye?",
+      "creole": "E kisa ki fè ou konnen sa Illiyin ye?",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "moun ki pi pre [Allah] yo wè l.",
+      "creole": "moun ki pwòch [Allah] yo se temwen li.",
       "notes": "\"Al-muqarrabun\" = sa yo ki rapwoche/pi pre Allah (zanj yo oswa kwayan ki pi wo yo).",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -192,7 +192,7 @@
     },
     {
       "ayah_number": 22,
-      "creole": "Anverite, moun vètye yo ap nan delis,",
+      "creole": "Anverite, moun ki dwat yo ap nan delis,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -202,7 +202,7 @@
     {
       "ayah_number": 23,
       "creole": "sou bèl divan, y'ap gade.",
-      "notes": "\"Al-ara'ik\" = divan/kabann dekore; y ap kontanple bèlte sa Allah ba yo.",
+      "notes": "\"Al-ara'ik\" = divan/kabann dekore; y'ap kontanple bèlte sa Allah ba yo.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -210,7 +210,7 @@
     },
     {
       "ayah_number": 24,
-      "creole": "Ou ka rekonèt sou figi yo eklasi delis la.",
+      "creole": "W'ap rekonèt sou figi yo ekla delis la.",
       "notes": "\"Nadra\" = klète/freskè/eklasi byennèt la.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "Y ap bay yo bwè yon diven pi ki sele,",
+      "creole": "Y'ap bay yo bwè yon diven pi ki sele,",
       "notes": "\"Rahiq makhtum\" = bwason/diven pi (san entoksikasyon) ki gen so sou li. Diven Paradi a pa tankou diven mond sa a—li pa fè sou.",
       "confidence": 0.85,
       "flag_for_imam": true,
@@ -228,8 +228,8 @@
     },
     {
       "ayah_number": 26,
-      "creole": "so li se mis (mòn). Se nan bagay sa a, kifè, moun k'ap lite pou genyen dwe lite.",
-      "notes": "\"Misk\" = mòn (musk), yon pafen. Sans: se pou sa moun ta dwe lite youn ak lòt pou genyen.",
+      "creole": "so li (dènye gou li) se mis (yon pafen ki santi bon). E se pou bagay sa a, moun k'ap fè konpetisyon yo dwe fè konpetisyon.",
+      "notes": "\"Misk\" = mis (musk), yon pafen ki santi bon. \"Khitamuhu\": swa so ki sou li, swa dènye gou li apre ou fin bwè. Sans: se pou bagay konsa moun ta dwe fè konpetisyon.",
       "confidence": 0.87,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -237,7 +237,7 @@
     },
     {
       "ayah_number": 27,
-      "creole": "Melanj li soti nan Tasnim,",
+      "creole": "E melanj li soti nan Tasnim,",
       "notes": "\"Tasnim\" se yon non pwòp pou yon sous nan Paradi—kite l transliterasyon.",
       "confidence": 0.87,
       "flag_for_imam": false,
@@ -246,7 +246,7 @@
     },
     {
       "ayah_number": 28,
-      "creole": "yon sous moun ki pi pre [Allah] yo ap bwè ladan l.",
+      "creole": "yon sous kote moun ki pwòch [Allah] yo ap bwè.",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -282,7 +282,7 @@
     },
     {
       "ayah_number": 32,
-      "creole": "Epi lè yo te wè yo, yo te di: «Vrèman, moun sa yo egare».",
+      "creole": "Epi lè yo te wè yo, yo te di: «Anverite, moun sa yo se moun ki egare».",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -292,7 +292,7 @@
     {
       "ayah_number": 33,
       "creole": "Poutan yo pa t voye yo kòm gadyen sou kwayan yo.",
-      "notes": "Sans: enkredil yo pa t gen okenn otorite pou siveye oswa jije kwayan yo.",
+      "notes": "Sans: mekreyan yo pa t gen okenn otorite pou siveye oswa jije kwayan yo.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -319,9 +319,9 @@
     {
       "ayah_number": 36,
       "creole": "Èske moun ki pa kwè yo resevwa rekonpans pou sa yo te konn fè a?",
-      "notes": "Kesyon ironik: enkredil yo ap jwenn sa yo merite. \"Thuwwiba\" anjeneral = rekonpanse, men isit la nan sans rebò/pinisyon.",
+      "notes": "Kesyon ironik: mekreyan yo ap jwenn sa yo merite. \"Thuwwiba\" anjeneral = rekonpanse, men isit la nan sans rebò/pinisyon.",
       "confidence": 0.88,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
     }

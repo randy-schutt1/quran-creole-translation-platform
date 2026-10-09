@@ -3,16 +3,16 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Mwen sèmante sou syèl la ak sou At-Taariq (zetwal ki vini lannwit lan),",
-      "notes": "\"At-Taariq\" se sa ki vini/frape lannwit; ayah 3 esplike se yon zetwal klere. Non an kenbe ak yon ti glòz.",
+      "creole": "Mwen sèmante sou syèl la ak sou vizitè lannwit lan (at-Tariq),",
+      "notes": "«At-Tariq» = sa ki vini (frape pòt) lannwit. Ayah 2 poze kesyon an, ayah 3 bay repons lan: se yon zetwal ki klere fò. Se pou sa nou pa eksplike l depi ayah 1 (menm modèl ak 69:1–3).",
       "confidence": 0.9,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Egzat. At-Tariq = sila ki vini lannwit; glòz konfòm ak tafsir."
     },
     {
       "ayah_number": 2,
-      "creole": "Epi ki sa ki fè ou konnen kisa At-Taariq la ye?",
+      "creole": "E kisa ki fè ou konnen sa vizitè lannwit lan ye?",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Se pou moun nan reflechi sou kisa yo te kreye l.",
+      "creole": "Konsa, se pou lòm reflechi: ak kisa yo te kreye l?",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -49,7 +49,7 @@
     {
       "ayah_number": 6,
       "creole": "Yo te kreye l ak yon dlo k'ap jayi (likid ki soti ak fòs).",
-      "notes": "\"Ma' dafiq\" = likid (espèm) k ap jayi/soti ak fòs. Glòz dijne san vilgarite.",
+      "notes": "\"Ma' dafiq\" = likid (espèm) k'ap jayi/soti ak fòs. Glòz dijne san vilgarite.",
       "confidence": 0.88,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Vrèman, Li gen pouvwa pou fè l tounen (resisite l) ankò.",
+      "creole": "Anverite, Li gen pouvwa pou fè l tounen (resisite l) ankò.",
       "notes": "\"Raj'ihi\" = fè moun nan tounen / resisite l. (Gen yon entèpretasyon minoritè ki di retounen dlo a, men sans rezirèksyon an se sa ki pi byen etabli.)",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -76,7 +76,7 @@
     {
       "ayah_number": 9,
       "creole": "Jou sekrè yo (sa ki kache nan kè a) ap parèt aklè.",
-      "notes": "\"As-sara'ir\" = sekrè/sa ki kache nan kè; y ap egzamine epi devwale.",
+      "notes": "\"As-sara'ir\" = sekrè/sa ki kache nan kè; y'ap egzamine epi devwale.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Lè sa a, li p ap gen ni fòs ni okenn moun pou ede l.",
+      "creole": "Lè sa a, li p ap gen ni fòs ni sekourè.",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "ak tè a ki fann pou plant yo soti,",
+      "creole": "ak sou tè a ki fann pou plant yo soti,",
       "notes": "\"Dhat as-sad'\" = tè a ki fann lè plant yo ap pouse.",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Vrèman, sa (Kowran an) se yon pawòl k'ap separe verite ak fo a.",
+      "creole": "Anverite, sa (Kor'an an) se yon pawòl k'ap separe verite ak fo a.",
       "notes": "\"Qawl fasl\" = pawòl desizif ki distenge verite ak manti.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -129,7 +129,7 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Vrèman, yo (moun ki pa kwè yo) ap fè konplo (kont laverite),",
+      "creole": "Anverite, yo (moun ki pa kwè yo) ap fè konplo (kont laverite),",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -138,8 +138,8 @@
     },
     {
       "ayah_number": 16,
-      "creole": "epi Mwen menm tou m'ap fè plan Mwen (kont yo).",
-      "notes": "Allah ap deja plan L kont konplo yo a; sans la se Allah pral defèt riz yo.",
+      "creole": "e Mwen menm, M'ap fè yon plan [kont yo].",
+      "notes": "«Kayd» Allah = plan Li kont konplo moun ki pa kwè yo (menm jan ak 7:183 «plan Mwen an solid»): se yon repons ki jis kont konplo yo, Li pral defèt riz yo. Pa tradui l «riz» oswa «konplo» pou Allah.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Donk bay moun ki pa kwè yo yon ti tan; kite yo trankil pou yon ti moman.",
+      "creole": "Konsa, bay moun ki pa kwè yo yon delè; ba yo yon ti delè.",
       "notes": "Repetisyon an mete aksan: bay yo delè/pasyans pou yon ti tan kout.",
       "confidence": 0.92,
       "flag_for_imam": false,

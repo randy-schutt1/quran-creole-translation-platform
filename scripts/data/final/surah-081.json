@@ -67,7 +67,7 @@
     {
       "ayah_number": 8,
       "creole": "epi lè y a mande tifi yo te antere vivan an",
-      "notes": "\"Al-maw'udah\" — koutim Arab anvan Islam ki te antere tifi vivan. Y ap mande li.",
+      "notes": "\"Al-maw'udah\" — koutim Arab anvan Islam ki te antere tifi vivan. Y'ap mande li.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "pou ki peche yo te touye l —",
+      "creole": "pou ki peche yo te touye l,",
       "notes": "Ayah 8-9 ale ansanm.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "epi lè y a limen Dife a (Lanfè) byen cho,",
+      "creole": "epi lè y a limen Lanfè a (Jahim) byen cho,",
       "notes": "\"Al-Jahim\" — youn nan non Lanfè.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "epi lè y a pwoche Paradi a (rapwoche l) bay moun ki gen lakrentif Allah,",
+      "creole": "epi lè y a rapwoche Paradi a [pou moun ki gen lakrentif pou Allah yo],",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -121,7 +121,7 @@
     {
       "ayah_number": 14,
       "creole": "chak nanm ap konnen sa li te pote (zèv li fè).",
-      "notes": "Repons prensipal la apre tout sèman yo nan ayah 1-13.",
+      "notes": "Se repons (jawab) tout kondisyon «lè …» yo nan ayah 1–13.",
       "confidence": 0.94,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -129,8 +129,8 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Mwen sèmante sou zetwal yo ki kache,",
-      "notes": "\"Al-khunnas\" — pifò tafsir di se planèt/zetwal ki disparèt nan jounen an. \"La uqsimu\" se yon fòm sèman ki ranfòse.",
+      "creole": "Ebyen non! Mwen sèmante sou zetwal yo ki rekile,",
+      "notes": "\"Al-khunnas\" — pifò tafsir: zetwal/planèt ki rekile epi ki disparèt nan lajounen. «Ebyen non! Mwen sèmante …» (fa-la uqsimu) se menm fòm ak 56:75 ak 69:38: «non» an rejte sa mekreyan yo di, epi sèman an ranfòse.",
       "confidence": 0.82,
       "flag_for_imam": true,
       "review_action": "edited",
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "epi sou lannwit lè li vini (oswa lè l'ap pati),",
+      "creole": "ak sou lannwit lè li vini (oswa lè l'ap pati),",
       "notes": "\"'As'asa\" gen de sans nan tafsir: lè lannwit vini OSWA lè li ale. Toulède aksepte.",
       "confidence": 0.83,
       "flag_for_imam": true,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "epi sou maten an lè li respire (lè li klere),",
+      "creole": "ak sou maten an lè li respire (lè li klere),",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -165,8 +165,8 @@
     },
     {
       "ayah_number": 19,
-      "creole": "vrèman, sa a (Kor'an an) se pawòl yon Mesaje ki nòb (zanj Gabriel),",
-      "notes": "\"Rasul karim\" isit la se zanj Jibril, ki pote revelasyon an, dapre majorite tafsir.",
+      "creole": "anverite, sa a (Kor'an an) se pawòl yon Mesaje ki nòb (Gabriel) [ki transmèt li],",
+      "notes": "Kor'an an se pawòl Allah. Yo rele l «pawòl yon Mesaje» paske se li ki transmèt li: isit la se zanj Gabriel (majorite tafsir); nan 69:40 se Mouhammad.",
       "confidence": 0.88,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "yo obeyi l la (anwo), epi li se yon moun fidèl.",
+      "creole": "yo obeyi l lòtbò a (nan syèl yo), e li merite konfyans.",
       "notes": "\"Mutaa'\" — lòt zanj yo obeyi l; \"thamma\" — la (nan syèl la); \"amin\" — fidèl/onèt.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -201,8 +201,8 @@
     },
     {
       "ayah_number": 23,
-      "creole": "Vrèman, li te wè l (zanj Gabriel) nan orizon ki klè a.",
-      "notes": "Referans a Pwofèt la ki te wè zanj Jibril nan vrè fòm li nan orizon an.",
+      "creole": "E anverite, li te wè l (Gabriel) nan orizon ki klè a.",
+      "notes": "Pwofèt la te wè zanj Gabriel nan vrè fòm li nan orizon an (gade 53:7, 53:13).",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -210,7 +210,7 @@
     },
     {
       "ayah_number": 24,
-      "creole": "Epi li pa kenbe pou tèt li (li pa avar) sou sa Allah revele l de bagay ki kache yo.",
+      "creole": "E li pa chich ak [konesans] sa ki envizib la (li pa kache anyen nan sa Allah revele l).",
       "notes": "De lekti: \"daninn\" (kenbe/avar ak revelasyon an) — lekti pi kouran; lòt lekti \"zaninn\" vle di \"sispèk\". Lekti \"daninn\" swiv.",
       "confidence": 0.82,
       "flag_for_imam": true,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "Epi sa a (Kor'an an) se pa pawòl yon dyab yo modi (chase lwen).",
+      "creole": "Epi sa a (Kor'an an) se pa pawòl yon dyab (shaytan) ki modi (chase lwen).",
       "notes": "\"Shaytan rajim\" — dyab yo modi/chase lwen.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -228,7 +228,7 @@
     },
     {
       "ayah_number": 26,
-      "creole": "Alò, ki bò n'ap prale (kite verite a)?",
+      "creole": "Alò, ki bò n'ap prale [konsa, lwen laverite a]?",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -237,7 +237,7 @@
     },
     {
       "ayah_number": 27,
-      "creole": "Sa a se anyen lòt pase yon rapèl pou tout lemonn,",
+      "creole": "Li (Kor'an an) se sèlman yon rapèl pou lemonn yo,",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -255,8 +255,8 @@
     },
     {
       "ayah_number": 29,
-      "creole": "Epi nou pa ka vle anyen sof si Allah, Senyè tout lemonn, vle l.",
-      "notes": "Ayah enpòtan sou volonte Allah ak volonte moun. \"Rabb al-'alamin\" → \"Senyè tout lemonn\".",
+      "creole": "E nou menm, nou pa vle [anyen], sof si Allah, Senyè lemonn yo, vle.",
+      "notes": "Ayah enpòtan sou volonte: moun gen yon volonte tout bon (ayah 28), men volonte l pa ka depase volonte Allah; anyen pa rive si Allah pa vle l. Menm fòm ak 76:30.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",

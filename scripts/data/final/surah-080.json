@@ -3,10 +3,10 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Li te fwonse figi l epi li te vire do l,",
-      "notes": "Sijè a (Pwofèt la) pa nonmen dirèkteman; Arab la sèvi ak twazyèm pèsòn. Konteks la se evènman ak nonm avèg la.",
+      "creole": "Li [Pwofèt la] te fwonse sousi l, e li te vire do l,",
+      "notes": "Sijè a se Pwofèt la (ﷺ). Kor'an an pale de li an twazyèm pèsòn (san nonmen l) kòm yon fason dous e respektye pou korije l; apre sa (ayah 3) li adrese l dirèkteman. Konteks la: pandan li t'ap envite chèf Kourayich yo nan Islam, Abdoullah ibn Oumm Maktoum, ki te avèg, te vin mande l pou l anseye l.",
       "confidence": 0.9,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Verifye kont Arab la ak tafsir mainstream (Ibn Kathir/Saheeh). Sans fidèl, Kreyòl klè."
     },
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Men ki sa ki fè ou konnen? Petèt li ta ka pirifye tèt li,",
+      "creole": "E kisa ki ka fè ou (Mouhammad) konnen? Petèt li ta ka pirifye tèt li,",
       "notes": "\"Yazzakka\" = pirifye/grandi nan lafwa.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -67,7 +67,7 @@
     {
       "ayah_number": 8,
       "creole": "Men kanta pou moun ki vin jwenn ou ak anpil anvi,",
-      "notes": "\"Yas'a\" = kouri/fè efò pou vini; isit la avèg la ki t ap chache konesans.",
+      "notes": "\"Yas'a\" = kouri/fè efò pou vini; isit la avèg la ki t'ap chache konesans.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "epi l'ap gen lakrentif pou Allah,",
+      "creole": "pandan li gen krent [Allah],",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -111,8 +111,8 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Li nan kèk paj ki gen anpil onè,",
-      "notes": "Referans a paj/feyè kote Koran an ekri (al-Lawh al-Mahfuz).",
+      "creole": "[Rapèl sa a ekri] nan kèk paj ki gen anpil onè,",
+      "notes": "Paj ki onore yo: paj kote Kor'an an ekri, nan men zanj yo (Ibn Kathir); gen ki di se al-Lawh al-Mahfuz.",
       "confidence": 0.91,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -130,7 +130,7 @@
     {
       "ayah_number": 15,
       "creole": "nan men kèk eskrib (zanj),",
-      "notes": "\"Safara\" = zanj k ap ekri/pote mesaj la, dapre tafsir la.",
+      "notes": "\"Safara\" = zanj k'ap ekri/pote mesaj la, dapre tafsir la.",
       "confidence": 0.88,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -147,8 +147,8 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Madichon sou lèzòm! Ala engra li engra!",
-      "notes": "\"Qutila\" se yon ekspresyon malediksyon/repwòch. \"Ma akfarahu\" = jan li enkredil/engra. Konfime ton fò a ak imam nan.",
+      "creole": "Se pou lèzòm peri (madichon sou li)! Ala engra li engra!",
+      "notes": "\"Qutila\" se yon ekspresyon malediksyon/repwòch. \"Ma akfarahu\" = jan li mekreyan/engra. Konfime ton fò a ak imam nan.",
       "confidence": 0.83,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Li kreye l ak yon ti gout dlo (espèm), epi li detèmine mezi l.",
+      "creole": "Li kreye l ak yon ti gout dlo (espèm), epi Li detèmine mezi l.",
       "notes": "\"Nutfa\" = ti kantite likid repwodiksyon. \"Qaddarahu\" = fikse mezi/desten li.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -174,7 +174,7 @@
     },
     {
       "ayah_number": 20,
-      "creole": "Apre sa, li fasilite chemen an pou li.",
+      "creole": "Apre sa, Li fasilite chemen an pou li.",
       "notes": "Pifò tafsir: chemen soti nan vant manman an; oswa chemen lavi/gidans.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "Apre sa, li fè l mouri epi li mete l nan tonm.",
+      "creole": "Apre sa, Li ba l lanmò, epi Li mete l nan tonm.",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -192,7 +192,7 @@
     },
     {
       "ayah_number": 22,
-      "creole": "Epi, lè li vle, l'ap fè l leve vivan ankò.",
+      "creole": "Apre sa, lè Li vle, L'ap fè l leve vivan ankò.",
       "notes": "Referans a rezirèksyon an.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -210,7 +210,7 @@
     },
     {
       "ayah_number": 24,
-      "creole": "Se pou lèzòm gade manje l,",
+      "creole": "Konsa, se pou lèzòm gade manje l,",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "kijan nou vide dlo a an kantite,",
+      "creole": "kijan Nou (Allah) vide dlo a an kantite,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -228,7 +228,7 @@
     },
     {
       "ayah_number": 26,
-      "creole": "epi nou fann tè a byen fann,",
+      "creole": "Apre sa, Nou fann tè a, byen fann [ak plant k'ap pouse],",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -237,7 +237,7 @@
     },
     {
       "ayah_number": 27,
-      "creole": "epi nou fè grenn pouse ladan l,",
+      "creole": "epi Nou fè grenn pouse ladan l,",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,

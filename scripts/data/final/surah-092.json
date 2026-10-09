@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Mwen sèmante sou lannwit lè li kouvri tout bagay,",
+      "creole": "Mwen sèmante sou lannwit lè li kouvri [tout bagay],",
       "notes": "'Yaghsha' = kouvri ak fènwa.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "ak sou Sila a ki kreye gason an ak fanm nan,",
+      "creole": "ak sou Sila a ki kreye gason an ak fanm nan:",
       "notes": "'Ma' la pifò konprann kòm 'Sila a ki' (Allah). Gen yon lekti minoritè kòm 'kreyasyon gason ak fanm'.",
       "confidence": 0.85,
       "flag_for_imam": true,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "anverite, efò nou yo divès e diferan (gen sa ki bon, gen sa ki mal).",
+      "creole": "Anverite, efò nou yo divès e diferan (gen sa ki bon, gen sa ki mal).",
       "notes": "'Sa'yakum la-shatta' = efò/zèv nou yo diferan youn ak lòt nan rezilta yo.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Konsa, pou sa ki bay (nan chemen Allah) epi ki gen krentif Allah,",
+      "creole": "Kanta moun ki bay (nan chemen Allah) epi ki gen lakrentif pou Allah,",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Nou pral fasilite pou li chemen ki fasil la (chemen byen an).",
+      "creole": "Konsa, Nou (Allah) pral fasilite pou li chemen ki fasil la (chemen byen an).",
       "notes": "'Al-yusra' = chemen ki fasil la, sa vle di chemen byen ak fasilite.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Men pou sa ki kenbe lajan li (peng) epi ki konsidere li pa bezwen Allah,",
+      "creole": "Men kanta moun ki peng (ki kenbe lajan l) epi ki konsidere li pa bezwen [Allah],",
       "notes": "'Istaghna' = wè tèt li kòm endepandan, pa bezwen Allah ni rekonpans Li.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -84,8 +84,8 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Nou pral fasilite pou li chemen ki difisil la (chemen mizè a).",
-      "notes": "'Al-'usra' = chemen difisil la, kontrè 'al-yusra'; sa vle di chemen mal ak mizè.",
+      "creole": "Konsa, Nou (Allah) pral fasilite pou li chemen ki difisil la (chemen mal la).",
+      "notes": "'Al-'usra' = chemen difisil la, kontrè 'al-yusra'; sa vle di chemen mal ak mizè.  Pa gen enjistis nan sa: Allah fasilite chemen sa a pou moun ki te chwazi peng ak demanti (vèsè 8-9). Pwofèt la di: «Fè zèv; chak moun ap jwenn fasilite pou sa yo kreye l pou li» (Bukhari, Muslim).",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -111,8 +111,8 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Epi anverite, se pou Nou lòt monn nan ak monn sa a ye.",
-      "notes": "'Al-akhira wal-ula' = lòt vi a ak premye vi a (monn sa a). Tou de pou Allah.",
+      "creole": "E anverite, se pou Nou lavi aprè a ak premye [lavi a].",
+      "notes": "'Al-akhira wal-ula' = lavi aprè a ak premye lavi a (lavi sa a). Tou de se pou Allah.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -132,13 +132,13 @@
       "creole": "Se sèlman moun ki pi mizerab la (pi mechan an) k'ap antre boule ladan l,",
       "notes": "'Al-ashqa' = moun ki pi malere/mechan an; isit la moun ki rejte lafwa nèt la. (Wè vèsè 16 pou definisyon an.)",
       "confidence": 0.88,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "'la yaslaha illa al-ashqa' = se sèlman pi mizerab la k ap boule ladan l. Egzat."
     },
     {
       "ayah_number": 16,
-      "creole": "moun ki te demanti (verite a) epi ki te vire do bay [li].",
+      "creole": "moun ki te demanti [verite a] epi ki te vire do.",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Men moun ki gen plis krentif Allah la ap rete byen lwen l (Dife a),",
+      "creole": "Men moun ki gen plis lakrentif pou Allah la, y'ap kenbe l byen lwen [Dife a],",
       "notes": "'Al-atqa' = moun ki pi pyetan an, ki gen plis krentif Allah.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -174,17 +174,17 @@
     },
     {
       "ayah_number": 20,
-      "creole": "men sèlman pou l chèche figi (kontantman) Senyè li a, Sila a ki Pi Wo a.",
-      "notes": "'Wajh Rabbihi' = figi Senyè li; ahl as-sunnah kenbe atribi 'figi' la jan li ye, e sans lan se chèche agreman/kontantman Allah.",
+      "creole": "men sèlman pou l chache Figi Senyè li a, Sila a ki Pi Wo a.",
+      "notes": "'Wajh Rabbihi' = Figi Senyè li. Ahl as-sunnah afime atribi Figi a jan li ye, san konpare l ak kreyati, san mande 'kijan'. Chèche Figi Allah vle di fè zèv la sèlman pou Allah, nan espwa pou kontantman Li ak pou wè Li nan Paradi.",
       "confidence": 0.88,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "'illa-btigha'a wajhi Rabbihil-a'la' = chèche figi Senyè li ki pi wo a. Atribi 'figi' kenbe ak nòt akida apwopriye. Egzat."
     },
     {
       "ayah_number": 21,
       "creole": "Epi anverite, byento l'ap byen satisfè.",
-      "notes": "Allah ap ba li sa k ap fè l satisfè nèt (nan Paradi a).",
+      "notes": "Allah ap ba li sa k'ap fè l satisfè nèt (nan Paradi a).",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",

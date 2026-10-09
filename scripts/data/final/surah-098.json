@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Moun ki pa kwè yo, ni pami Moun Liv la (Jwif ak Kretyen) ni pami moun k'ap asosye lòt bagay ak Allah yo, pa t'ap kite (move chemen yo) toutotan prèv klè a pa t rive jwenn yo,",
-      "notes": "Ahl al-Kitab = Moun Liv la (Jwif/Kretyen). al-mushrikin = moun k ap fè chirik. al-bayyina = prèv klè a (Pwofèt la / Koran an).",
+      "creole": "Moun ki pa kwè yo, ni pami Moun Liv la (Ahl al-Kitab) ni pami moun k'ap asosye lòt bagay ak Allah yo, pa t'ap kite (move chemen yo) toutotan prèv klè a pa t rive jwenn yo,",
+      "notes": "Ahl al-Kitab = Moun Liv la (Jwif ak Kretyen). al-mushrikin = moun k'ap asosye lòt bagay ak Allah. al-bayyina = prèv klè a, sa vle di Mesaje a (Mouhammad) ak Kor'an an (98:2).",
       "confidence": 0.88,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -13,7 +13,7 @@
     {
       "ayah_number": 2,
       "creole": "yon Mesaje ki soti nan Allah k'ap resite paj ki pwòp (pirifye),",
-      "notes": "suhuf mutahhara = paj/ekriti ki pirifye, ki vle di vèsè Koran an.",
+      "notes": "suhuf mutahhara = paj ki pirifye, sa vle di vèsè Kor'an an.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "kote ki gen ekriti dwat e jis.",
+      "creole": "ladan yo gen ekriti ki dwat (lòd ak lwa ki jis).",
       "notes": "kutub qayyima = lòd/ekriti ki dwat, kòrèk e fèm.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Epi sa ki te resevwa Liv la pa t divize ant yo eksepte apre prèv klè a te fin rive jwenn yo.",
+      "creole": "E moun ki te resevwa Liv la pa t divize, sof aprè prèv klè a te fin rive jwenn yo.",
       "notes": "Divizyon an te vini apre prèv la rive — se pa yon eskiz.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -39,8 +39,8 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Epi yo pa t resevwa lòt lòd pase pou yo adore Allah ak tout senserite, dedye relijyon an sèlman pou Li, kòm moun ki dwat (hunafa), epi pou yo etabli lapriyè (Salat) e bay zakat (charite obligatwa). Se sa ki relijyon ki dwat la.",
-      "notes": "hunafa = moun ki vire kite chirik pou monoteyis pi; din al-qayyima = relijyon dwat/kòrèk la.",
+      "creole": "Epi yo pa t resevwa lòt lòd pase pou yo adore Allah, sensè anvè Li nan relijyon an, kòm moun ki dwat (hunafa), e pou yo fè priyè a (As-Salat), e pou yo bay zakat la (charite obligatwa). E sa se relijyon ki dwat la.",
+      "notes": "hunafa (pl. hanif) = moun ki vire nèt soti nan fo dye pou monoteyis pi; din al-qayyima = relijyon ki dwat la.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Vrèman, moun ki pa kwè yo, pami Moun Liv la ak moun k'ap fè chirik yo, ap nan Dife Lanfè a, y'ap rete la pou toutan. Se yo menm ki pi move nan tout kreyati yo.",
+      "creole": "Anverite, moun ki pa kwè yo pami Moun Liv la ak moun k'ap asosye lòt bagay ak Allah yo ap nan dife Lanfè (Jahannam), kote y'ap rete pou toutan. Moun sa yo, se yo menm ki pi move nan tout kreyati yo.",
       "notes": "sharr al-bariyya = pi move nan tout kreyati yo.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Vrèman, sa ki kwè e ki fè bon zèv yo, se yo menm ki pi bon nan tout kreyati yo.",
+      "creole": "Anverite, moun ki kwè yo e ki fè bon zèv yo — moun sa yo, se yo menm ki pi bon nan tout kreyati yo.",
       "notes": "khayr al-bariyya = pi bon nan tout kreyati yo.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -66,8 +66,8 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Rekonpans yo bò kote Senyè yo se Jaden Edèn kote dlo larivyè ap koule anba yo; y'ap rete la pou tout tan, pou tout letènite. Allah kontan ak yo, e yo kontan ak Li. Sa se pou moun ki gen lakrentif pou Senyè li.",
-      "notes": "Jannat 'Adn = Jaden Edèn (Paradi pèmanan). khashiya = gen lakrentif/respè pwofon.",
+      "creole": "Rekonpans yo bò kote Senyè yo se Jaden Eden yo (jaden ki p ap janm fini) kote rivyè ap koule anba yo, kote y'ap rete pou toutan. Allah kontan ak yo, e yo kontan ak Li. Sa se pou moun ki gen krent Senyè li.",
+      "notes": "Jannat 'Adn = Jaden Eden (Paradi pèmanan). khashiya = gen krent ak respè pwofon pou Allah.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
