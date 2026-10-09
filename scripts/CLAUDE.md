@@ -59,7 +59,8 @@ House style: [`../TEMPLATE_SURAH_DRAFT.md`](../TEMPLATE_SURAH_DRAFT.md) (from
 - ⚠️ **Juz Amma (78–114) is different:** imported (`import-juz-amma.mjs`) as ONE current `ai_generated` version,
   status `awaiting_review` — already visible in the reader. Its source is `scripts/data/final/surah-NNN.json` (not
   `translations/`, which holds the pre-review originals). Edit it with `apply-draft-edits.mjs` and `"dir": "final"` in
-  the batch; **never** load it with `load-creole-drafts.mjs` (non-current versions → the old text stays current).
+  the batch; **never** load it with `load-creole-drafts.mjs` (non-current versions → the old text stays current) —
+  load it with `load-juz-amma-revisions.mjs` (new version promoted through the RPC, status stays `awaiting_review`).
 - ⚠️ **`scripts/data/translations/surah-0NN*.json` for approved surahs (1–12…) are the ORIGINAL AI drafts,
   not the sheikh's text.** His approved wording lives only in the DB (`translation_current` / `is_current`).
   Never quote or copy from those files as "approved" — give drafting/review agents an export of the approved
@@ -99,6 +100,7 @@ Default is read-only/dry-run unless the "Writes" column says otherwise.
 | `repair-current-flags.mjs` | Re-flags `is_current` to match `translation_current` (hazard above) | `--write` |
 | `restore-imam-edits.mjs` | Recovery for the 2026-07-09 "Accept & Approve reverted my edit" bug; review the diff with the imam first | `--write` (via RPC) |
 | `apostrophe-fix-surah003.mjs` | One-off 2026-06-28 D2 apostrophe update for Surah 3 drafts (files + DB) | `--commit` |
+| `load-juz-amma-revisions.mjs` | Revised `data/final/` Juz Amma drafts → new current `ai_generated` version via RPC (`awaiting_review`); note-only updates; refuses anything the sheikh touched | `--write --reason` (via RPC) |
 | `import-juz-amma.mjs` | Loads reviewed Juz Amma (78–114) as drafts awaiting review; first-time insert of both tables | `--write` |
 | `dump-juz-amma-source.mjs` | Dumps DB Arabic for 78–114 to `data/juz-amma-source.json` | local file |
 | `fetch-english-reference.mjs` / `fetch-french-reference.mjs` | quran.com API → `lib/reference/en-saheeh.json` / `fr-hamidullah.json` | repo files |
