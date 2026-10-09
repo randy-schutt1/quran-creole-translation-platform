@@ -48,8 +48,8 @@
     },
     {
       "ayah_number": 6,
-      "creole": "O moun! Vrèman, w ap travay di pou rive jwenn Senyè ou, epi w ap rankontre L (pou L jije ou).",
-      "notes": "\"Kadih\" — travay di/peine; lavi a se yon efò difisil k ap mennen nan rankont ak Allah. Sans prensipal: rankontre Senyè ou.",
+      "creole": "O moun! Anverite, w'ap travay di pou rive jwenn Senyè ou, epi w'ap rankontre L (pou L jije ou).",
+      "notes": "\"Kadih\" — travay di/peine; lavi a se yon efò difisil k'ap mennen nan rankont ak Allah. Sans prensipal: rankontre Senyè ou.",
       "confidence": 0.85,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "l ap gen yon jijman ki fasil,",
+      "creole": "l'ap gen yon jijman ki fasil,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "epi l ap retounen jwenn fanmi li (nan Paradi) ak kè kontan.",
+      "creole": "epi l'ap retounen jwenn fanmi li (nan Paradi) ak kè kontan.",
       "notes": "\"Ahlihi\" — fanmi li/moun pa li nan Paradi.",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "l ap rele pou destriksyon (l ap mande pou l mouri/peri),",
+      "creole": "l'ap rele pou destriksyon (l'ap mande pou l peri),",
       "notes": "\"Thubur\" — destriksyon/ruine; li pral kriye pou disparèt akoz soufrans la.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -102,8 +102,8 @@
     },
     {
       "ayah_number": 12,
-      "creole": "epi l ap antre boule nan yon dife k ap flanbe (Lanfè).",
-      "notes": "\"Sa'ir\" — dife k ap boule fò, youn nan non Lanfè.",
+      "creole": "epi l'ap antre boule nan yon dife k'ap flanbe (Lanfè).",
+      "notes": "\"Sa'ir\" — dife k'ap boule fò, youn nan non Lanfè.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -111,8 +111,8 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Vrèman, li te konn kontan (san sousi) pami fanmi li (nan lavi sa a),",
-      "notes": "Kontan nan move sans — fyè ak neglijan, san panse a lavi k ap vini an.",
+      "creole": "Anverite, li te konn kontan (san sousi) pami fanmi li (nan lavi sa a).",
+      "notes": "Kontan nan move sans — fyè ak neglijan, san panse a lavi k'ap vini an.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -120,8 +120,8 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Li te kwè li pa t ap janm retounen (bay Allah pou jijman).",
-      "notes": "\"Yahur\" — retounen; li te kwè pa t ap gen rezirèksyon ni retou.",
+      "creole": "Anverite, li te kwè li pa t'ap janm retounen (jwenn Allah pou jijman).",
+      "notes": "\"Yahur\" — retounen; li te kwè pa t'ap gen rezirèksyon ni retou.",
       "confidence": 0.89,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -129,8 +129,8 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Wi, okontrè! Vrèman, Senyè li te toujou ap wè l (konnen tout zèv li).",
-      "notes": "\"Bala\" — repons ki demanti yo (\"Wi, l ap retounen!\"). \"Basir\" — Allah wè tout bagay.",
+      "creole": "Wi [l'ap retounen]! Anverite, Senyè li te toujou ap wè l (konnen tout zèv li).",
+      "notes": "\"Bala\" — repons ki demanti yo (\"Wi, l'ap retounen!\"). \"Basir\" — Allah wè tout bagay.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -138,8 +138,8 @@
     },
     {
       "ayah_number": 16,
-      "creole": "Mwen sèmante sou wouj solèy kouche a (limyè apre solèy kouche),",
-      "notes": "\"Ash-shafaq\" — wouj nan syèl la apre solèy kouche (selon majorite). Gen lekti li ka vle di klète blan ki rete tou. \"La uqsimu\" se yon fòm sèman ki ranfòse.",
+      "creole": "Ebyen non! Mwen sèmante sou wouj solèy kouche a (limyè wouj ki rete nan syèl la apre solèy kouche),",
+      "notes": "«Ash-shafaq» — wouj ki rete nan syèl la apre solèy kouche (selon majorite); gen lekti ki di se klète blan ki rete apre l. «Fa-la uqsimu» = «Ebyen non! Mwen sèmante sou …» (menm fòm ak 56:75, 69:38, 70:40): «non» an rejte sa moun ki pa kwè yo di, epi sèman an ranfòse.",
       "confidence": 0.82,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "epi sou lannwit ak tout sa li ranmase (kouvri),",
+      "creole": "ak sou lannwit ak tout sa li ranmase (kouvri),",
       "notes": "\"Wasaqa\" — ranmase/rasanble; lannwit rasanble tout bagay anba fènwa li.",
       "confidence": 0.85,
       "flag_for_imam": false,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "epi sou lalin lè li vin plen (konplè),",
+      "creole": "ak sou lalin lè li vin plen (konplè),",
       "notes": "\"Ittasaqa\" — vin konplè/plen (lalin plen).",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "vrèman n ap pase nan yon etap apre yon lòt (eta apre eta).",
+      "creole": "anverite, nou [lèzòm] gen pou nou pase nan yon etap apre yon lòt (eta apre eta).",
       "notes": "Sans varye nan tafsir: nou pase etap pa etap (anvan nesans, lavi, lanmò, rezirèksyon) — sans pi kouran. Adrès la ka 'ou menm' (Pwofèt la) oswa 'nou tout'.",
       "confidence": 0.8,
       "flag_for_imam": true,
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "epi lè yo li Koran an ba yo, yo pa pwostène (bese tèt yo)?",
+      "creole": "epi lè yo li Kor'an an ba yo, yo pa pwostène [devan Allah]?",
       "notes": "Sa a se yon ayah pwostènasyon (sajda). Itil pou imam la note l pou resitasyon.",
       "confidence": 0.92,
       "flag_for_imam": true,
@@ -210,7 +210,7 @@
     },
     {
       "ayah_number": 24,
-      "creole": "Konsa, anonse yo yon pinisyon ki fè mal anpil,",
+      "creole": "Konsa, anonse yo yon chatiman douloure,",
       "notes": "\"Bashshirhum\" — literalman \"bay yo bòn nouvèl\", men isit la se ironik: anonse yon chatiman.",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "eksepte moun ki kwè epi ki fè bon zèv yo: pou yo gen yon rekonpans ki p ap janm fini.",
+      "creole": "eksepte moun ki kwè epi ki fè bon zèv yo: gen pou yo yon rekonpans ki p ap janm fini.",
       "notes": "\"Ajr ghayr mamnun\" — rekonpans san fen/san koupe.",
       "confidence": 0.93,
       "flag_for_imam": false,

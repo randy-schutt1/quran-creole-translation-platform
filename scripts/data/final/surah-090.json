@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Mwen sèmante sou vil sa a (Lameka),",
-      "notes": "'La uqsimu' isit la se yon fason ranfòse sèman an, pa yon negasyon; pifò tradiksyon rann li kòm 'Mwen sèmante'. Vil la se Lameka.",
+      "creole": "Non! Mwen sèmante sou vil sa a (Lamèk),",
+      "notes": "'La uqsimu': 'Non!' la rejte sa mekreyan yo t'ap di a, epi sèman an vin apre l (menm fòm ak 75:1). Vil la se Lamèk.",
       "confidence": 0.88,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -12,8 +12,8 @@
     },
     {
       "ayah_number": 2,
-      "creole": "epi ou menm [Pwofèt la] ou abite tout bon nan vil sa a —",
-      "notes": "'Hill' gen plizyè sans: ou rete la lib, oswa (selon tafsir) gen yon moman vil sakre a t ap pèmèt pou ou. Mwen kenbe sans 'ou abite/ou lib ladan l'.",
+      "creole": "epi ou menm [O Mouhammad], ou lib (san restriksyon) nan vil sa a —",
+      "notes": "'Hill' gen plizyè sans dapre tafsir: (1) li pèmèt pou ou [aji] ladan l — sa te rive jou Konkèt Lamèk (Ibn Abbas, at-Tabari, Ibn Kathir); (2) ou se yon moun k'ap viv ladan l (Hamidullah); (3) yo konsidere li pèmèt pou yo fè ou mal ladan l. Tèks la swiv Saheeh: 'lib, san restriksyon'.",
       "confidence": 0.8,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -21,8 +21,8 @@
     },
     {
       "ayah_number": 3,
-      "creole": "ak sou yon paran ak sa li fè pitit,",
-      "notes": "'Walid wa ma walad' = yon paran ak sa li bay nesans. Kèk konprann li espesyalman kòm Adan ak desandans li; sans jeneral la sifi.",
+      "creole": "ak sou yon papa ak pitit li fè yo,",
+      "notes": "'Walid wa ma walad' = yon papa ak sa li fè (desandan li). Gen tafsir ki di se Adan ak desandan li yo; at-Tabari chwazi sans jeneral la: chak papa ak pitit li.",
       "confidence": 0.85,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "L ap di: \"Mwen depanse yon gwo pakèt lajan.\"",
+      "creole": "L'ap di: «Mwen depanse yon gwo pakèt lajan».",
       "notes": "'Mal-an lubad-an' = anpil lajan anpile. Vante tèt sou sa l depanse (souvan nan move chemen).",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Èske Nou pa ba li de je,",
+      "creole": "Èske Nou (Allah) pa t ba li de je,",
       "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "yon lang ak de po bouch?",
+      "creole": "ak yon lang ak de po bouch?",
       "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Epitou, li te pami kwayan yo ki konseye youn lòt pou yo pran pasyans, e ki konseye youn lòt pou yo gen mizèrikòd.",
+      "creole": "Epi apre sa, se pou l fè pati moun ki kwè yo, ki konseye youn lòt pou yo pran pasyans, e ki konseye youn lòt pou yo gen mizèrikòd.",
       "notes": "'Tawasaw bi-s-sabr ... bi-l-marhama' = ankouraje youn lòt nan pasyans ak nan konpasyon.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "Se moun sa yo ki se konpayon men dwat la (moun ki beni yo).",
+      "creole": "Moun sa yo se konpayon bò dwat yo.",
       "notes": "'Ashab al-maymana' = moun bò dwat la, sa vle di moun ki sove yo, moun benediksyon an.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Men moun ki pa kwè nan siy Nou yo, se yo menm ki konpayon men gòch la (moun malè a).",
+      "creole": "Men moun ki pa kwè nan siy Nou yo, se yo menm ki konpayon bò gòch yo.",
       "notes": "'Ashab al-mash'ama' = moun bò gòch la, sa vle di moun ki kondane yo.",
       "confidence": 0.9,
       "flag_for_imam": false,

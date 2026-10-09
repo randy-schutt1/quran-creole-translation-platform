@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "ak Jou yo te pwomèt la (Jou Jijman an),",
+      "creole": "ak sou Jou yo te pwomèt la (Jou Jijman an),",
       "notes": "\"Jou yo te pwomèt la\" se Jou Rezirèksyon/Jijman an.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "ak yon temwen ak sa ki temwaye sou li,",
+      "creole": "ak sou yon temwen ak sou sa li temwaye a,",
       "notes": "Gen plizyè entèpretasyon sou kiyès \"temwen an\" ak \"sa ki temwaye\" ye (egzanp: Jou Vandredi/Jou Arafa, oswa Pwofèt la ak kominote a). Sans literal jeneral bay; flage pou imam an chwazi.",
       "confidence": 0.7,
       "flag_for_imam": true,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Madichon sou mèt twou dife yo (moun ki te fouye gwo twou dife a),",
+      "creole": "Madichon sou moun twou dife yo (moun ki te fouye gwo twou dife a),",
       "notes": "\"Qutila\" isit la se yon malediksyon: \"ke yo madichonnen/detwi.\" \"Al-Ukhdood\" se gwo tranche oswa twou yo te fouye epi plen ak dife pou pèsekite kwayan yo.",
       "confidence": 0.85,
       "flag_for_imam": false,
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "epi yo te temwen sou sa yo t ap fè kwayan yo.",
+      "creole": "epi yo te temwen sou sa yo t'ap fè kwayan yo.",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Epi yo pa t rayi yo pou anyen, sof paske yo te kwè nan Allah, Sila ki Pwisan an, Sila ki Diy pou Tout Lwanj la,",
+      "creole": "Epi yo pa t rayi yo pou anyen, sof paske yo te kwè nan Allah, Sila ki Pwisan an, ki Diy pou lwanj lan,",
       "notes": "\"Al-'Aziz al-Hamid\" = Pwisan e Diy pou tout lwanj.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "Sila ki gen pouvwa sou syèl yo ak tè a. Epi Allah temwen sou tout bagay.",
+      "creole": "Sila ki gen wayòm syèl yo ak tè a. E Allah Temwen sou tout bagay.",
       "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Vrèman, moun ki te pèsekite kwayan gason yo ak kwayan fanm yo, epi ki pa t repanti, y ap gen chatiman Lanfè a, e y ap gen chatiman dife ki boule a.",
+      "creole": "Anverite, moun ki te pèsekite kwayan gason yo ak kwayan fanm yo, epi ki pa t repanti, y'ap gen chatiman Lanfè (Jahannam), e y'ap gen chatiman Dife k'ap boule a.",
       "notes": "\"Fatanu\" isit la vle di pèsekite/toumante (pou eseye detounen yo nan lafwa). Repanti (tawba) = vire bay Allah.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "Vrèman, moun ki kwè epi ki fè bon zèv yo, y ap gen Jaden kote dlo larivyè ap koule anba yo. Sa se gwo viktwa a.",
+      "creole": "Anverite, moun ki kwè epi ki fè bon zèv yo, y'ap gen Jaden (Paradi) kote rivyè ap koule anba yo. Sa se gwo reyisit la.",
       "notes": "",
       "confidence": 0.96,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "Vrèman, fòs pinisyon Senyè ou a rèd anpil.",
+      "creole": "Anverite, fòs chatiman Senyè ou a rèd anpil.",
       "notes": "\"Batsh\" = sezi/frape ak fòs; pinisyon sevè Allah.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Vrèman, se Li menm ki kòmanse kreyasyon an epi ki repete l (fè l tounen ankò).",
+      "creole": "Anverite, se Li menm ki kòmanse kreyasyon an epi ki repete l (fè l tounen ankò).",
       "notes": "Refere a kreyasyon premye fwa a ak rezirèksyon (refè) a.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -120,25 +120,25 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Epi se Li menm ki Padon Anpil la, Sila ki Plen Lanmou an.",
+      "creole": "E se Li ki Padonè, ki Plen Lanmou,",
       "notes": "\"Al-Wadud\" = Sila ki renmen sèvitè L yo / plen afeksyon.",
       "confidence": 0.92,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Al-Ghafur al-Wadud byen rann."
     },
     {
       "ayah_number": 15,
-      "creole": "Mèt Twòn nan, Sila ki Glorye a.",
-      "notes": "\"Al-Majid\" (sou lekti rafa) kalifye Allah: Sila ki Glorye/Onorab. Genyen yon lòt lekti (jarr) ki kalifye Twòn nan.",
+      "creole": "Mèt Twòn nan, Sila ki Plen Glwa a,",
+      "notes": "«Al-Majid» (lekti rafa, Hafs) kalifye Allah: Sila ki Plen Glwa a. Gen yon lòt lekti (jarr) kote se Twòn nan ki «majid».",
       "confidence": 0.85,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Lekti rafʿ (al-Majidu kalifye Allah) se sa ki pi kouran; nòt la byen note lòt qira'a a. Kòrèk."
     },
     {
       "ayah_number": 16,
-      "creole": "Li fè tout sa Li vle.",
+      "creole": "Li fè tou sa Li vle.",
       "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Men, moun ki pa kwè yo kontinye ap demanti (laverite).",
+      "creole": "Okontrè, moun ki pa kwè yo kontinye ap demanti (laverite).",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -174,7 +174,7 @@
     },
     {
       "ayah_number": 20,
-      "creole": "Epi Allah, dèyè yo, anvlope yo nèt (li gen yo nan men L).",
+      "creole": "Epi Allah, dèyè yo, anvlope yo nèt (Li gen yo nan men L).",
       "notes": "\"Muhit\" = Allah antoure/anvlope yo konplètman; yo pa ka chape.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "Okontrè, sa se yon Kowran ki glorye,",
+      "creole": "Okontrè, sa se yon Kor'an ki gen glwa,",
       "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,

@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Se pou de men Abou Lahab peri, epi li menm peri tou.",
+      "creole": "Se pou de men Abou Lahab peri, epi li menm, li peri.",
       "notes": "'Tabbat' = se pou yo peri / ferenase; dezyèm 'tabba' a deklare reyalite a: li deja kondane.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Li pral antre nan yon dife k ap flanbe.",
+      "creole": "Li pral antre nan yon dife k'ap flanbe.",
       "notes": "'Nar dhat lahab' = yon dife ki gen flanm; gen yon jwèt mo ak non 'Lahab' (flanm).",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Ansanm ak madanm li, ki te konn pote bwa dife a.",
+      "creole": "E madanm li tou [ap antre ladan l], fanm ki pote bwa dife a.",
       "notes": "'Hammalat al-hatab' = sila ki pote bwa; tafsir note li te gaye pikan nan chemen Pwofèt la e/oswa li te pote tripotay ('hatab' nan sans figire = medizans). Sans literal rann isit la.",
       "confidence": 0.9,
       "flag_for_imam": false,

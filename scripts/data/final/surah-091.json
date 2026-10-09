@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "ak sou tè a ak Sila a ki ouvri li byen laj,",
+      "creole": "ak sou tè a ak Sila a ki etann li byen laj,",
       "notes": "'Tahaha' = louvri/etann li. Menm jan ak vèsè 5, 'ma' refere a Allah ki etann tè a.",
       "confidence": 0.85,
       "flag_for_imam": false,
@@ -66,10 +66,10 @@
     },
     {
       "ayah_number": 8,
-      "creole": "epi Li enspire li (fè li konprann) ni sa ki mal pou li ni sa ki bon pou li (krentif Allah).",
-      "notes": "'Fujur' = dezobeyisans/pechè; 'taqwa' = pyete, krentif Allah. Allah bay nanm nan konesans pou l konnen byen ak mal.",
+      "creole": "epi Li enspire li [pou l konnen] dezobeyisans li ak pyete li (lakrentif pou Allah).",
+      "notes": "'Fujur' = dezobeyisans/peche; 'taqwa' = pyete, lakrentif pou Allah. Ibn Abbas: Allah montre nanm nan byen ak mal. Sa pa retire responsablite moun nan: vèsè 9-10 di se moun nan ki pirifye oswa ki sali nanm li.",
       "confidence": 0.9,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "'alhamaha fujuraha wa taqwaha' = enspire nanm nan sa ki mal ak sa ki bon. Egzat."
     },
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "epi moun ki kòwonpi nanm li an pèdi.",
+      "creole": "E anverite, moun ki sali nanm li [ak peche] pèdi.",
       "notes": "'Dassaha' = kache l, fè l rabougri/sal nan peche.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -102,8 +102,8 @@
     },
     {
       "ayah_number": 12,
-      "creole": "lè pi mechan pami yo te leve (pou touye chamo a).",
-      "notes": "'Ashqaha' = moun ki pi malere/mechan nan yo; se moun ki te koupe jarèt chamo a.",
+      "creole": "lè pi mechan pami yo te leve (pou touye chamèl la).",
+      "notes": "'Ashqaha' = moun ki pi malere/mechan nan yo; se moun ki te koupe jarèt chamèl la.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -111,8 +111,8 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Lè sa a, Mesaje Allah la (Saalih) te di yo: \"Pa manyen chamèl Allah la, ni dwa li genyen pou l bwè dlo!\"",
-      "notes": "Mesaje a se Pwofèt Saalih. 'Naqat Allah' = chamèl Allah la, yon siy; 'suqyaha' = pòsyon dlo li dwe genyen.",
+      "creole": "Lè sa a, Mesaje Allah la (Salih) te di yo: «Pa manyen chamèl Allah la, ni dwa li genyen pou l bwè dlo!»",
+      "notes": "Mesaje a se Pwofèt Salih. 'Naqat Allah' = chamèl Allah la, yon siy; 'suqyaha' = pòsyon dlo li dwe genyen.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -120,7 +120,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Men yo te demanti li epi yo te koupe jarèt chamèl la (touye l). Konsa Senyè yo a te kraze yo nèt akoz peche yo, epi Li te fè (pinisyon an) tonbe egal sou yo tout.",
+      "creole": "Men yo te demanti li epi yo te koupe jarèt chamèl la (touye l). Konsa, Senyè yo a te kraze yo nèt akoz peche yo, epi Li te fè [chatiman an] tonbe egal sou yo tout.",
       "notes": "'Damdama' = kraze/detwi yo nèt. 'Sawwaha' isit la = Li nivle/menm pinisyon an sou yo tout san eksepsyon.",
       "confidence": 0.85,
       "flag_for_imam": false,

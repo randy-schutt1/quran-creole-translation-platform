@@ -3,16 +3,16 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Di: \"Mwen chèche pwoteksyon nan men Senyè moun yo,",
-      "notes": "'Rabb an-nas' = Senyè limanite.",
+      "creole": "Di: «Mwen chache refij nan Senyè lèzòm,",
+      "notes": "'Rabb an-nas, malik an-nas, ilah an-nas' (114:1-3) = Senyè lèzòm, Wa lèzòm, Divinite lèzòm: twa atribi Allah youn dèyè lòt. Chache refij se nan Allah sèlman.",
       "confidence": 0.96,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Egzak. Lòd 'Qul' ak 'a'udhu' byen rann; 'Rabb' = Senyè selon estanda."
     },
     {
       "ayah_number": 2,
-      "creole": "Wa moun yo,",
+      "creole": "Wa lèzòm,",
       "notes": "'Malik an-nas' = Souveren/Wa limanite.",
       "confidence": 0.96,
       "flag_for_imam": false,
@@ -21,8 +21,8 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Bondye moun yo (sèl Divinite ki merite adore a),",
-      "notes": "'Ilah an-nas' = Bondye/divinite limanite. 'Ilah' isit la se non komen 'divinite' (sèl la ki merite adore), diferan ak non pwòp Allah; rann 'Bondye' ak glose.",
+      "creole": "Divinite lèzòm (sèl Sila ki merite adore a),",
+      "notes": "'Ilah an-nas' = Divinite lèzòm; 'ilah' se non komen 'divinite' (sèl Sila ki merite adore a); non pwòp la rete 'Allah', pa janm 'Bondye'.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -30,8 +30,8 @@
     },
     {
       "ayah_number": 4,
-      "creole": "kont mal sila a k ap soufle move panse epi ki kache kò l (Chetan an),",
-      "notes": "'Al-waswas al-khannas' = sila a k ap soufle move panse epi ki retire kò l (Chetan an k ap soufle epi vanse rekile lè yo sonje Allah).",
+      "creole": "kont mal sila a k'ap soufle move panse epi ki kache kò l (dyab la),",
+      "notes": "'Al-waswas al-khannas' = sila a k'ap soufle move panse epi ki rale kò l (dyab la, ki soufle lè moun bliye Allah e ki rekile lè yo sonje Allah).",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -39,17 +39,17 @@
     },
     {
       "ayah_number": 5,
-      "creole": "sila a k ap soufle move panse nan kè moun yo,",
-      "notes": "'Yuwaswisu fi sudur an-nas' = sila k ap soufle nan pwatrin/kè moun yo.",
+      "creole": "sila a k'ap soufle move panse nan kè lèzòm,",
+      "notes": "'Yuwaswisu fi sudur an-nas' = sila k'ap soufle nan pwatrin/kè moun yo.",
       "confidence": 0.93,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "Egzak."
     },
     {
       "ayah_number": 6,
-      "creole": "kit li sòti nan mitan djinn yo, kit li sòti nan mitan moun yo.\"",
-      "notes": "'Min al-jinnah wan-nas' = pami djinn ak moun. 'Djinn' kenbe transliterasyon.",
+      "creole": "kit li soti nan mitan jinn yo, kit li soti nan mitan lèzòm».",
+      "notes": "'Min al-jinnati wan-nas' = pami jinn yo ak pami lèzòm. 'Jinn' kenbe transliterasyon.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "kept",

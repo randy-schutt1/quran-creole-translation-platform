@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Di: \"O nou menm moun ki pa kwè yo,",
-      "notes": "Lòd \"Qul\" (Di) byen rann. Adrès dirèk bay enkredil yo.",
+      "creole": "Di: «O nou menm ki pa kwè!",
+      "notes": "Lòd «Qul» (Di). Adrès dirèk bay mekreyan yo (moun ki pa kwè yo).",
       "confidence": 0.97,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Pou nou, relijyon (din) pa nou; epi pou mwen, relijyon pa mwen.\"",
+      "creole": "Pou nou, relijyon (din) pa nou; epi pou mwen, relijyon pa mwen».",
       "notes": "'Din' la = relijyon / chemen lavi; glose yon fwa kòm 'relijyon (din)'.",
       "confidence": 0.96,
       "flag_for_imam": false,

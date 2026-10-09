@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Gwo Frap la!",
+      "creole": "Gwo Frap la (al-Qari'a)!",
       "notes": "'Al-Qaari'a' = yon non pou Jou Rezirèksyon an, ki frape kè yo ak gwo laperèz.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Epi kisa ki fè ou konnen kisa Gwo Frap la ye?",
+      "creole": "E kisa ki fè ou konnen sa Gwo Frap la ye?",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "epi mòn yo ap tankou lenn mouton ki dechèpiye, ki vole nan van.",
+      "creole": "epi mòn yo ap tankou lenn mouton ki dechèpiye.",
       "notes": "'Al-'ihn al-manfush' = lenn ki dechèpiye, lejè.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "li menm l ap nan yon vi ki fè kè kontan.",
+      "creole": "li menm l'ap nan yon vi ki fè kè kontan.",
       "notes": "",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -75,8 +75,8 @@
     },
     {
       "ayah_number": 9,
-      "creole": "kote l ap rete se yon twou san fon [nan Lanfè].",
-      "notes": "'Ummuhu hawiya' literalman 'manman li se Hawiya'; egzejèt yo eksplike: kote l ap rete se Hawiya, yon non pou Lanfè (twou pwofon kote y ap voye l tonbe).",
+      "creole": "kote l'ap rete se yon twou san fon [nan Lanfè].",
+      "notes": "'Ummuhu hawiya' literalman 'manman li se Hawiya'; egzejèt yo eksplike: kote l'ap rete se Hawiya, yon non pou Lanfè (twou pwofon kote y'ap voye l tonbe).",
       "confidence": 0.78,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Epi kisa ki fè ou konnen kisa li ye?",
+      "creole": "E kisa ki fè ou konnen sa li ye?",
       "notes": "'Hiyah' = li menm (Hawiya, kote sa a).",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "Se yon dife k ap boule cho anpil.",
+      "creole": "Se yon dife k'ap boule cho anpil.",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,

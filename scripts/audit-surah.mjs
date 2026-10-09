@@ -88,7 +88,7 @@ const AUTOFIX = [
     // D2: pronoun/particle proclitics contract WITH an apostrophe. `p` is
     // excluded on purpose — the negative stays spaced (rule above).
     label: "spaced proclitic (n ap, l ap, k ap …) → apostrophe form",
-    apply: (s) => s.replace(uword("([nlkmtyws]) ap"), "$1'ap"),
+    apply: (s) => s.replace(uword("([nlkmtywsNLKMTYWS]) ap"), "$1'ap"), // sentence-initial `Y ap` too (missed until 2026-10-08)
   },
   {
     id: "deictic-hyphen",
@@ -296,7 +296,7 @@ const LEXICON = [
     drift: [{ re: /\bpiety\b/i, as: "piety" }, { re: /\bpiete\b/, as: "piete (no accent)" }],
   },
   { concept: "Paradise → Paradi", canonical: /\bParadi\b/, drift: [{ re: /\bsyèl la\b.*\brekonpans\b/i, as: "paraphrase" }] },
-  { concept: "Qur'an → Kor'an", canonical: /\bKor['’]an\b/, drift: [{ re: /\bCoran\b/, as: "Coran (FR)" }, { re: /\bKoran\b/, as: "Koran (no apostrophe)" }] },
+  { concept: "Qur'an → Kor'an", canonical: /\bKor['’]an\b/, drift: [{ re: /\bCoran\b/, as: "Coran (FR)" }, { re: /\bKoran\b/, as: "Koran (no apostrophe)" }, { re: /\bKo[uw]ran\b/, as: "Kouran/Kowran" }] },
   { concept: "Ahl al-Kitab", canonical: /\bMoun Liv la\b|\bAhl al-Kitab\b/, drift: [{ re: /\bgen[ s]du livre\b/i, as: "FR calque" }] },
   // "Jou Jijman an" is itself locked (Yawm ad-Din), so only the lowercase form is drift —
   // the old /i flag flagged every correct Yawm ad-Din (15:35, 26:82) as a Qiyama error.

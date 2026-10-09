@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "epi sou lannwit lan lè li vin trankil e fè nwa,",
+      "creole": "ak sou lannwit lan lè li vin trankil e fè nwa,",
       "notes": "saja = lè lannwit lan vin pòze, kal e fonse.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -21,8 +21,8 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Senyè ou pa abandone ou, ni Li pa rayi ou.",
-      "notes": "Adrese bay Pwofèt la (paix soit sur lui).",
+      "creole": "Senyè ou pa abandone ou (Mouhammad), ni Li pa rayi ou.",
+      "notes": "Adrese bay Pwofèt la (Mouhammad). Lè revelasyon an te kanpe pou yon ti tan, mekreyan yo te di Senyè l kite l; vèsè sa a reponn yo.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -30,8 +30,8 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Epi vrèman, lavi k ap vini an pi bon pou ou pase lavi sa a.",
-      "notes": "al-akhira = lòt mond lan; al-ula = premye lavi a (lavi terès).",
+      "creole": "E anverite, lavi aprè a pi bon pou ou pase lavi sa a.",
+      "notes": "al-akhira = lavi aprè a; al-ula = premye [lavi] a, sa vle di lavi sou tè a. Kèk tafsir di tou: fen zafè ou ap pi bon pase kòmansman l.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -39,8 +39,8 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Epi byento Senyè ou ap ba ou (anpil) jiskaske ou kontan nèt.",
-      "notes": "al-akhira = lòt mond lan; al-ula = premye lavi a (lavi terès).",
+      "creole": "E Senyè ou pral ba ou [favè Li], epi ou va satisfè.",
+      "notes": "Tafsir (Ibn Kathir): sa Allah pral ba li a gen ladan l byenfè nan lavi aprè a, tankou rivyè al-Kawthar ak entèsesyon (shafa'a) pou oumma li.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -66,8 +66,8 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Epi Li jwenn ou nan bezwen, epi Li fè ou gen kont ou.",
-      "notes": "'a'il = pòv/nan bezwen; aghna = anrichi, fè soufi.",
+      "creole": "Epi Li jwenn ou nan bezwen, epi Li fè ou gen kont ou?",
+      "notes": "'a'il = pòv / nan bezwen; aghna = fè l rich, fè l pa bezwen pèsonn.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "Donk, pou òfelen an, pa maltrete l.",
+      "creole": "Konsa, pou òfelen an, pa maltrete l.",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -84,8 +84,8 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Epi pou moun k ap mande a, pa rebite l.",
-      "notes": "as-sa'il = moun k ap mande (èd oswa konesans).",
+      "creole": "Epi pou moun k'ap mande a, pa rebite l.",
+      "notes": "as-sa'il = moun k'ap mande (èd oswa konesans).",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",

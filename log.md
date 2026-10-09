@@ -1347,3 +1347,46 @@ Audit `--status any` 70–77: structural/mechanical/terminology 0; Layer D 22 �
 intended and verified), 20 length/keyword candidates all checked complete.
 Files == DB for all 937 verses on the branch (52–77); all `ai_drafted`, none current.
 Next: 52–77 is fully drafted. 78–114 have older Juz Amma drafts (`awaiting_review`) — a house-style pass is the next step.
+
+## 2026-10-08 — Juz Amma (78–114) house-style pass: audit, mechanical batch, meaning review (files only)
+
+Branch `feat/juz-amma-house-style`. Live DB first: the sheikh has finished **14** and is in 15 (approved through 15:3,
+1,805 verses) — 14's audit + meaning pass is due (not done here).
+**Juz Amma is stored differently from 39–77:** all 564 ayat were imported (`import-juz-amma.mjs`) as ONE current
+`ai_generated` version with status `awaiting_review` — they already show in the reader/book. Their source of truth is
+`scripts/data/final/surah-NNN.json` (== DB for all 564 before this pass); `translations/surah-078…114.json` are the
+pre-review originals (57 differ) — don't edit those. `apply-draft-edits.mjs` gains `"dir": "final"` (accepts
+`awaiting_review` while every version is AI) and `setNote`; it no longer prints `load-creole-drafts` commands for
+`final/` — that loader writes NON-current versions, which would leave the old text current here.
+Audit `--status any` 78–114 (dry): structural 0; mechanical 107 (101 spaced proclitics); terminology 5; Layer D 62.
+**Audit gap fixed:** the proclitic rule only matched lowercase — sentence-initial `Y ap`/`N ap`/`L ap` (10 in 78–114)
+passed; `Kowran` (4) passed the Qur'an drift check. Both rules widened in `audit-surah.mjs` (0 hits in approved/14–77).
+Three batches, applied as one chain to `final/` (the DB-sync check refuses a second batch on an unloaded file):
+`2026-10-08-juz-amma-mechanical` (171 edits: D2, Kor'an, Gabriel, Moyiz/Abraham, Mouhammad, jinn, Ka'aba, 114:3 no
+`Bondye`, «» incl. multi-ayah spans 79:17–19 with nested ‹›, 109, 112–114) → `-review` (304 edits from six independent
+reviewers, 8 high / 171 medium / 125 low) → `-followup` (34: residual `chèche`/`sòti`/`Donk`/`lapriyè`/`pinisyon`, 78:11
+divine `Nou … pou n … nou`, and notes D2/`mekreyan`/Gabriel). 349 verses changed; result == simulation. Readable diff:
+`scripts/data/consistency/2026-10-08-juz-amma-diff.md`.
+High: **79:40** (fear *of* standing before the Lord, not *while* standing; = 55:46) · **81:19** (Qur'an read as Gabriel's
+own words → `[ki transmèt li]`, = 69:40) · **81:29** (= 76:30 *mashīʾa*) · **83:15** passive *maḥjūbūn* · **85:3**
+*mashhūd* reversed · **90:17** stated "he was among the believers", contradicting 90:11 · **92:20** `(kontantman)` =
+taʾwil of *Wajh* → `Figi` (13:22) · **95:1** `fig` = sweet banana in Haiti → `fig frans lan (at-tin)`.
+Systemic in the old drafts (all fixed): lowercase divine `nou`/`li` (78:6–40, 80:19–27, 83:13, 105, 88:17–20 passives),
+`Vrèman` for *inna* (32 → `Anverite`), `Donk` (0× approved), old *wa mā adrāka* forms, `Dife a (Lanfè)` for *al-Jaḥīm*,
+`Senyè tout lemonn`, oath continuations `epi sou` → `ak sou` for *wa-*, bare `krentif`, `chèche` (approved `chache`
+52:3), *an-nās* = `lèzòm` (114), *aʿūdhu* = `Mwen chache refij nan` (113/114, = 11:47).
+27 flags (`flag_for_imam` set; Creole questions in the review batch and as `scripts/data/audit-findings/surah-N.json`
+for `post-audit-annotations.mjs`): 78:8 (how much `Nou (Allah)`), 78:23 *aḥqāb* `[san fen]`?, 78:33 *kawāʿib*, 79:25,
+80:1 `[Pwofèt la]`, 81:15 *khunnas*, 83:9/20, 83:36, 85:3, **85:14 al-Wadūd `Plen Lanmou` / 85:15 al-Majīd `Plen Glwa`
+(new Names)**, 86:1, 88:17, 89:22 *jāʾa rabbuka* literal, 90:2 *ḥill*, 91:8, 92:15 *al-ashqā* (3 forms), 92:20, 93:7,
+94:1 / 114:5 ṣadr, 95:1, 96:2, 97:1 Laylat al-Qadr name, 112:2 *aṣ-Ṣamad*, 113:4 `wanga`?, 114:1 `lèzòm`.
+Found outside Juz Amma, not touched: drafts 56:8–41 spell `goch` (→ `gòch`).
+**NOT loaded.** Step 3 needs a loader for `final/` that appends a new `ai_generated` version per changed ayah and makes
+it current through `set_current_translation_version` with status `awaiting_review` (not approved), then posts the flags.
+**Loaded 2026-10-09 ~02:58Z** with the new `scripts/load-juz-amma-revisions.mjs --write --reason "2026-10-08-juz-amma"`:
+363 writes, 0 failed — 349 ayat v1→v2 (new `ai_generated` version promoted through `set_current_translation_version`,
+status stays `awaiting_review`), 14 note-only updates on the current v1. Re-run = 0 to do (files == DB for all 564).
+27 flag annotations posted (`post-audit-annotations.mjs`, author «Revizyon Juz Amma (8 okt.)», 20 surahs).
+Re-audit `--status any` 78–114 on the DB: structural 0, mechanical 0, terminology 0; Layer D 50 length candidates
+(8 long, 42 short — the flagged ones were checked by the reviewers).
+Next: Surah 14 audit + meaning pass (the sheikh finished it); `goch` → `gòch` in drafts 56:8–41.

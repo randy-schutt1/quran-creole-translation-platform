@@ -3,10 +3,10 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Vrèman, Nou fè l (Koran an) desann nan Nwit Pouvwa a (Laylat al-Qadr).",
+      "creole": "Anverite, Nou (Allah) fè l (Kor'an an) desann nan Nwit Pouvwa a (Laylat al-Qadr).",
       "notes": "Laylat al-Qadr = Nwit Desten/Pouvwa a. Kenbe non an ak yon glòs.",
       "confidence": 0.92,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "inna anzalnahu fi laylati al-qadr. Pwonon \"hu\" = Koran an, byen klere. Konsève."
     },
@@ -30,8 +30,8 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Zanj yo ak Lespri a (Jibril) desann ladan l, ak pèmisyon Senyè yo, pou chak afè ki dekrete.",
-      "notes": "ar-Ruh = Jibril selon majorite tafsir. \"min kulli amr\" = pou chak afè dekrete.",
+      "creole": "Zanj yo ak Lespri a (Gabriel) desann ladan l, ak pèmisyon Senyè yo, pou chak afè ki dekrete.",
+      "notes": "ar-Ruh = zanj Gabriel (Gabriel) dapre majorite tafsir (gade 70:4). «min kulli amr» = pou chak afè Allah dekrete pou ane a.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Li se lapè nèt, jiska leve bajou a.",
+      "creole": "Nwit sa a se lapè [ak sekirite], jiska lè bajou kase.",
       "notes": "matla' al-fajr = lè bajou a kase / leve granmaten.",
       "confidence": 0.93,
       "flag_for_imam": false,

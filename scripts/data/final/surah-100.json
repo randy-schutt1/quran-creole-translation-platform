@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Mwen sèmante sou chwal yo k ap galope ak souf k ap rèl,",
-      "notes": "'Al-'aadiyaat dabhan' = chwal lagè k ap kouri rèd jiskaske y ap rann souf ak bri. Sans majoritè (Ibn Kathir, al-Tabari).",
+      "creole": "Mwen sèmante sou [chwal] yo k'ap galope, k'ap soufle fò,",
+      "notes": "al-'adiyat dabhan = chwal lagè k'ap kouri rèd jiskaske y'ap soufle fò ak bri. Sans majoritè (Ibn Kathir, al-Tabari); Ali (ra) te di se chamo pelren yo.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "epi sou sa ki fè etensèl dife pete lè zago yo frape wòch yo,",
+      "creole": "ak sou sa yo ki fè etensèl pete [lè zago yo frape wòch],",
       "notes": "Zago chwal yo frape wòch epi fè etensèl.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "epi sou sa k ap atake lènmi an granmaten,",
+      "creole": "ak sou sa yo k'ap atake [lènmi an] granmaten,",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "epi sa ki nan kè yo va parèt aklè?",
+      "creole": "epi sa ki nan kè yo va parèt aklè,",
       "notes": "'Ma fi as-sudur' = sa ki kache nan kè yo (sekrè ak entansyon).",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -93,8 +93,8 @@
     },
     {
       "ayah_number": 11,
-      "creole": "Anverite, jou sa a, Senyè yo a konnen tout bagay sou yo.",
-      "notes": "'Khabir' = pafètman okouran de tout bagay.",
+      "creole": "[ke] anverite, jou sa a, Senyè yo byen Enfòme sou yo?",
+      "notes": "Khabir = byen Enfòme: Li konnen tout bagay, menm sa ki kache nan kè yo.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",

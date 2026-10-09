@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Nan nenpòt fòm Li te vle, Li monte (asanble) ou.",
+      "creole": "Nan nenpòt fòm Li te vle, Li asanble ou.",
       "notes": "\"Rakkabaka\" — Li asanble/konpoze ou.",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Epi vrèman, gen gadyen (zanj) sou nou,",
+      "creole": "E anverite, gen gadyen (zanj) k'ap veye sou nou,",
       "notes": "Zanj ki anrejistre zèv chak moun.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "yo konnen tout sa n ap fè.",
+      "creole": "yo konnen tout sa n'ap fè.",
       "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Vrèman, moun ki dwat yo (vèti) ap nan delis (Paradi),",
+      "creole": "Anverite, moun ki dwat yo (al-abrar) ap nan delis (Paradi),",
       "notes": "\"Al-abrar\" — moun ki fè byen, ki dwat. \"Na'im\" — delis/benediksyon Paradi.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -120,7 +120,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "epi vrèman, moun ki mechan yo (peche) ap nan Dife a (Lanfè),",
+      "creole": "e anverite, moun ki mechan yo (al-fujjar) ap nan Lanfè (Jahim),",
       "notes": "\"Al-fujjar\" — moun mechan, lib nan peche. \"Jahim\" — Lanfè.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -138,7 +138,7 @@
     },
     {
       "ayah_number": 16,
-      "creole": "epi yo p ap janm absan ladan l (yo p ap ka chape).",
+      "creole": "e yo p ap janm ka chape anba l (yo p ap janm lwen li).",
       "notes": "Literalman: yo p ap absan de li — yo p ap manke ladan l/yo p ap echape.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Epi kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+      "creole": "E kisa ki fè ou konnen sa Jou Jijman an ye?",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "Ankò, kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+      "creole": "Apre sa, ankò, kisa ki fè ou konnen sa Jou Jijman an ye?",
       "notes": "Repetisyon pou mete anfaz sou gwosè Jou a.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Se Jou kote okenn nanm p ap ka fè anyen pou yon lòt nanm, epi komandman an jou sa a se pou Allah sèl.",
+      "creole": "Se Jou kote okenn nanm p ap ka fè anyen pou yon lòt nanm, e jou sa a, lòd la (desizyon an) se pou Allah [sèl].",
       "notes": "Ayah enpòtan: pèsòn pa ka ede yon lòt jou sa a; tout otorite se pou Allah.",
       "confidence": 0.93,
       "flag_for_imam": false,

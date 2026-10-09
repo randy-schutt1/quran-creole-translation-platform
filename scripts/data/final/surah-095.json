@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Mwen sèmante sou fig la (frwi fig la) ak oliv la,",
-      "notes": "at-tin = fig (frwi Mediterane a, PA bannann); az-zaytun = oliv. Yo se sèman.",
+      "creole": "Mwen sèmante sou fig frans lan (at-tin) ak oliv la,",
+      "notes": "at-tin = fig frans (frwi pye fig la nan Mediterane a), PA fig (bannann dous) jan yo di l an Ayiti; az-zaytun = oliv. Kèk tafsir di Allah sèmante sou peyi kote yo pouse a (Lachyèm/Jerizalèm), kote Jezi te parèt; Mòn Sinayi (Moyiz) ak Lamèk (Mouhammad) swiv nan 95:2–3.",
       "confidence": 0.85,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -12,8 +12,8 @@
     },
     {
       "ayah_number": 2,
-      "creole": "epi sou Mòn Sinai a,",
-      "notes": "Tur Sinin = Mòn Sinai (kote Allah te pale ak Mouza).",
+      "creole": "ak sou Mòn Sinayi a,",
+      "notes": "Tur Sinin = Mòn Sinayi (kote Allah te pale ak Moyiz).",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "epi sou vil sa a ki an sekirite a,",
+      "creole": "ak sou vil sa a ki an sekirite a (Lamèk),",
       "notes": "\"al-balad al-amin\" = vil ki an sekirite a, ki vle di Lamèk (Makkah).",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Vrèman, Nou kreye lèzòm nan pi bèl fòm.",
+      "creole": "Anverite, Nou (Allah) kreye lèzòm nan pi bèl fòm.",
       "notes": "ahsani taqwim = pi bon fòm/estrikti.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -39,8 +39,8 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Apre sa, Nou desann li nan pi ba pami sa ki ba yo.",
-      "notes": "Tafsir varye: (a) tounen nan vyeyès/feblès, (b) tonbe nan Lanfè pou enkredil yo. Sans jeneral 'pi ba a' kenbe toulède posibilite.",
+      "creole": "Apre sa, Nou fè l retounen nan pi ba pami sa ki ba yo.",
+      "notes": "Tafsir varye: (a) Allah fè l retounen nan vyeyès ak feblès (gade 16:70); (b) mekreyan an tonbe nan pi ba nivo Lanfè. Tradiksyon an kenbe toulède sans yo.",
       "confidence": 0.82,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Eksepte sa ki kwè e ki fè bon zèv yo: pou yo gen yon rekonpans ki pa janm fini.",
+      "creole": "Sof moun ki kwè yo e ki fè bon zèv yo — gen pou yo yon rekonpans ki p ap janm fini.",
       "notes": "ajr ghayr mamnun = rekonpans san fen, san repwòch.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Donk apre sa, kisa ki fè ou demanti Jou Jijman an?",
+      "creole": "Konsa, apre sa, kisa ki fè ou demanti Jou Jijman an?",
       "notes": "ad-din isit la = Jou Jijman / rekonpans la.",
       "confidence": 0.87,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Èske Allah se pa Jij ki pi jis pami tout jij yo?",
+      "creole": "Èske Allah pa pi jis nan tout jij yo?",
       "notes": "\"ahkam al-hakimin\" = pi saj/pi jis nan tout jij yo.",
       "confidence": 0.92,
       "flag_for_imam": false,

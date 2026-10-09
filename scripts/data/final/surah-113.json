@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Di: \"Mwen chèche pwoteksyon nan men Senyè granmaten an (Senyè ki fè limyè a pèse fènwa a),",
-      "notes": "'Al-falaq' = pwentè jou / limyè ki pèse fènwa a. Rann kòm granmaten ak yon ti glose.",
+      "creole": "Di: «Mwen chache refij nan Senyè douvanjou a (al-Falaq),",
+      "notes": "'A'udhu bi-rabbi al-falaq' = mwen chache refij nan Senyè douvanjou a (menm fòm ak 11:47). 'Al-falaq' = douvanjou, limyè ki fann fènwa a (6:96). Chache refij se yon adorasyon: se nan Allah sèlman yo chache l.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -30,16 +30,16 @@
     },
     {
       "ayah_number": 4,
-      "creole": "epi kont mal moun k ap soufle sou ne yo (moun k ap fè maji ak wanga),",
-      "notes": "'An-naffathat fil-'uqad' = sila yo k ap soufle sou ne — sa vle di maji/sòsèlri. Glose 'maji ak wanga' pou klète nan kontèks ayisyen.",
+      "creole": "epi kont mal moun k'ap soufle sou ne yo (moun k'ap fè maji ak wanga),",
+      "notes": "'An-naffathat fil-'uqad' = sila yo k'ap soufle sou ne — sa vle di maji/sòsèlri. Glose 'maji ak wanga' pou klète nan kontèks ayisyen.",
       "confidence": 0.9,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "edited",
       "review_note": "Retire flag: sans 'sila yo k ap soufle sou ne (maji)' se entèpretasyon estanda inanim. Glose 'maji ak wanga' apwopriye pou odyans ayisyen e fidèl ak sans la."
     },
     {
       "ayah_number": 5,
-      "creole": "epi kont mal yon moun ki jalou lè l ap fè jalouzi.\"",
+      "creole": "epi kont mal yon moun ki jalou lè l'ap fè jalouzi».",
       "notes": "'Hasid idha hasad' = yon moun ki anvye lè l anvye.",
       "confidence": 0.94,
       "flag_for_imam": false,

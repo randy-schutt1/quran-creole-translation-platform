@@ -3,8 +3,8 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Di: \"Li menm, Allah, se Youn sèl (Inik).",
-      "notes": "'Ahad' = Youn, absoliman inik, endivizib.",
+      "creole": "Di: «Li menm, Allah, se Youn sèl (Inik).",
+      "notes": "'Ahad' = Youn sèl, inik nèt: Li pa gen patnè, pa gen parèy, Li pa divize, ni nan Zat Li, ni nan Atribi Li, ni nan aksyon Li. Sourat sa a (al-Ikhlas) se baz tawhid la; Pwofèt la di li vo yon tyè Kor'an an (al-Boukhari).",
       "confidence": 0.97,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -12,8 +12,8 @@
     },
     {
       "ayah_number": 2,
-      "creole": "Allah, Sila a tout bagay depann de Li, men ki pa bezwen anyen (As-Samad).",
-      "notes": "'As-Samad' difisil pou rann nan yon sèl mo: Mèt Etènèl, Otosifizan, ke tout kreyati bezwen e ki pa bezwen pèsonn. Term Arab kenbe ak glose.",
+      "creole": "Allah, Sila a tout kreyati bezwen an (As-Samad).",
+      "notes": "'As-Samad' = Sila a tout kreyati bezwen e yo vire vè Li pou tout bezwen yo, pandan Li menm Li pa bezwen pèsonn ni anyen (Ibn Kathir, at-Tabari). Yon sèl mo pa ka rann tout sans lan; non Arab la kenbe kòm glòz.",
       "confidence": 0.86,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Li pa fè pitit, ni yo pa t fè L (Li pa t fèt).",
+      "creole": "Li pa t janm fè pitit, ni Li pa t janm fèt.",
       "notes": "'Lam yalid wa lam yulad' = Li pa anjandre okenn pitit, ni Li pa t anjandre/fèt.",
       "confidence": 0.96,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Epi pa gen anyen ni pèsonn ki egal ak Li.\"",
+      "creole": "Epi pa gen anyen ni pèsonn ki egal ak Li».",
       "notes": "'Kufuwan ahad' = pa gen anyen ki konparab/egal ak Li.",
       "confidence": 0.96,
       "flag_for_imam": false,

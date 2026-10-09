@@ -3,17 +3,17 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Èske Nou pa t ouvri lestomak ou (kè ou) pou ou?",
+      "creole": "Èske Nou (Allah) pa t ouvri lestomak ou (kè ou) pou ou?",
       "notes": "\"sharh as-sadr\" = ouvri/elaji pwatrin lan, sa vle di bay rasireman ak limyè lafwa. Adrese bay Pwofèt la.",
       "confidence": 0.92,
-      "flag_for_imam": false,
+      "flag_for_imam": true,
       "review_action": "kept",
       "review_note": "nashrah laka sadrak = ouvri/elaji pwatrin ou. Glòs \"(kè ou)\" itil. Konsève."
     },
     {
       "ayah_number": 2,
       "creole": "Epi Nou retire chay ou sou ou,",
-      "notes": "wizr = chay (fado) ki t ap peze sou li.",
+      "notes": "wizr = chay (fado) ki t'ap peze sou li.",
       "confidence": 0.92,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "chay ki te peze do ou anpil la?",
+      "creole": "chay ki te peze do ou anpil la,",
       "notes": "anqada = fè do a kase/plenyen anba pwa a.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Donk vrèman, ansanm ak difikilte a gen fasilite.",
+      "creole": "Konsa, anverite, ansanm ak difikilte a gen fasilite.",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Vrèman, ansanm ak difikilte a gen fasilite.",
+      "creole": "Anverite, ansanm ak difikilte a gen fasilite.",
       "notes": "Repetisyon pou ranfòse pwomès la.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Donk, lè ou fin (ak yon travay), kanpe pou travay di (nan adorasyon).",
+      "creole": "Konsa, lè ou fin (ak yon travay), kanpe pou travay di (nan adorasyon).",
       "notes": "Tafsir: lè ou fin ak obligasyon ou yo (oswa ak lapriyè), fè efò nan adorasyon ak du'a. Sans jeneral byen aksepte.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Epi se nan Senyè ou pou ou dirije anvi ou (espwa ou).",
+      "creole": "E se vè Senyè ou pou ou dirije dezi ou (espwa ou).",
       "notes": "irghab = vire ak dezi/espwa nan direksyon Allah sèlman.",
       "confidence": 0.92,
       "flag_for_imam": false,

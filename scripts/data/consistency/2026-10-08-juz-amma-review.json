@@ -1,0 +1,2609 @@
+{
+ "batch": "2026-10-08-juz-amma-review",
+ "reason": "Juz Amma meaning + house-style pass (six independent reviewers)",
+ "dir": "final",
+ "minSurah": 78,
+ "maxSurah": 114,
+ "edits": [
+  {
+   "ref": "78:6",
+   "find": "Èske nou pa t fè tè a tankou yon kabann byen ouvè [pou nou]?",
+   "replace": "Èske Nou (Allah) pa t fè tè a tankou yon kabann byen etann [pou nou]?",
+   "rule": "divine We lowercase",
+   "severity": "medium",
+   "why": "a-lam najʿal: divine We written lowercase reads 'did you/we humans not make'; opens the 78:6-16 divine-We run. Also 'byen ouvè' (wide open) -> 'byen etann' (spread out) for mihād."
+  },
+  {
+   "ref": "78:8",
+   "find": "Nou kreye nou an pè [gason ak fanm].",
+   "replace": "E Nou (Allah) kreye nou an koup [gason ak fanm].",
+   "rule": "divine We beside 'you' nou; zawjayn=an koup; opening wa",
+   "severity": "medium",
+   "why": "Sentence opens with divine Nou next to nou='you' -> Nou (Allah); azwāj = an koup per §2 (6:143); wa -> E."
+  },
+  {
+   "ref": "78:9",
+   "find": "Nou fè dòmi",
+   "replace": "E Nou fè dòmi",
+   "rule": "opening conjunction",
+   "severity": "low",
+   "why": "wa-jaʿalnā -> E."
+  },
+  {
+   "ref": "78:10",
+   "find": "Nou fè lannwit la",
+   "replace": "E Nou fè lannwit lan",
+   "rule": "opening conjunction",
+   "severity": "low",
+   "why": "wa-jaʿalnā -> E; lannwit lan."
+  },
+  {
+   "ref": "78:11",
+   "find": "Nou fè lajounen",
+   "replace": "E Nou fè lajounen",
+   "rule": "opening conjunction",
+   "severity": "low",
+   "why": "wa-jaʿalnā -> E."
+  },
+  {
+   "ref": "78:12",
+   "find": "Nou bati anlè tèt nou sèt syèl ki solid.",
+   "replace": "E Nou bati anlè tèt nou sèt [syèl] ki solid.",
+   "rule": "opening conjunction; [ ] interpolation",
+   "severity": "low",
+   "why": "wa-banaynā -> E; 'heavens' is implied (Saheeh brackets it)."
+  },
+  {
+   "ref": "78:13",
+   "find": "Nou mete yon lanp",
+   "replace": "E Nou mete yon lanp",
+   "rule": "opening conjunction",
+   "severity": "low",
+   "why": "wa-jaʿalnā -> E."
+  },
+  {
+   "ref": "78:14",
+   "find": "Nou fè desann soti",
+   "replace": "E Nou fè desann soti",
+   "rule": "opening conjunction",
+   "severity": "low",
+   "why": "wa-anzalnā -> E."
+  },
+  {
+   "ref": "78:15",
+   "find": "pou nou fè soti avè l grenn ak plant,",
+   "replace": "pou Nou (Allah) fè soti avè l grenn ak plant,",
+   "rule": "divine We lowercase",
+   "severity": "medium",
+   "why": "li-nukhrija: lowercase 'pou nou fè soti' reads 'so that YOU bring forth' - subject flips to humans."
+  },
+  {
+   "ref": "78:18",
+   "find": "nan twonpèt la,",
+   "replace": "nan Twonpèt la (Sur),",
+   "rule": "approved wording",
+   "severity": "low",
+   "why": "aṣ-ṣūr = 'Twonpèt la (Sur)' as approved 6:73 and drafts.",
+   "setNote": "\"Aṣ-ṣūr\" = Twonpèt la (Sur); \"afwāja\" = an gwoup."
+  },
+  {
+   "ref": "78:21",
+   "find": "Anverite, Lanfè ap rete kanpe ap veye [tann moun yo].",
+   "replace": "Anverite, Lanfè (Jahannam) toujou ap veye [moun yo] tankou yon anbiskad,",
+   "rule": "fixed term; punctuation",
+   "severity": "medium",
+   "why": "Jahannam = 'Lanfè (Jahannam)' (approved 17x); kānat mirṣādā = has been lying in wait; sentence runs on into 78:22 (lowercase), so end with comma."
+  },
+  {
+   "ref": "78:26",
+   "find": "Yon rekonpans ki kòresponn [ak sa yo te fè a].",
+   "replace": "kòm yon rekonpans ki koresponn [ak sa yo te fè a].",
+   "rule": "spelling; continuation",
+   "severity": "low",
+   "why": "Spelling 'koresponn'; 78:25 ends with a comma so 78:26 continues the sentence ('kòm yon rekonpans', cf. approved 5:38)."
+  },
+  {
+   "ref": "78:27",
+   "find": "yo pa t'ap tann okenn jijman.",
+   "replace": "yo pa t'ap tann pou yo ta rann kont.",
+   "rule": "precision",
+   "severity": "low",
+   "why": "ḥisāb = reckoning/account (note already says 'rann kont'), not 'jijman'."
+  },
+  {
+   "ref": "78:28",
+   "find": "Yo te demanti siy nou yo nèt.",
+   "replace": "E yo te demanti siy Nou yo nèt.",
+   "rule": "divine Our lowercase; opening conjunction",
+   "severity": "medium",
+   "why": "āyātinā = 'siy Nou yo' (approved form, capital); wa -> E.",
+   "setNote": "\"Āyātinā\" = siy Nou yo / vèsè Nou yo (Allah ki pale). \"Kidhdhābā\" = yon demanti total."
+  },
+  {
+   "ref": "78:29",
+   "find": "Men tout bagay, nou te kenbe kont li nan yon liv.",
+   "replace": "Men tout bagay, Nou te kenbe kont li nan yon liv.",
+   "rule": "divine We lowercase",
+   "severity": "medium",
+   "why": "aḥṣaynāhu: divine We."
+  },
+  {
+   "ref": "78:30",
+   "find": "Donk, goute [pinisyon an]! Nou p ap fè nou anyen pase ogmante soufrans nou.",
+   "replace": "«Konsa, goute [chatiman an]! Nou (Allah) p ap ogmante anyen pou nou, sof chatiman».",
+   "rule": "divine We beside 'you'; guillemets; clumsy; ʿadhāb=chatiman",
+   "severity": "medium",
+   "why": "Divine We and 'you' in one clause -> Nou (Allah); 'fè nou anyen pase ogmante' is clumsy; direct address takes «» (Saheeh quotes it); ʿadhāb = chatiman (approved 149x vs pinisyon 7x).",
+   "setNote": "Allah ap pale ak moun Lanfè yo. \"ʿAdhāb\" = chatiman. Ibn Kathir: pa gen vèsè ki pi sevè pou moun Lanfè yo pase sa a."
+  },
+  {
+   "ref": "78:31",
+   "find": "pou moun ki gen krentif pou Allah yo gen yon gwo siksè [ki tann yo],",
+   "replace": "pou moun ki gen lakrentif pou Allah yo gen yon gwo reyisit [k'ap tann yo],",
+   "rule": "fixed term taqwa",
+   "severity": "medium",
+   "why": "al-muttaqīn = 'moun ki gen lakrentif pou Allah yo' (§2; bare 'krentif' 0x in corpus); mafāz -> reyisit (approved fawz).",
+   "setNote": "\"Al-muttaqīn\" = moun ki gen lakrentif pou Allah yo; \"mafāz\" = reyisit / viktwa / kote pou sove."
+  },
+  {
+   "ref": "78:32",
+   "find": "jaden ki antoure ak chan rezen,",
+   "replace": "jaden ak pye rezen,",
+   "rule": "meaning: two items merged",
+   "severity": "medium",
+   "why": "ḥadāʾiq wa aʿnābā = gardens AND grapevines (two rewards); draft merged them into 'gardens surrounded by vineyards'."
+  },
+  {
+   "ref": "78:33",
+   "find": "ak konpayèn fi ki gen menm laj,",
+   "replace": "ak jèn fi ki fèk fòme, ki gen menm laj,",
+   "rule": "meaning dropped; non-word",
+   "severity": "medium",
+   "why": "kawāʿib (young maidens in first bloom) was dropped; 'konpayèn' is not standard Creole. Old note misquoted Saheeh ('full-breasted').",
+   "setNote": "\"Kawāʿib atrāb\" = jèn fi ki fèk fòme (nan premye bèl laj jènès yo), ki tout gen menm laj — fanm Paradi a (Ibn Kathir). Saheeh: \"full-breasted [companions] of equal age\"; Hamidullah: \"aux seins arrondis\". Tradiksyon an rete diskrè; Imam la deside fòm final la."
+  },
+  {
+   "ref": "78:37",
+   "find": "Senyè syèl yo ak tè a ak tou sa ki nan mitan yo, Sila a Ki Gen Anpil Mizèrikòd;",
+   "replace": "[Ki soti nan] Senyè syèl yo ak tè a ak sa ki ant yo, Sila ki Gen Anpil Mizèrikòd la;",
+   "rule": "fixed form ar-Raḥmān; consistency",
+   "severity": "medium",
+   "why": "ar-Raḥmān = 'Sila ki Gen Anpil Mizèrikòd la' (§2); 'ak sa ki ant yo' as 19:65/37:5; [Ki soti nan] links the apposition to 78:36 (Saheeh '[From]').",
+   "setNote": "\"Ar-Raḥmān\" = Sila ki Gen Anpil Mizèrikòd la."
+  },
+  {
+   "ref": "78:38",
+   "find": "Jou Lespri a [zanj Gabriel] ak zanj yo ap kanpe an ranje, pèsonn p ap pale eksepte sila a Ki Gen Anpil Mizèrikòd la bay pèmisyon, e ki di sa ki kòrèk.",
+   "replace": "Jou Lespri a (Gabriel) ak zanj yo ap kanpe an ranje, pèsonn p ap pale, sof moun Sila ki Gen Anpil Mizèrikòd la bay pèmisyon, e ki di sa ki kòrèk.",
+   "rule": "referent clarity; fixed form ar-Raḥmān",
+   "severity": "medium",
+   "why": "'eksepte sila a Ki Gen Anpil Mizèrikòd la bay pèmisyon' blurs the excepted person with ar-Raḥmān; use 20:109 structure 'sof moun Sila ki Gen Anpil Mizèrikòd la bay pèmisyon'; Lespri a (Gabriel) as 70:4.",
+   "setNote": "\"Ar-Rūḥ\" — pifò mufasir (Ibn Kathir) wè li kòm zanj Gabriel; gen lòt opinyon."
+  },
+  {
+   "ref": "78:40",
+   "find": "Anverite, nou avèti nou kont yon pinisyon ki pre,",
+   "replace": "Anverite, Nou (Allah) avèti nou kont yon chatiman ki pre,",
+   "rule": "divine We lowercase beside 'you'",
+   "severity": "medium",
+   "why": "andharnākum: 'nou avèti nou' reads 'we warned ourselves/you warned you'; ʿadhāb = chatiman."
+  },
+  {
+   "ref": "79:2",
+   "find": "ak [zanj] ki retire",
+   "replace": "ak sou [zanj] yo ki retire",
+   "rule": "oath-series consistency",
+   "severity": "low",
+   "why": "Keep the oath object explicit ('ak sou [X] yo ki…') as in 51:1-4, 77:1-5, so it isn't read as a new subject."
+  },
+  {
+   "ref": "79:3",
+   "find": "ak [zanj] k'ap glise",
+   "replace": "ak sou [zanj] yo k'ap glise",
+   "rule": "oath-series consistency",
+   "severity": "low",
+   "why": "As 79:2."
+  },
+  {
+   "ref": "79:4",
+   "find": "epi [zanj] ki kouri",
+   "replace": "epi sou [zanj] yo ki kouri",
+   "rule": "oath-series consistency",
+   "severity": "low",
+   "why": "As 79:2."
+  },
+  {
+   "ref": "79:5",
+   "find": "epi [zanj] k'ap egzekite",
+   "replace": "epi sou [zanj] yo k'ap egzekite",
+   "rule": "oath-series consistency",
+   "severity": "low",
+   "why": "As 79:2."
+  },
+  {
+   "ref": "79:10",
+   "find": "Y ap di:",
+   "replace": "Y'ap di:",
+   "rule": "D2 apostrophe",
+   "severity": "low",
+   "why": "Sentence-initial 'Y ap' was missed by the mechanical D2 pass."
+  },
+  {
+   "ref": "79:12",
+   "find": "retou sa a t'ap yon retou pèdan!",
+   "replace": "retou sa a ta yon retou nan pèt!",
+   "rule": "grammar",
+   "severity": "low",
+   "why": "'t'ap yon …' lacks a verb; karratun khāsira = a return in loss."
+  },
+  {
+   "ref": "79:13",
+   "find": "se yon sèl gwo kriye [souf twonpèt la],",
+   "replace": "se yon sèl gwo rèl [souf Twonpèt la],",
+   "rule": "word choice",
+   "severity": "low",
+   "why": "'kriye' = weep/cry; zajra = a shout (note already says 'rèl'); Twonpèt la capitalized as 6:73."
+  },
+  {
+   "ref": "79:15",
+   "find": "Èske istwa Moyiz rive jwenn ou?",
+   "replace": "Èske istwa Moyiz rive jwenn ou (Mouhammad)?",
+   "rule": "consistency",
+   "severity": "low",
+   "why": "Same formula as 51:24 'rive jwenn ou (Mouhammad)?'."
+  },
+  {
+   "ref": "79:16",
+   "find": "vale sakre Towa a:",
+   "replace": "vale sakre Touwa a:",
+   "rule": "spelling consistency",
+   "severity": "low",
+   "why": "Ṭuwā is 'Touwa' in 20:12.",
+   "setNote": "\"Ṭuwā\" = non vale sakre a (Touwa)."
+  },
+  {
+   "ref": "79:17",
+   "find": "«Ale jwenn Farawon, paske li depase tout limit.",
+   "replace": "«Ale kot Farawon. Anverite, li depase limit.",
+   "rule": "identical Arabic -> same wording",
+   "severity": "low",
+   "why": "Identical Arabic to 20:24 ('Ale kot Farawon. Anverite, li depase limit'); innahu -> Anverite."
+  },
+  {
+   "ref": "79:19",
+   "find": "pou ou ka gen krentif pou Li?›»",
+   "replace": "pou ou ka gen krent Li?›»",
+   "rule": "term",
+   "severity": "low",
+   "why": "khashya = 'gen krent' in corpus (20:3, 20:44, 67:12); bare 'krentif' occurs 0x in approved/drafts.",
+   "setNote": "\"Takhshā\" = pou ou ka gen krent Allah (krent/respè pou Li)."
+  },
+  {
+   "ref": "79:20",
+   "find": "Epi li te montre l gwo siy la.",
+   "replace": "Epi [Moyiz] te montre l pi gwo siy la.",
+   "rule": "referent; superlative",
+   "severity": "medium",
+   "why": "Subject (Moses) unmarked after Allah's speech; al-āyat al-kubrā = the GREATEST sign.",
+   "setNote": "\"Al-āyat al-kubrā\" = pi gwo siy la (mirak Moyiz yo, tankou baton an ak men an)."
+  },
+  {
+   "ref": "79:21",
+   "find": "Men li te demanti",
+   "replace": "Men [Farawon] te demanti",
+   "rule": "referent",
+   "severity": "low",
+   "why": "After '[Moyiz] … l' in 79:20, mark the subject (Saheeh: [i.e., Pharaoh])."
+  },
+  {
+   "ref": "79:22",
+   "find": "Apre sa li te vire do l, l'ap fè jefò [pou konbat laverite].",
+   "replace": "Apre sa, li te vire do l, e li t'ap fè efò [pou konbat laverite].",
+   "rule": "tense; old name in note",
+   "severity": "low",
+   "why": "Past tense (t'ap); note cited the superseded 'Mouza'.",
+   "setNote": "\"Adbara yasʿā\" = li vire do l epi li t'ap konplote kont Moyiz."
+  },
+  {
+   "ref": "79:23",
+   "find": "Li te rasanble [pèp li], epi li te rele",
+   "replace": "Epi li te rasanble [pèp li], e li te rele",
+   "rule": "opening conjunction",
+   "severity": "low",
+   "why": "fa-ḥashara -> Epi (second 'epi' -> 'e' to avoid doubling)."
+  },
+  {
+   "ref": "79:24",
+   "find": "«Se mwen menm ki Senyè nou ki pi wo a!»",
+   "replace": "«Se mwen menm ki senyè nou ki pi wo a!»",
+   "rule": "false lord capitalized",
+   "severity": "medium",
+   "why": "Pharaoh's false claim must not take the divine capital; approved 6:76-78 writes a false rabb as lowercase 'senyè'.",
+   "setNote": "Farawon te pretann li se senyè ki pi wo a — yon blasfèm. \"senyè\" ekri ak ti lèt paske se yon fo reklamasyon (menm jan ak 6:76)."
+  },
+  {
+   "ref": "79:25",
+   "find": "Konsa Allah te sezi l ak yon pinisyon egzanplè, ni nan lavi k'ap vini an ni nan lavi sa a.",
+   "replace": "Konsa, Allah te sezi l ak yon pinisyon egzanplè, ni nan lavi aprè a ni nan lavi sa a.",
+   "rule": "fixed term al-ākhira",
+   "severity": "medium",
+   "why": "al-ākhira = 'lavi aprè a' (§2, approved 47x).",
+   "setNote": "\"Nakāl al-ākhira wal-ūlā\" = pinisyon egzanplè nan lavi aprè a ak nan lavi sa a (Ibn Kathir). Lòt opinyon (Saheeh): pinisyon pou dènye pawòl li (79:24) ak premye pawòl li (28:38)."
+  },
+  {
+   "ref": "79:26",
+   "find": "pou moun ki gen krentif [pou Allah].",
+   "replace": "pou moun ki gen krent [Allah].",
+   "rule": "term",
+   "severity": "low",
+   "why": "yakhshā = 'gen krent [Allah]' as 20:3."
+  },
+  {
+   "ref": "79:28",
+   "find": "epi li te ranje l byen kòrèk.",
+   "replace": "epi Li te ranje l byen kòrèk.",
+   "rule": "divine He lowercase",
+   "severity": "medium",
+   "why": "sawwāhā: Allah is the subject."
+  },
+  {
+   "ref": "79:29",
+   "find": "Li te fè lannwit li fè nwa, epi li te fè limyè lajounen li parèt.",
+   "replace": "E Li te fè lannwit li vin nwa, epi Li te fè limyè lajounen li parèt.",
+   "rule": "divine He lowercase; opening conjunction",
+   "severity": "medium",
+   "why": "akhraja: Allah is the subject (lowercase 'li' reads as the heaven); wa -> E; 'fè … fè nwa' doubled verb."
+  },
+  {
+   "ref": "79:34",
+   "find": "Donk, lè Gwo Katastwòf la ap rive,",
+   "replace": "Konsa, lè Pi Gwo Katastwòf la rive,",
+   "rule": "superlative dropped",
+   "severity": "low",
+   "why": "aṭ-ṭāmmat al-kubrā = the GREATEST Calamity (lint flag: short)."
+  },
+  {
+   "ref": "79:36",
+   "find": "epi Dife Lanfè a ap parèt aklè",
+   "replace": "epi Lanfè (Jahim) ap parèt aklè",
+   "rule": "fixed term al-Jaḥīm",
+   "severity": "medium",
+   "why": "al-Jaḥīm = 'Lanfè (Jahim)' (§2).",
+   "setNote": "\"Al-jaḥīm\" = Lanfè (Jahim), Dife ki byen anflame a."
+  },
+  {
+   "ref": "79:38",
+   "find": "epi ki te pito lavi sou tè sa a,",
+   "replace": "e ki te prefere lavi monden an,",
+   "rule": "fixed corpus term",
+   "severity": "medium",
+   "why": "al-ḥayāt ad-dunyā = 'lavi monden an' (approved 43x; 14:3 'prefere lavi monden an').",
+   "setNote": "\"Al-ḥayāt ad-dunyā\" = lavi monden an."
+  },
+  {
+   "ref": "79:39",
+   "find": "anverite, se Dife Lanfè a ki va azil li.",
+   "replace": "anverite, se Lanfè (Jahim) ki va refij li.",
+   "rule": "fixed terms",
+   "severity": "medium",
+   "why": "al-Jaḥīm = Lanfè (Jahim); al-maʾwā = refij (approved 'refij yo se Lanfè'; 'azil' 0x)."
+  },
+  {
+   "ref": "79:40",
+   "find": "ki te gen krentif lè l'ap kanpe devan Senyè li,",
+   "replace": "ki te gen krent pou lè l'ap kanpe devan Senyè li,",
+   "rule": "meaning: fear of the standing",
+   "severity": "high",
+   "why": "khāfa maqāma rabbihi = feared [the time of] standing before his Lord (in this life); 'gen krentif lè…' reads 'was fearful WHEN standing'. Same phrase as draft 55:46."
+  },
+  {
+   "ref": "79:41",
+   "find": "se Paradi a ki va azil li.",
+   "replace": "se Paradi a ki va refij li.",
+   "rule": "consistency",
+   "severity": "low",
+   "why": "al-maʾwā = refij, as 79:39."
+  },
+  {
+   "ref": "79:42",
+   "find": "Y ap mande ou sou Lè a [Jou Jijman an]: kilè l'ap rive?",
+   "replace": "Yo mande ou (Mouhammad) sou Lè a: kilè l'ap rive?",
+   "rule": "approved wording for identical Arabic; D2",
+   "severity": "medium",
+   "why": "Identical Arabic to approved 7:187 ('Yo mande ou (Mouhammad) sou Lè a: kilè l'ap rive?'); also fixes missed 'Y ap'."
+  },
+  {
+   "ref": "79:43",
+   "find": "Ki sa ou menm [O Pwofèt] genyen pou w'ap pale sou lè li?",
+   "replace": "Nan ki pozisyon ou ye, ou menm, pou w ta mansyone [lè] li?",
+   "rule": "grammar; meaning",
+   "severity": "low",
+   "why": "'pou w'ap pale' is ungrammatical; Saheeh: in what [position] are you that you should mention it. Addressee already glossed in 79:42."
+  },
+  {
+   "ref": "79:45",
+   "find": "sila yo ki gen krentif pou li.",
+   "replace": "sila ki pè l.",
+   "rule": "term",
+   "severity": "low",
+   "why": "yakhshāhā = fear it (the Hour); corpus uses 'pè'/'krent' for khashya (approved 9:13), not bare 'krentif'."
+  },
+  {
+   "ref": "79:46",
+   "find": "Jou y'ap wè l la, l'ap sanble pou yo te rete [sou tè a] sèlman yon aswè oswa yon maten.",
+   "replace": "Jou yo wè l la, se kòmsi yo pa t rete [sou tè a] plis pase yon aswè, oswa maten [jou] sa a.",
+   "rule": "ambiguity; dropped 'thereof'",
+   "severity": "low",
+   "why": "'l'ap sanble pou yo te rete' is ambiguous Creole; ka-annahum = as though; ḍuḥāhā = its (that day's) morning (lint flag: short)."
+  },
+  {
+   "ref": "80:1",
+   "find": "Li te fwonse figi l epi li te vire do l,",
+   "replace": "Li [Pwofèt la] te fwonse sousi l, e li te vire do l,",
+   "rule": "referent clarity + 74:22 form",
+   "severity": "medium",
+   "why": "Sentence-initial capital 'Li' reads as Allah in this corpus; EN brackets [the Prophet]. ʿabasa = 'fwonse sousi l' as in draft 74:22.",
+   "setNote": "Sijè a se Pwofèt la (ﷺ). Kor'an an pale de li an twazyèm pèsòn (san nonmen l) kòm yon fason dous e respektye pou korije l; apre sa (ayah 3) li adrese l dirèkteman. Konteks la: pandan li t'ap envite chèf Kourayich yo nan Islam, Abdoullah ibn Oumm Maktoum, ki te avèg, te vin mande l pou l anseye l."
+  },
+  {
+   "ref": "80:3",
+   "find": "Men ki sa ki fè ou konnen?",
+   "replace": "E kisa ki ka fè ou (Mouhammad) konnen?",
+   "rule": "wa mā yudrīka form + addressee gloss",
+   "severity": "medium",
+   "why": "wa-opening and draft 42:17/33:63 form for wa mā yudrīka; the address shifts to the Prophet here (EN [O Muḥammad])."
+  },
+  {
+   "ref": "80:9",
+   "find": "epi l'ap gen lakrentif pou Allah,",
+   "replace": "pandan li gen krent [Allah],",
+   "rule": "tense/term",
+   "severity": "medium",
+   "why": "wa huwa yakhshā = while he fears; 'l'ap gen' reads future ('he will come to fear'). khashya → krent per §2; Allah is EN's bracket."
+  },
+  {
+   "ref": "80:13",
+   "find": "Li nan kèk paj",
+   "replace": "[Rapèl sa a ekri] nan kèk paj",
+   "rule": "referent: sentence-initial Li + EN bracket",
+   "severity": "medium",
+   "why": "Sentence-initial 'Li nan kèk paj' reads as 'He (Allah) is in pages'; EN '[It is recorded] in honored sheets'. Note also misspelled Kor'an.",
+   "setNote": "Paj ki onore yo: paj kote Kor'an an ekri, nan men zanj yo (Ibn Kathir); gen ki di se al-Lawh al-Mahfuz."
+  },
+  {
+   "ref": "80:15",
+   "rule": "note D2",
+   "severity": "low",
+   "why": "Note orthography.",
+   "setNote": "\"Safara\" = zanj k'ap ekri/pote mesaj la, dapre tafsir la."
+  },
+  {
+   "ref": "80:8",
+   "rule": "note D2",
+   "severity": "low",
+   "why": "Note orthography.",
+   "setNote": "\"Yas'a\" = kouri/fè efò pou vini; isit la avèg la ki t'ap chache konesans."
+  },
+  {
+   "ref": "80:17",
+   "find": "Madichon sou lèzòm!",
+   "replace": "Se pou lèzòm peri (madichon sou li)!",
+   "rule": "consistency 74:19/51:10",
+   "severity": "medium",
+   "why": "qutila is rendered 'se pou l peri' in drafts 74:19–20, 51:10 (Hamidullah 'Que périsse'); keeps the 'cursed' tafsir as gloss."
+  },
+  {
+   "ref": "80:19",
+   "find": "epi li detèmine mezi l.",
+   "replace": "epi Li detèmine mezi l.",
+   "rule": "divine pronoun lowercase",
+   "severity": "medium",
+   "why": "Subject is Allah."
+  },
+  {
+   "ref": "80:20",
+   "find": "li fasilite chemen an",
+   "replace": "Li fasilite chemen an",
+   "rule": "divine pronoun lowercase",
+   "severity": "medium",
+   "why": "Subject is Allah."
+  },
+  {
+   "ref": "80:21",
+   "find": "Apre sa, li fè l mouri epi li mete l nan tonm.",
+   "replace": "Apre sa, Li ba l lanmò, epi Li mete l nan tonm.",
+   "rule": "divine pronoun + §2 yumīt form",
+   "severity": "medium",
+   "why": "Subject is Allah; §2: amāta = 'bay lanmò', never 'fè mouri'."
+  },
+  {
+   "ref": "80:22",
+   "find": "Epi, lè li vle, l'ap fè l leve vivan ankò.",
+   "replace": "Apre sa, lè Li vle, L'ap fè l leve vivan ankò.",
+   "rule": "divine pronoun + thumma",
+   "severity": "medium",
+   "why": "Subject is Allah (lowercase twice); Arabic opens with thumma like 80:20–21."
+  },
+  {
+   "ref": "80:24",
+   "find": "Se pou lèzòm gade manje l,",
+   "replace": "Konsa, se pou lèzòm gade manje l,",
+   "rule": "opening conjunction fa-",
+   "severity": "low",
+   "why": "fa-l-yanẓur."
+  },
+  {
+   "ref": "80:25",
+   "find": "kijan nou vide dlo a",
+   "replace": "kijan Nou (Allah) vide dlo a",
+   "rule": "divine We lowercase",
+   "severity": "medium",
+   "why": "Right after 'lèzòm', lowercase 'nou vide dlo' reads 'how we/you poured water'; first divine We of the passage gets Nou (Allah)."
+  },
+  {
+   "ref": "80:26",
+   "find": "epi nou fann tè a byen fann,",
+   "replace": "Apre sa, Nou fann tè a, byen fann [ak plant k'ap pouse],",
+   "rule": "divine We lowercase + thumma + EN bracket",
+   "severity": "medium",
+   "why": "Divine We lowercase; thumma; EN 'splitting [it with sprouts]' (lint 48%)."
+  },
+  {
+   "ref": "80:27",
+   "find": "epi nou fè grenn",
+   "replace": "epi Nou fè grenn",
+   "rule": "divine We lowercase",
+   "severity": "medium",
+   "why": "Divine We."
+  },
+  {
+   "ref": "81:9",
+   "find": " —",
+   "replace": ",",
+   "rule": "punctuation",
+   "severity": "low",
+   "why": "Stray em dash mid-sequence; the idhā series continues with commas."
+  },
+  {
+   "ref": "81:8",
+   "rule": "note D2",
+   "severity": "low",
+   "why": "Note orthography.",
+   "setNote": "\"Al-maw'udah\" — koutim Arab anvan Islam ki te antere tifi vivan. Y'ap mande li."
+  },
+  {
+   "ref": "81:12",
+   "find": "limen Dife a (Lanfè) byen cho",
+   "replace": "limen Lanfè a (Jahim) byen cho",
+   "rule": "§2 fixed term al-Jaḥīm",
+   "severity": "medium",
+   "why": "§2: Lanfè (Jahim); drafts 56:94 etc."
+  },
+  {
+   "ref": "81:13",
+   "find": "epi lè y a pwoche Paradi a (rapwoche l) bay moun ki gen lakrentif Allah,",
+   "replace": "epi lè y a rapwoche Paradi a [pou moun ki gen lakrentif pou Allah yo],",
+   "rule": "added clause unbracketed + §2 taqwā form",
+   "severity": "medium",
+   "why": "Arabic says only 'Paradise is brought near'; the beneficiaries (26:90) are tafsir and must be bracketed. Form 'lakrentif pou Allah'."
+  },
+  {
+   "ref": "81:14",
+   "rule": "note fix",
+   "severity": "low",
+   "why": "Note called ayat 1–13 oaths; they are 'when…' conditions.",
+   "setNote": "Se repons (jawab) tout kondisyon «lè …» yo nan ayah 1–13."
+  },
+  {
+   "ref": "81:15",
+   "find": "Mwen sèmante sou zetwal yo ki kache,",
+   "replace": "Ebyen non! Mwen sèmante sou zetwal yo ki rekile,",
+   "rule": "fa-lā uqsimu form",
+   "severity": "medium",
+   "why": "fa-lā uqsimu = 'Ebyen non! Mwen sèmante sou …' (56:75, 69:38, 70:40); the negation was dropped. khunnas = receding/retreating (EN 'retreating'); 'kache' duplicated 81:16 kunnas.",
+   "setNote": "\"Al-khunnas\" — pifò tafsir: zetwal/planèt ki rekile epi ki disparèt nan lajounen. «Ebyen non! Mwen sèmante …» (fa-la uqsimu) se menm fòm ak 56:75 ak 69:38: «non» an rejte sa enkredil yo di, epi sèman an ranfòse."
+  },
+  {
+   "ref": "81:17",
+   "find": "epi sou lannwit",
+   "replace": "ak sou lannwit",
+   "rule": "wa-oath series form",
+   "severity": "low",
+   "why": "Follow-on wa-oaths = 'ak sou …' as in drafts 52, 74:33–34, 77."
+  },
+  {
+   "ref": "81:18",
+   "find": "epi sou maten an",
+   "replace": "ak sou maten an",
+   "rule": "wa-oath series form",
+   "severity": "low",
+   "why": "As 74:34 'ak sou maten an lè li klere'."
+  },
+  {
+   "ref": "81:19",
+   "find": "vrèman, sa a (Kor'an an) se pawòl yon Mesaje ki nòb (zanj Gabriel),",
+   "replace": "anverite, sa a (Kor'an an) se pawòl yon Mesaje ki nòb (Gabriel) [ki transmèt li],",
+   "rule": "inna + aqida (Qur'an is Allah's speech)",
+   "severity": "high",
+   "why": "As written, the Qur'an reads as Gabriel's own words. EN '[conveyed by]'; draft 69:40 uses '[ki transmèt li]'. inna = anverite.",
+   "setNote": "Kor'an an se pawòl Allah. Yo rele l «pawòl yon Mesaje» paske se li ki transmèt li: isit la se zanj Gabriel (majorite tafsir); nan 69:40 se Mouhammad."
+  },
+  {
+   "ref": "81:21",
+   "find": "yo obeyi l la (anwo), epi li se yon moun fidèl.",
+   "replace": "yo obeyi l lòtbò a (nan syèl yo), e li merite konfyans.",
+   "rule": "clarity",
+   "severity": "low",
+   "why": "'obeyi l la' is ambiguous; 'yon moun' for an angel."
+  },
+  {
+   "ref": "81:23",
+   "find": "Vrèman, li te wè l (zanj Gabriel)",
+   "replace": "E anverite, li te wè l (Gabriel)",
+   "rule": "wa-laqad opening",
+   "severity": "medium",
+   "why": "wa-laqad = 'E anverite' (53:13 draft).",
+   "setNote": "Pwofèt la te wè zanj Gabriel nan vrè fòm li nan orizon an (gade 53:7, 53:13)."
+  },
+  {
+   "ref": "81:24",
+   "find": "Epi li pa kenbe pou tèt li (li pa avar) sou sa Allah revele l de bagay ki kache yo.",
+   "replace": "E li pa chich ak [konesans] sa ki envizib la (li pa kache anyen nan sa Allah revele l).",
+   "rule": "clarity + approved term envizib",
+   "severity": "low",
+   "why": "Original was garbled ('kenbe … sou sa … de bagay'); ghayb = 'envizib' as approved 2:3."
+  },
+  {
+   "ref": "81:25",
+   "find": "pawòl yon dyab yo modi (chase lwen)",
+   "replace": "pawòl yon dyab (shaytan) ki modi (chase lwen)",
+   "rule": "§2 dyab (shaytan); approved 3:36",
+   "severity": "low",
+   "why": "Approved 3:36 'dyab la (shaytan) ki modi a'."
+  },
+  {
+   "ref": "81:26",
+   "find": "(kite verite a)?",
+   "replace": "[konsa, lwen laverite a]?",
+   "rule": "clarity",
+   "severity": "low",
+   "why": "Parenthetical read as an imperative 'leave the truth'."
+  },
+  {
+   "ref": "81:27",
+   "find": "Sa a se anyen lòt pase yon rapèl pou tout lemonn,",
+   "replace": "Li (Kor'an an) se sèlman yon rapèl pou lemonn yo,",
+   "rule": "approved wording for identical Arabic",
+   "severity": "medium",
+   "why": "in huwa illā dhikrun lil-ʿālamīn is word-for-word 12:104 (approved: 'Li se sèlman yon rapèl pou lemonn yo')."
+  },
+  {
+   "ref": "81:29",
+   "find": "Epi nou pa ka vle anyen sof si Allah, Senyè tout lemonn, vle l.",
+   "replace": "E nou menm, nou pa vle [anyen], sof si Allah, Senyè lemonn yo, vle.",
+   "rule": "mashīʾa 76:30 form + rabb al-ʿālamīn",
+   "severity": "high",
+   "why": "'pa ka vle anyen' can read as denying human will; 76:30 form. rabb al-ʿālamīn = 'Senyè lemonn yo' (11× approved).",
+   "setNote": "Ayah enpòtan sou volonte: moun gen yon volonte tout bon (ayah 28), men volonte l pa ka depase volonte Allah; anyen pa rive si Allah pa vle l. Menm fòm ak 76:30."
+  },
+  {
+   "ref": "82:8",
+   "find": "Li monte (asanble) ou.",
+   "replace": "Li asanble ou.",
+   "rule": "clarity",
+   "severity": "medium",
+   "why": "'Li monte ou' reads 'He mounts/climbs you'."
+  },
+  {
+   "ref": "82:10",
+   "find": "Epi vrèman, gen gadyen (zanj) sou nou,",
+   "replace": "E anverite, gen gadyen (zanj) k'ap veye sou nou,",
+   "rule": "wa-inna = E anverite",
+   "severity": "medium",
+   "why": "inna → Anverite (§4)."
+  },
+  {
+   "ref": "82:13",
+   "find": "Vrèman, moun ki dwat yo (vèti) ap nan delis (Paradi),",
+   "replace": "Anverite, moun ki dwat yo (al-abrar) ap nan delis (Paradi),",
+   "rule": "inna + gloss",
+   "severity": "medium",
+   "why": "inna → Anverite; '(vèti)' is not a gloss (= 'virtue'); al-abrār = 'moun ki dwat yo' (approved 3:193, 3:198; draft 76:5)."
+  },
+  {
+   "ref": "82:14",
+   "find": "epi vrèman, moun ki mechan yo (peche) ap nan Dife a (Lanfè),",
+   "replace": "e anverite, moun ki mechan yo (al-fujjar) ap nan Lanfè (Jahim),",
+   "rule": "wa-inna + gloss + §2 al-Jaḥīm",
+   "severity": "medium",
+   "why": "'(peche)' is not a gloss; jaḥīm = Lanfè (Jahim)."
+  },
+  {
+   "ref": "82:16",
+   "find": "epi yo p ap janm absan ladan l (yo p ap ka chape).",
+   "replace": "e yo p ap janm ka chape anba l (yo p ap janm lwen li).",
+   "rule": "clarity (calque)",
+   "severity": "low",
+   "why": "'absan ladan l' = 'absent in it' is a calque."
+  },
+  {
+   "ref": "82:17",
+   "find": "Epi kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+   "replace": "E kisa ki fè ou konnen sa Jou Jijman an ye?",
+   "rule": "§2 wa mā adrāka form",
+   "severity": "medium",
+   "why": "Fixed form 'E/Epi kisa ki fè ou konnen sa … a ye?'."
+  },
+  {
+   "ref": "82:18",
+   "find": "Ankò, kisa ki ka fè ou konnen kisa Jou Jijman an ye?",
+   "replace": "Apre sa, ankò, kisa ki fè ou konnen sa Jou Jijman an ye?",
+   "rule": "§2 mā adrāka form + thumma",
+   "severity": "medium",
+   "why": "thumma opening; fixed form."
+  },
+  {
+   "ref": "82:19",
+   "find": "epi komandman an jou sa a se pou Allah sèl.",
+   "replace": "e jou sa a, lòd la (desizyon an) se pou Allah [sèl].",
+   "rule": "term + bracket",
+   "severity": "low",
+   "why": "'komandman' = a commandment; al-amr = authority/decision (draft 30:4 'lòd la (desizyon an)'). 'sèl' is implied, so bracketed."
+  },
+  {
+   "ref": "83:1",
+   "rule": "note D2",
+   "severity": "low",
+   "why": "Note orthography.",
+   "setNote": "\"Al-mutaffifin\" = moun ki bay mwens nan mezi/pèz lè y'ap vann. \"Wayl\" = malè/destriksyon."
+  },
+  {
+   "ref": "83:2",
+   "rule": "note D2",
+   "severity": "low",
+   "why": "Note orthography.",
+   "setNote": "Lè se yo k'ap resevwa, yo mande mezi konplèt."
+  },
+  {
+   "ref": "83:6",
+   "find": "Senyè tout lemonn?",
+   "replace": "Senyè lemonn yo?",
+   "rule": "rabb al-ʿālamīn",
+   "severity": "medium",
+   "why": "'Senyè lemonn yo' (11× approved).",
+   "setNote": ""
+  },
+  {
+   "ref": "83:8",
+   "find": "Men ki sa ki fè ou konnen sa Sijjin ye?",
+   "replace": "E kisa ki fè ou konnen sa Sijjin ye?",
+   "rule": "§2 wa mā adrāka form",
+   "severity": "medium",
+   "why": "Fixed form."
+  },
+  {
+   "ref": "83:10",
+   "find": "pou moun k'ap demanti yo,",
+   "replace": "pou moun ki demanti yo,",
+   "rule": "77 refrain",
+   "severity": "medium",
+   "why": "waylun yawmaʾidhin lil-mukadhdhibīn = 77 refrain wording; comma kept (not '!') because 83:11 continues the sentence, exactly as 52:11–12."
+  },
+  {
+   "ref": "83:11",
+   "find": "moun k'ap demanti Jou Jijman an.",
+   "replace": "moun ki demanti Jou Jijman an.",
+   "rule": "consistency with 83:10 / 52:12",
+   "severity": "low",
+   "why": "Matches the refrain's 'moun ki demanti'."
+  },
+  {
+   "ref": "83:12",
+   "find": "Se sèlman tout moun",
+   "replace": "E se sèlman tout moun",
+   "rule": "opening conjunction wa",
+   "severity": "low",
+   "why": "wa-opening."
+  },
+  {
+   "ref": "83:13",
+   "find": "Lè yo resite siy nou yo ba li, li di: «Se istwa ansyen moun yo».",
+   "replace": "Lè yo resite vèsè Nou yo ba li, li di: «[Sa se] lejand ansyen yo».",
+   "rule": "divine We lowercase + identical Arabic 68:15 / approved 8:31",
+   "severity": "medium",
+   "why": "'siy nou yo' reads 'our (human) signs'; 83:13 is word-for-word 68:15 ('vèsè Nou yo … «[Sa se] lejand ansyen yo»'); asāṭīr al-awwalīn = 'lejand ansyen yo' (approved 6:25, 8:31)."
+  },
+  {
+   "ref": "83:15",
+   "find": "Non! Anverite, jou sa a, y'ap separe ak [vizyon] Senyè yo, y'ap bare deyò.",
+   "replace": "Non! Anverite, jou sa a, y'ap gen yon vwal ki separe yo ak Senyè yo [yo p ap wè L].",
+   "rule": "passive→active swap on an aqida verse",
+   "severity": "high",
+   "why": "maḥjūbūn is passive (they will be screened/veiled from their Lord); 'y'ap separe ak' makes them the actors. FR 'un voile les empêchera de voir leur Seigneur'.",
+   "setNote": "\"Mahjubun\" = yo bare dèyè yon vwal. Ahl as-Sounnah (ash-Shafi'i, Malik) pran ayah sa a kòm prèv ke kwayan yo ap wè Allah nan lavi aprè a (gade 75:22–23), pandan enkredil yo p ap wè L."
+  },
+  {
+   "ref": "83:16",
+   "find": "nan Dife a (Lanfè).",
+   "replace": "nan Lanfè a (Jahim).",
+   "rule": "§2 al-Jaḥīm",
+   "severity": "medium",
+   "why": "Lanfè (Jahim)."
+  },
+  {
+   "ref": "83:18",
+   "find": "rejis moun ki vètye yo nan Illiyin.",
+   "replace": "rejis moun ki dwat yo (al-abrar) nan Illiyin.",
+   "rule": "approved term al-abrār",
+   "severity": "medium",
+   "why": "al-abrār = 'moun ki dwat yo' (approved 3:193, 3:198); consistent with 82:13/83:22."
+  },
+  {
+   "ref": "83:19",
+   "find": "Men ki sa ki fè ou konnen sa Illiyin ye?",
+   "replace": "E kisa ki fè ou konnen sa Illiyin ye?",
+   "rule": "§2 wa mā adrāka form",
+   "severity": "medium",
+   "why": "Fixed form."
+  },
+  {
+   "ref": "83:21",
+   "find": "moun ki pi pre [Allah] yo wè l.",
+   "replace": "moun ki pwòch [Allah] yo se temwen li.",
+   "rule": "meaning + approved term",
+   "severity": "medium",
+   "why": "yashhaduhu = witness/attend it (FR 'en témoignent'), not merely 'see'; muqarrabūn = 'moun ki pwòch [Allah] yo' (approved 3:45, 4:172; draft 56:88)."
+  },
+  {
+   "ref": "83:22",
+   "find": "Anverite, moun vètye yo ap nan delis,",
+   "replace": "Anverite, moun ki dwat yo ap nan delis,",
+   "rule": "identical Arabic 82:13",
+   "severity": "low",
+   "why": "Same Arabic as 82:13; same term."
+  },
+  {
+   "ref": "83:23",
+   "rule": "note D2",
+   "severity": "low",
+   "why": "Note orthography.",
+   "setNote": "\"Al-ara'ik\" = divan/kabann dekore; y'ap kontanple bèlte sa Allah ba yo."
+  },
+  {
+   "ref": "83:24",
+   "find": "Ou ka rekonèt sou figi yo eklasi delis la.",
+   "replace": "W'ap rekonèt sou figi yo ekla delis la.",
+   "rule": "non-word + tense",
+   "severity": "medium",
+   "why": "'eklasi' is not Creole (Fr. éclat → 'ekla'); taʿrifu = you will recognize, not 'can'."
+  },
+  {
+   "ref": "83:25",
+   "find": "Y ap bay yo bwè",
+   "replace": "Y'ap bay yo bwè",
+   "rule": "D2 contraction",
+   "severity": "medium",
+   "why": "Missed by the mechanical pass ('Y ap')."
+  },
+  {
+   "ref": "83:26",
+   "find": "so li se mis (mòn). Se nan bagay sa a, kifè, moun k'ap lite pou genyen dwe lite.",
+   "replace": "so li (dènye gou li) se mis (yon pafen ki santi bon). E se pou bagay sa a, moun k'ap fè konpetisyon yo dwe fè konpetisyon.",
+   "rule": "wrong word + clumsy clause",
+   "severity": "medium",
+   "why": "'mòn' = mountain; 'kifè' misplaced; 'lite' = fight. khitām = seal / aftertaste (EN 'last of it', FR 'arrière-goût'); tanāfus = compete/aspire.",
+   "setNote": "\"Misk\" = mis (musk), yon pafen ki santi bon. \"Khitamuhu\": swa so ki sou li, swa dènye gou li apre ou fin bwè. Sans: se pou bagay konsa moun ta dwe fè konpetisyon."
+  },
+  {
+   "ref": "83:27",
+   "find": "Melanj li soti nan Tasnim,",
+   "replace": "E melanj li soti nan Tasnim,",
+   "rule": "opening conjunction wa",
+   "severity": "low",
+   "why": "wa-opening."
+  },
+  {
+   "ref": "83:28",
+   "find": "yon sous moun ki pi pre [Allah] yo ap bwè ladan l.",
+   "replace": "yon sous kote moun ki pwòch [Allah] yo ap bwè.",
+   "rule": "approved term + 76:6 form",
+   "severity": "low",
+   "why": "muqarrabūn as 83:21; 'yon sous kote … ap bwè' as 76:6."
+  },
+  {
+   "ref": "83:32",
+   "find": "«Vrèman, moun sa yo egare».",
+   "replace": "«Anverite, moun sa yo se moun ki egare».",
+   "rule": "inna + la- emphasis",
+   "severity": "low",
+   "why": "inna … la-ḍāllūn."
+  },
+  {
+   "ref": "84:6",
+   "find": "Vrèman, w'ap",
+   "replace": "Anverite, w'ap",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "inna opener is Anverite (approved 399x; Vrèman 1x)"
+  },
+  {
+   "ref": "84:11",
+   "find": "(l'ap mande pou l mouri/peri)",
+   "replace": "(l'ap mande pou l peri)",
+   "rule": "mechanically spotless",
+   "severity": "low",
+   "why": "slash alternative left in running text"
+  },
+  {
+   "ref": "84:13",
+   "find": "Vrèman, li te konn",
+   "replace": "Anverite, li te konn",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "innahu opener"
+  },
+  {
+   "ref": "84:13",
+   "find": "(nan lavi sa a),",
+   "replace": "(nan lavi sa a).",
+   "rule": "punctuation",
+   "severity": "low",
+   "why": "84:14 opens a new innahu sentence with a capital"
+  },
+  {
+   "ref": "84:14",
+   "find": "Li te kwè li pa t'ap janm retounen (bay Allah pou jijman).",
+   "replace": "Anverite, li te kwè li pa t'ap janm retounen (jwenn Allah pou jijman).",
+   "rule": "inna = Anverite; clarity",
+   "severity": "medium",
+   "why": "innahu dropped; 'retounen bay Allah' reads 'return to give Allah'"
+  },
+  {
+   "ref": "84:15",
+   "find": "Wi, okontrè! Vrèman,",
+   "replace": "Wi [l'ap retounen]! Anverite,",
+   "rule": "balā = Wi! (75:4, 46:33); inna = Anverite",
+   "severity": "medium",
+   "why": "'Wi, okontrè!' is self-contradictory; balā affirms he WILL return"
+  },
+  {
+   "ref": "84:16",
+   "find": "Mwen sèmante sou wouj solèy kouche a (limyè apre solèy kouche),",
+   "replace": "Ebyen non! Mwen sèmante sou wouj solèy kouche a (limyè wouj ki rete nan syèl la apre solèy kouche),",
+   "rule": "fa-lā uqsimu = Ebyen non! Mwen sèmante sou … (56:75, 69:38, 70:40)",
+   "severity": "medium",
+   "why": "fa-lā dropped entirely; locked form",
+   "setNote": "«Ash-shafaq» — wouj ki rete nan syèl la apre solèy kouche (selon majorite); gen lekti ki di se klète blan ki rete apre l. «Fa-la uqsimu» = «Ebyen non! Mwen sèmante sou …» (menm fòm ak 56:75, 69:38, 70:40): «non» an rejte sa moun ki pa kwè yo di, epi sèman an ranfòse."
+  },
+  {
+   "ref": "84:17",
+   "find": "epi sou lannwit",
+   "replace": "ak sou lannwit",
+   "rule": "continuing oath = ak sou … (52:2–6, 69:39, 74:33)",
+   "severity": "low",
+   "why": "oath-continuation form"
+  },
+  {
+   "ref": "84:18",
+   "find": "epi sou lalin",
+   "replace": "ak sou lalin",
+   "rule": "continuing oath = ak sou …",
+   "severity": "low",
+   "why": "oath-continuation form"
+  },
+  {
+   "ref": "84:19",
+   "find": "vrèman n'ap pase",
+   "replace": "anverite, nou [lèzòm] gen pou nou pase",
+   "rule": "oath answer la- = anverite (52:7, 69:40)",
+   "severity": "medium",
+   "why": "emphatic oath answer; Vrèman not house style; bare n'ap after a divine oath could read as the divine We"
+  },
+  {
+   "ref": "84:21",
+   "find": "yo pa pwostène (bese tèt yo)?",
+   "replace": "yo pa pwostène [devan Allah]?",
+   "rule": "meaning; approved pwostène (7:206, 13:15)",
+   "severity": "medium",
+   "why": "sajda verse: gloss 'bese tèt' (bow the head) understates prostration"
+  },
+  {
+   "ref": "84:24",
+   "find": "anonse yo yon pinisyon ki fè mal anpil,",
+   "replace": "anonse yo yon chatiman douloure,",
+   "rule": "approved refrain 9:3, 9:34 (fa-bashshirhum bi-ʿadhābin alīm)",
+   "severity": "medium",
+   "why": "identical Arabic has approved wording"
+  },
+  {
+   "ref": "84:25",
+   "find": "pou yo gen yon rekonpans ki p ap janm fini.",
+   "replace": "gen pou yo yon rekonpans ki p ap janm fini.",
+   "rule": "41:8 / 68:3 form",
+   "severity": "low",
+   "why": "align ajrun ghayru mamnūn with 41:8"
+  },
+  {
+   "ref": "85:2",
+   "find": "ak Jou yo te pwomèt la",
+   "replace": "ak sou Jou yo te pwomèt la",
+   "rule": "continuing oath = ak sou …",
+   "severity": "low",
+   "why": "oath-continuation form"
+  },
+  {
+   "ref": "85:3",
+   "find": "ak yon temwen ak sa ki temwaye sou li,",
+   "replace": "ak sou yon temwen ak sou sa li temwaye a,",
+   "rule": "passive read as active (§8)",
+   "severity": "high",
+   "why": "mashhūd = what IS witnessed; 'sa ki temwaye sou li' = what testifies about him (reversed)"
+  },
+  {
+   "ref": "85:4",
+   "find": "Madichon sou mèt twou dife yo",
+   "replace": "Madichon sou moun twou dife yo",
+   "rule": "clarity",
+   "severity": "low",
+   "why": "aṣḥāb ≠ owners; 'mèt twou' = owners of the pits"
+  },
+  {
+   "ref": "85:8",
+   "find": "Sila ki Pwisan an, Sila ki Diy pou Tout Lwanj la,",
+   "replace": "Sila ki Pwisan an, ki Diy pou lwanj lan,",
+   "rule": "approved 14:1 al-ʿAzīz al-Ḥamīd; Name-pair syntax",
+   "severity": "medium",
+   "why": "identical Name pair approved at 14:1"
+  },
+  {
+   "ref": "85:9",
+   "find": "Sila ki gen pouvwa sou syèl yo ak tè a. Epi Allah temwen sou tout bagay.",
+   "replace": "Sila ki gen wayòm syèl yo ak tè a. E Allah Temwen sou tout bagay.",
+   "rule": "approved mulk = wayòm (2:107, 3:189, 5:120); shahīd = Temwen (5:117)",
+   "severity": "medium",
+   "why": "mulk is dominion not 'power over'; Name capitalized as approved"
+  },
+  {
+   "ref": "85:10",
+   "find": "Vrèman, moun ki te pèsekite",
+   "replace": "Anverite, moun ki te pèsekite",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "inna opener"
+  },
+  {
+   "ref": "85:10",
+   "find": "chatiman Lanfè a, e y'ap gen chatiman dife ki boule a.",
+   "replace": "chatiman Lanfè (Jahannam), e y'ap gen chatiman Dife k'ap boule a.",
+   "rule": "approved 14:29 Lanfè (Jahannam); ʿadhāb al-ḥarīq = chatiman Dife k'ap boule a (3:181, 8:50)",
+   "severity": "low",
+   "why": "approved wording for identical phrase"
+  },
+  {
+   "ref": "85:11",
+   "find": "Vrèman, moun ki kwè",
+   "replace": "Anverite, moun ki kwè",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "inna opener"
+  },
+  {
+   "ref": "85:11",
+   "find": "y'ap gen Jaden kote dlo larivyè ap koule anba yo. Sa se gwo viktwa a.",
+   "replace": "y'ap gen Jaden (Paradi) kote rivyè ap koule anba yo. Sa se gwo reyisit la.",
+   "rule": "approved refrain 5:119, 9:72, 9:89",
+   "severity": "medium",
+   "why": "jannāt tajrī … / dhālika l-fawz = approved 'Jaden … kote rivyè ap koule anba yo. Sa se gwo reyisit la.'"
+  },
+  {
+   "ref": "85:12",
+   "find": "Vrèman, fòs",
+   "replace": "Anverite, fòs",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "inna opener"
+  },
+  {
+   "ref": "85:13",
+   "find": "Vrèman, se Li menm",
+   "replace": "Anverite, se Li menm",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "innahu opener (cf. 10:4)"
+  },
+  {
+   "ref": "85:14",
+   "find": "Epi se Li menm ki Padon Anpil la, Sila ki Plen Lanmou an.",
+   "replace": "E se Li ki Padonè, ki Plen Lanmou,",
+   "rule": "locked Names (al-Ghafūr = Padonè; al-Wadūd = Plen Lanmou, approved 11:90); wa huwa = se Li ki X, ki Y",
+   "severity": "medium",
+   "why": "'Padon Anpil' and 'Sila ki' pair syntax are both superseded; 85:14–16 is one sentence"
+  },
+  {
+   "ref": "85:15",
+   "find": "Mèt Twòn nan, Sila ki Glorye a.",
+   "replace": "Mèt Twòn nan, Sila ki Plen Glwa a,",
+   "rule": "clarity; 50:1 majīd = ki gen glwa",
+   "severity": "low",
+   "why": "'Glorye' is not attested in the corpus; sentence continues into 85:16",
+   "setNote": "«Al-Majid» (lekti rafa, Hafs) kalifye Allah: Sila ki Plen Glwa a. Gen yon lòt lekti (jarr) kote se Twòn nan ki «majid»."
+  },
+  {
+   "ref": "85:16",
+   "find": "Li fè tout sa Li vle.",
+   "replace": "Li fè tou sa Li vle.",
+   "rule": "approved 11:107 (faʿʿālun limā yurīd)",
+   "severity": "low",
+   "why": "identical Arabic, approved wording"
+  },
+  {
+   "ref": "85:19",
+   "find": "Men, moun ki pa kwè yo",
+   "replace": "Okontrè, moun ki pa kwè yo",
+   "rule": "bal = Okontrè (approved; 84:22)",
+   "severity": "low",
+   "why": "consistency with 84:22 for the same bal-alladhīna kafarū"
+  },
+  {
+   "ref": "85:20",
+   "find": "(li gen yo nan men L)",
+   "replace": "(Li gen yo nan men L)",
+   "rule": "divine pronoun capitalized",
+   "severity": "medium",
+   "why": "'li' here is Allah"
+  },
+  {
+   "ref": "85:21",
+   "find": "sa se yon Kowran ki glorye,",
+   "replace": "sa se yon Kor'an ki gen glwa,",
+   "rule": "Kor'an spelling; 50:1 qurʾān majīd",
+   "severity": "medium",
+   "why": "'Kowran' missed by the mechanical pass; align majīd with 50:1"
+  },
+  {
+   "ref": "86:1",
+   "find": "ak sou At-Taariq (zetwal ki vini lannwit lan),",
+   "replace": "ak sou vizitè lannwit lan (at-Tariq),",
+   "rule": "meaning/structure (69:1–3 pattern: translated term + translit)",
+   "severity": "medium",
+   "why": "gloss gave away 86:3's answer before the 86:2 question; LONG flag",
+   "setNote": "«At-Tariq» = sa ki vini (frape pòt) lannwit. Ayah 2 poze kesyon an, ayah 3 bay repons lan: se yon zetwal ki klere fò. Se pou sa nou pa eksplike l depi ayah 1 (menm modèl ak 69:1–3)."
+  },
+  {
+   "ref": "86:2",
+   "find": "Epi ki sa ki fè ou konnen kisa At-Taariq la ye?",
+   "replace": "E kisa ki fè ou konnen sa vizitè lannwit lan ye?",
+   "rule": "wa mā adrāka = E/Epi kisa ki fè ou konnen sa … a ye? (69:3, 74:27, 77:14)",
+   "severity": "medium",
+   "why": "locked refrain form"
+  },
+  {
+   "ref": "86:5",
+   "find": "Se pou moun nan reflechi sou kisa yo te kreye l.",
+   "replace": "Konsa, se pou lòm reflechi: ak kisa yo te kreye l?",
+   "rule": "fa- opener; meaning",
+   "severity": "medium",
+   "why": "mimma = FROM what; 'reflechi sou kisa' reads 'reflect on what'; insān = lòm"
+  },
+  {
+   "ref": "86:8",
+   "find": "Vrèman, Li gen pouvwa",
+   "replace": "Anverite, Li gen pouvwa",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "innahu opener"
+  },
+  {
+   "ref": "86:10",
+   "find": "ni fòs ni okenn moun pou ede l.",
+   "replace": "ni fòs ni sekourè.",
+   "rule": "nāṣir = sekourè (approved refrain 4:173)",
+   "severity": "low",
+   "why": "approved term for nāṣir"
+  },
+  {
+   "ref": "86:12",
+   "find": "ak tè a ki fann",
+   "replace": "ak sou tè a ki fann",
+   "rule": "continuing oath = ak sou …",
+   "severity": "low",
+   "why": "oath-continuation form"
+  },
+  {
+   "ref": "86:13",
+   "find": "Vrèman, sa (Kowran an)",
+   "replace": "Anverite, sa (Kor'an an)",
+   "rule": "inna = Anverite; Kor'an spelling",
+   "severity": "medium",
+   "why": "'Kowran' missed by mechanical pass"
+  },
+  {
+   "ref": "86:15",
+   "find": "Vrèman, yo",
+   "replace": "Anverite, yo",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "innahum opener"
+  },
+  {
+   "ref": "86:16",
+   "find": "epi Mwen menm tou m'ap fè plan Mwen (kont yo).",
+   "replace": "e Mwen menm, M'ap fè yon plan [kont yo].",
+   "rule": "divine pronoun capitalized (M'ap, as approved 7:183); kayd of Allah = plan (7:183)",
+   "severity": "medium",
+   "why": "divine 'm'ap' lowercase",
+   "setNote": "«Kayd» Allah = plan Li kont konplo moun ki pa kwè yo (menm jan ak 7:183 «plan Mwen an solid»): se yon repons ki jis kont konplo yo, Li pral defèt riz yo. Pa tradui l «riz» oswa «konplo» pou Allah."
+  },
+  {
+   "ref": "86:17",
+   "find": "Donk bay moun ki pa kwè yo yon ti tan; kite yo trankil pou yon ti moman.",
+   "replace": "Konsa, bay moun ki pa kwè yo yon delè; ba yo yon ti delè.",
+   "rule": "approved 7:183 / draft 73:11 (ba yo yon ti delè)",
+   "severity": "low",
+   "why": "'kite yo trankil' = leave them in peace; mahhil/amhil = grant respite"
+  },
+  {
+   "ref": "87:3",
+   "find": "Sila ki fikse mezi",
+   "replace": "e Sila ki fikse mezi",
+   "rule": "opening wa",
+   "severity": "low",
+   "why": "wa-lladhī; mid-sentence capital S after a comma"
+  },
+  {
+   "ref": "87:4",
+   "find": "Sila ki fè zèb",
+   "replace": "e Sila ki fè zèb",
+   "rule": "opening wa",
+   "severity": "low",
+   "why": "wa-lladhī"
+  },
+  {
+   "ref": "87:6",
+   "find": "N ap fè ou li (Kowran an), epi ou p ap bliye l,",
+   "replace": "Nou (Allah) pral fè ou (Mouhammad) resite [Kor'an an], e ou p ap bliye l,",
+   "rule": "divine We = Nou (Allah) sentence-initially; D2 apostrophe; Kor'an",
+   "severity": "medium",
+   "why": "'N ap' hides the divine We (and lacks the apostrophe); sanuqriʾuka = make you recite, not read",
+   "setNote": "Adrese a Pwofèt la: Allah ap fè l resite Kor'an an e Li pwoteje l pou l pa bliye l."
+  },
+  {
+   "ref": "87:7",
+   "find": "Vrèman, Li konnen sa ki di aklè ak sa ki kache.",
+   "replace": "Anverite, Li konnen sa ki parèt aklè ak sa ki kache.",
+   "rule": "inna = Anverite; grammar",
+   "severity": "medium",
+   "why": "'sa ki di aklè' = 'what says openly' (subject relative); al-jahr = what is declared/manifest"
+  },
+  {
+   "ref": "87:8",
+   "find": "Epi N ap fasilite",
+   "replace": "E Nou pral fasilite",
+   "rule": "divine We capitalized; D2",
+   "severity": "medium",
+   "why": "'N ap' lowercase divine We, no apostrophe"
+  },
+  {
+   "ref": "87:9",
+   "find": "Donk bay rapèl la, si rapèl la ap itil.",
+   "replace": "Konsa, fè rapèl, si rapèl la itil.",
+   "rule": "fa-dhakkir = Konsa, fè rapèl (52:29, 51:55)",
+   "severity": "low",
+   "why": "align with the 52:29 form"
+  },
+  {
+   "ref": "87:14",
+   "find": "Vrèman, moun ki pirifye",
+   "replace": "Sètènman, moun ki pirifye",
+   "rule": "qad aflaḥa = Sètènman … reyisi (23:1)",
+   "severity": "medium",
+   "why": "align with 23:1"
+  },
+  {
+   "ref": "87:15",
+   "find": "e ki fè lapriyè (Salat).",
+   "replace": "e ki fè priyè (As-Salat).",
+   "rule": "§2 salat = fè priyè (As-Salat); 75:31",
+   "severity": "medium",
+   "why": "fixed term",
+   "setNote": "«Salla» = fè priyè (As-Salat)."
+  },
+  {
+   "ref": "87:16",
+   "find": "Men, nou pito (chwazi) lavi sou latè a,",
+   "replace": "Okontrè, nou pito lavi monden an,",
+   "rule": "bal = Okontrè; al-ḥayāt ad-dunyā = lavi monden an (approved 2:86, 3:14, 6:32)",
+   "severity": "medium",
+   "why": "approved fixed term"
+  },
+  {
+   "ref": "87:17",
+   "find": "alòske lòt monn nan (Lakhira) pi bon e li dire pou tout tan.",
+   "replace": "alòske lavi aprè a pi bon, e li dire pi lontan.",
+   "rule": "§2 al-Ākhira = lavi aprè a; khayrun wa abqā = pi bon, e li dire pi lontan (20:73, 28:60, 42:36)",
+   "severity": "medium",
+   "why": "superseded term; abqā is comparative ('more lasting')",
+   "setNote": "«Al-Akhira» = lavi aprè a (lavi apre lanmò)."
+  },
+  {
+   "ref": "87:18",
+   "find": "Vrèman, sa (mesaj sa a) te deja nan premye liv yo,",
+   "replace": "Anverite, sa (mesaj sa a) te deja nan premye fèy [revelasyon] yo,",
+   "rule": "inna = Anverite; ṣuḥuf = fèy [revelasyon] (53:36–37)",
+   "severity": "medium",
+   "why": "ṣuḥuf ≠ kitāb; align with 53:36",
+   "setNote": "«As-suhuf al-ula» = premye fèy revelasyon yo (ekriti ki te vini anvan Kor'an an)."
+  },
+  {
+   "ref": "87:19",
+   "find": "liv Abraham ak Moyiz yo.",
+   "replace": "fèy Abraham ak Moyiz yo.",
+   "rule": "ṣuḥuf = fèy (53:36–37)",
+   "severity": "medium",
+   "why": "consistency with 87:18 and 53:36–37"
+  },
+  {
+   "ref": "88:1",
+   "find": "Sa K ap Anvlope Tout Bagay la (Jou Jijman an)",
+   "replace": "Sa k'ap Anvlope Tout Bagay la (al-Ghashiya, Jou Rezirèksyon an)",
+   "rule": "D2 apostrophe; §2 Jou Rezirèksyon an",
+   "severity": "low",
+   "why": "'K ap' missed by mechanical pass (no apostrophe, stray capital)"
+  },
+  {
+   "ref": "88:6",
+   "find": "Yo p ap gen lòt manje pase yon pikan zèb (dari', yon plant ki gen pikan ak anmè).",
+   "replace": "Yo p ap gen okenn manje sof dari' (yon plant pikan, anmè e ki pwazon),",
+   "rule": "clarity; punctuation",
+   "severity": "low",
+   "why": "'yon pikan zèb' is clumsy; 88:7 continues the sentence lowercase"
+  },
+  {
+   "ref": "88:17",
+   "find": "Èske yo pa gade chamo yo, kijan yo te kreye yo?",
+   "replace": "Alò, èske yo pa gade chamo yo, kijan [Allah] te kreye yo?",
+   "rule": "referent clarity (§8 passive); fa-",
+   "severity": "medium",
+   "why": "impersonal 'yo' collides with subject 'yo' = 'how THEY (disbelievers) created them'"
+  },
+  {
+   "ref": "88:18",
+   "find": "kijan yo te leve l wo?",
+   "replace": "kijan [Li] te leve l wo?",
+   "rule": "referent clarity",
+   "severity": "medium",
+   "why": "same 'yo' collision as 88:17"
+  },
+  {
+   "ref": "88:19",
+   "find": "kijan yo te plante yo fèm?",
+   "replace": "kijan [Li] te plante yo fèm?",
+   "rule": "referent clarity",
+   "severity": "medium",
+   "why": "same 'yo' collision as 88:17"
+  },
+  {
+   "ref": "88:20",
+   "find": "kijan yo te tann li plat?",
+   "replace": "kijan [Li] te tann li plat?",
+   "rule": "referent clarity",
+   "severity": "medium",
+   "why": "same 'yo' collision as 88:17"
+  },
+  {
+   "ref": "88:21",
+   "find": "Donk bay rapèl la; ou se yon moun k'ap bay rapèl sèlman.",
+   "replace": "Konsa, fè rapèl; ou (Mouhammad) se sèlman yon moun k'ap fè rapèl.",
+   "rule": "fa-dhakkir = Konsa, fè rapèl (52:29); (Mouhammad) after ou",
+   "severity": "low",
+   "why": "align with 52:29; EN [O Muḥammad]"
+  },
+  {
+   "ref": "88:24",
+   "find": "Allah ap pini l",
+   "replace": "alò, Allah ap pini l",
+   "rule": "opening fa-",
+   "severity": "low",
+   "why": "fa-yuʿadhdhibuhu: completes 88:23 'Men, sila ki…'"
+  },
+  {
+   "ref": "88:25",
+   "find": "Vrèman, se nan men Nou y'ap tounen,",
+   "replace": "Anverite, se vè Nou (Allah) y'ap retounen,",
+   "rule": "inna = Anverite; refrain se vè Li … retounen (2:28, 10:23); divine Nou (Allah) when read aloud",
+   "severity": "medium",
+   "why": "read aloud 'se vè nou' = 'to you/us'"
+  },
+  {
+   "ref": "88:26",
+   "find": "epi se Nou menm k'ap fè kont yo (jije yo).",
+   "replace": "apre sa, anverite, se Nou menm k'ap fè kont yo (jije yo).",
+   "rule": "thumma = apre sa; inna = anverite",
+   "severity": "low",
+   "why": "thumma inna dropped"
+  },
+  {
+   "ref": "89:7",
+   "find": "Iram, vil ki te gen gwo pilye yo,",
+   "replace": "[pèp] Iram la, ki te gen gwo pilye yo,",
+   "rule": "meaning (Saheeh structure + Ibn Kathir)",
+   "severity": "medium",
+   "why": "Iram is a badal of ʿĀd (the tribe) per Ibn Kathir/Saheeh; the text committed to the 'city' reading, which the note already lists as one view only.",
+   "setNote": "'Iram' se non ansyen pèp Aad la (Ibn Kathir); gen kèk ki di se non vil yo a. 'Dhat al-'imad' = ki te gen pilye/poto wo; kèk konprann li kòm gwo batiman, lòt kòm wotè moun yo."
+  },
+  {
+   "ref": "89:8",
+   "find": "nan okenn lòt peyi?",
+   "replace": "nan okenn peyi?",
+   "rule": "meaning",
+   "severity": "low",
+   "why": "fī l-bilād = in [any of] the lands; 'lòt' wrongly excludes their own land."
+  },
+  {
+   "ref": "89:13",
+   "find": "Se konsa Senyè ou a te vide sou yo yon kout fwèt pinisyon.",
+   "replace": "Konsa, Senyè ou a te vide sou yo yon kout fwèt chatiman.",
+   "rule": "fa- = Konsa; ʿadhāb = chatiman (approved 149×)",
+   "severity": "low",
+   "why": "Approved renders ʿadhāb as chatiman; 'Se konsa' reads 'that is how'."
+  },
+  {
+   "ref": "89:14",
+   "find": "(li pa janm pèdi anyen de vi)",
+   "replace": "(anyen pa chape anba Li)",
+   "rule": "divine pronoun capital; no French calque",
+   "severity": "medium",
+   "why": "Lowercase 'li' for Allah; 'pèdi de vi' is a Gallicism (perdre de vue).",
+   "setNote": "'Labil-mirsad' = Li nan pòs kote L'ap veye; sa vle di anyen pa chape anba Li."
+  },
+  {
+   "ref": "89:15",
+   "find": "Konsa, lè Senyè li a eseye lèzòm nan, li ba li onè epi li ba li byen, lè sa a li di: «Senyè m onore m».",
+   "replace": "Kanta lèzòm, lè Senyè li eseye l nan ba li onè ak byenfè, li di: «Senyè mwen onore m».",
+   "rule": "divine pronoun / referent clarity; fa-ammā = Kanta (approved 11:106)",
+   "severity": "medium",
+   "why": "Divine subject written lowercase 'li ba li', so who honors whom is unclear; cataphoric 'Senyè li a' before 'lèzòm'; the honoring IS the trial (fa-akramahu)."
+  },
+  {
+   "ref": "89:16",
+   "find": "Men lè li eseye li epi li limite pwovizyon (rizik) li, li di: «Senyè m imilye m».",
+   "replace": "Men lè Li eseye l nan limite pwovizyon l, li di: «Senyè mwen imilye m».",
+   "rule": "divine pronoun capital",
+   "severity": "medium",
+   "why": "Allah as subject written lowercase 'li eseye li ... li limite'; 'rizik' not used in approved (pwovizyon is)."
+  },
+  {
+   "ref": "89:17",
+   "find": "Non, se pa konsa! Okontrè, nou pa onore òfelen an,",
+   "replace": "Non! Okontrè, nou menm [lèzòm], nou pa onore òfelen an,",
+   "rule": "kallā bal = Non! Okontrè (74:53, 75:20); nou = you marked as 75:20",
+   "severity": "medium",
+   "why": "Drafts 70–77 render kallā as 'Non!'; 'nou' here is 'you (people)', marked like 75:20 (Hamidullah 'C'est vous plutôt').",
+   "setNote": "'Kalla' = «Non!»: li rejte move jijman sa a nèt — richès pa siy onè, ni povrete pa siy imilyasyon; tou de se eprèv."
+  },
+  {
+   "ref": "89:21",
+   "find": "Non, se pa konsa! Lè tè a",
+   "replace": "Non! Lè tè a",
+   "rule": "kallā = Non! (drafts 70–77)",
+   "severity": "medium",
+   "why": "Fixed kallā form."
+  },
+  {
+   "ref": "89:22",
+   "find": "epi Senyè ou a va vini, ak zanj yo aliyen ranje pa ranje,",
+   "replace": "epi Senyè ou a va vini, ansanm ak zanj yo, ran apre ran,",
+   "rule": "literal kept; Creole clarity",
+   "severity": "low",
+   "why": "'ranje' is a verb (arrange), not 'rank'; ṣaffan ṣaffā = ran apre ran (cf. 37:1 'an ran'). The coming of Allah stays literal.",
+   "setNote": "Sou vini Allah la (wa ja'a rabbuka): ahl as-sunnah kenbe l jan li ye a — Allah ap vini Jou Jijman an pou jije, jan sa konvni ak majeste Li — san entèprete l (pa di se 'lòd Li' oswa 'chatiman Li' ki vini), san konpare L ak kreyati, san mande 'kijan', menm jan ak istawa. 'Al-malak' isit la vle di zanj yo (an gwoup)."
+  },
+  {
+   "ref": "89:24",
+   "find": "L ap di: «O, si sèlman mwen te voye bon zèv devan pou lavi m (lavi etènèl la)!»",
+   "replace": "L'ap di: «Ala domaj! Si sèlman mwen te voye [bon zèv] devan pou lavi mwen (lavi aprè a)!»",
+   "rule": "D2 L'ap; yā laytanī = «Ala domaj! Si …» (approved 4:73); al-Ākhira = lavi aprè a; [ ] for Saheeh interpolation",
+   "severity": "medium",
+   "why": "Missed D2 contraction; approved wording for yā laytanī; 'lavi etènèl la' → locked 'lavi aprè a'.",
+   "setNote": "'Li-hayati' = pou lavi mwen — tafsir konprann li kòm lavi aprè a, sèl lavi ki dire pou toutan an."
+  },
+  {
+   "ref": "89:27",
+   "find": "O ou menm, nanm ki nan lapè a",
+   "replace": "[Y'ap di l]: «O ou menm, nanm ki nan lapè a",
+   "rule": "guillemets for multi-ayah speech (27–30); Saheeh [To the righteous it will be said]",
+   "severity": "medium",
+   "why": "89:27–30 is direct speech (EN/FR both quote it) but had no «» and no speech marker."
+  },
+  {
+   "ref": "89:29",
+   "find": "Antre nan mitan sèvitè M yo,",
+   "replace": "Konsa, antre nan mitan sèvitè Mwen yo,",
+   "rule": "fa- opening; divine possessive 'sèvitè Mwen yo' (approved 2:186, 14:31)",
+   "severity": "medium",
+   "why": "Bare capital 'M' is lost when read aloud; approved form is 'sèvitè Mwen yo'; fa-dkhulī needs Konsa."
+  },
+  {
+   "ref": "89:30",
+   "find": "epi antre nan Paradi M (Janna)!",
+   "replace": "epi antre nan Paradi Mwen an!»",
+   "rule": "divine possessive; closes the 27–30 quote",
+   "severity": "medium",
+   "why": "'Paradi M' → 'Paradi Mwen an' (audible divine possessive); closes the « opened at 89:27."
+  },
+  {
+   "ref": "90:1",
+   "find": "Mwen sèmante sou vil sa a (Lameka),",
+   "replace": "Non! Mwen sèmante sou vil sa a (Lamèk),",
+   "rule": "bare lā uqsimu = Non! Mwen sèmante sou … (75:1); Lamèk (approved 6:92)",
+   "severity": "medium",
+   "why": "Locked form for bare lā uqsimu; Mecca is 'Lamèk' in approved and drafts (Lameka 0×).",
+   "setNote": "'La uqsimu': 'Non!' la rejte sa mekreyan yo t'ap di a, epi sèman an vin apre l (menm fòm ak 75:1). Vil la se Lamèk."
+  },
+  {
+   "ref": "90:2",
+   "find": "epi ou menm [Pwofèt la] ou abite tout bon nan vil sa a —",
+   "replace": "epi ou menm [O Mouhammad], ou lib (san restriksyon) nan vil sa a —",
+   "rule": "Saheeh structure + majority tafsir; [O Mouhammad] gloss (§8)",
+   "severity": "medium",
+   "why": "ḥill = 'free of restriction / permitted' (Saheeh; Ibn Kathir, at-Tabari: made lawful for you at the Conquest); 'abite tout bon' is the minority reading plus filler. House gloss is [O Mouhammad].",
+   "setNote": "'Hill' gen plizyè sans dapre tafsir: (1) li pèmèt pou ou [aji] ladan l — sa te rive jou Konkèt Lamèk (Ibn Abbas, at-Tabari, Ibn Kathir); (2) ou se yon moun k'ap viv ladan l (Hamidullah); (3) yo konsidere li pèmèt pou yo fè ou mal ladan l. Tèks la swiv Saheeh: 'lib, san restriksyon'."
+  },
+  {
+   "ref": "90:3",
+   "find": "ak sou yon paran ak sa li fè pitit,",
+   "replace": "ak sou yon papa ak pitit li fè yo,",
+   "rule": "meaning / Creole grammar",
+   "severity": "low",
+   "why": "'sa li fè pitit' is ungrammatical; wālid = father/begetter.",
+   "setNote": "'Walid wa ma walad' = yon papa ak sa li fè (desandan li). Gen tafsir ki di se Adan ak desandan li yo; at-Tabari chwazi sans jeneral la: chak papa ak pitit li."
+  },
+  {
+   "ref": "90:6",
+   "find": "L ap di:",
+   "replace": "L'ap di:",
+   "rule": "D2",
+   "severity": "medium",
+   "why": "Missed apostrophe contraction (capital L escaped the mechanical pass)."
+  },
+  {
+   "ref": "90:8",
+   "find": "Èske Nou pa ba li de je,",
+   "replace": "Èske Nou (Allah) pa t ba li de je,",
+   "rule": "sentence-initial divine Nou → Nou (Allah) (§2, 56:59)",
+   "severity": "medium",
+   "why": "Read aloud 'Èske nou pa ba li' = 'Didn't you (pl.) give him'."
+  },
+  {
+   "ref": "90:9",
+   "find": "yon lang ak de po bouch?",
+   "replace": "ak yon lang ak de po bouch?",
+   "rule": "wa- conjunction",
+   "severity": "low",
+   "why": "Arabic wa-lisānan; the list reads as a fragment without 'ak'."
+  },
+  {
+   "ref": "90:17",
+   "find": "Epitou, li te pami kwayan yo ki konseye youn lòt",
+   "replace": "Epi apre sa, se pou l fè pati moun ki kwè yo, ki konseye youn lòt",
+   "rule": "meaning (structure)",
+   "severity": "high",
+   "why": "Thumma kāna continues the DEFINITION of the steep pass (13–16: freeing, feeding … then being among the believers). The draft asserted as fact 'he was among the believers', contradicting 90:11 (he did not attempt it)."
+  },
+  {
+   "ref": "90:18",
+   "find": "Se moun sa yo ki se konpayon men dwat la (moun ki beni yo).",
+   "replace": "Moun sa yo se konpayon bò dwat yo.",
+   "rule": "consistency with 56:8/27, 74:39",
+   "severity": "medium",
+   "why": "aṣḥāb al-maymana = 'konpayon bò dwat yo' in drafts 56/74; 'men dwat la' + 'beni' gloss drift."
+  },
+  {
+   "ref": "90:19",
+   "find": "se yo menm ki konpayon men gòch la (moun malè a).",
+   "replace": "se yo menm ki konpayon bò gòch yo.",
+   "rule": "consistency with 56:9/41",
+   "severity": "medium",
+   "why": "aṣḥāb al-mashʾama = 'konpayon bò gòch yo' (note: 56 drafts misspell 'goch')."
+  },
+  {
+   "ref": "91:6",
+   "find": "ouvri li byen laj",
+   "replace": "etann li byen laj",
+   "rule": "meaning",
+   "severity": "low",
+   "why": "ṭaḥāhā = spread/extended it (the note itself says 'etann'); 'ouvri' = open."
+  },
+  {
+   "ref": "91:8",
+   "find": "epi Li enspire li (fè li konprann) ni sa ki mal pou li ni sa ki bon pou li (krentif Allah).",
+   "replace": "epi Li enspire li [pou l konnen] dezobeyisans li ak pyete li (lakrentif pou Allah).",
+   "rule": "meaning; taqwā term (§2)",
+   "severity": "medium",
+   "why": "fujūr/taqwā are moral (wickedness/piety), not 'what is harmful/good for it'; 'krentif Allah' → locked 'lakrentif pou Allah'.",
+   "setNote": "'Fujur' = dezobeyisans/peche; 'taqwa' = pyete, lakrentif pou Allah. Ibn Abbas: Allah montre nanm nan byen ak mal. Sa pa retire responsablite moun nan: vèsè 9-10 di se moun nan ki pirifye oswa ki sali nanm li."
+  },
+  {
+   "ref": "91:10",
+   "find": "epi moun ki kòwonpi nanm li an pèdi.",
+   "replace": "E anverite, moun ki sali nanm li [ak peche] pèdi.",
+   "rule": "wa-qad parallel to 91:9; spelling",
+   "severity": "low",
+   "why": "wa-qad khāba mirrors qad aflaḥa (91:9 'Anverite'); 'kòwonpi' is 0× in corpus — 'sali … [ak peche]' follows the note (dassāhā = bury/soil it)."
+  },
+  {
+   "ref": "91:12",
+   "find": "(pou touye chamo a)",
+   "replace": "(pou touye chamèl la)",
+   "rule": "approved term chamèl (7:73, 7:77, 11:64)",
+   "severity": "medium",
+   "why": "Approved uses 'chamèl' (she-camel); 91:13–14 already say chamèl.",
+   "setNote": "'Ashqaha' = moun ki pi malere/mechan nan yo; se moun ki te koupe jarèt chamèl la."
+  },
+  {
+   "ref": "91:13",
+   "find": "(Saalih)",
+   "replace": "(Salih)",
+   "rule": "approved spelling Salih (7:73, 7:77, 11:61)",
+   "severity": "medium",
+   "why": "Approved spelling is Salih (6×); quote span «…» is correct (single-ayah speech, !» close).",
+   "setNote": "Mesaje a se Pwofèt Salih. 'Naqat Allah' = chamèl Allah la, yon siy; 'suqyaha' = pòsyon dlo li dwe genyen."
+  },
+  {
+   "ref": "91:14",
+   "find": "Konsa Senyè yo a te kraze yo nèt akoz peche yo, epi Li te fè (pinisyon an) tonbe",
+   "replace": "Konsa, Senyè yo a te kraze yo nèt akoz peche yo, epi Li te fè [chatiman an] tonbe",
+   "rule": "[ ] for sense-completion; chatiman",
+   "severity": "low",
+   "why": "Interpolated object belongs in [ ] (Saheeh 'made it equal [upon all]')."
+  },
+  {
+   "ref": "92:1",
+   "find": "kouvri tout bagay,",
+   "replace": "kouvri [tout bagay],",
+   "rule": "[ ] for interpolation",
+   "severity": "low",
+   "why": "yaghshā has no object in the Arabic."
+  },
+  {
+   "ref": "92:3",
+   "find": "fanm nan,",
+   "replace": "fanm nan:",
+   "rule": "oath answer punctuation (37:3, 52:6, 77:6)",
+   "severity": "low",
+   "why": "92:4 is the oath's answer; drafts close the oath series with ':' and capitalize Anverite."
+  },
+  {
+   "ref": "92:4",
+   "find": "anverite, efò nou yo",
+   "replace": "Anverite, efò nou yo",
+   "rule": "capital after ':'",
+   "severity": "low",
+   "why": "Follows the 92:3 colon."
+  },
+  {
+   "ref": "92:5",
+   "find": "Konsa, pou sa ki bay (nan chemen Allah) epi ki gen krentif Allah,",
+   "replace": "Kanta moun ki bay (nan chemen Allah) epi ki gen lakrentif pou Allah,",
+   "rule": "taqwā verb = gen lakrentif pou Allah (§2); fa-ammā = Kanta",
+   "severity": "medium",
+   "why": "'krentif Allah' is 0× approved; locked form is 'gen lakrentif pou Allah'."
+  },
+  {
+   "ref": "92:7",
+   "find": "Nou pral fasilite pou li chemen ki fasil la",
+   "replace": "Konsa, Nou (Allah) pral fasilite pou li chemen ki fasil la",
+   "rule": "fa- opening; sentence-initial divine Nou after 'efò nou yo' (you) in 92:4",
+   "severity": "medium",
+   "why": "Read aloud 'Nou pral fasilite' = 'you/we will'; fa-sanuyassiruhu needs Konsa."
+  },
+  {
+   "ref": "92:8",
+   "find": "Men pou sa ki kenbe lajan li (peng) epi ki konsidere li pa bezwen Allah,",
+   "replace": "Men kanta moun ki peng (ki kenbe lajan l) epi ki konsidere li pa bezwen [Allah],",
+   "rule": "[ ] for interpolation; wa-ammā parallel to 92:5",
+   "severity": "low",
+   "why": "'Allah' is not in the Arabic (istaghnā = considers himself self-sufficient) → [Allah]; gloss order inverted."
+  },
+  {
+   "ref": "92:10",
+   "find": "Nou pral fasilite pou li chemen ki difisil la (chemen mizè a).",
+   "replace": "Konsa, Nou (Allah) pral fasilite pou li chemen ki difisil la (chemen mal la).",
+   "rule": "fa- opening; Nou (Allah); gloss per note",
+   "severity": "medium",
+   "why": "Same as 92:7; al-ʿusrā = the path of evil (the note says so), not 'mizè'.",
+   "note": " Pa gen enjistis nan sa: Allah fasilite chemen sa a pou moun ki te chwazi peng ak demanti (vèsè 8-9). Pwofèt la di: «Fè zèv; chak moun ap jwenn fasilite pou sa yo kreye l pou li» (Bukhari, Muslim)."
+  },
+  {
+   "ref": "92:13",
+   "find": "Epi anverite, se pou Nou lòt monn nan ak monn sa a ye.",
+   "replace": "E anverite, se pou Nou lavi aprè a ak premye [lavi a].",
+   "rule": "al-Ākhira = lavi aprè a (§2); 53:25 wording",
+   "severity": "medium",
+   "why": "Locked term; 53:25 renders al-ākhira wa-l-ūlā as 'lavi aprè a ak premye [lavi a]'.",
+   "setNote": "'Al-akhira wal-ula' = lavi aprè a ak premye lavi a (lavi sa a). Tou de se pou Allah."
+  },
+  {
+   "ref": "92:16",
+   "find": "moun ki te demanti (verite a) epi ki te vire do bay [li].",
+   "replace": "moun ki te demanti [verite a] epi ki te vire do.",
+   "rule": "[ ] for interpolation",
+   "severity": "low",
+   "why": "Interpolated object belongs in [ ]; the dangling 'bay [li]' has no clear referent."
+  },
+  {
+   "ref": "92:17",
+   "find": "Men moun ki gen plis krentif Allah la ap rete byen lwen l (Dife a),",
+   "replace": "Men moun ki gen plis lakrentif pou Allah la, y'ap kenbe l byen lwen [Dife a],",
+   "rule": "passive kept passive (§8); taqwā term",
+   "severity": "medium",
+   "why": "sa-yujannabuhā is passive ('will be kept away from it'); draft made him the agent. 'krentif Allah' → 'lakrentif pou Allah'."
+  },
+  {
+   "ref": "92:20",
+   "find": "chèche figi (kontantman) Senyè li a",
+   "replace": "chèche Figi Senyè li a",
+   "rule": "divine attribute: capital, no taʾwīl in text (approved 13:22, 2:272)",
+   "severity": "high",
+   "why": "Doctrinal: the gloss '(kontantman)' replaces the attribute Wajh with an interpretation inside the text, and lowercase 'figi'; approved 13:22 = 'Figi Senyè yo' with no gloss.",
+   "setNote": "'Wajh Rabbihi' = Figi Senyè li. Ahl as-sunnah afime atribi Figi a jan li ye, san konpare l ak kreyati, san mande 'kijan'. Chèche Figi Allah vle di fè zèv la sèlman pou Allah, nan espwa pou kontantman Li ak pou wè Li nan Paradi."
+  },
+  {
+   "ref": "92:21",
+   "rule": "D2 in note",
+   "severity": "low",
+   "why": "Note had 'sa k ap'.",
+   "setNote": "Allah ap ba li sa k'ap fè l satisfè nèt (nan Paradi a)."
+  },
+  {
+   "ref": "93:2",
+   "find": "epi sou lannwit lan",
+   "replace": "ak sou lannwit lan",
+   "rule": "oath-continuation form (51:2, 52:2, 74:33, 77:2 = ak sou)",
+   "severity": "medium",
+   "why": "Follow-on wa- oaths are 'ak sou …' in 51/52/74/77 drafts."
+  },
+  {
+   "ref": "93:3",
+   "find": "pa abandone ou,",
+   "replace": "pa abandone ou (Mouhammad),",
+   "rule": "§8 gloss (Mouhammad) right after ou; Saheeh [O Muhammad]",
+   "severity": "low",
+   "why": "Saheeh interpolates the addressee; gloss placed after 'ou', not after 'Senyè ou' (which would read 'your Lord (Muhammad)').",
+   "setNote": "Adrese bay Pwofèt la (Mouhammad). Lè revelasyon an te kanpe pou yon ti tan, mekreyan yo te di Senyè l kite l; vèsè sa a reponn yo."
+  },
+  {
+   "ref": "93:4",
+   "find": "Epi vrèman, lavi k'ap vini an",
+   "replace": "E anverite, lavi aprè a",
+   "rule": "§2 al-Ākhira = lavi aprè a; Anverite for emphasis",
+   "severity": "medium",
+   "why": "Locked term for al-akhira is 'lavi aprè a'; 'vrèman' is not the house emphatic (approved: Anverite 647 vs vrèman 4).",
+   "setNote": "al-akhira = lavi aprè a; al-ula = premye [lavi] a, sa vle di lavi sou tè a. Kèk tafsir di tou: fen zafè ou ap pi bon pase kòmansman l."
+  },
+  {
+   "ref": "93:5",
+   "find": "Epi byento Senyè ou ap ba ou (anpil) jiskaske ou kontan nèt.",
+   "replace": "E Senyè ou pral ba ou [favè Li], epi ou va satisfè.",
+   "rule": "meaning: fa-tarḍā = and you will be satisfied; sawfa ≠ 'soon'",
+   "severity": "low",
+   "why": "'byento' (soon) and 'jiskaske' (until) add nuances not in AR/EN/FR; brackets for the interpolated object.",
+   "setNote": "Tafsir (Ibn Kathir): sa Allah pral ba li a gen ladan l byenfè nan lavi aprè a, tankou rivyè al-Kawthar ak entèsesyon (shafa'a) pou oumma li."
+  },
+  {
+   "ref": "93:8",
+   "find": "gen kont ou.",
+   "replace": "gen kont ou?",
+   "rule": "punctuation consistency 93:6–8 (Hamidullah keeps the question)",
+   "severity": "low",
+   "why": "93:6 and 93:7 end with '?', 93:8 ended with '.'.",
+   "setNote": "'a'il = pòv / nan bezwen; aghna = fè l rich, fè l pa bezwen pèsonn."
+  },
+  {
+   "ref": "93:9",
+   "find": "Donk, pou",
+   "replace": "Konsa, pou",
+   "rule": "fa- opener = Konsa (approved: Donk 0×, Konsa 259×)",
+   "severity": "low",
+   "why": "'Donk' never appears in the approved corpus."
+  },
+  {
+   "ref": "93:10",
+   "rule": "D2 in note",
+   "severity": "low",
+   "why": "Note had 'k ap'.",
+   "setNote": "as-sa'il = moun k'ap mande (èd oswa konesans)."
+  },
+  {
+   "ref": "94:1",
+   "find": "Èske Nou pa t",
+   "replace": "Èske Nou (Allah) pa t",
+   "rule": "divine We marked on first use in the surah (§2, 56:59 rule)",
+   "severity": "medium",
+   "why": "Surah opens with divine 'Nou'; capital is lost when read aloud."
+  },
+  {
+   "ref": "94:2",
+   "rule": "D2 in note",
+   "severity": "low",
+   "why": "Note had 't ap'.",
+   "setNote": "wizr = chay (fado) ki t'ap peze sou li."
+  },
+  {
+   "ref": "94:3",
+   "find": "do ou anpil la?",
+   "replace": "do ou anpil la,",
+   "rule": "punctuation: the question of 94:1 runs through 94:4",
+   "severity": "low",
+   "why": "'?' mid-question; 94:4 already closes it."
+  },
+  {
+   "ref": "94:5",
+   "find": "Donk vrèman, ansanm",
+   "replace": "Konsa, anverite, ansanm",
+   "rule": "fa-inna = Konsa, anverite (§4)",
+   "severity": "medium",
+   "why": "House emphatic is Anverite; Donk is absent from approved."
+  },
+  {
+   "ref": "94:6",
+   "find": "Vrèman, ansanm",
+   "replace": "Anverite, ansanm",
+   "rule": "inna = Anverite (§4)",
+   "severity": "medium",
+   "why": "House emphatic opener."
+  },
+  {
+   "ref": "94:7",
+   "find": "Donk, lè ou fin",
+   "replace": "Konsa, lè ou fin",
+   "rule": "fa- opener = Konsa",
+   "severity": "low",
+   "why": "'Donk' never appears in approved."
+  },
+  {
+   "ref": "94:8",
+   "find": "Epi se nan Senyè ou pou ou dirije anvi ou (espwa ou).",
+   "replace": "E se vè Senyè ou pou ou dirije dezi ou (espwa ou).",
+   "rule": "approved 9:59 rāghibūn = se vè Senyè … dezi",
+   "severity": "medium",
+   "why": "irghab = longing/desire; approved renders this root 'dezi … vè'. 'anvi' connotes craving/appetite."
+  },
+  {
+   "ref": "95:1",
+   "find": "fig la (frwi fig la)",
+   "replace": "fig frans lan (at-tin)",
+   "rule": "meaning — Creole false friend",
+   "severity": "high",
+   "why": "In Haitian Creole 'fig' = sweet banana; the fig fruit is 'fig frans'. As drafted a Haitian reader hears 'by the banana'. The note's 'PA bannann' (= plantain) misses this.",
+   "setNote": "at-tin = fig frans (frwi pye fig la nan Mediterane a), PA fig (bannann dous) jan yo di l an Ayiti; az-zaytun = oliv. Kèk tafsir di Allah sèmante sou peyi kote yo pouse a (Lachyèm/Jerizalèm), kote Jezi te parèt; Mòn Sinayi (Moyiz) ak Lamèk (Mouhammad) swiv nan 95:2–3."
+  },
+  {
+   "ref": "95:2",
+   "find": "epi sou Mòn Sinai a,",
+   "replace": "ak sou Mòn Sinayi a,",
+   "rule": "oath-continuation 'ak sou'; spelling Sinayi (approved 2:63 area, 23:20)",
+   "severity": "medium",
+   "why": "Approved/drafts spell 'Mòn Sinayi'; follow-on oath form.",
+   "setNote": "Tur Sinin = Mòn Sinayi (kote Allah te pale ak Moyiz)."
+  },
+  {
+   "ref": "95:3",
+   "find": "epi sou vil sa a ki an sekirite a,",
+   "replace": "ak sou vil sa a ki an sekirite a (Lamèk),",
+   "rule": "oath-continuation; Saheeh [i.e., Makkah]",
+   "severity": "medium",
+   "why": "Follow-on oath form; identify the city in the text as Saheeh does."
+  },
+  {
+   "ref": "95:4",
+   "find": "Vrèman, Nou kreye",
+   "replace": "Anverite, Nou (Allah) kreye",
+   "rule": "laqad = Anverite; divine We marked (speaker shifts from 'Mwen sèmante' to 'Nou')",
+   "severity": "medium",
+   "why": "First divine We in the surah, after a 'Mwen' oath — mark it."
+  },
+  {
+   "ref": "95:5",
+   "find": "Nou desann li nan",
+   "replace": "Nou fè l retounen nan",
+   "rule": "meaning: radadnāhu = We returned him (FR ramené)",
+   "severity": "medium",
+   "why": "The 'return' sense carries tafsir (a) — returned to decrepitude (cf. 16:70 yuraddu); 'desann' (lowered) loses it.",
+   "setNote": "Tafsir varye: (a) Allah fè l retounen nan vyeyès ak feblès (gade 16:70); (b) mekreyan an tonbe nan pi ba nivo Lanfè. Tradiksyon an kenbe toulède sans yo."
+  },
+  {
+   "ref": "95:6",
+   "find": "Eksepte sa ki kwè e ki fè bon zèv yo: pou yo gen yon rekonpans ki pa janm fini.",
+   "replace": "Sof moun ki kwè yo e ki fè bon zèv yo — gen pou yo yon rekonpans ki p ap janm fini.",
+   "rule": "41:8 same Arabic (ajrun ghayru mamnūn)",
+   "severity": "medium",
+   "why": "'pou yo gen' reads as purpose ('so that they have'); 41:8/68:3 form is 'gen pou yo yon rekonpans ki p ap janm fini'."
+  },
+  {
+   "ref": "95:7",
+   "find": "Donk apre sa,",
+   "replace": "Konsa, apre sa,",
+   "rule": "fa- opener = Konsa",
+   "severity": "low",
+   "why": "'Donk' never appears in approved."
+  },
+  {
+   "ref": "95:8",
+   "find": "Èske Allah se pa Jij ki pi jis pami tout jij yo?",
+   "replace": "Èske Allah pa pi jis nan tout jij yo?",
+   "rule": "approved 11:45 aḥkam al-ḥākimīn = pi jis nan tout jij yo",
+   "severity": "low",
+   "why": "Same Arabic as approved 11:45."
+  },
+  {
+   "ref": "96:1",
+   "find": "Li (resite), nan non Senyè ou, Li menm ki kreye,",
+   "replace": "Resite (Iqra), nan non Senyè ou, Sila ki kreye a,",
+   "rule": "§4 capital Li = divine pronoun; referent clarity",
+   "severity": "medium",
+   "why": "Sentence-initial 'Li' (read) is indistinguishable from the divine 'Li' (He), and the verse then uses 'Li menm' for Allah — reads 'He (recite)…'.",
+   "setNote": "Premye vèsè ki te desann sou Pwofèt la, nan kav Hira. «Iqra» vle di ni li ni resite; Pwofèt la te reponn zanj Gabriel: «Mwen pa yon moun ki konn li»."
+  },
+  {
+   "ref": "96:2",
+   "find": "soti nan yon ti boul san ki kole.",
+   "replace": "ak yon bagay ki kole (san kaye).",
+   "rule": "ʿalaqa = yon bagay ki kole (san kaye) — 22:5, 23:14, 40:67, 75:38",
+   "severity": "medium",
+   "why": "Align with the form fixed in four earlier drafts.",
+   "setNote": "'alaq = bagay ki kole (san kaye): etap anbriyon an lè l kole nan matris la (gade 22:5, 23:14)."
+  },
+  {
+   "ref": "96:3",
+   "find": "Li (resite)! Epi Senyè ou se Sila ki pi Jenere a,",
+   "replace": "Resite! E Senyè ou se Sila ki Pi Jenere a,",
+   "rule": "same Li/li ambiguity as 96:1; Name capital",
+   "severity": "medium",
+   "why": "Sentence-initial 'Li' reads as the divine pronoun."
+  },
+  {
+   "ref": "96:4",
+   "find": "ki te montre (lèzòm) sèvi ak plim nan,",
+   "replace": "Sila ki te anseye pa mwayen plim nan,",
+   "rule": "meaning: ʿallama bil-qalam = taught by (means of) the pen",
+   "severity": "low",
+   "why": "'montre sèvi ak plim' narrows it to 'taught how to use a pen'."
+  },
+  {
+   "ref": "96:5",
+   "find": "te montre lèzòm",
+   "replace": "te anseye lèzòm",
+   "rule": "parallel with 96:4 (ʿallama)",
+   "severity": "low",
+   "why": "Same verb ʿallama in 96:4 and 96:5."
+  },
+  {
+   "ref": "96:6",
+   "find": "Non! Vrèman,",
+   "replace": "Non! Anverite,",
+   "rule": "inna = Anverite",
+   "severity": "medium",
+   "why": "House emphatic opener."
+  },
+  {
+   "ref": "96:8",
+   "find": "Vrèman, se nan Senyè ou tout bagay ap retounen.",
+   "replace": "Anverite, se vè Senyè ou retou a ye.",
+   "rule": "inna = Anverite; ilā = vè (2:28 'se vè Li n'ap retounen')",
+   "severity": "medium",
+   "why": "ar-rujʿā is man's return; 'tout bagay' is the 2:210 umūr refrain, not this Arabic; 'nan' should be 'vè'."
+  },
+  {
+   "ref": "96:10",
+   "find": "yon sèvitè lè l'ap fè lapriyè (Salat)?",
+   "replace": "yon sèvitè [Allah] lè l'ap fè priyè (As-Salat)?",
+   "rule": "§2 salat = fè priyè (As-Salat) (75:31)",
+   "severity": "medium",
+   "why": "Locked salat form; Saheeh/FR make clear the servant is Allah's.",
+   "setNote": "Referans tradisyonèl: Abou Jahl ki t'ap anpeche Pwofèt la (Mouhammad) priye bò Kay la (Ka'aba)."
+  },
+  {
+   "ref": "96:12",
+   "find": "pou gen lakrentif Allah (takwa)?",
+   "replace": "pou moun gen lakrentif pou Allah?",
+   "rule": "§2 taqwā = gen lakrentif pou Allah",
+   "severity": "low",
+   "why": "Locked form; drop the non-standard 'takwa' gloss."
+  },
+  {
+   "ref": "96:15",
+   "find": "vrèman, N ap rale l",
+   "replace": "anverite, Nou (Allah) pral rale l",
+   "rule": "D2 (N ap) + divine We marked; la-nasfaʿan = anverite … pral",
+   "severity": "medium",
+   "why": "'N ap' missed by the D2 pass and lowercase-sounding divine We sits next to 'li/l' (the forbidder)."
+  },
+  {
+   "ref": "96:17",
+   "find": "Donk se pou l rele",
+   "replace": "Konsa, se pou l rele",
+   "rule": "fa- opener = Konsa",
+   "severity": "low",
+   "why": "'Donk' never appears in approved."
+  },
+  {
+   "ref": "96:18",
+   "find": "N ap rele",
+   "replace": "Nou (Allah) pral rele",
+   "rule": "D2 + divine We; sa- = pral",
+   "severity": "medium",
+   "why": "Contrasts 'let him call his council' / 'We will call the Zabaniya' — the divine speaker must be unmistakable aloud."
+  },
+  {
+   "ref": "96:19",
+   "find": "Pa obeyi l. Pwostène (bese tèt ou atè nan adorasyon) epi pwoche pre (Senyè ou).",
+   "replace": "Pa obeyi l; men pwostène (bese tèt ou atè nan adorasyon), e pwoche pre [Allah].",
+   "rule": "§3 [ ] for Saheeh interpolation [to Allah]; wa- 'But'",
+   "severity": "low",
+   "why": "Interpolation belongs in brackets; restore the 'but' contrast.",
+   "setNote": "Vèsè sajda: moun ki li l oswa ki tande l fè yon pwostènasyon (sajda tilawa). Pwofèt la te pwostène nan vèsè sa a (Mouslim). Majorite fakih yo di se sunna; Hanafi yo di se wajib."
+  },
+  {
+   "ref": "97:1",
+   "find": "Vrèman, Nou fè l",
+   "replace": "Anverite, Nou (Allah) fè l",
+   "rule": "innā = Anverite (44:3 same Arabic); divine We marked at surah opening",
+   "severity": "medium",
+   "why": "44:3 'Anverite, Nou fè l desann'; first divine We of the surah."
+  },
+  {
+   "ref": "97:4",
+   "rule": "note: Gabriel per house style; Kor'an spelling",
+   "severity": "low",
+   "why": "Note still said Jibril.",
+   "setNote": "ar-Ruh = zanj Gabriel (Jibril) dapre majorite tafsir (gade 70:4). «min kulli amr» = pou chak afè Allah dekrete pou ane a."
+  },
+  {
+   "ref": "97:5",
+   "find": "Li se lapè nèt, jiska leve bajou a.",
+   "replace": "Nwit sa a se lapè [ak sekirite], jiska lè bajou kase.",
+   "rule": "§4 sentence-initial Li = divine pronoun",
+   "severity": "medium",
+   "why": "'Li se lapè' opens with capital Li, which reads as 'He (Allah) is peace'; FR 'paix et salut'."
+  },
+  {
+   "ref": "98:1",
+   "find": "(Jwif ak Kretyen)",
+   "replace": "(Ahl al-Kitab)",
+   "rule": "§2 Moun Liv la (Ahl al-Kitab); approved 2:105 same Arabic",
+   "severity": "medium",
+   "why": "Locked gloss; Jews/Christians moves to the note.",
+   "setNote": "Ahl al-Kitab = Moun Liv la (Jwif ak Kretyen). al-mushrikin = moun k'ap asosye lòt bagay ak Allah. al-bayyina = prèv klè a, sa vle di Mesaje a (Mouhammad) ak Kor'an an (98:2)."
+  },
+  {
+   "ref": "98:2",
+   "rule": "note spelling Kor'an",
+   "severity": "low",
+   "why": "Note had 'Koran'.",
+   "setNote": "suhuf mutahhara = paj ki pirifye, sa vle di vèsè Kor'an an."
+  },
+  {
+   "ref": "98:3",
+   "find": "kote ki gen ekriti dwat e jis.",
+   "replace": "ladan yo gen ekriti ki dwat (lòd ak lwa ki jis).",
+   "rule": "fīhā = in them (the pages); Saheeh [rulings and laws]",
+   "severity": "low",
+   "why": "'kote ki gen' blurs the referent; lint short 51% — add Saheeh's gloss."
+  },
+  {
+   "ref": "98:4",
+   "find": "Epi sa ki te resevwa Liv la pa t divize ant yo eksepte apre prèv klè a",
+   "replace": "E moun ki te resevwa Liv la pa t divize, sof aprè prèv klè a",
+   "rule": "approved 3:19 (same construction)",
+   "severity": "low",
+   "why": "Approved 3:19: 'E moun ki te resevwa Liv la pa t divize, sof aprè …'."
+  },
+  {
+   "ref": "98:5",
+   "find": "Allah ak tout senserite, dedye relijyon an sèlman pou Li, kòm moun ki dwat (hunafa), epi pou yo etabli lapriyè (Salat) e bay zakat (charite obligatwa). Se sa ki relijyon ki dwat la.",
+   "replace": "Allah, sensè anvè Li nan relijyon an, kòm moun ki dwat (hunafa), e pou yo fè priyè a (As-Salat), e pou yo bay zakat la (charite obligatwa). E sa se relijyon ki dwat la.",
+   "rule": "§2 salat/zakat forms; mukhliṣīna lahu d-dīn = sensè anvè Li nan relijyon an (approved 7:29, 10:22)",
+   "severity": "medium",
+   "why": "'etabli lapriyè' is explicitly NOT the settled form; align the ikhlāṣ phrase and the closing wa-dhālika.",
+   "setNote": "hunafa (pl. hanif) = moun ki vire nèt soti nan fo dye pou monoteyis pi; din al-qayyima = relijyon ki dwat la."
+  },
+  {
+   "ref": "98:6",
+   "find": "Vrèman, moun ki pa kwè yo, pami Moun Liv la ak moun k'ap fè chirik yo, ap nan Dife Lanfè a, y'ap rete la pou toutan. Se yo menm",
+   "replace": "Anverite, moun ki pa kwè yo pami Moun Liv la ak moun k'ap asosye lòt bagay ak Allah yo ap nan dife Lanfè (Jahannam), kote y'ap rete pou toutan. Moun sa yo, se yo menm",
+   "rule": "Anverite; mushrikīn as 98:1/2:105; khālidīna fīhā = kote y'ap rete pou toutan; nār jahannam as 72:23",
+   "severity": "medium",
+   "why": "Same surah rendered al-mushrikīn two ways ('chirik' is 0× in approved); fixed refrain and ulāʾika restored."
+  },
+  {
+   "ref": "98:7",
+   "find": "Vrèman, sa ki kwè e ki fè bon zèv yo, se yo menm",
+   "replace": "Anverite, moun ki kwè yo e ki fè bon zèv yo — moun sa yo, se yo menm",
+   "rule": "inna = Anverite; ulāʾika hum (parallel with 98:6)",
+   "severity": "medium",
+   "why": "House emphatic; keep 98:6/98:7 parallel."
+  },
+  {
+   "ref": "98:8",
+   "find": "se Jaden Edèn kote dlo larivyè ap koule anba yo; y'ap rete la pou tout tan, pou tout letènite.",
+   "replace": "se Jaden Eden yo (jaden ki p ap janm fini) kote rivyè ap koule anba yo, kote y'ap rete pou toutan.",
+   "rule": "approved 9:72 Jaden Eden yo (jaden ki p ap janm fini); §2 khālidīna fīhā abadā = kote y'ap rete pou toutan",
+   "severity": "medium",
+   "why": "Fixed refrain and approved spelling/gloss (Eden, not Edèn); jannāt is plural."
+  },
+  {
+   "ref": "98:8",
+   "find": "moun ki gen lakrentif pou Senyè li.",
+   "replace": "moun ki gen krent Senyè li.",
+   "rule": "§2: krent reserved for khashya (67:12 'gen krent Senyè yo')",
+   "severity": "low",
+   "why": "Arabic is khashiya, not taqwā.",
+   "setNote": "Jannat 'Adn = Jaden Eden (Paradi pèmanan). khashiya = gen krent ak respè pwofon pou Allah."
+  },
+  {
+   "ref": "99:6",
+   "find": "moun yo va sòti an gwoup separe pou yo ka wè zèv yo (montre yo zèv yo).",
+   "replace": "moun yo va soti an gwoup separe, pou yo montre yo [rezilta] zèv yo.",
+   "rule": "§8 passive li-yuraw read as active; spelling soti",
+   "severity": "medium",
+   "why": "Arabic is passive 'to be shown'; 'sòti' is a misspelling of 'soti'.",
+   "setNote": "ashtatan = an gwoup separe. li-yuraw = pou yo montre yo [rezilta] zèv yo."
+  },
+  {
+   "ref": "99:7",
+   "find": "Donk, nenpòt",
+   "replace": "Konsa, nenpòt",
+   "rule": "fa- opener = Konsa",
+   "severity": "low",
+   "why": "'Donk' never appears in approved."
+  },
+  {
+   "ref": "100:1",
+   "find": "Mwen sèmante sou chwal yo k'ap galope ak souf k'ap rèl,",
+   "replace": "Mwen sèmante sou [chwal] yo k'ap galope, k'ap soufle fò,",
+   "rule": "[ ] for the unnamed subject (as 51:1, 77:1 [van]); lint LONG",
+   "severity": "medium",
+   "why": "'souf k'ap rèl' (breath that screams) is unnatural for dabḥ (panting); 'chwal' is interpolation per tafsir, so bracket it.",
+   "setNote": "al-'adiyat dabhan = chwal lagè k'ap kouri rèd jiskaske y'ap soufle fò ak bri. Sans majoritè (Ibn Kathir, al-Tabari); Ali (ra) te di se chamo pelren yo."
+  },
+  {
+   "ref": "100:2",
+   "find": "epi sou sa ki fè etensèl dife pete lè zago yo frape wòch yo,",
+   "replace": "ak sou sa yo ki fè etensèl pete [lè zago yo frape wòch],",
+   "rule": "oath-continuation 'ak sou' (77:2 fa- oath); [ ] interpolation",
+   "severity": "medium",
+   "why": "Follow-on fa- oaths are 'ak sou' in 77:2–5; hooves are interpolated."
+  },
+  {
+   "ref": "100:3",
+   "find": "epi sou sa k'ap atake lènmi an granmaten,",
+   "replace": "ak sou sa yo k'ap atake [lènmi an] granmaten,",
+   "rule": "oath-continuation 'ak sou'; [ ] interpolation",
+   "severity": "medium",
+   "why": "Follow-on oath form; 'the enemy' is interpolated."
+  },
+  {
+   "ref": "100:10",
+   "find": "va parèt aklè?",
+   "replace": "va parèt aklè,",
+   "rule": "meaning: 100:9–11 is one sentence; the inna clause is what he should know",
+   "severity": "medium",
+   "why": "Closing the question at 100:10 leaves 'does he not know [when …]?' with no object and orphans 100:11."
+  },
+  {
+   "ref": "100:11",
+   "find": "Anverite, jou sa a, Senyè yo a konnen tout bagay sou yo.",
+   "replace": "[ke] anverite, jou sa a, Senyè yo byen Enfòme sou yo?",
+   "rule": "§2 al-Khabīr = byen Enfòme; completes the 100:9 question",
+   "severity": "medium",
+   "why": "Use the locked Name; close the Èske-question begun in 100:9 (FR also ends '?').",
+   "setNote": "Khabir = byen Enfòme: Li konnen tout bagay, menm sa ki kache nan kè yo."
+  },
+  {
+   "ref": "101:1",
+   "find": "Gwo Frap la!",
+   "replace": "Gwo Frap la (al-Qari'a)!",
+   "rule": "term-gloss-first-use",
+   "severity": "low",
+   "why": "Gloss the surah-name term on first use, as 69:1 (al-Haqqa) and 56:1 (al-Waqi'a) do"
+  },
+  {
+   "ref": "101:3",
+   "find": "Epi kisa ki fè ou konnen kisa",
+   "replace": "E kisa ki fè ou konnen sa",
+   "rule": "wa-ma-adraka-fixed",
+   "severity": "medium",
+   "why": "Fixed form E kisa ki fè ou konnen sa ... ye? (69:3, 74:27, 77:14); not 'kisa ... kisa'"
+  },
+  {
+   "ref": "101:5",
+   "find": "lenn mouton ki dechèpiye, ki vole nan van.",
+   "replace": "lenn mouton ki dechèpiye.",
+   "rule": "no-added-clause",
+   "severity": "low",
+   "why": "'ki vole nan van' is not in the Arabic (al-ihn al-manfush = carded/fluffed wool)"
+  },
+  {
+   "ref": "101:10",
+   "find": "Epi kisa ki fè ou konnen kisa li ye?",
+   "replace": "E kisa ki fè ou konnen sa li ye?",
+   "rule": "wa-ma-adraka-fixed",
+   "severity": "medium",
+   "why": "Fixed wa ma adraka form"
+  },
+  {
+   "ref": "102:2",
+   "find": "[nou mouri]",
+   "replace": "(sa vle di, nou mouri)",
+   "rule": "typography-gloss",
+   "severity": "low",
+   "why": "Explanatory gloss belongs in ( ), and '[nou mouri]' does not read as a sense-completion"
+  },
+  {
+   "ref": "102:6",
+   "find": "Dife Lanfè a.",
+   "replace": "Lanfè a (Jahim).",
+   "rule": "fixed-term-jahim",
+   "severity": "medium",
+   "why": "al-Jahim = Lanfè (Jahim) per §2 and approved 2:119, 9:113"
+  },
+  {
+   "ref": "104:2",
+   "find": "ki kontinye konte li [ankò e ankò]",
+   "replace": "ki konte li [ankò e ankò]",
+   "rule": "redundancy",
+   "severity": "low",
+   "why": "'kontinye' duplicates the bracketed [ankò e ankò]"
+  },
+  {
+   "ref": "104:3",
+   "find": "pou tout tan",
+   "replace": "pou toutan",
+   "rule": "spelling",
+   "severity": "low",
+   "why": "Corpus spelling pou toutan (40x approved, 0x 'pou tout tan')"
+  },
+  {
+   "ref": "104:4",
+   "find": "nan Houtama a.",
+   "replace": "nan Houtama a (Lanfè).",
+   "rule": "term-gloss-first-use",
+   "severity": "low",
+   "why": "Short gloss on first use of a Hell name, as 74:26 Saqar (Lanfè)"
+  },
+  {
+   "ref": "104:5",
+   "find": "Epi kisa ki fè ou konnen kisa Houtama a ye?",
+   "replace": "E kisa ki fè ou konnen sa Houtama a ye?",
+   "rule": "wa-ma-adraka-fixed",
+   "severity": "medium",
+   "why": "Fixed wa ma adraka form"
+  },
+  {
+   "ref": "104:6",
+   "find": "Se dife Allah la",
+   "replace": "Se Dife Allah la",
+   "rule": "hell-fire-capital",
+   "severity": "low",
+   "why": "Hell-fire = Dife (capital) per §2"
+  },
+  {
+   "ref": "104:9",
+   "find": "nan kolòn ki long byen lonje [k'ap kenbe yo].",
+   "replace": "nan kolòn ki byen lonje.",
+   "rule": "no-interpretive-bracket",
+   "severity": "medium",
+   "why": "'[k'ap kenbe yo]' commits to one of the two tafsir readings the note itself says are disputed; 'long byen lonje' is redundant"
+  },
+  {
+   "ref": "105:1",
+   "find": "Èske ou pa wè kijan Senyè ou te trete moun ki te gen elefan yo?",
+   "replace": "Èske ou (Mouhammad) pa wè kijan Senyè ou te trete moun ki te vini ak elefan an?",
+   "rule": "mouhammad-gloss/clarity",
+   "severity": "low",
+   "why": "EN [O Muhammad] -> (Mouhammad) after ou; 'moun ki te gen elefan yo' is ambiguous (yo = elephants or people); ashab al-fil = the army that came with the elephant",
+   "setNote": "'Ashab al-fil' = lame Abraha ki te vini ak elefan pou detwi Kay la (Ka'aba), ane Pwofèt la te fèt la. Referans istorik byen koni."
+  },
+  {
+   "ref": "105:2",
+   "find": "Èske li pa fè",
+   "replace": "Èske Li pa t fè",
+   "rule": "divine-pronoun",
+   "severity": "medium",
+   "why": "Divine pronoun must be Li; a-lam yaj'al is past ('pa t')"
+  },
+  {
+   "ref": "105:3",
+   "find": "Epi li voye",
+   "replace": "Epi Li voye",
+   "rule": "divine-pronoun",
+   "severity": "medium",
+   "why": "Divine pronoun must be Li"
+  },
+  {
+   "ref": "105:5",
+   "find": "Konsa li fè yo tounen tankou pay rekòt ki fin manje.",
+   "replace": "Konsa Li fè yo tounen tankou pay bèt fin manje.",
+   "rule": "divine-pronoun/clarity",
+   "severity": "medium",
+   "why": "Divine Li; 'pay ki fin manje' can read 'straw that finished eating' - asf ma'kul = straw/husks eaten (by cattle)"
+  },
+  {
+   "ref": "106:3",
+   "find": "se pou yo adore Senyè Kay sa a [Ka'aba a],",
+   "replace": "konsa, se pou yo adore Senyè Kay sa a (Ka'aba),",
+   "rule": "fixed-term-kaaba/opening-fa",
+   "severity": "medium",
+   "why": "Ka'aba fixed form Kay la (Ka'aba) as a ( ) gloss; fa-l-ya'budu needs its connective",
+   "setNote": "'Hadha al-bayt' = Kay la (Ka'aba), Kay Sakre a nan Lamèk."
+  },
+  {
+   "ref": "107:1",
+   "rule": "note-cleanup",
+   "severity": "low",
+   "why": "Note repeated itself",
+   "setNote": "'Ad-din' isit la = Jou Jijman an / Rekonpans lan (pifò egzejèt)."
+  },
+  {
+   "ref": "107:4",
+   "find": "moun k'ap fè lapriyè (Salat) yo,",
+   "replace": "moun k'ap fè priyè yo (As-Salat),",
+   "rule": "fixed-term-salat",
+   "severity": "low",
+   "why": "Settled salat form fè priyè ... (As-Salat), as approved 5:55 'moun ki fè priyè yo (As-Salat)'"
+  },
+  {
+   "ref": "108:1",
+   "find": "Anverite, Nou ba ou Kawthar la (anpil abondans byen).",
+   "replace": "Anverite, Nou (Allah) ba ou, [O Mouhammad], al-Kawthar (yon gwo abondans byen).",
+   "rule": "divine-we/mouhammad",
+   "severity": "medium",
+   "why": "Sentence-opening divine Nou -> Nou (Allah) so it is not heard as 'we'; EN [O Muhammad] as in approved 4:64; 'anpil abondans' is redundant"
+  },
+  {
+   "ref": "108:2",
+   "find": "Donk, fè lapriyè pou Senyè ou epi fè sakrifis [bèt] la.",
+   "replace": "Konsa, fè priyè pou Senyè ou, epi fè sakrifis [bèt pou Li sèlman].",
+   "rule": "fixed-term-salat/fa",
+   "severity": "medium",
+   "why": "Salat form fè priyè; fa- = Konsa (approved never uses 'Donk'); stray definite 'la' on an indefinite sacrifice; EN [to Him alone]"
+  },
+  {
+   "ref": "109:1",
+   "find": "O nou menm moun ki pa kwè yo,",
+   "replace": "O nou menm ki pa kwè!",
+   "rule": "vocative-form",
+   "severity": "low",
+   "why": "Matches 66:7 'O nou menm ki pa kwè!'; current ends in a comma but 109:2 opens a new sentence with capital 'Mwen'",
+   "setNote": "Lòd «Qul» (Di). Adrès dirèk bay mekreyan yo (moun ki pa kwè yo)."
+  },
+  {
+   "ref": "110:1",
+   "rule": "note-spelling",
+   "severity": "low",
+   "why": "Lamèk is the corpus spelling",
+   "setNote": "'Al-fath' selon tafsir tradisyonèl = konkèt Lamèk; rann kòm 'viktwa' jeneral."
+  },
+  {
+   "ref": "110:3",
+   "find": "lè sa a, fè glwa Senyè ou la ak louwanj, epi mande l padon. Anverite, Li toujou aksepte repantans (Li se Tawwab).",
+   "replace": "lè sa a, glorifye Senyè ou ak lwanj Li, epi mande L padon. Anverite, Li toujou Aksepte repantans.",
+   "rule": "fixed-form-tasbih/tawwab",
+   "severity": "medium",
+   "why": "fa-sabbih bi-hamdi rabbika = 'glorifye Senyè ou ak lwanj Li' (15:98, 40:55); 'louwanj' -> lwanj; divine L; kana tawwaba = 'toujou Aksepte repantans' as approved 4:16",
+   "setNote": "'Sabbih bi-hamdi rabbika' = glorifye Senyè ou ak lwanj Li (menm fòm ak 15:98). 'Kana tawwaba' = Li toujou Aksepte repantans (at-Tawwab), jan sa apwouve nan 4:16. Ibn Abbas konprann sourat sa a kòm siy ki anonse lanmò Pwofèt la t'ap pwoche."
+  },
+  {
+   "ref": "111:1",
+   "find": "epi li menm peri tou.",
+   "replace": "epi li menm, li peri.",
+   "rule": "khabar-vs-dua",
+   "severity": "low",
+   "why": "Second 'tabb' is a statement (Saheeh 'ruined is he'), not a second wish; note already says so"
+  },
+  {
+   "ref": "111:4",
+   "find": "Ansanm ak madanm li, ki te konn pote bwa dife a.",
+   "replace": "E madanm li tou [ap antre ladan l], fanm ki pote bwa dife a.",
+   "rule": "opening-wa/referent",
+   "severity": "medium",
+   "why": "wa-mra'atuhu is joined to 'he will burn' (she too); current is a verbless fragment and 'ki te konn' commits to the worldly-only reading while tafsir also reads it in the Fire"
+  },
+  {
+   "ref": "112:1",
+   "rule": "aqida-note",
+   "severity": "low",
+   "why": "Aqida-weighted verse needs a fuller Creole note",
+   "setNote": "'Ahad' = Youn sèl, inik nèt: Li pa gen patnè, pa gen parèy, Li pa divize, ni nan Zat Li, ni nan Atribi Li, ni nan aksyon Li. Sourat sa a (al-Ikhlas) se baz tawhid la; Pwofèt la di li vo yon tyè Kor'an an (al-Boukhari)."
+  },
+  {
+   "ref": "112:2",
+   "find": "Allah, Sila a tout bagay depann de Li, men ki pa bezwen anyen (As-Samad).",
+   "replace": "Allah, Sila a tout kreyati bezwen an (As-Samad).",
+   "rule": "one-rendering-plus-gloss",
+   "severity": "medium",
+   "why": "Over-amplified (281%): one rendering + gloss; the 'needs no one' half of the meaning moves to the note",
+   "setNote": "'As-Samad' = Sila a tout kreyati bezwen e yo vire vè Li pou tout bezwen yo, pandan Li menm Li pa bezwen pèsonn ni anyen (Ibn Kathir, at-Tabari). Yon sèl mo pa ka rann tout sans lan; non Arab la kenbe kòm glòz."
+  },
+  {
+   "ref": "112:3",
+   "find": "Li pa fè pitit, ni yo pa t fè L (Li pa t fèt).",
+   "replace": "Li pa t janm fè pitit, ni Li pa t janm fèt.",
+   "rule": "aqida-clarity",
+   "severity": "medium",
+   "why": "'yo pa t fè L' introduces an agent 'they' and 'fè' (make) beside Allah - awkward on the core tawhid verse; lam yalid wa lam yulad = never begot, never was born"
+  },
+  {
+   "ref": "113:1",
+   "find": "Mwen chèche pwoteksyon nan men Senyè granmaten an (Senyè ki fè limyè a pèse fènwa a),",
+   "replace": "Mwen chache refij nan Senyè douvanjou a (al-Falaq),",
+   "rule": "approved-a'udhu/falaq",
+   "severity": "medium",
+   "why": "a'udhu bi- = 'chache refij nan' as approved 11:47 ('Mwen chache refij nan Ou'), 12:23, 7:200; 'nan men' can be heard as 'from the hands of'; falaq = douvanjou (approved 6:96 'fann douvanjou a'); gloss was a paragraph",
+   "setNote": "'A'udhu bi-rabbi al-falaq' = mwen chache refij nan Senyè douvanjou a (menm fòm ak 11:47). 'Al-falaq' = douvanjou, limyè ki fann fènwa a (6:96). Chache refij se yon adorasyon: se nan Allah sèlman yo chache l."
+  },
+  {
+   "ref": "114:1",
+   "find": "Mwen chèche pwoteksyon nan men Senyè moun yo,",
+   "replace": "Mwen chache refij nan Senyè lèzòm,",
+   "rule": "approved-a'udhu/an-nas",
+   "severity": "medium",
+   "why": "Same a'udhu form as 113:1 (approved 11:47); an-nas = lèzòm as approved 'O lèzòm' (9x); 'moun yo' reads 'those people'",
+   "setNote": "'Rabb an-nas, malik an-nas, ilah an-nas' (114:1-3) = Senyè lèzòm, Wa lèzòm, Divinite lèzòm: twa atribi Allah youn dèyè lòt. Chache refij se nan Allah sèlman."
+  },
+  {
+   "ref": "114:2",
+   "find": "Wa moun yo,",
+   "replace": "Wa lèzòm,",
+   "rule": "parallel-an-nas",
+   "severity": "medium",
+   "why": "Keep 114:1-3 parallel"
+  },
+  {
+   "ref": "114:3",
+   "find": "Divinite moun yo",
+   "replace": "Divinite lèzòm",
+   "rule": "parallel-an-nas",
+   "severity": "medium",
+   "why": "Keep 114:1-3 parallel",
+   "setNote": "'Ilah an-nas' = Divinite lèzòm; 'ilah' se non komen 'divinite' (sèl Sila ki merite adore a); non pwòp la rete 'Allah', pa janm 'Bondye'."
+  },
+  {
+   "ref": "114:4",
+   "find": "(Chetan an)",
+   "replace": "(dyab la)",
+   "rule": "fixed-term-shaytan",
+   "severity": "medium",
+   "why": "Satan = dyab la (shaytan) per §2; never Chetan",
+   "setNote": "'Al-waswas al-khannas' = sila a k'ap soufle move panse epi ki rale kò l (dyab la, ki soufle lè moun bliye Allah e ki rekile lè yo sonje Allah)."
+  },
+  {
+   "ref": "114:5",
+   "find": "nan kè moun yo,",
+   "replace": "nan kè lèzòm,",
+   "rule": "parallel-an-nas",
+   "severity": "low",
+   "why": "an-nas consistent through the surah"
+  },
+  {
+   "ref": "114:6",
+   "find": "kit li sòti nan mitan moun yo»",
+   "replace": "kit li sòti nan mitan lèzòm»",
+   "rule": "parallel-an-nas",
+   "severity": "low",
+   "why": "an-nas consistent through the surah",
+   "setNote": "'Min al-jinnati wan-nas' = pami jinn yo ak pami lèzòm. 'Jinn' kenbe transliterasyon."
+  }
+ ],
+ "flags": [
+  {
+   "ref": "78:33",
+   "note": "\"Kawāʿib\": tèks la mete \"jèn fi ki fèk fòme\" pou rete diskrè men pou pa lage sans lan (Hamidullah: \"aux seins arrondis\"). Imam la dwe deside si fòm sa a bon, oswa si li vle yon fòm ki pi klè/pi kache."
+  },
+  {
+   "ref": "78:23",
+   "note": "\"Aḥqāb\" (laj apre laj): asire ke tradiksyon an pa kite moun konprann Lanfè gen yon fen pou mekreyan yo — nòt la di sa; Imam la ka vle mete \"[san fen]\" nan tèks la tou."
+  },
+  {
+   "ref": "79:25",
+   "note": "\"Nakāl al-ākhira wal-ūlā\": de opinyon — (1) chatiman lavi aprè a ak lavi sa a (Hamidullah, Ibn Kathir); (2) pinisyon pou dènye pawòl li ak premye pawòl li (Saheeh). Tèks la swiv (1); Imam la chwazi."
+  },
+  {
+   "ref": "78:8",
+   "note": "Seri Nou (Allah) 78:6-16: nou mete \"(Allah)\" nan 78:6, 78:8, 78:15, 78:30 ak 78:40 (kote \"nou\" = \"nou menm moun\" la toupre); lòt vèsè yo gen Nou ak lèt majiskil sèlman, jan sa fèt nan lòt vèsè menm kalite (15:16-22, 51:47-49). Imam la di si li vle plis oswa mwens."
+  },
+  {
+   "ref": "80:1",
+   "note": "Mwen ajoute «[Pwofèt la]» paske, nan tradiksyon sa a, «Li» ak majiskil anlè fraz la ka fè moun panse se Allah. Èske ou pito kenbe twazyèm pèsòn Kor'an an san non (jan Hamidullah fè l), oswa kite krochè a?"
+  },
+  {
+   "ref": "81:15",
+   "note": "Al-khunnas: «zetwal yo ki rekile» oswa «planèt yo ki rekile»? Pifò tafsir (Ali, Ibn Abbas) di se zetwal/planèt ki rekile nan lajounen; Hamidullah mete «planètes». Ki mo ou pito?"
+  },
+  {
+   "ref": "83:36",
+   "note": "«Resevwa rekonpans» ka sonnen pozitif an kreyòl. Thuwwiba isit la ironik (yo resevwa sa yo merite). Èske ou pito «resevwa salè yo» oswa «resevwa sa yo merite pou sa yo te konn fè a»?"
+  },
+  {
+   "ref": "83:9",
+   "note": "Kitabun marqum (83:9 ak 83:20): Ibn Kathir konprann se rejis la ki ekri a (pa Sijjin/Illiyin menm). Tèks la swiv sa — konfime."
+  },
+  {
+   "ref": "85:3",
+   "note": "«Shahid» ak «mashhud»: gen plizyè opinyon (Vandredi ak jou Arafa; Pwofèt la ak Jou Rezirèksyon an; zanj yo ak moun yo). Tèks la rete jeneral — «yon temwen ak sa li temwaye a». Èske imam nan vle mete youn nan sans sa yo nan parantèz?"
+  },
+  {
+   "ref": "85:15",
+   "note": "Nou mete «Sila ki Plen Glwa a» pou «al-Majid» (lekti rafa, Hafs) — non sa a pa gen yon fòm fiks ankò nan tèks apwouve a (11:73 gen «Glorifikasyon»). Imam nan dwe chwazi yon sèl mo pou al-Majid pou tout Kor'an an."
+  },
+  {
+   "ref": "86:1",
+   "note": "Nou chanje «At-Taariq (zetwal ki vini lannwit lan)» pou «vizitè lannwit lan (at-Tariq)» pou ayah 3 ka bay repons lan. Si imam nan pito kenbe non an an arab (At-Tariq) kòm tit, se pou l retire glòz «zetwal» la nan ayah 1."
+  },
+  {
+   "ref": "88:17",
+   "note": "88:17–20 se vèb pasif an arab (khuliqat, rufiʿat, nusibat, sutihat). Nou ajoute «[Allah]» / «[Li]» paske «yo te kreye yo» te sanble di se moun ki pa kwè yo ki te kreye chamo yo. Èske imam nan dakò ak ajoute sa a?"
+  },
+  {
+   "ref": "89:22",
+   "note": "Vini Allah (wa ja'a rabbuka) kenbe literal: «Senyè ou a va vini». Pa gen ta'wil (pa 'lòd Li ki vini'). Tanpri konfime fòm nan, menm jan ak istawa."
+  },
+  {
+   "ref": "90:2",
+   "note": "'Hill': tèks la kounye a swiv Saheeh/pifò tafsir ('ou lib, san restriksyon' = li pèmèt pou ou jou Konkèt Lamèk). Hamidullah pran l kòm 'ou abite ladan l'. Kilès ou prefere?"
+  },
+  {
+   "ref": "91:8",
+   "note": "'Alhamaha fujuraha wa taqwaha' (kad/qadar): tèks la di Allah enspire nanm nan [konesans] dezobeyisans li ak pyete li. Tanpri konfime fòmilasyon an pa sanble li di Allah fòse moun fè mal."
+  },
+  {
+   "ref": "92:15",
+   "note": "'Al-ashqa' gen twa fòm nan Juz Amma: 87:11 'moun ki pi malere a', 91:12 'pi mechan', 92:15 'moun ki pi mizerab la'. Nan 11:105-106 ou te apwouve 'malere' pou shaqi. Ki fòm pou nou fikse?"
+  },
+  {
+   "ref": "92:20",
+   "note": "'Wajh Rabbihi': nou retire glòs '(kontantman)' a nan tèks la (ta'wil) e nou ekri 'Figi' ak lèt majiskil, jan ou te fè nan 13:22. Tanpri konfime."
+  },
+  {
+   "ref": "95:1",
+   "note": "At-tin: an Ayiti «fig» = bannann dous; nou mete «fig frans». Èske Cheikh la dakò ak «fig frans lan (at-tin)», oswa li prefere yon lòt fòm?"
+  },
+  {
+   "ref": "97:1",
+   "note": "Laylat al-Qadr: bouyon an di «Nwit Pouvwa a» (97:1–3). Saheeh di «Night of Decree», Hamidullah «nuit du Destin». Èske n'ap kenbe «Nwit Pouvwa a», oswa «Nwit Dekrè a / Nwit Desten an»? Menm desizyon an aplike pou 97:2–3."
+  },
+  {
+   "ref": "96:2",
+   "note": "'alaq: nou aliyen ak 22:5, 23:14, 40:67, 75:38 — «yon bagay ki kole (san kaye)». Cheikh la dwe konfime glòs «san kaye» a."
+  },
+  {
+   "ref": "93:7",
+   "note": "dall: «Li jwenn ou pèdi (san konesans gid la)». Èske «pèdi» bon pou yon pwofèt, oswa pito «ou pa t konnen chemen an»? Nòt la eksplike se pa peche."
+  },
+  {
+   "ref": "94:1",
+   "note": "sadr: «lestomak ou (kè ou)» — kesyon kè vs lestomak la toujou louvri pou tout korpis la; menm bagay pou «kè yo» nan 100:10."
+  },
+  {
+   "ref": "112:2",
+   "note": "'As-Samad': bouyon an mete «Sila a tout kreyati bezwen an (As-Samad)». Lòt opsyon: «Refij Etènèl la (As-Samad)» (Saheeh) oswa «Sila yo envoke pou tout bezwen (As-Samad)» (Hamidullah). Sheikh la dwe chwazi yon sèl fòm pou tout korpis la."
+  },
+  {
+   "ref": "113:4",
+   "note": "Vèsè sou maji (sihr): bouyon an glose «moun k'ap fè maji ak wanga». Èske «wanga» (mo vodou ayisyen) aksepte nan tèks Kor'an an, oswa se pou nou rete ak «maji/sòsèlri» sèlman? (Vèsè sa a ta dwe gen flag pou imam.)"
+  },
+  {
+   "ref": "114:5",
+   "note": "'Sudur' (pwatrin): bouyon an mete «kè». Desizyon sou ṣadr (pwatrin vs kè) toujou ouvè nan korpis la."
+  },
+  {
+   "ref": "114:1",
+   "note": "An-nas nan 114:1-6 chanje soti «moun yo» pou «lèzòm» (jan «O lèzòm» apwouve 9 fwa). Konfime fòm sa a pou tout sourat la."
+  },
+  {
+   "ref": "85:14",
+   "note": "«al-Wadūd»: bouyon an mete «ki Plen Lanmou» (Padonè, Plen Lanmou) — non sa a pa gen yon fòm fiks ankò nan tèks apwouve a. Tanpri konfime oswa chwazi fòm nan pou tout korpis la."
+  }
+ ]
+}

@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "ak sou lannwit lè l ap pase ale.",
+      "creole": "ak sou lannwit lè l'ap pase ale.",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -57,8 +57,8 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Iram, vil ki te gen gwo pilye yo,",
-      "notes": "'Iram' se non branch/vil pèp Aad la. 'Dhat al-'imad' = ki te gen pilye/poto wo; kèk konprann li kòm gwo batiman, lòt kòm wotè moun yo.",
+      "creole": "[pèp] Iram la, ki te gen gwo pilye yo,",
+      "notes": "'Iram' se non ansyen pèp Aad la (Ibn Kathir); gen kèk ki di se non vil yo a. 'Dhat al-'imad' = ki te gen pilye/poto wo; kèk konprann li kòm gwo batiman, lòt kòm wotè moun yo.",
       "confidence": 0.82,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "ki pa t gen parèy li kreye nan okenn lòt peyi?",
+      "creole": "ki pa t gen parèy li kreye nan okenn peyi?",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Se konsa Senyè ou a te vide sou yo yon kout fwèt pinisyon.",
+      "creole": "Konsa, Senyè ou a te vide sou yo yon kout fwèt chatiman.",
       "notes": "'Sawt 'adhab' (kout fwèt pinisyon) se yon imaj pou pinisyon ki rèd e ki vini youn dèyè lòt.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -120,8 +120,8 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Anverite, Senyè ou a toujou ap veye (li pa janm pèdi anyen de vi).",
-      "notes": "'Lab-il-mirsad' = li nan pwen kote l ap gade/veye; vle di anyen pa chape anba li.",
+      "creole": "Anverite, Senyè ou a toujou ap veye (anyen pa chape anba Li).",
+      "notes": "'Labil-mirsad' = Li nan pòs kote L'ap veye; sa vle di anyen pa chape anba Li.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -129,7 +129,7 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Konsa, lè Senyè li a eseye lèzòm nan, li ba li onè epi li ba li byen, lè sa a li di: \"Senyè m onore m.\"",
+      "creole": "Kanta lèzòm, lè Senyè li eseye l nan ba li onè ak byenfè, li di: «Senyè mwen onore m».",
       "notes": "'Ibtala' = eseye/teste. Vèsè a montre fason lèzòm twonpe tèt li: li wè byen kòm siy onè san l pa konprann se yon eprèv.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -138,7 +138,7 @@
     },
     {
       "ayah_number": 16,
-      "creole": "Men lè li eseye li epi li limite pwovizyon (rizik) li, li di: \"Senyè m imilye m.\"",
+      "creole": "Men lè Li eseye l nan limite pwovizyon l, li di: «Senyè mwen imilye m».",
       "notes": "'Qadara 'alayhi rizqahu' = sere/limite pwovizyon li. Sa montre move jijman lèzòm: li wè mank kòm imilyasyon.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -147,8 +147,8 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Non, se pa konsa! Okontrè, nou pa onore òfelen an,",
-      "notes": "'Kalla' se yon mo ki kanpe move panse a sèk: 'Non, se pa sa!'",
+      "creole": "Non! Okontrè, nou menm [lèzòm], nou pa onore òfelen an,",
+      "notes": "'Kalla' = «Non!»: li rejte move jijman sa a nèt — richès pa siy onè, ni povrete pa siy imilyasyon; tou de se eprèv.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "Non, se pa konsa! Lè tè a va kraze an miyèt moso, kou sou kou,",
+      "creole": "Non! Lè tè a va kraze an miyèt moso, kou sou kou,",
       "notes": "'Dukkat dakkan dakkan' = kraze pilonnen anpil fwa, jiskaske l vin plat.",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -192,8 +192,8 @@
     },
     {
       "ayah_number": 22,
-      "creole": "epi Senyè ou a va vini, ak zanj yo aliyen ranje pa ranje,",
-      "notes": "Sou vini Allah la, ahl as-sunnah kenbe sans lan jan li ye san poze kesyon 'kijan'. 'Al-malak' isit la vle di zanj yo (an gwoup).",
+      "creole": "epi Senyè ou a va vini, ansanm ak zanj yo, ran apre ran,",
+      "notes": "Sou vini Allah la (wa ja'a rabbuka): ahl as-sunnah kenbe l jan li ye a — Allah ap vini Jou Jijman an pou jije, jan sa konvni ak majeste Li — san entèprete l (pa di se 'lòd Li' oswa 'chatiman Li' ki vini), san konpare L ak kreyati, san mande 'kijan', menm jan ak istawa. 'Al-malak' isit la vle di zanj yo (an gwoup).",
       "confidence": 0.85,
       "flag_for_imam": true,
       "review_action": "flagged",
@@ -201,7 +201,7 @@
     },
     {
       "ayah_number": 23,
-      "creole": "epi jou sa a y ap mennen Lanfè (Jahannam) vini. Jou sa a lèzòm va sonje, men a kisa sa va sèvi li pou l sonje?",
+      "creole": "epi jou sa a y'ap mennen Lanfè (Jahannam) vini. Jou sa a lèzòm va sonje, men a kisa sa va sèvi li pou l sonje?",
       "notes": "'Anna lahu adh-dhikra' = a kisa sa sèvi li sonje koulye a — kesyon retorik: regrè a vin twò ta.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -210,8 +210,8 @@
     },
     {
       "ayah_number": 24,
-      "creole": "L ap di: \"O, si sèlman mwen te voye bon zèv devan pou lavi m (lavi etènèl la)!\"",
-      "notes": "'Li-hayati' konprann kòm lavi nan lòt monn nan, lavi ki kont vre a.",
+      "creole": "L'ap di: «Ala domaj! Si sèlman mwen te voye [bon zèv] devan pou lavi mwen (lavi aprè a)!»",
+      "notes": "'Li-hayati' = pou lavi mwen — tafsir konprann li kòm lavi aprè a, sèl lavi ki dire pou toutan an.",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "Donk jou sa a, pèsonn p ap pini jan Li [Allah] pini.",
+      "creole": "Konsa, jou sa a, pèsonn p ap pini jan Li [Allah] pini.",
       "notes": "Pifò resitasyon li 'la yu'adhdhibu' (li pini) — okenn moun pa ka pini jan Allah pini. Gen yon lòt resitasyon (la yu'adhdhabu) ki chanje sans lan; mwen swiv resitasyon majoritè a.",
       "confidence": 0.85,
       "flag_for_imam": true,
@@ -237,7 +237,7 @@
     },
     {
       "ayah_number": 27,
-      "creole": "O ou menm, nanm ki nan lapè a (nanm ki gen kè poze nan lafwa)!",
+      "creole": "[Y'ap di l]: «O ou menm, nanm ki nan lapè a (nanm ki gen kè poze nan lafwa)!",
       "notes": "'An-nafs al-mutma'inna' = nanm ki an repo, ki sèten, ki an konfyans ak Allah.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -255,7 +255,7 @@
     },
     {
       "ayah_number": 29,
-      "creole": "Antre nan mitan sèvitè M yo,",
+      "creole": "Konsa, antre nan mitan sèvitè Mwen yo,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -264,7 +264,7 @@
     },
     {
       "ayah_number": 30,
-      "creole": "epi antre nan Paradi M (Janna)!",
+      "creole": "epi antre nan Paradi Mwen an!»",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,

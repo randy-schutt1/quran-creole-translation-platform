@@ -1,0 +1,222 @@
+{
+ "batch": "2026-10-08-juz-amma-followup",
+ "reason": "Juz Amma residuals after review: chache/soti/Konsa/salat/chatiman + notes D2",
+ "dir": "final",
+ "minSurah": 78,
+ "maxSurah": 114,
+ "edits": [
+  {
+   "ref": "78:11",
+   "find": "pou n chèche lavi nou",
+   "replace": "[yon tan] pou chache lavi",
+   "rule": "divine Nou followed by n/nou read as Allah seeking a livelihood; chache (approved 52:3)",
+   "severity": "medium"
+  },
+  {
+   "ref": "92:20",
+   "find": "chèche Figi",
+   "replace": "chache Figi",
+   "rule": "= approved 13:22 (chache)",
+   "severity": "low"
+  },
+  {
+   "ref": "114:6",
+   "find": "sòti",
+   "replace": "soti",
+   "rule": "spelling soti (approved 255:0)",
+   "all": true,
+   "severity": "low"
+  },
+  {
+   "ref": "78:39",
+   "find": "Donk, nenpòt",
+   "replace": "Konsa, nenpòt",
+   "rule": "Donk 0x approved -> Konsa",
+   "severity": "low"
+  },
+  {
+   "ref": "89:25",
+   "find": "Donk jou sa a",
+   "replace": "Konsa, jou sa a",
+   "rule": "Donk 0x approved -> Konsa",
+   "severity": "low"
+  },
+  {
+   "ref": "107:5",
+   "find": "neglije lapriyè yo",
+   "replace": "neglije priyè yo (As-Salat)",
+   "rule": "§2 salat form",
+   "severity": "low"
+  },
+  {
+   "ref": "79:25",
+   "find": "yon pinisyon egzanplè",
+   "replace": "yon chatiman egzanplè",
+   "rule": "ʿadhāb/nakāl = chatiman (approved 149:7)",
+   "severity": "low"
+  },
+  {
+   "ref": "85:12",
+   "find": "fòs pinisyon Senyè",
+   "replace": "fòs chatiman Senyè",
+   "rule": "chatiman (approved 149:7)",
+   "severity": "low"
+  },
+  {
+   "ref": "78:13",
+   "setNote": "\"Sirāj wahhāj\" = yon lanp k'ap boule cho e klere — se solèy la.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "78:14",
+   "setNote": "\"Al-muʿsirāt\" — pifò mufasir wè li kòm nyaj ki prèt pou bay lapli; \"thajjāj\" = k'ap vide an gwo kantite.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "78:25",
+   "setNote": "\"Ḥamīm\" = dlo cho k'ap bouyi; \"ghassāq\" = pi/likid pouri ki soti nan blesi moun nan Lanfè.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "78:27",
+   "setNote": "\"Ḥisāb\" = kont/jijman. Yo pa t kwè y'ap rann kont.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "79:1",
+   "setNote": "\"An-nāziʿāt gharqā\" — pifò mufasir (Ibn Kathir) wè li kòm zanj k'ap rache nanm moun ki pa kwè yo avèk vyolans.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "79:3",
+   "setNote": "\"As-sābiḥāt sabḥā\" = k'ap naje/glise avèk vitès.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "79:8",
+   "setNote": "\"Wājifa\" = k'ap tranble/palpite ak laperèz.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "79:43",
+   "setNote": "Sans lan: konesans Lè a pa nan men Pwofèt la; se pa wòl li pou di kilè l'ap rive — sèlman Allah konnen.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "79:45",
+   "setNote": "\"Mundhir\" = sila k'ap bay avètisman.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "80:17",
+   "setNote": "\"Qutila\" se yon ekspresyon malediksyon/repwòch. \"Ma akfarahu\" = jan li mekreyan/engra. Konfime ton fò a ak imam nan.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "81:15",
+   "setNote": "\"Al-khunnas\" — pifò tafsir: zetwal/planèt ki rekile epi ki disparèt nan lajounen. «Ebyen non! Mwen sèmante …» (fa-la uqsimu) se menm fòm ak 56:75 ak 69:38: «non» an rejte sa mekreyan yo di, epi sèman an ranfòse.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "83:15",
+   "setNote": "\"Mahjubun\" = yo bare dèyè yon vwal. Ahl as-Sounnah (ash-Shafi'i, Malik) pran ayah sa a kòm prèv ke kwayan yo ap wè Allah nan lavi aprè a (gade 75:22–23), pandan mekreyan yo p ap wè L.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "83:33",
+   "setNote": "Sans: mekreyan yo pa t gen okenn otorite pou siveye oswa jije kwayan yo.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "83:36",
+   "setNote": "Kesyon ironik: mekreyan yo ap jwenn sa yo merite. \"Thuwwiba\" anjeneral = rekonpanse, men isit la nan sans rebò/pinisyon.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "84:6",
+   "setNote": "\"Kadih\" — travay di/peine; lavi a se yon efò difisil k'ap mennen nan rankont ak Allah. Sans prensipal: rankontre Senyè ou.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "84:12",
+   "setNote": "\"Sa'ir\" — dife k'ap boule fò, youn nan non Lanfè.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "84:13",
+   "setNote": "Kontan nan move sans — fyè ak neglijan, san panse a lavi k'ap vini an.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "84:14",
+   "setNote": "\"Yahur\" — retounen; li te kwè pa t'ap gen rezirèksyon ni retou.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "84:15",
+   "setNote": "\"Bala\" — repons ki demanti yo (\"Wi, l'ap retounen!\"). \"Basir\" — Allah wè tout bagay.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "86:6",
+   "setNote": "\"Ma' dafiq\" = likid (espèm) k'ap jayi/soti ak fòs. Glòz dijne san vilgarite.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "86:9",
+   "setNote": "\"As-sara'ir\" = sekrè/sa ki kache nan kè; y'ap egzamine epi devwale.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "97:4",
+   "setNote": "ar-Ruh = zanj Gabriel (Gabriel) dapre majorite tafsir (gade 70:4). «min kulli amr» = pou chak afè Allah dekrete pou ane a.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "101:9",
+   "setNote": "'Ummuhu hawiya' literalman 'manman li se Hawiya'; egzejèt yo eksplike: kote l'ap rete se Hawiya, yon non pou Lanfè (twou pwofon kote y'ap voye l tonbe).",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "108:3",
+   "setNote": "'Al-abtar' = moun ki koupe nèt, san pitit ni memwa ki rete dèyè l. Vize lènmi ki t'ap meprize Pwofèt la.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "113:4",
+   "setNote": "'An-naffathat fil-'uqad' = sila yo k'ap soufle sou ne — sa vle di maji/sòsèlri. Glose 'maji ak wanga' pou klète nan kontèks ayisyen.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  },
+  {
+   "ref": "114:5",
+   "setNote": "'Yuwaswisu fi sudur an-nas' = sila k'ap soufle nan pwatrin/kè moun yo.",
+   "rule": "notes: D2 / mekreyan / Gabriel",
+   "severity": "low"
+  }
+ ]
+}

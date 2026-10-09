@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Anverite, Nou ba ou Kawthar la (anpil abondans byen).",
+      "creole": "Anverite, Nou (Allah) ba ou, [O Mouhammad], al-Kawthar (yon gwo abondans byen).",
       "notes": "'Al-Kawthar' = anpil bon bagay ki bay an abondans; tradisyon an souvan idantifye l ak yon rivyè nan Paradi yo bay Pwofèt la. Non an kenbe ak yon glòz.",
       "confidence": 0.83,
       "flag_for_imam": true,
@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "Donk, fè lapriyè pou Senyè ou epi fè sakrifis [bèt] la.",
+      "creole": "Konsa, fè priyè pou Senyè ou, epi fè sakrifis [bèt pou Li sèlman].",
       "notes": "'Wanhar' = touye bèt an sakrifis pou Allah. Gen yon entèpretasyon minoritè (kenbe men sou pwatrin nan lapriyè) men sans majoritè a se sakrifis.",
       "confidence": 0.87,
       "flag_for_imam": false,
@@ -22,7 +22,7 @@
     {
       "ayah_number": 3,
       "creole": "Anverite, se moun ki rayi ou a ki [ap rete] san desandans, san eritaj.",
-      "notes": "'Al-abtar' = moun ki koupe nèt, san pitit ni memwa ki rete dèyè l. Vize lènmi ki t ap meprize Pwofèt la.",
+      "notes": "'Al-abtar' = moun ki koupe nèt, san pitit ni memwa ki rete dèyè l. Vize lènmi ki t'ap meprize Pwofèt la.",
       "confidence": 0.89,
       "flag_for_imam": false,
       "review_action": "kept",

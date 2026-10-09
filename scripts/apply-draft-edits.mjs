@@ -15,6 +15,10 @@
 //         "rule": "C4 divine Names", "word": false, "all": false, "note": "optional Creole text appended to the translator note" }
 //     ]
 //   }
+//   - `"dir": "final"` targets scripts/data/final/ instead — the Juz Amma (78–114) drafts, which were
+//     imported current with status `awaiting_review` (import-juz-amma.mjs) and are kept in sync there.
+//   - `setNote` (optional, per edit) REPLACES the translator note instead of appending `note` — for a note
+//     the edit makes wrong (e.g. one that still recommends the old wording).
 //   - `find` is literal. `word: true` requires a Unicode word edge on both sides
 //     (never JS \b — ASCII-only, see audit-surah.mjs). Without `all`, `find` must
 //     occur EXACTLY once in the verse or the edit is skipped and reported.
@@ -25,7 +29,7 @@
 // in place so the file's formatting is kept (no reserialization). Before anything
 // is written, every touched verse is checked against the database:
 //   - surah within [minSurah, maxSurah]
-//   - segment still `ai_drafted` (never approved / final_locked / under review)
+//   - segment still `ai_drafted` (or `awaiting_review` with `"dir": "final"`) — never approved / final_locked / in review
 //   - no version other than ai_generated exists (the sheikh has not saved on it)
 //   - the file text equals the latest ai_generated version (file and DB in sync)
 // A verse that fails any check is refused, never forced.
@@ -68,6 +72,7 @@ const RB = "(?![\\p{L}\\p{M}\\p{N}])";
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 function applyOne(text, e) {
+  if (e.find == null) return { text, status: e.setNote != null || e.note ? "ok" : "no-match" }; // note-only edit
   const re = new RegExp(e.word ? `${LB}${esc(e.find)}${RB}` : esc(e.find), "gu");
   const n = (text.match(re) ?? []).length;
   if (n === 0) return { text, status: "no-match" };
@@ -76,7 +81,13 @@ function applyOne(text, e) {
 }
 
 // ref → { file, doc, ayah } for every draft file in range
-const DIR = join(ROOT, "scripts/data/translations");
+if (spec.dir && spec.dir !== "translations" && spec.dir !== "final") {
+  console.error(`Edit file "dir" must be "translations" (default) or "final".`);
+  process.exit(1);
+}
+const DIR = join(ROOT, "scripts/data", spec.dir ?? "translations");
+// final/ holds the Juz Amma drafts, imported as `awaiting_review`; still pre-sheikh while every version is AI.
+const EDITABLE = spec.dir === "final" ? new Set(["ai_drafted", "awaiting_review"]) : new Set(["ai_drafted"]);
 const drafts = new Map();
 for (const f of readdirSync(DIR).filter((f) => /^surah-\d{3}\..*json$|^surah-\d{3}\.json$/.test(f))) {
   const s = Number(f.slice(6, 9));
@@ -133,7 +144,7 @@ async function main() {
       problems.push(`${ref}: no segment in DB`);
       continue;
     }
-    if (seg.status !== "ai_drafted") {
+    if (!EDITABLE.has(seg.status)) {
       problems.push(`${ref}: segment is ${seg.status} — the sheikh is on it; refused`);
       continue;
     }
@@ -165,8 +176,9 @@ async function main() {
       applied.push(e);
     }
     const notes = applied.map((e) => e.note).filter(Boolean);
-    if (text === fileText && !notes.length) continue;
-    plans.push({ ref, path: d.path, ayahNumber: a, from: fileText, after: text, notes, oldNote: d.ayah.notes ?? null, applied });
+    const setNote = applied.filter((e) => e.setNote != null).map((e) => e.setNote).pop() ?? null;
+    if (text === fileText && !notes.length && setNote == null) continue;
+    plans.push({ ref, path: d.path, ayahNumber: a, from: fileText, after: text, notes, setNote, oldNote: d.ayah.notes ?? null, applied });
   }
 
   console.log(`\n${spec.batch} — ${plans.length} draft verses to change, ${problems.length} problems`);
@@ -174,6 +186,7 @@ async function main() {
     console.log(`\n  ${p.ref}  [${[...new Set(p.applied.map((e) => e.rule))].join("; ")}]`);
     console.log(`  OLD: ${p.from}`);
     console.log(`  NEW: ${p.after}`);
+    if (p.setNote != null) console.log(`  =NOTE: ${p.setNote || "(cleared)"}  [was: ${p.oldNote || "—"}]`);
     for (const n of p.notes) console.log(`  +NOTE: ${n}`);
   }
   if (problems.length) {
@@ -200,8 +213,8 @@ async function main() {
         continue;
       }
       raw = raw.slice(0, loc.start) + JSON.stringify(p.after) + raw.slice(loc.stop);
-      if (p.notes.length) {
-        const newNote = [p.oldNote, ...p.notes].filter(Boolean).join(" ");
+      if (p.notes.length || p.setNote != null) {
+        const newNote = [p.setNote != null ? p.setNote : p.oldNote, ...p.notes].filter(Boolean).join(" ");
         const at = locateCreole(raw, p.ayahNumber);
         const noteKey = raw.slice(at.blockStart, at.blockEnd).search(/"notes"\s*:/);
         if (noteKey === -1) {
@@ -218,6 +231,13 @@ async function main() {
     JSON.parse(raw); // must still be valid JSON
     writeFileSync(path, raw);
     console.log(`  wrote ${relative(ROOT, path)} (${ps.length} verses)`);
+  }
+  if (spec.dir === "final") {
+    // Juz Amma segments already have a CURRENT ai_generated version (awaiting_review). load-creole-drafts.mjs
+    // writes non-current versions, so the reader would keep the old text — the revision must be promoted
+    // through set_current_translation_version with status awaiting_review instead.
+    console.log(`\nNOT loaded. Do not use load-creole-drafts.mjs for final/ (it leaves the old text current).`);
+    return;
   }
   console.log(`\nNow load the touched files:`);
   for (const path of byFile.keys()) console.log(`  node scripts/load-creole-drafts.mjs ${relative(ROOT, path)} --reason "${spec.batch}"`);
