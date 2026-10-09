@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Sou ki bagay y ap poze kesyon youn lòt konsa?",
+      "creole": "Sou ki bagay y'ap poze kesyon youn lòt konsa?",
       "notes": "Moun ki pa kwè yo ap diskite ant yo sou Jou Rezirèksyon an.",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Non! Talè konsa y ap konnen.",
+      "creole": "Non! Talè konsa y'ap konnen.",
       "notes": "\"Kallā\" se yon mo refi/avètisman.",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Ankò yon fwa, non! Talè konsa y ap konnen.",
+      "creole": "Ankò yon fwa, non! Talè konsa y'ap konnen.",
       "notes": "Repetisyon an ranfòse avètisman an (thumma kallā).",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Nou mete yon lanp k ap klere byen cho [solèy la].",
+      "creole": "Nou mete yon lanp k'ap klere byen cho [solèy la].",
       "notes": "\"Sirāj wahhāj\" = yon lanp k ap boule cho e klere — se solèy la.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -120,7 +120,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Nou fè desann soti nan nyaj k ap peze yo yon dlo k ap koule an kantite,",
+      "creole": "Nou fè desann soti nan nyaj k'ap peze yo yon dlo k'ap koule an kantite,",
       "notes": "\"Al-muʿsirāt\" — pifò mufasir wè li kòm nyaj ki prèt pou bay lapli; \"thajjāj\" = k ap vide an gwo kantite.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "Jou y ap soufle nan twonpèt la, epi n ap vini an gwoup an gwoup,",
+      "creole": "Jou y'ap soufle nan twonpèt la, epi n'ap vini an gwoup an gwoup,",
       "notes": "\"Aṣ-ṣūr\" = twonpèt la; \"afwāja\" = an gwoup.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "epi syèl la pral ouvri, l ap tounen [tankou] yon pakèt pòt,",
+      "creole": "epi syèl la pral ouvri, l'ap tounen [tankou] yon pakèt pòt,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -174,7 +174,7 @@
     },
     {
       "ayah_number": 20,
-      "creole": "epi mòn yo pral deplase, y ap tounen tankou yon miraj.",
+      "creole": "epi mòn yo pral deplase, y'ap tounen tankou yon miraj.",
       "notes": "\"Sarāb\" = miraj.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -201,7 +201,7 @@
     },
     {
       "ayah_number": 23,
-      "creole": "y ap rete ladan l pou laj ki long anpil, youn apre lòt.",
+      "creole": "y'ap rete ladan l pou laj ki long anpil, youn apre lòt.",
       "notes": "\"Aḥqāb\" = peryòd/laj ki long youn apre lòt; mufasir yo eksplike sa kòm pinisyon ki san fen pou moun ki pa kwè yo.",
       "confidence": 0.82,
       "flag_for_imam": true,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "eksepte yon dlo k ap bouyi byen cho ak yon likid pouri ki soti nan blesi yo,",
+      "creole": "eksepte yon dlo k'ap bouyi byen cho ak yon likid pouri ki soti nan blesi yo,",
       "notes": "\"Ḥamīm\" = dlo cho k ap bouyi; \"ghassāq\" = pi/likid pouri ki soti nan blesi moun nan Lanfè.",
       "confidence": 0.82,
       "flag_for_imam": true,
@@ -237,7 +237,7 @@
     },
     {
       "ayah_number": 27,
-      "creole": "Anverite, yo pa t ap tann okenn jijman.",
+      "creole": "Anverite, yo pa t'ap tann okenn jijman.",
       "notes": "\"Ḥisāb\" = kont/jijman. Yo pa t kwè y ap rann kont.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -336,7 +336,7 @@
     },
     {
       "ayah_number": 38,
-      "creole": "Jou Lespri a [Anj Jibril] ak zanj yo ap kanpe an ranje, pèsonn p ap pale eksepte sila a Ki Gen Anpil Mizèrikòd la bay pèmisyon, e ki di sa ki kòrèk.",
+      "creole": "Jou Lespri a [zanj Gabriel] ak zanj yo ap kanpe an ranje, pèsonn p ap pale eksepte sila a Ki Gen Anpil Mizèrikòd la bay pèmisyon, e ki di sa ki kòrèk.",
       "notes": "\"Ar-Rūḥ\" — pifò mufasir (Ibn Kathir) wè li kòm Anj Jibril; gen lòt opinyon.",
       "confidence": 0.82,
       "flag_for_imam": true,
@@ -354,7 +354,7 @@
     },
     {
       "ayah_number": 40,
-      "creole": "Anverite, nou avèti nou kont yon pinisyon ki pre, jou chak moun ap gade sa men l te voye devan [aksyon l yo], epi moun ki pa kwè a ap di: \"Anmwe! Si sèlman mwen te [rete] pousyè tè!\"",
+      "creole": "Anverite, nou avèti nou kont yon pinisyon ki pre, jou chak moun ap gade sa men l te voye devan [aksyon l yo], epi moun ki pa kwè a ap di: «Anmwe! Si sèlman mwen te [rete] pousyè tè!»",
       "notes": "\"Mā qaddamat yadāh\" = sa men l te fè davans. \"Turāba\" = pousyè/tè.",
       "confidence": 0.92,
       "flag_for_imam": false,

@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "O moun! Vrèman, w ap travay di pou rive jwenn Senyè ou, epi w ap rankontre L (pou L jije ou).",
+      "creole": "O moun! Vrèman, w'ap travay di pou rive jwenn Senyè ou, epi w'ap rankontre L (pou L jije ou).",
       "notes": "\"Kadih\" — travay di/peine; lavi a se yon efò difisil k ap mennen nan rankont ak Allah. Sans prensipal: rankontre Senyè ou.",
       "confidence": 0.85,
       "flag_for_imam": true,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "l ap gen yon jijman ki fasil,",
+      "creole": "l'ap gen yon jijman ki fasil,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "epi l ap retounen jwenn fanmi li (nan Paradi) ak kè kontan.",
+      "creole": "epi l'ap retounen jwenn fanmi li (nan Paradi) ak kè kontan.",
       "notes": "\"Ahlihi\" — fanmi li/moun pa li nan Paradi.",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "l ap rele pou destriksyon (l ap mande pou l mouri/peri),",
+      "creole": "l'ap rele pou destriksyon (l'ap mande pou l mouri/peri),",
       "notes": "\"Thubur\" — destriksyon/ruine; li pral kriye pou disparèt akoz soufrans la.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "epi l ap antre boule nan yon dife k ap flanbe (Lanfè).",
+      "creole": "epi l'ap antre boule nan yon dife k'ap flanbe (Lanfè).",
       "notes": "\"Sa'ir\" — dife k ap boule fò, youn nan non Lanfè.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -120,7 +120,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Li te kwè li pa t ap janm retounen (bay Allah pou jijman).",
+      "creole": "Li te kwè li pa t'ap janm retounen (bay Allah pou jijman).",
       "notes": "\"Yahur\" — retounen; li te kwè pa t ap gen rezirèksyon ni retou.",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "vrèman n ap pase nan yon etap apre yon lòt (eta apre eta).",
+      "creole": "vrèman n'ap pase nan yon etap apre yon lòt (eta apre eta).",
       "notes": "Sans varye nan tafsir: nou pase etap pa etap (anvan nesans, lavi, lanmò, rezirèksyon) — sans pi kouran. Adrès la ka 'ou menm' (Pwofèt la) oswa 'nou tout'.",
       "confidence": 0.8,
       "flag_for_imam": true,
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "epi lè yo li Koran an ba yo, yo pa pwostène (bese tèt yo)?",
+      "creole": "epi lè yo li Kor'an an ba yo, yo pa pwostène (bese tèt yo)?",
       "notes": "Sa a se yon ayah pwostènasyon (sajda). Itil pou imam la note l pou resitasyon.",
       "confidence": 0.92,
       "flag_for_imam": true,

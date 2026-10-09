@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "yon sèvitè lè l ap fè lapriyè (Salat)?",
+      "creole": "yon sèvitè lè l'ap fè lapriyè (Salat)?",
       "notes": "Referans tradisyonèl: Abu Jahl ki t ap anpeche Pwofèt la priye.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "oswa li t ap kòmande pou gen lakrentif Allah (takwa)?",
+      "creole": "oswa li t'ap kòmande pou gen lakrentif Allah (takwa)?",
       "notes": "at-taqwa = lakrentif/pyete devan Allah.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Èske ou wè — si (moun k ap anpeche a) demanti e vire do (bay verite a)?",
+      "creole": "Èske ou wè — si (moun k'ap anpeche a) demanti e vire do (bay verite a)?",
       "notes": "kadhdhaba wa tawalla = demanti epi vire do.",
       "confidence": 0.89,
       "flag_for_imam": false,

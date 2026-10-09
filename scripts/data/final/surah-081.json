@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "epi sou lannwit lè li vini (oswa lè l ap pati),",
+      "creole": "epi sou lannwit lè li vini (oswa lè l'ap pati),",
       "notes": "\"'As'asa\" gen de sans nan tafsir: lè lannwit vini OSWA lè li ale. Toulède aksepte.",
       "confidence": 0.83,
       "flag_for_imam": true,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "vrèman, sa a (Koran an) se pawòl yon Mesaje ki nòb (zanj Jibril),",
+      "creole": "vrèman, sa a (Kor'an an) se pawòl yon Mesaje ki nòb (zanj Gabriel),",
       "notes": "\"Rasul karim\" isit la se zanj Jibril, ki pote revelasyon an, dapre majorite tafsir.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -192,7 +192,7 @@
     },
     {
       "ayah_number": 22,
-      "creole": "Epi konpayon nou an (Pwofèt Mohammad) pa fou ditou.",
+      "creole": "Epi konpayon nou an (Pwofèt Mouhammad) pa fou ditou.",
       "notes": "\"Sahibukum\" — konpayon nou an, ki vle di Pwofèt la, ki te byen konnen pami yo.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -201,7 +201,7 @@
     },
     {
       "ayah_number": 23,
-      "creole": "Vrèman, li te wè l (zanj Jibril) nan orizon ki klè a.",
+      "creole": "Vrèman, li te wè l (zanj Gabriel) nan orizon ki klè a.",
       "notes": "Referans a Pwofèt la ki te wè zanj Jibril nan vrè fòm li nan orizon an.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "Epi sa a (Koran an) se pa pawòl yon dyab yo modi (chase lwen).",
+      "creole": "Epi sa a (Kor'an an) se pa pawòl yon dyab yo modi (chase lwen).",
       "notes": "\"Shaytan rajim\" — dyab yo modi/chase lwen.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -228,7 +228,7 @@
     },
     {
       "ayah_number": 26,
-      "creole": "Alò, ki bò n ap prale (kite verite a)?",
+      "creole": "Alò, ki bò n'ap prale (kite verite a)?",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,

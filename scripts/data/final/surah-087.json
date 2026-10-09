@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "sila k ap antre boule nan pi gwo Dife a.",
+      "creole": "sila k'ap antre boule nan pi gwo Dife a.",
       "notes": "\"An-Nar al-kubra\" = pi gwo Dife a (Lanfè).",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -165,8 +165,8 @@
     },
     {
       "ayah_number": 19,
-      "creole": "liv Ibrahim ak Mouza yo.",
-      "notes": "Pwòp non: Ibrahim → Ibrahim; Musa → Mouza (jan gid la mande).",
+      "creole": "liv Abraham ak Moyiz yo.",
+      "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
       "review_action": "kept",

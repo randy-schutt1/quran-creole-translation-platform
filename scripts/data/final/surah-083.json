@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Malè pou moun k ap twonpe nan mezi yo,",
+      "creole": "Malè pou moun k'ap twonpe nan mezi yo,",
       "notes": "\"Al-mutaffifin\" = moun ki bay mwens nan mezi/pèz lè y ap vann. \"Wayl\" = malè/destriksyon.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "moun ki, lè y ap pran mezi nan men lòt moun, yo egzije tout sa ki dwe yo nèt,",
+      "creole": "moun ki, lè y'ap pran mezi nan men lòt moun, yo egzije tout sa ki dwe yo nèt,",
       "notes": "Lè se yo k ap resevwa, yo mande mezi konplèt.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "men lè se yo menm k ap bay mezi oswa peze pou lòt moun, yo bay mwens.",
+      "creole": "men lè se yo menm k'ap bay mezi oswa peze pou lòt moun, yo bay mwens.",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Èske moun sa yo pa panse y ap leve vivan ankò,",
+      "creole": "Èske moun sa yo pa panse y'ap leve vivan ankò,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Malè, jou sa a, pou moun k ap demanti yo,",
+      "creole": "Malè, jou sa a, pou moun k'ap demanti yo,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "moun k ap demanti Jou Jijman an.",
+      "creole": "moun k'ap demanti Jou Jijman an.",
       "notes": "\"Yawm ad-Din\" → Jou Jijman an.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -111,7 +111,7 @@
     },
     {
       "ayah_number": 13,
-      "creole": "Lè yo resite siy nou yo ba li, li di: \"Se istwa ansyen moun yo.\"",
+      "creole": "Lè yo resite siy nou yo ba li, li di: «Se istwa ansyen moun yo».",
       "notes": "\"Asatir al-awwalin\" = kont/fab ansyen moun yo.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -129,7 +129,7 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Non! Anverite, jou sa a, y ap separe ak [vizyon] Senyè yo, y ap bare deyò.",
+      "creole": "Non! Anverite, jou sa a, y'ap separe ak [vizyon] Senyè yo, y'ap bare deyò.",
       "notes": "\"Mahjubun\" = bare/kache—yo p ap gen privilèj wè Allah. Sa se yon pwen teyolojik enpòtan (prèv vizyon Allah pou kwayan yo). Mwen mete \"[vizyon]\" pou klè.",
       "confidence": 0.84,
       "flag_for_imam": true,
@@ -138,7 +138,7 @@
     },
     {
       "ayah_number": 16,
-      "creole": "Apre sa, anverite, y ap antre boule nan Dife a (Lanfè).",
+      "creole": "Apre sa, anverite, y'ap antre boule nan Dife a (Lanfè).",
       "notes": "\"Al-Jahim\" = Dife a/Lanfè.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Apre sa, y ap di yo: \"Men sa nou te konn demanti a.\"",
+      "creole": "Apre sa, y'ap di yo: «Men sa nou te konn demanti a».",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -201,7 +201,7 @@
     },
     {
       "ayah_number": 23,
-      "creole": "sou bèl divan, y ap gade.",
+      "creole": "sou bèl divan, y'ap gade.",
       "notes": "\"Al-ara'ik\" = divan/kabann dekore; y ap kontanple bèlte sa Allah ba yo.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -228,7 +228,7 @@
     },
     {
       "ayah_number": 26,
-      "creole": "so li se mis (mòn). Se nan bagay sa a, kifè, moun k ap lite pou genyen dwe lite.",
+      "creole": "so li se mis (mòn). Se nan bagay sa a, kifè, moun k'ap lite pou genyen dwe lite.",
       "notes": "\"Misk\" = mòn (musk), yon pafen. Sans: se pou sa moun ta dwe lite youn ak lòt pou genyen.",
       "confidence": 0.87,
       "flag_for_imam": false,
@@ -282,7 +282,7 @@
     },
     {
       "ayah_number": 32,
-      "creole": "Epi lè yo te wè yo, yo te di: \"Vrèman, moun sa yo egare.\"",
+      "creole": "Epi lè yo te wè yo, yo te di: «Vrèman, moun sa yo egare».",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -300,7 +300,7 @@
     },
     {
       "ayah_number": 34,
-      "creole": "Konsa, jodi a, se moun ki te kwè yo k ap ri sou moun ki pa t kwè yo,",
+      "creole": "Konsa, jodi a, se moun ki te kwè yo k'ap ri sou moun ki pa t kwè yo,",
       "notes": "\"Al-yawm\" = jou sa a (Jou Jijman an).",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -309,7 +309,7 @@
     },
     {
       "ayah_number": 35,
-      "creole": "sou bèl divan, y ap gade.",
+      "creole": "sou bèl divan, y'ap gade.",
       "notes": "",
       "confidence": 0.91,
       "flag_for_imam": false,

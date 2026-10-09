@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Di: \"Li menm, Allah, se Youn sèl (Inik).",
+      "creole": "Di: «Li menm, Allah, se Youn sèl (Inik).",
       "notes": "'Ahad' = Youn, absoliman inik, endivizib.",
       "confidence": 0.97,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Epi pa gen anyen ni pèsonn ki egal ak Li.\"",
+      "creole": "Epi pa gen anyen ni pèsonn ki egal ak Li».",
       "notes": "'Kufuwan ahad' = pa gen anyen ki konparab/egal ak Li.",
       "confidence": 0.96,
       "flag_for_imam": false,

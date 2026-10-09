@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "li menm l ap nan yon vi ki fè kè kontan.",
+      "creole": "li menm l'ap nan yon vi ki fè kè kontan.",
       "notes": "",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "kote l ap rete se yon twou san fon [nan Lanfè].",
+      "creole": "kote l'ap rete se yon twou san fon [nan Lanfè].",
       "notes": "'Ummuhu hawiya' literalman 'manman li se Hawiya'; egzejèt yo eksplike: kote l ap rete se Hawiya, yon non pou Lanfè (twou pwofon kote y ap voye l tonbe).",
       "confidence": 0.78,
       "flag_for_imam": true,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "Se yon dife k ap boule cho anpil.",
+      "creole": "Se yon dife k'ap boule cho anpil.",
       "notes": "",
       "confidence": 0.92,
       "flag_for_imam": false,

@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Di: \"Mwen chèche pwoteksyon nan men Senyè moun yo,",
+      "creole": "Di: «Mwen chèche pwoteksyon nan men Senyè moun yo,",
       "notes": "'Rabb an-nas' = Senyè limanite.",
       "confidence": 0.96,
       "flag_for_imam": false,
@@ -21,8 +21,8 @@
     },
     {
       "ayah_number": 3,
-      "creole": "Bondye moun yo (sèl Divinite ki merite adore a),",
-      "notes": "'Ilah an-nas' = Bondye/divinite limanite. 'Ilah' isit la se non komen 'divinite' (sèl la ki merite adore), diferan ak non pwòp Allah; rann 'Bondye' ak glose.",
+      "creole": "Divinite moun yo (sèl Sila ki merite adore a),",
+      "notes": "'Ilāh an-nās' = Divinite moun yo — 'ilāh' se non komen 'divinite' (sèl Sila ki merite adore a); non pwòp la rete 'Allah'.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "edited",
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "kont mal sila a k ap soufle move panse epi ki kache kò l (Chetan an),",
+      "creole": "kont mal sila a k'ap soufle move panse epi ki kache kò l (Chetan an),",
       "notes": "'Al-waswas al-khannas' = sila a k ap soufle move panse epi ki retire kò l (Chetan an k ap soufle epi vanse rekile lè yo sonje Allah).",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "sila a k ap soufle move panse nan kè moun yo,",
+      "creole": "sila a k'ap soufle move panse nan kè moun yo,",
       "notes": "'Yuwaswisu fi sudur an-nas' = sila k ap soufle nan pwatrin/kè moun yo.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "kit li sòti nan mitan djinn yo, kit li sòti nan mitan moun yo.\"",
+      "creole": "kit li sòti nan mitan jinn yo, kit li sòti nan mitan moun yo».",
       "notes": "'Min al-jinnah wan-nas' = pami djinn ak moun. 'Djinn' kenbe transliterasyon.",
       "confidence": 0.93,
       "flag_for_imam": false,

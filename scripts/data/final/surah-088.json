@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "Jou sa a, gen figi k ap bese ak imilyasyon,",
+      "creole": "Jou sa a, gen figi k'ap bese ak imilyasyon,",
       "notes": "\"Khashi'a\" isit la = imilye/bese (figi moun ki pa kwè yo).",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "k ap travay di e k ap fatige,",
+      "creole": "k'ap travay di e k'ap fatige,",
       "notes": "Yo te travay/peni nan dife a (oswa, dapre kèk tafsir, yo te travay di sou latè san benefis). Sans \"travay e fatige nan chatiman an\" bay, ki se lekti pi kouran an.",
       "confidence": 0.8,
       "flag_for_imam": true,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "y ap boule nan yon dife k ap flanbe cho,",
+      "creole": "y'ap boule nan yon dife k'ap flanbe cho,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "y ap ba yo bwè nan yon sous dlo k ap bouyi cho anpil.",
+      "creole": "y'ap ba yo bwè nan yon sous dlo k'ap bouyi cho anpil.",
       "notes": "\"'Ayn aniya\" = sous dlo ki rive nan pi gwo chalè.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Jou sa a, gen lòt figi k ap kontan e nan jwisans,",
+      "creole": "Jou sa a, gen lòt figi k'ap kontan e nan jwisans,",
       "notes": "\"Na'ima\" = figi nan kè kontan, byennèt (kwayan yo).",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "Ladan l gen yon sous dlo k ap koule,",
+      "creole": "Ladan l gen yon sous dlo k'ap koule,",
       "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "Donk bay rapèl la; ou se yon moun k ap bay rapèl sèlman.",
+      "creole": "Donk bay rapèl la; ou se yon moun k'ap bay rapèl sèlman.",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "Vrèman, se nan men Nou y ap tounen,",
+      "creole": "Vrèman, se nan men Nou y'ap tounen,",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -228,7 +228,7 @@
     },
     {
       "ayah_number": 26,
-      "creole": "epi se Nou menm k ap fè kont yo (jije yo).",
+      "creole": "epi se Nou menm k'ap fè kont yo (jije yo).",
       "notes": "\"Hisab\" = règleman kont / jijman zèv yo.",
       "confidence": 0.94,
       "flag_for_imam": false,

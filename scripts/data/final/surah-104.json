@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Non! Asireman y ap voye l jete nan Houtama a.",
+      "creole": "Non! Asireman y'ap voye l jete nan Houtama a.",
       "notes": "'Al-Hutama' = yon non pou Lanfè, dife ki kraze epi devore tout sa yo voye ladan l. Non Arab la kenbe epi eksplike nan ayah ki vin apre yo.",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Anverite, l ap fèmen sou yo [san chape],",
+      "creole": "Anverite, l'ap fèmen sou yo [san chape],",
       "notes": "'Mu'sada' = fèmen byen sere sou yo (yo pa ka soti).",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -75,7 +75,7 @@
     },
     {
       "ayah_number": 9,
-      "creole": "nan kolòn ki long byen lonje [k ap kenbe yo].",
+      "creole": "nan kolòn ki long byen lonje [k'ap kenbe yo].",
       "notes": "'Amad mumaddada' = poto/kolòn byen long. Egzejèt yo divize: kolòn dife ki lonje, oswa poto ki sere pòt Lanfè a sou yo.",
       "confidence": 0.76,
       "flag_for_imam": true,

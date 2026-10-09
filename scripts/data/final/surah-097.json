@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Vrèman, Nou fè l (Koran an) desann nan Nwit Pouvwa a (Laylat al-Qadr).",
+      "creole": "Vrèman, Nou fè l (Kor'an an) desann nan Nwit Pouvwa a (Laylat al-Qadr).",
       "notes": "Laylat al-Qadr = Nwit Desten/Pouvwa a. Kenbe non an ak yon glòs.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Zanj yo ak Lespri a (Jibril) desann ladan l, ak pèmisyon Senyè yo, pou chak afè ki dekrete.",
+      "creole": "Zanj yo ak Lespri a (Gabriel) desann ladan l, ak pèmisyon Senyè yo, pou chak afè ki dekrete.",
       "notes": "ar-Ruh = Jibril selon majorite tafsir. \"min kulli amr\" = pou chak afè dekrete.",
       "confidence": 0.9,
       "flag_for_imam": false,

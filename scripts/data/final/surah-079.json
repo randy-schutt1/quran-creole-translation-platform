@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "ak [zanj] k ap glise [nan syèl la] avèk vitès,",
+      "creole": "ak [zanj] k'ap glise [nan syèl la] avèk vitès,",
       "notes": "\"As-sābiḥāt sabḥā\" = k ap naje/glise avèk vitès.",
       "confidence": 0.75,
       "flag_for_imam": true,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "epi [zanj] k ap egzekite lòd [Allah ba yo].",
+      "creole": "epi [zanj] k'ap egzekite lòd [Allah ba yo].",
       "notes": "\"Al-mudabbirāt amrā\" = ki ranje/jere zafè dapre lòd Allah.",
       "confidence": 0.76,
       "flag_for_imam": true,
@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Y ap di: \"Èske vrèman y ap remete nou nan eta nou te ye anvan an?\"",
+      "creole": "Y ap di: «Èske vrèman y'ap remete nou nan eta nou te ye anvan an?",
       "notes": "\"Al-ḥāfira\" = eta orijinal la / lavi anvan lanmò; kèk mufasir wè li kòm tonm lan.",
       "confidence": 0.79,
       "flag_for_imam": true,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "\"Menm lè nou fin tounen zo pouri kraze?\"",
+      "creole": "Menm lè nou fin tounen zo pouri kraze?»",
       "notes": "\"ʿIẓāman nakhira\" = zo ki vye, pouri, kraze.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -102,7 +102,7 @@
     },
     {
       "ayah_number": 12,
-      "creole": "Yo di: \"Si se konsa, retou sa a t ap yon retou pèdan!\"",
+      "creole": "Yo di: «Si se konsa, retou sa a t'ap yon retou pèdan!»",
       "notes": "\"Karratun khāsira\" = yon retou nan pèt (yo di sa avèk moke).",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -129,8 +129,8 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Èske istwa Mouza rive jwenn ou?",
-      "notes": "Mouza = Pwofèt Moyiz (Mūsā).",
+      "creole": "Èske istwa Moyiz rive jwenn ou?",
+      "notes": "",
       "confidence": 0.95,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "\"Ale jwenn Farawon, paske li depase tout limit.\"",
+      "creole": "«Ale jwenn Farawon, paske li depase tout limit.",
       "notes": "Farawon = Firʿawn; \"ṭaghā\" = li te rebèl, li te pase tout limit.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -156,7 +156,7 @@
     },
     {
       "ayah_number": 18,
-      "creole": "\"Epi di l: Èske ou ta renmen pirifye tèt ou [soti nan move chemen]?",
+      "creole": "Epi di l: ‹Èske ou ta renmen pirifye tèt ou [soti nan move chemen]?",
       "notes": "\"Tazakkā\" = pirifye/netwaye tèt ou (espirityèlman).",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Epi mwen va gide ou vè Senyè ou, pou ou ka gen krentif pou Li?\"",
+      "creole": "Epi mwen va gide ou vè Senyè ou, pou ou ka gen krentif pou Li?›»",
       "notes": "\"Takhshā\" = ou va gen krentif/respè pou Allah.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -192,7 +192,7 @@
     },
     {
       "ayah_number": 22,
-      "creole": "Apre sa li te vire do l, l ap fè jefò [pou konbat laverite].",
+      "creole": "Apre sa li te vire do l, l'ap fè jefò [pou konbat laverite].",
       "notes": "\"Adbara yasʿā\" = li vire do li epi li t ap konplote kont Mouza.",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -210,7 +210,7 @@
     },
     {
       "ayah_number": 24,
-      "creole": "epi li te di: \"Se mwen menm ki Senyè nou ki pi wo a!\"",
+      "creole": "epi li te di: «Se mwen menm ki Senyè nou ki pi wo a!»",
       "notes": "Farawon te pretann li te bondye pi wo a — yon blasfèm.",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "Konsa Allah te sezi l ak yon pinisyon egzanplè, ni nan lavi k ap vini an ni nan lavi sa a.",
+      "creole": "Konsa Allah te sezi l ak yon pinisyon egzanplè, ni nan lavi k'ap vini an ni nan lavi sa a.",
       "notes": "\"Nakāl al-ākhira wal-ūlā\" = pinisyon egzanplè nan ladelà ak nan mond sa a.",
       "confidence": 0.91,
       "flag_for_imam": false,
@@ -354,7 +354,7 @@
     },
     {
       "ayah_number": 40,
-      "creole": "Men pou sila a ki te gen krentif lè l ap kanpe devan Senyè li, epi ki te anpeche tèt li swiv move dezi,",
+      "creole": "Men pou sila a ki te gen krentif lè l'ap kanpe devan Senyè li, epi ki te anpeche tèt li swiv move dezi,",
       "notes": "\"Maqām Rabbih\" = kanpe devan Senyè a (pou jijman); \"al-hawā\" = move dezi/pasyon.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -372,7 +372,7 @@
     },
     {
       "ayah_number": 42,
-      "creole": "Y ap mande ou sou Lè a [Jou Jijman an]: kilè l ap rive?",
+      "creole": "Y ap mande ou sou Lè a [Jou Jijman an]: kilè l'ap rive?",
       "notes": "\"As-sāʿa\" = Lè a (Jou Rezirèksyon an / Lè dènye).",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -381,7 +381,7 @@
     },
     {
       "ayah_number": 43,
-      "creole": "Ki sa ou menm [O Pwofèt] genyen pou w ap pale sou lè li?",
+      "creole": "Ki sa ou menm [O Pwofèt] genyen pou w'ap pale sou lè li?",
       "notes": "Sans lan: konesans Lè a pa nan men Pwofèt la; se pa wòl li pou di kilè l ap rive — sèlman Allah konnen.",
       "confidence": 0.85,
       "flag_for_imam": true,
@@ -399,7 +399,7 @@
     },
     {
       "ayah_number": 45,
-      "creole": "Ou se sèlman yon moun k ap avèti sila yo ki gen krentif pou li.",
+      "creole": "Ou se sèlman yon moun k'ap avèti sila yo ki gen krentif pou li.",
       "notes": "\"Mundhir\" = sila k ap bay avètisman.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -408,7 +408,7 @@
     },
     {
       "ayah_number": 46,
-      "creole": "Jou y ap wè l la, l ap sanble pou yo te rete [sou tè a] sèlman yon aswè oswa yon maten.",
+      "creole": "Jou y'ap wè l la, l'ap sanble pou yo te rete [sou tè a] sèlman yon aswè oswa yon maten.",
       "notes": "Sans lan: lavi mond sa a ap sanble byen kout jou sa a — sèlman yon apremidi/aswè oswa yon maten.",
       "confidence": 0.91,
       "flag_for_imam": false,

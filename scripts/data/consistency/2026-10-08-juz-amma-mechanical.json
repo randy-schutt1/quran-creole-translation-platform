@@ -1,0 +1,1040 @@
+{
+ "batch": "2026-10-08-juz-amma-mechanical",
+ "reason": "Juz Amma house-style pass: D1/D2 + fixed terms + guillemets",
+ "dir": "final",
+ "minSurah": 78,
+ "maxSurah": 114,
+ "edits": [
+  {
+   "ref": "78:1",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:4",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:5",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:13",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:14",
+   "find": "nyaj k ap peze",
+   "replace": "nyaj k'ap peze",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:14",
+   "find": "dlo k ap koule",
+   "replace": "dlo k'ap koule",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:18",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:18",
+   "find": "n ap",
+   "replace": "n'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:19",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:20",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:23",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:25",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "78:27",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:3",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:5",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:10",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:12",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:22",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:25",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:40",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:42",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:43",
+   "find": "w ap",
+   "replace": "w'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:45",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:46",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "79:46",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "80:9",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "80:12",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "80:22",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "80:38",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "80:39",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "81:17",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "81:26",
+   "find": "n ap",
+   "replace": "n'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "82:12",
+   "find": "n ap",
+   "replace": "n'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:1",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:2",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:3",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:4",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:10",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:11",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:15",
+   "find": "a, y ap separe",
+   "replace": "a, y'ap separe",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:15",
+   "find": "yo, y ap bare",
+   "replace": "yo, y'ap bare",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:16",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:17",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:23",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:26",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:34",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "83:35",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:6",
+   "find": "Vrèman, w ap travay",
+   "replace": "Vrèman, w'ap travay",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:6",
+   "find": "epi w ap rankontre",
+   "replace": "epi w'ap rankontre",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:8",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:9",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:11",
+   "find": "l ap rele",
+   "replace": "l'ap rele",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:11",
+   "find": "(l ap",
+   "replace": "(l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:12",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:12",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:14",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "84:19",
+   "find": "n ap",
+   "replace": "n'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "85:7",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "85:10",
+   "find": "repanti, y ap gen",
+   "replace": "repanti, y'ap gen",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "85:10",
+   "find": "e y ap gen",
+   "replace": "e y'ap gen",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "85:11",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "86:6",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "86:13",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "86:16",
+   "find": "m ap",
+   "replace": "m'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "87:12",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:2",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:3",
+   "find": "k ap travay",
+   "replace": "k'ap travay",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:3",
+   "find": " k ap ",
+   "replace": " k'ap ",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:4",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:4",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:5",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:5",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:8",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:12",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:21",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:25",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "88:26",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "89:4",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "89:23",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "92:14",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "92:15",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "92:21",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "93:4",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "93:10",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "96:10",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "96:12",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "96:13",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "98:1",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "98:1",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "98:2",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "98:6",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "98:6",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "98:8",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "99:4",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "99:7",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "99:8",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "100:1",
+   "find": "yo k ap galope",
+   "replace": "yo k'ap galope",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "100:1",
+   "find": "souf k ap rèl,",
+   "replace": "souf k'ap rèl,",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "100:3",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "101:7",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "101:9",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "101:11",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "102:5",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "102:8",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "104:4",
+   "find": "y ap",
+   "replace": "y'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "104:8",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "104:9",
+   "find": "[k ap",
+   "replace": "[k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "105:4",
+   "find": "t ap",
+   "replace": "t'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "107:4",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "107:6",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "111:3",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "113:4",
+   "find": "moun k ap soufle",
+   "replace": "moun k'ap soufle",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "113:4",
+   "find": "(moun k ap fè",
+   "replace": "(moun k'ap fè",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "113:5",
+   "find": "l ap",
+   "replace": "l'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "114:4",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "114:5",
+   "find": "k ap",
+   "replace": "k'ap",
+   "rule": "D2 proclitic apostrophe"
+  },
+  {
+   "ref": "81:19",
+   "find": "(Koran an)",
+   "replace": "(Kor'an an)",
+   "rule": "§2 Kor'an"
+  },
+  {
+   "ref": "81:19",
+   "find": "(zanj Jibril)",
+   "replace": "(zanj Gabriel)",
+   "rule": "§2 angel = Gabriel (2:97–98)"
+  },
+  {
+   "ref": "81:23",
+   "find": "(zanj Jibril)",
+   "replace": "(zanj Gabriel)",
+   "rule": "§2 angel = Gabriel (2:97–98)"
+  },
+  {
+   "ref": "81:25",
+   "find": "(Koran an)",
+   "replace": "(Kor'an an)",
+   "rule": "§2 Kor'an"
+  },
+  {
+   "ref": "84:21",
+   "find": "Koran an",
+   "replace": "Kor'an an",
+   "rule": "§2 Kor'an",
+   "word": true
+  },
+  {
+   "ref": "97:1",
+   "find": "(Koran an)",
+   "replace": "(Kor'an an)",
+   "rule": "§2 Kor'an"
+  },
+  {
+   "ref": "97:4",
+   "find": "(Jibril)",
+   "replace": "(Gabriel)",
+   "rule": "§2 angel = Gabriel (2:97–98)"
+  },
+  {
+   "ref": "78:38",
+   "find": "[Anj Jibril]",
+   "replace": "[zanj Gabriel]",
+   "rule": "§2 angel = Gabriel; `zanj`"
+  },
+  {
+   "ref": "81:22",
+   "find": "(Pwofèt Mohammad)",
+   "replace": "(Pwofèt Mouhammad)",
+   "rule": "§2 Mouhammad"
+  },
+  {
+   "ref": "79:15",
+   "find": "Mouza",
+   "replace": "Moyiz",
+   "rule": "D1 French names",
+   "word": true,
+   "setNote": ""
+  },
+  {
+   "ref": "87:19",
+   "find": "liv Ibrahim ak Mouza yo",
+   "replace": "liv Abraham ak Moyiz yo",
+   "rule": "D1 French names",
+   "setNote": ""
+  },
+  {
+   "ref": "114:6",
+   "find": "djinn yo",
+   "replace": "jinn yo",
+   "rule": "§2 jinn (never djinn)"
+  },
+  {
+   "ref": "106:3",
+   "find": "[Kaaba a]",
+   "replace": "[Ka'aba a]",
+   "rule": "§2 Ka'aba (5:95, 5:97)"
+  },
+  {
+   "ref": "110:2",
+   "find": "an gwoup gwoup",
+   "replace": "an gwoup an gwoup",
+   "rule": "repeated word → = 78:18"
+  },
+  {
+   "ref": "114:3",
+   "find": "Bondye moun yo (sèl Divinite ki merite adore a)",
+   "replace": "Divinite moun yo (sèl Sila ki merite adore a)",
+   "rule": "§2 never Bondye",
+   "setNote": "'Ilāh an-nās' = Divinite moun yo — 'ilāh' se non komen 'divinite' (sèl Sila ki merite adore a); non pwòp la rete 'Allah'."
+  },
+  {
+   "ref": "78:40",
+   "find": "di: \"Anmwe!",
+   "replace": "di: «Anmwe!",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "78:40",
+   "find": "pousyè tè!\"",
+   "replace": "pousyè tè!»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:10",
+   "find": ": \"Èske",
+   "replace": ": «Èske",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:10",
+   "find": "anvan an?\"",
+   "replace": "anvan an?",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:11",
+   "find": "\"Menm",
+   "replace": "Menm",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:11",
+   "find": "kraze?\"",
+   "replace": "kraze?»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:12",
+   "find": ": \"Si",
+   "replace": ": «Si",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:12",
+   "find": "pèdan!\"",
+   "replace": "pèdan!»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:17",
+   "find": "\"Ale",
+   "replace": "«Ale",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:17",
+   "find": "limit.\"",
+   "replace": "limit.",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:18",
+   "find": "\"Epi di l: Èske",
+   "replace": "Epi di l: ‹Èske",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:19",
+   "find": "pou Li?\"",
+   "replace": "pou Li?›»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:24",
+   "find": ": \"Se",
+   "replace": ": «Se",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "79:24",
+   "find": "pi wo a!\"",
+   "replace": "pi wo a!»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "83:13",
+   "find": ": \"Se",
+   "replace": ": «Se",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "83:13",
+   "find": "moun yo.\"",
+   "replace": "moun yo».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "83:17",
+   "find": ": \"Men",
+   "replace": ": «Men",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "83:17",
+   "find": "demanti a.\"",
+   "replace": "demanti a».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "83:32",
+   "find": ": \"Vrèman",
+   "replace": ": «Vrèman",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "83:32",
+   "find": "egare.\"",
+   "replace": "egare».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "89:15",
+   "find": ": \"Senyè",
+   "replace": ": «Senyè",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "89:15",
+   "find": "onore m.\"",
+   "replace": "onore m».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "89:16",
+   "find": ": \"Senyè",
+   "replace": ": «Senyè",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "89:16",
+   "find": "imilye m.\"",
+   "replace": "imilye m».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "89:24",
+   "find": ": \"O,",
+   "replace": ": «O,",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "89:24",
+   "find": "etènèl la)!\"",
+   "replace": "etènèl la)!»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "90:6",
+   "find": ": \"Mwen",
+   "replace": ": «Mwen",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "90:6",
+   "find": "lajan.\"",
+   "replace": "lajan».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "91:13",
+   "find": ": \"Pa",
+   "replace": ": «Pa",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "91:13",
+   "find": "bwè dlo!\"",
+   "replace": "bwè dlo!»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "99:3",
+   "find": ": \"Kisa",
+   "replace": ": «Kisa",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "99:3",
+   "find": "rive l?\"",
+   "replace": "rive l?»",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "109:1",
+   "find": "Di: \"O",
+   "replace": "Di: «O",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "109:6",
+   "find": "pa mwen.\"",
+   "replace": "pa mwen».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "112:1",
+   "find": "Di: \"Li",
+   "replace": "Di: «Li",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "112:4",
+   "find": "ak Li.\"",
+   "replace": "ak Li».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "113:1",
+   "find": "Di: \"Mwen",
+   "replace": "Di: «Mwen",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "113:5",
+   "find": "jalouzi.\"",
+   "replace": "jalouzi».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "114:1",
+   "find": "Di: \"Mwen",
+   "replace": "Di: «Mwen",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  },
+  {
+   "ref": "114:6",
+   "find": "moun yo.\"",
+   "replace": "moun yo».",
+   "rule": "§4 guillemets «» (multi-ayah: open in first, close in last; nested ‹›)"
+  }
+ ]
+}

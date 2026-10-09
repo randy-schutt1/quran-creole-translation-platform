@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "Non! Si sèlman nou te konnen ak yon konesans ki sèten [nou pa t ap aji konsa].",
+      "creole": "Non! Si sèlman nou te konnen ak yon konesans ki sèten [nou pa t'ap aji konsa].",
       "notes": "'Ilm al-yaqin' = konesans ki sèten, san dout.",
       "confidence": 0.89,
       "flag_for_imam": false,
@@ -66,7 +66,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Apre sa, jou sa a, asireman y ap mande nou kont sou tout favè ak jwisans [nou te genyen yo].",
+      "creole": "Apre sa, jou sa a, asireman y'ap mande nou kont sou tout favè ak jwisans [nou te genyen yo].",
       "notes": "'An-na'im' = tout favè Allah te ban nou (sante, manje, dlo, sekirite, elatriye).",
       "confidence": 0.9,
       "flag_for_imam": false,

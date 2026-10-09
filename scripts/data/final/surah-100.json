@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Mwen sèmante sou chwal yo k ap galope ak souf k ap rèl,",
+      "creole": "Mwen sèmante sou chwal yo k'ap galope ak souf k'ap rèl,",
       "notes": "'Al-'aadiyaat dabhan' = chwal lagè k ap kouri rèd jiskaske y ap rann souf ak bri. Sans majoritè (Ibn Kathir, al-Tabari).",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "epi sou sa k ap atake lènmi an granmaten,",
+      "creole": "epi sou sa k'ap atake lènmi an granmaten,",
       "notes": "",
       "confidence": 0.9,
       "flag_for_imam": false,

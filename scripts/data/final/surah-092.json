@@ -120,7 +120,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "Konsa, Mwen avèti nou kont yon Dife k ap flanbe rèd.",
+      "creole": "Konsa, Mwen avèti nou kont yon Dife k'ap flanbe rèd.",
       "notes": "'Talazza' = anflame, boule ak gwo flanm.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -129,7 +129,7 @@
     },
     {
       "ayah_number": 15,
-      "creole": "Se sèlman moun ki pi mizerab la (pi mechan an) k ap antre boule ladan l,",
+      "creole": "Se sèlman moun ki pi mizerab la (pi mechan an) k'ap antre boule ladan l,",
       "notes": "'Al-ashqa' = moun ki pi malere/mechan an; isit la moun ki rejte lafwa nèt la. (Wè vèsè 16 pou definisyon an.)",
       "confidence": 0.88,
       "flag_for_imam": false,
@@ -183,7 +183,7 @@
     },
     {
       "ayah_number": 21,
-      "creole": "Epi anverite, byento l ap byen satisfè.",
+      "creole": "Epi anverite, byento l'ap byen satisfè.",
       "notes": "Allah ap ba li sa k ap fè l satisfè nèt (nan Paradi a).",
       "confidence": 0.92,
       "flag_for_imam": false,
