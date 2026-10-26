@@ -1390,3 +1390,21 @@ status stays `awaiting_review`), 14 note-only updates on the current v1. Re-run 
 Re-audit `--status any` 78–114 on the DB: structural 0, mechanical 0, terminology 0; Layer D 50 length candidates
 (8 long, 42 short — the flagged ones were checked by the reviewers).
 Next: Surah 14 audit + meaning pass (the sheikh finished it); `goch` → `gòch` in drafts 56:8–41.
+
+## 2026-10-26 — Sheikh's 14–20 edit patterns → template + drafts 21–43
+
+Live DB: the sheikh has approved 1–19 in full and is in **20** (approved 20:1–56, 58, 61–75; **20:57, 59, 60 skipped**,
+still `ai_drafted`). 14–19 audit + meaning passes are still due (not done here).
+Diffed his 168 hand edits in 14–20 against the version he was shown (447 of 670 ayat approved unchanged). Most are
+one-off; the recurring ones went into `TEMPLATE_SURAH_DRAFT.md` (§2 row "His edits in 14–20", §4 tense / `pa gras Li` /
+short sentences / `[Mwen]` / no added identities). Checked against the approved corpus before applying:
+`moun → sa` only when heavens **and** earth are named together (13:15, 17:55) — earth alone stays `moun` (10:99, 14:8),
+so 42:5, 72:10, 70:14 untouched; `bilding` is NOT a rule (he approved it at 18:21), so 61:4 untouched.
+Batch `scripts/data/consistency/2026-10-26-sheikh-patterns-14-20.json` (15 edits, 15 ayat, `minSurah` 21 — Surah 20
+untouched while he is in it): `diverje` → `opoze` (39:3, 39:46 = his 16:124) / `diskite` (41:45, 42:10 = 16:64);
+`pran (yon) pitit` → `gen` (21:26, 39:4, 43:16 = 18:4/19:88/19:92); `tout moun ki nan syèl … sou tè a` → `sa ki`
+(21:19, 22:18, 24:41, 27:87, 30:26, 39:68); `tizon` → `mòso bwa dife` (27:7, 28:29 = 20:10).
+Applied to the files and loaded with `load-creole-drafts.mjs --model claude-opus-5-5` as new non-current `ai_generated`
+versions (drafts are never made current, so no RPC call).
+Open for the sheikh: approved **10:68** and **19:35** still say `pran yon pitit` against his own 18:4/19:88/19:92;
+**16:112** `rat grangou` looks like a slip (draft `rad`; `gou` = taste?); 17:82 `péd`.
