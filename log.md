@@ -1408,3 +1408,20 @@ Applied to the files and loaded with `load-creole-drafts.mjs --model claude-opus
 versions (drafts are never made current, so no RPC call).
 Open for the sheikh: approved **10:68** and **19:35** still say `pran yon pitit` against his own 18:4/19:88/19:92;
 **16:112** `rat grangou` looks like a slip (draft `rad`; `gou` = taste?); 17:82 `péd`.
+
+## 2026-10-30 — Book Builder: print by juz, section-by-section layout
+
+Branch `feat/book-juz-layout`. No DB/schema change — `ayahLayout` is a new field in the `book_config` settings JSON
+(defaults to `"lines"`, so nothing changes until someone switches it and saves).
+- Preview menu (top right) gains a **Juz 1–30** group next to the surahs; the PDF / DOCX buttons now download **what the
+  preview shows** (`/api/book/export?scope=surah-N|juz-N`; "Front matter & TOC" / "Entire book" = whole book). A single
+  surah or juz prints alone — no title page, copyright, TOC, Part dividers or back matter; a juz opens with a Juz page.
+  Juz cuts are per-ayah (`ayahs.juz_number`), so Juz 2 starts at 2:142 with a "kontinye · vèsè 142–252 nan 286" header,
+  no Bismillah, no intro. Files: `koran-juz-02-<date>.pdf`, `koran-sourat-036-<date>.docx`, `koran-book-<date>.pdf`.
+- **Line by line / By section** switch (preview toolbar + Settings tab). By section = one paragraph per Clear-Quran
+  passage section: the section's Arabic as one block, then the Creole with small superscript verse numbers.
+  **Al-Fatiha is always line by line.**
+- PDF headings fold non-Latin-1 letters (Sayaqūl → Sayaqul) — Times can't draw ā/ī/ū; this also fixes the existing
+  juz dividers in the full book. DOCX keeps them.
+- Logic in `lib/book/scope.ts` (+ `tests/book-scope.test.ts`); verified in the browser (Juz 2, by section) and by
+  rendering juz/full PDFs + DOCX offline. Book exports stay rate-limited at 10 per 10 min.

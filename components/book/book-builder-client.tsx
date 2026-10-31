@@ -31,7 +31,7 @@ import {
   type FrontMatterBlock,
   type FrontMatterKind,
 } from "@/lib/book/types";
-import { BookPreview } from "@/components/book/book-preview";
+import { BookPreview, type PreviewScope } from "@/components/book/book-preview";
 
 type Tab = "metadata" | "front" | "sections" | "surahs" | "passages" | "back" | "settings";
 
@@ -62,6 +62,19 @@ export function BookBuilderClient({
   const [tab, setTab] = useState<Tab>("metadata");
   const [isPending, startTransition] = useTransition();
   const [status, setStatus] = useState<{ ok: boolean; message: string } | null>(null);
+  // What the preview shows is what PDF / DOCX download ("cover" downloads the whole book).
+  const [scope, setScope] = useState<PreviewScope>("cover");
+  const exportScope = scope === "cover" ? "full" : scope;
+  const exportLabel = useMemo(() => {
+    if (exportScope === "full") return "Entire book";
+    if (exportScope.startsWith("juz-")) {
+      const j = Number(exportScope.slice(4));
+      return `Juz ${j} — ${JUZ_NAMES[j] ?? ""}`;
+    }
+    const n = Number(exportScope.slice(6));
+    const s = content.surahs.find((x) => x.number === n);
+    return `Surah ${n}${s ? ". " + s.nameTransliteration : ""}`;
+  }, [exportScope, content.surahs]);
 
   const dirty = useMemo(() => JSON.stringify(config) !== savedSnapshot, [config, savedSnapshot]);
 
@@ -85,11 +98,12 @@ export function BookBuilderClient({
 
   const handleExport = useCallback(
     (format: "pdf" | "docx") => {
-      const open = () => window.open(`/api/book/export?format=${format}`, "_blank");
+      const open = () =>
+        window.open(`/api/book/export?format=${format}&scope=${exportScope}`, "_blank");
       if (dirty) save(open);
       else open();
     },
-    [dirty, save],
+    [dirty, save, exportScope],
   );
 
   return (
@@ -125,6 +139,11 @@ export function BookBuilderClient({
               DOCX
             </Button>
           </div>
+        </div>
+        <div className="border-b border-line bg-slate-50 px-4 py-1.5 text-[12px] text-muted">
+          Downloads: <span className="font-medium text-ink">{exportLabel}</span> ·{" "}
+          {config.ayahLayout === "paragraphs" ? "by section" : "line by line"} — pick a surah or juz in
+          the preview menu.
         </div>
 
         {status ? (
@@ -213,6 +232,9 @@ export function BookBuilderClient({
           config={config}
           content={content}
           onToggleArabic={(v) => update("includeArabic", v)}
+          onLayoutChange={(v) => update("ayahLayout", v)}
+          scope={scope}
+          onScopeChange={setScope}
         />
       </div>
     </div>
@@ -599,6 +621,29 @@ function SettingsTab({
         checked={config.includeArabic}
         onChange={(v) => update("includeArabic", v)}
       />
+      <Field label="Verse layout">
+        <div className="inline-flex w-full overflow-hidden rounded-md border border-line">
+          {(["lines", "paragraphs"] as const).map((v) => (
+            <button
+              key={v}
+              type="button"
+              onClick={() => update("ayahLayout", v)}
+              className={cn(
+                "flex-1 px-3 py-2 text-[12.5px] font-medium",
+                config.ayahLayout === v ? "bg-haiti-blue text-white" : "bg-white text-muted",
+              )}
+            >
+              {v === "lines" ? "Line by line" : "Section by section"}
+            </button>
+          ))}
+        </div>
+        <p className="mt-1 text-[12px] text-muted">
+          {config.ayahLayout === "lines"
+            ? "One verse per line."
+            : "Each passage section prints as one paragraph with verse numbers inline. Al-Fatiha stays line by line."}
+        </p>
+      </Field>
+
       <Toggle
         label="Show Bismillah"
         hint="Bismillah heading on every surah except 1 & 9."
