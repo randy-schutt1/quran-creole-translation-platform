@@ -7,6 +7,15 @@
 import { JUZ_NAMES } from "@/lib/book/juz";
 import { CLEAR_QURAN_SECTIONS } from "@/lib/book/clear-quran-sections";
 import { CLEAR_QURAN_INTROS } from "@/lib/book/clear-quran-intros";
+import {
+  FULL_SCOPE,
+  groupAyahsBySection,
+  partialRange,
+  surahsInScope,
+  usesParagraphs,
+  type AyahLayout,
+  type BookScope,
+} from "@/lib/book/scope";
 
 export const BOOK_CONFIG_KEY = "book_config";
 
@@ -76,6 +85,11 @@ export interface BookConfig {
   includeArabic: boolean;
   includeBismillah: boolean;
   includeSurahIntros: boolean;
+  /**
+   * "lines" prints one verse per line; "paragraphs" merges each passage
+   * section's verses into one paragraph. Al-Fatihah is always line by line.
+   */
+  ayahLayout: AyahLayout;
 
   tocEnabled: boolean;
   tocTitle: string;
@@ -177,6 +191,7 @@ export const DEFAULT_BOOK_CONFIG: BookConfig = {
   includeArabic: true,
   includeBismillah: true,
   includeSurahIntros: true,
+  ayahLayout: "lines",
 
   tocEnabled: true,
   tocTitle: "Tab Matyè",
@@ -205,6 +220,7 @@ export function normalizeBookConfig(raw: unknown): BookConfig {
     frontMatter: Array.isArray(r.frontMatter) ? r.frontMatter : DEFAULT_BOOK_CONFIG.frontMatter,
     backMatter: Array.isArray(r.backMatter) ? r.backMatter : [],
     parts: Array.isArray(r.parts) ? r.parts : [],
+    ayahLayout: r.ayahLayout === "paragraphs" ? "paragraphs" : "lines",
     juzIntros: r.juzIntros && typeof r.juzIntros === "object" ? r.juzIntros : {},
     surahIntros: r.surahIntros && typeof r.surahIntros === "object" ? r.surahIntros : {},
     passages: r.passages && typeof r.passages === "object" ? r.passages : {},
@@ -308,6 +324,8 @@ export type BookElement =
       ayahCount: number;
       intro: string;
       showBismillah: boolean;
+      /** Set when the scope covers only part of the surah (a juz boundary). */
+      range: { start: number; end: number; continued: boolean } | null;
     }
   | { kind: "bismillah" }
   | { kind: "passage"; surahNumber: number; start: number; end: number; title: string }
@@ -320,7 +338,17 @@ export type BookElement =
       status: BookAyahStatus;
       omitted: boolean; // true when filtered out by content source (placeholder)
     }
+  | { kind: "paragraph"; surahNumber: number; ayahs: BookParagraphAyah[] }
   | { kind: "back-matter"; block: FrontMatterBlock };
+
+/** One verse inside a merged "section by section" paragraph. */
+export interface BookParagraphAyah {
+  number: number;
+  arabic: string;
+  creole: string;
+  status: BookAyahStatus;
+  omitted: boolean;
+}
 
 export interface TocEntry {
   level: 0 | 1; // 0 = section, 1 = surah
@@ -329,6 +357,8 @@ export interface TocEntry {
 }
 
 export interface CompiledBook {
+  /** Whole book, or a single surah / juz printed without front & back matter. */
+  scope: BookScope;
   elements: BookElement[];
   toc: TocEntry[];
   stats: {
@@ -355,6 +385,8 @@ export interface CompileOptions {
    * it can show placeholder gaps as progress feedback.
    */
   forExport?: boolean;
+  /** Limit the book to one surah or one juz. Defaults to the whole book. */
+  scope?: BookScope;
 }
 
 export function compileBook(
@@ -362,8 +394,9 @@ export function compileBook(
   config: BookConfig,
   options: CompileOptions = {},
 ): CompiledBook {
-  const { forExport = false } = options;
-  const surahs = [...content.surahs].sort((a, b) => a.number - b.number);
+  const { forExport = false, scope = FULL_SCOPE } = options;
+  const standalone = scope.kind !== "full";
+  const surahs = surahsInScope(content.surahs, scope);
 
   // A renderable ayah is one we will actually print. For exports that means it
   // must have translation text; for the preview every source-included ayah
@@ -380,7 +413,10 @@ export function compileBook(
   // Map of surah number -> section header to insert before it.
   const sectionBefore = new Map<number, { label: string; title: string; intro: string }>();
 
-  if (config.sectionScheme === "parts") {
+  if (standalone) {
+    // A single surah or juz prints on its own: no Part / Juz dividers between
+    // surahs (a juz printout gets one opener below instead).
+  } else if (config.sectionScheme === "parts") {
     for (const part of [...config.parts].sort((a, b) => a.startSurah - b.startSurah)) {
       sectionBefore.set(part.startSurah, {
         label: part.label,
@@ -405,14 +441,24 @@ export function compileBook(
     }
   }
 
-  const elements: BookElement[] = [{ kind: "title-page" }, { kind: "copyright" }];
-
-  for (const block of config.frontMatter) {
-    elements.push({ kind: "front-matter", block });
+  const elements: BookElement[] = [];
+  if (!standalone) {
+    elements.push({ kind: "title-page" }, { kind: "copyright" });
+    for (const block of config.frontMatter) {
+      elements.push({ kind: "front-matter", block });
+    }
+  } else if (scope.kind === "juz") {
+    elements.push({
+      kind: "section",
+      label: `Juz ${scope.juz}`,
+      title: JUZ_NAMES[scope.juz] ?? "",
+      intro: config.juzIntros[String(scope.juz)] ?? "",
+    });
   }
 
   // TOC placeholder — entries filled after we know sections/surahs.
-  const tocElementIndex = config.tocEnabled ? elements.push({ kind: "toc", entries: [] }) - 1 : -1;
+  const tocElementIndex =
+    config.tocEnabled && !standalone ? elements.push({ kind: "toc", entries: [] }) - 1 : -1;
 
   let surahsIncluded = 0;
   let ayahsIncluded = 0;
@@ -430,8 +476,10 @@ export function compileBook(
       toc.push({ level: 0, label: `${section.label}${section.title ? " — " + section.title : ""}` });
     }
 
-    const showBismillah = config.includeBismillah && !NO_BISMILLAH.has(s.number);
-    const intro = config.includeSurahIntros ? effectiveIntro(config, s.number) : "";
+    const range = scope.kind === "juz" ? partialRange(s) : null;
+    const continued = range?.continued ?? false;
+    const showBismillah = config.includeBismillah && !NO_BISMILLAH.has(s.number) && !continued;
+    const intro = config.includeSurahIntros && !continued ? effectiveIntro(config, s.number) : "";
     elements.push({
       kind: "surah-header",
       number: s.number,
@@ -442,6 +490,7 @@ export function compileBook(
       ayahCount: s.ayahCount,
       intro,
       showBismillah,
+      range,
     });
     toc.push({
       level: 1,
@@ -453,6 +502,30 @@ export function compileBook(
 
     const sections = effectiveSections(config, s.number);
     const sectionByStart = new Map(sections.map((sec) => [sec.start, sec]));
+
+    if (usesParagraphs(config.ayahLayout, s.number)) {
+      const printed = forExport ? s.ayahs.filter(renderable) : s.ayahs;
+      for (const group of groupAyahsBySection(printed, sections.map((sec) => sec.start))) {
+        const sec = group.section != null ? sectionByStart.get(group.section) : undefined;
+        if (sec) {
+          elements.push({
+            kind: "passage",
+            surahNumber: s.number,
+            start: sec.start,
+            end: sec.end,
+            title: sec.title,
+          });
+        }
+        const ayahs: BookParagraphAyah[] = group.ayahs.map((a) => {
+          const included = isIncluded(a.status, config.contentSource);
+          if (included) ayahsIncluded += 1;
+          else ayahsOmitted += 1;
+          return { number: a.number, arabic: a.arabic, creole: a.creole, status: a.status, omitted: !included };
+        });
+        elements.push({ kind: "paragraph", surahNumber: s.number, ayahs });
+      }
+      continue;
+    }
 
     for (const a of s.ayahs) {
       if (forExport && !renderable(a)) continue;
@@ -481,8 +554,10 @@ export function compileBook(
     }
   }
 
-  for (const block of config.backMatter) {
-    elements.push({ kind: "back-matter", block });
+  if (!standalone) {
+    for (const block of config.backMatter) {
+      elements.push({ kind: "back-matter", block });
+    }
   }
 
   if (tocElementIndex >= 0) {
@@ -490,6 +565,7 @@ export function compileBook(
   }
 
   return {
+    scope,
     elements,
     toc,
     stats: { surahsIncluded, ayahsIncluded, ayahsOmitted },

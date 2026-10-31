@@ -18,12 +18,21 @@ import {
   type BookSurah,
   type PassageSection,
 } from "@/lib/book/types";
+import {
+  groupAyahsBySection,
+  parseBookScope,
+  partialRange,
+  surahsInScope,
+  usesParagraphs,
+  type AyahLayout,
+} from "@/lib/book/scope";
 
 // Surahs 1 (Al-Fatihah) and 9 (At-Tawbah) carry no Bismillah heading.
 const NO_BISMILLAH = new Set([1, 9]);
 const BISMILLAH_AR = "بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ";
 
-type PreviewScope = "cover" | "full" | `surah-${number}`;
+/** "cover" shows only the front matter; the rest match the export's ?scope= keys. */
+export type PreviewScope = "cover" | "full" | `surah-${number}` | `juz-${number}`;
 
 function paragraphs(text: string): string[] {
   return text
@@ -117,6 +126,8 @@ const SurahBlock = memo(function SurahBlock({
   includeArabic,
   includeBismillah,
   contentSource,
+  range,
+  asParagraphs,
 }: {
   surah: BookSurah;
   section: { label: string; title: string; intro: string } | undefined;
@@ -125,10 +136,17 @@ const SurahBlock = memo(function SurahBlock({
   includeArabic: boolean;
   includeBismillah: boolean;
   contentSource: BookConfig["contentSource"];
+  /** Set when a juz covers only part of this surah. */
+  range: { start: number; end: number; continued: boolean } | null;
+  /** Section by section: merge each passage's verses into one paragraph. */
+  asParagraphs: boolean;
 }) {
   const { shown } = useReference();
-  const showBismillah = includeBismillah && !NO_BISMILLAH.has(surah.number);
+  const continued = range?.continued ?? false;
+  const showBismillah = includeBismillah && !NO_BISMILLAH.has(surah.number) && !continued;
   const passageByStart = new Map(passages.map((p) => [p.start, p]));
+  const isOmitted = (a: BookSurah["ayahs"][number]) =>
+    contentSource === "approved" && !APPROVED_STATUSES.includes(a.status);
   return (
     <>
       {section ? (
@@ -164,8 +182,17 @@ const SurahBlock = memo(function SurahBlock({
           </div>
           <div className="text-[14px] italic text-[#6f665a]">{surah.nameEnglish}</div>
           <div className="mt-2 text-[11.5px] uppercase tracking-wider text-[#9a8f7d]">
-            {surah.revelationPlace ? `${surah.revelationPlace} · ` : ""}
-            {surah.ayahCount} vèsè
+            {range ? (
+              <>
+                {range.continued ? "kontinye · " : surah.revelationPlace ? `${surah.revelationPlace} · ` : ""}
+                vèsè {range.start}–{range.end} nan {surah.ayahCount}
+              </>
+            ) : (
+              <>
+                {surah.revelationPlace ? `${surah.revelationPlace} · ` : ""}
+                {surah.ayahCount} vèsè
+              </>
+            )}
           </div>
         </header>
 
@@ -188,21 +215,52 @@ const SurahBlock = memo(function SurahBlock({
           </div>
         ) : null}
 
+        {asParagraphs ? (
+          <div className="space-y-4">
+            {groupAyahsBySection(surah.ayahs, passages.map((p) => p.start)).map((g) => {
+              const passage = g.section != null ? passageByStart.get(g.section) : undefined;
+              return (
+                <div key={g.ayahs[0].number}>
+                  {passage ? <PassageHeading title={passage.title} /> : null}
+                  {includeArabic ? (
+                    <div className="arabic mb-2 text-right text-[21px] leading-[2.1] text-[#26221d]" lang="ar">
+                      {g.ayahs.map((a) => (
+                        <span key={a.number}>
+                          {a.arabic}
+                          <span className="arabic mx-1 text-[15px] text-[#9a7b2f]">﴿{a.number}﴾</span>{" "}
+                        </span>
+                      ))}
+                    </div>
+                  ) : null}
+                  <p className="text-[15.5px] leading-[1.85] text-[#322e29]" style={{ textAlign: "justify" }}>
+                    {g.ayahs.map((a) => (
+                      <span key={a.number}>
+                        <VerseNum n={a.number} />
+                        {isOmitted(a) ? (
+                          <span className="italic text-[#b4a98f]">[Vèsè {a.number} — poko apwouve]</span>
+                        ) : a.creole.trim() ? (
+                          a.creole
+                        ) : (
+                          <span className="italic text-[#b4a98f]">[tradiksyon poko fèt]</span>
+                        )}{" "}
+                      </span>
+                    ))}
+                  </p>
+                  {shown.en ? <ReferenceParagraph lang="en" ayahs={g.ayahs} /> : null}
+                  {shown.fr ? <ReferenceParagraph lang="fr" ayahs={g.ayahs} /> : null}
+                </div>
+              );
+            })}
+          </div>
+        ) : (
         <div className="space-y-4">
           {surah.ayahs.map((a) => {
-            const omitted = contentSource === "approved" && !APPROVED_STATUSES.includes(a.status);
+            const omitted = isOmitted(a);
             const untranslated = !a.creole.trim();
             const passage = passageByStart.get(a.number);
             return (
               <div key={a.number} className="break-inside-avoid">
-                {passage ? (
-                  <div className="mb-3 mt-6 text-center first:mt-0">
-                    <div className="mx-auto mb-2 h-px w-10 bg-[#d8c79a]" />
-                    <h3 className="text-[15px] font-semibold uppercase tracking-wide text-[#9a7b2f]">
-                      {passage.title}
-                    </h3>
-                  </div>
-                ) : null}
+                {passage ? <PassageHeading title={passage.title} /> : null}
                 {includeArabic ? (
                   <div className="arabic mb-1 text-right text-[21px] leading-[2] text-[#26221d]" lang="ar">
                     {a.arabic}
@@ -210,11 +268,7 @@ const SurahBlock = memo(function SurahBlock({
                   </div>
                 ) : null}
                 <p className="text-[15.5px] leading-[1.85] text-[#322e29]" style={{ textAlign: "justify" }}>
-                  {!includeArabic ? (
-                    <span className="mr-1 align-super text-[11px] font-semibold text-[#9a7b2f]">
-                      {a.number}
-                    </span>
-                  ) : null}
+                  {!includeArabic ? <VerseNum n={a.number} /> : null}
                   {omitted ? (
                     <span className="italic text-[#b4a98f]">[Vèsè {a.number} — poko apwouve]</span>
                   ) : untranslated ? (
@@ -251,10 +305,73 @@ const SurahBlock = memo(function SurahBlock({
             );
           })}
         </div>
+        )}
       </Page>
     </>
   );
 });
+
+function PassageHeading({ title }: { title: string }) {
+  return (
+    <div className="mb-3 mt-6 text-center first:mt-0">
+      <div className="mx-auto mb-2 h-px w-10 bg-[#d8c79a]" />
+      <h3 className="text-[15px] font-semibold uppercase tracking-wide text-[#9a7b2f]">{title}</h3>
+    </div>
+  );
+}
+
+function VerseNum({ n }: { n: number }) {
+  return <span className="mr-1 align-super text-[11px] font-semibold text-[#9a7b2f]">{n}</span>;
+}
+
+/** Screen-only EN/FR reference for a merged paragraph (never exported). */
+function ReferenceParagraph({ lang, ayahs }: { lang: "en" | "fr"; ayahs: BookSurah["ayahs"] }) {
+  const withText = ayahs.filter((a) => (lang === "en" ? a.english : a.french));
+  if (!withText.length) return null;
+  const accent = lang === "en" ? "border-[#5a8f6f]/50" : "border-[#c9a24b]/50";
+  return (
+    <p
+      lang={lang}
+      className={cn("mt-2 border-l-2 pl-3 text-[13.5px] italic leading-[1.7] text-[#7a7264] print:hidden", accent)}
+      style={{ textAlign: "justify" }}
+    >
+      <span className="mr-1 align-super text-[9px] font-semibold not-italic text-[#5a8f6f]">
+        {lang.toUpperCase()}
+      </span>
+      {withText.map((a) => (
+        <span key={a.number}>
+          <span className="mr-0.5 align-super text-[9px] not-italic">{a.number}</span>
+          {lang === "en" ? a.english : a.french}{" "}
+        </span>
+      ))}
+    </p>
+  );
+}
+
+/** Two-way pill: one verse per line, or one paragraph per passage section. */
+function LayoutToggle({ value, onChange }: { value: AyahLayout; onChange: (v: AyahLayout) => void }) {
+  return (
+    <div
+      className="inline-flex overflow-hidden rounded-md border border-line text-[12px] font-medium"
+      title="How verses print — in the preview and in PDF / DOCX. Al-Fatiha always stays line by line."
+    >
+      {(["lines", "paragraphs"] as const).map((v) => (
+        <button
+          key={v}
+          type="button"
+          aria-pressed={value === v}
+          onClick={() => onChange(v)}
+          className={cn(
+            "px-2.5 py-1.5 transition-colors",
+            value === v ? "bg-haiti-blue text-white" : "bg-white text-muted hover:text-ink",
+          )}
+        >
+          {v === "lines" ? "Line by line" : "By section"}
+        </button>
+      ))}
+    </div>
+  );
+}
 
 // ---------------------------------------------------------------------------
 // Arabic toggle — a toolbar pill that sits beside the EN/FR reference toggles.
@@ -303,13 +420,23 @@ export function BookPreview({
   config,
   content,
   onToggleArabic,
+  onLayoutChange,
+  scope: controlledScope,
+  onScopeChange,
 }: {
   config: BookConfig;
   content: BookContent;
   /** Flip config.includeArabic from the preview toolbar. Omit to hide the pill. */
   onToggleArabic?: (v: boolean) => void;
+  /** Switch config.ayahLayout from the preview toolbar. Omit to hide the switch. */
+  onLayoutChange?: (v: AyahLayout) => void;
+  /** Controlled scope, so the builder can download what the preview shows. */
+  scope?: PreviewScope;
+  onScopeChange?: (s: PreviewScope) => void;
 }) {
-  const [scope, setScope] = useState<PreviewScope>("cover");
+  const [localScope, setLocalScope] = useState<PreviewScope>("cover");
+  const scope = controlledScope ?? localScope;
+  const setScope = onScopeChange ?? setLocalScope;
 
   const sections = useMemo(() => buildSections(content, config), [content, config]);
 
@@ -328,20 +455,17 @@ export function BookPreview({
     return entries;
   }, [includedSurahs, sections]);
 
-  const visibleSurahs = useMemo(() => {
-    if (scope === "full") return includedSurahs;
-    if (scope.startsWith("surah-")) {
-      const n = Number(scope.slice(6));
-      return includedSurahs.filter((s) => s.number === n);
-    }
-    return [];
-  }, [scope, includedSurahs]);
+  const visibleSurahs = useMemo(
+    () => (scope === "cover" ? [] : surahsInScope(includedSurahs, parseBookScope(scope))),
+    [scope, includedSurahs],
+  );
 
   const hasContent = content.surahs.length > 0;
-  const isSingleSurah = scope !== "cover" && scope !== "full";
-  // Front matter (title page → TOC) only when viewing the whole book; a single
-  // surah shows just that surah.
-  const showFront = !isSingleSurah;
+  const juzNumber = scope.startsWith("juz-") ? Number(scope.slice(4)) : null;
+  // A single surah or juz shows just that part, exactly as it downloads; the
+  // front matter (title page → TOC) and Part dividers belong to the whole book.
+  const standalone = scope !== "cover" && scope !== "full";
+  const showFront = !standalone;
 
   return (
     <div className="flex h-full flex-col">
@@ -349,6 +473,7 @@ export function BookPreview({
       <div className="flex flex-wrap items-center gap-2 border-b border-line bg-white/60 px-4 py-2.5">
         <span className="text-[12px] font-semibold uppercase tracking-wider text-muted">Preview</span>
         <div className="ml-auto inline-flex items-center gap-1.5">
+          {onLayoutChange ? <LayoutToggle value={config.ayahLayout} onChange={onLayoutChange} /> : null}
           {onToggleArabic ? (
             <ArabicToggle checked={config.includeArabic} onChange={onToggleArabic} />
           ) : null}
@@ -365,6 +490,13 @@ export function BookPreview({
             {includedSurahs.map((s) => (
               <option key={s.number} value={`surah-${s.number}`}>
                 {s.number}. {s.nameTransliteration}
+              </option>
+            ))}
+          </optgroup>
+          <optgroup label="Juz">
+            {Array.from({ length: 30 }, (_, i) => i + 1).map((j) => (
+              <option key={j} value={`juz-${j}`}>
+                Juz {j} — {JUZ_NAMES[j]}
               </option>
             ))}
           </optgroup>
@@ -468,18 +600,43 @@ export function BookPreview({
             </p>
           </Page>
         ) : (
-          visibleSurahs.map((s) => (
-            <SurahBlock
-              key={s.number}
-              surah={s}
-              section={sections.get(s.number)}
-              intro={config.includeSurahIntros ? effectiveIntro(config, s.number) : ""}
-              passages={effectiveSections(config, s.number)}
-              includeArabic={config.includeArabic}
-              includeBismillah={config.includeBismillah}
-              contentSource={config.contentSource}
-            />
-          ))
+          <>
+            {juzNumber ? (
+              <Page className="flex min-h-[260px] flex-col items-center justify-center text-center">
+                <div className="text-[12px] uppercase tracking-[0.35em] text-[#9a7b2f]">Juz {juzNumber}</div>
+                <h2 className="mt-4 text-[30px] font-semibold leading-tight text-[#1c1a17]">
+                  {JUZ_NAMES[juzNumber]}
+                </h2>
+                {config.juzIntros[String(juzNumber)] ? (
+                  <div className="mt-6 max-w-[88%] text-left">
+                    <Prose text={config.juzIntros[String(juzNumber)]} />
+                  </div>
+                ) : null}
+              </Page>
+            ) : null}
+            {visibleSurahs.length === 0 ? (
+              <Page className="text-center">
+                <p className="text-[14px] italic text-[#6f665a]">Nothing to show for this selection yet.</p>
+              </Page>
+            ) : null}
+            {visibleSurahs.map((s) => {
+              const range = juzNumber ? partialRange(s) : null;
+              return (
+                <SurahBlock
+                  key={s.number}
+                  surah={s}
+                  section={standalone ? undefined : sections.get(s.number)}
+                  intro={config.includeSurahIntros && !range?.continued ? effectiveIntro(config, s.number) : ""}
+                  passages={effectiveSections(config, s.number)}
+                  includeArabic={config.includeArabic}
+                  includeBismillah={config.includeBismillah}
+                  contentSource={config.contentSource}
+                  range={range}
+                  asParagraphs={usesParagraphs(config.ayahLayout, s.number)}
+                />
+              );
+            })}
+          </>
         )}
 
         {/* Back matter */}

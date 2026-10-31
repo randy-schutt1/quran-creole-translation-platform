@@ -6,6 +6,7 @@ import { getBookConfig } from "@/lib/book/config";
 import { getBookContent } from "@/lib/book/content";
 import { compileBook } from "@/lib/book/types";
 import { renderBookPdf, renderBookDocx } from "@/lib/book/render";
+import { bookScopeFilename, bookScopeKey, parseBookScope } from "@/lib/book/scope";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -33,15 +34,25 @@ export async function GET(req: NextRequest) {
     );
   }
 
-  const format = new URL(req.url).searchParams.get("format");
+  const params = new URL(req.url).searchParams;
+  const format = params.get("format");
   if (format !== "pdf" && format !== "docx") {
     return NextResponse.json({ error: "Invalid 'format' — use pdf or docx." }, { status: 400 });
   }
 
+  // ?scope=surah-36 | juz-2 prints just that part; absent/"full" is the whole book.
+  const scope = parseBookScope(params.get("scope"));
+
   let buf: Buffer;
   try {
     const [config, content] = await Promise.all([getBookConfig(), getBookContent()]);
-    const book = compileBook(content, config, { forExport: true });
+    const book = compileBook(content, config, { forExport: true, scope });
+    if (scope.kind !== "full" && book.stats.ayahsIncluded === 0) {
+      return NextResponse.json(
+        { error: "Nothing to print yet — no translated verses in this selection for the current content source." },
+        { status: 404 },
+      );
+    }
     buf = format === "pdf" ? await renderBookPdf(book, config) : await renderBookDocx(book, config);
   } catch (e) {
     return NextResponse.json(
@@ -50,13 +61,13 @@ export async function GET(req: NextRequest) {
     );
   }
 
-  const filename = `koran-book-${new Date().toISOString().slice(0, 10)}.${format}`;
+  const filename = bookScopeFilename(scope, new Date().toISOString().slice(0, 10), format);
 
   await recordAudit({
     actorId: null,
     action: "book_exported",
     objectType: "export",
-    metadata: { format, filename },
+    metadata: { format, filename, scope: bookScopeKey(scope) },
   });
 
   return new NextResponse(new Uint8Array(buf), {
