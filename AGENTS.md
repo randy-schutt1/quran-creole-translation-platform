@@ -146,6 +146,10 @@ in `0007` after the live function drifted). It atomically demotes the old `is_cu
   committed** — they exist only locally. `scripts/gen-clear-quran-*.mjs` need `Clear Quran.pdf` at the repo root.
 - `BLOB_READ_WRITE_TOKEN` (optional Vercel Blob storage in `app/api/export/route.ts`) is not in `.env.example`.
 - `next.config.mjs` externalizes `@react-pdf/renderer` and `docx`; bundling them breaks PDF rendering (React #31).
+- Book PDF Arabic (`lib/book/render.ts`): needs `direction: "rtl"` or each line's words come out reversed, and the bundled
+  Scheherazade New — Amiri misplaces the pause marks. **Check rendered pages by eye after any react-pdf or font change.**
+  A book export must stay streamed (Vercel caps plain responses at 4.5 MB). Load react-pdf with `import()`, not
+  `nodeRequire`, or it drops out of the deployed function's file trace; check `.next/server/**/route.js.nft.json`.
 - Env names: see `.env.example` (Supabase URL/anon/service-role, `APP_PASSWORD`, `ADMIN_PASSWORD`,
   `VOLUNTEER_PASSWORD`, `AUTH_COOKIE_SECRET`, `OPENROUTER_API_KEY`, `AI_*`, `NEXT_PUBLIC_DEMO_MODE`, feature flags).
 

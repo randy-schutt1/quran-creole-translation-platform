@@ -11,10 +11,12 @@
 //
 // `process.getBuiltinModule("node:module")` returns the genuine builtin (not
 // webpack's shim), and creating a require rooted at the project cwd resolves
-// `react` and `@react-pdf/renderer` to the single React 18 copy in
-// node_modules — so the element symbols match and rendering works. These
-// packages are listed in `serverExternalPackages` so the tracer ships them
-// alongside the function.
+// `react` to the single React 18 copy that @react-pdf/renderer uses in
+// node_modules — so the element symbols match and rendering works. The tracer
+// can't see through this, so anything loaded here must also be reachable from a
+// plain `import()`: @react-pdf/renderer is imported that way (and is in
+// `serverExternalPackages`, so it stays out of the bundle), which ships it and
+// its copy of `react` with the function.
 
 import "server-only";
 import { join } from "node:path";

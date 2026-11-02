@@ -1425,3 +1425,35 @@ Branch `feat/book-juz-layout`. No DB/schema change — `ayahLayout` is a new fie
   juz dividers in the full book. DOCX keeps them.
 - Logic in `lib/book/scope.ts` (+ `tests/book-scope.test.ts`); verified in the browser (Juz 2, by section) and by
   rendering juz/full PDFs + DOCX offline. Book exports stay rate-limited at 10 per 10 min.
+
+## 2026-11-01 — Book Builder: PDF download fixed; DOCX Arabic corrected
+
+Branch `fix/book-pdf-arabic`. No DB/schema/translation change.
+**Symptom:** PDF button → 500 `Book render failed: Cannot read properties of undefined (reading 'id')` (prod logs show the
+500s; the message itself was never logged). Reproduced locally on Juz 2; DOCX was fine.
+**Cause:** `@react-pdf/renderer` 3.4.5 throws in `reorderLine` on any Arabic line that wraps — 6122 of 6236 verses. Only
+one-line verses survived, so very short surahs (112) passed and hid it.
+**Fixes:**
+- `@react-pdf/renderer` → 4.9.0. It needs `direction: "rtl"` on Arabic or the words in each line come out reversed
+  (letters still shaped, so it looks plausible at a glance). Its line height also reaches children as a fixed height, so
+  large headings set their own (they overlapped their subtitles).
+- Arabic font **Amiri → Scheherazade New**, bundled in `lib/book/fonts/` (OFL) instead of fetched from GitHub at runtime.
+  With Amiri the renderer threw pause marks (ۚ) far from their word, sometimes onto another line, and ۞ fell back to an
+  asterisk. Scheherazade has all 82 codepoints in the text; 7:1, 2:245, 18:1, 36:52, 69:28, 96:15 checked against HarfBuzz.
+- **Would have failed on Vercel even after that:** the whole-book PDF is 4.9 MB (only ~52% of ayat have current text) and
+  a plain function response caps at 4.5 MB → now streamed. `@react-pdf/renderer` was also missing from the route's file
+  trace (`nodeRequire` hides it) → now a plain `import()`; `react` still comes through `nodeRequire`.
+- Each surah is its own `<Page>`, starting on a new page as in the DOCX: whole book 76 s → 9 s. `maxDuration` 120 → 300.
+- DOCX Arabic: real RTL paragraphs (`bidirectional`, no RIGHT alignment since Word flips it) and names the font. Not
+  embedded — the `docx` library writes the embedded font's path with a raw space, which may make Word call the file
+  corrupt, and Word isn't available here to test. Without the font installed Word substitutes another Arabic font.
+- PDF Times body/passage text folds non-WinAnsi letters (one case in the corpus: 2:228 `qurū'` → `quru'`, PDF only). `latin1()`
+  no longer strips — and ’ from headings.
+- Buttons now fetch the file and report errors on the page (was `window.open`: raw JSON in a blank tab, popup-blockable);
+  route logs render failures.
+Verified on `next build` + `next start` with a throwaway local password against live data: buttons, 850-page whole-book
+PDF, Juz 2, surahs, error display. `tests/book-pdf-arabic.test.ts` guards the crash. **Not verified:** on Vercel (needs a
+signed-in click), opening the DOCX in real Word (checked in LibreOffice + python-docx).
+Test runs added audit rows to the live `audit_logs`: about 30 `book_exported`, one `export_generated`, two sign-ins
+labelled "Claude local export test".
+Open: the generic Exports page PDF still draws Arabic in Helvetica (no Arabic glyphs).
