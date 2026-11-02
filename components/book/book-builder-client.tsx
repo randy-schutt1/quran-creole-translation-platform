@@ -64,6 +64,7 @@ export function BookBuilderClient({
   const [status, setStatus] = useState<{ ok: boolean; message: string } | null>(null);
   // What the preview shows is what PDF / DOCX download ("cover" downloads the whole book).
   const [scope, setScope] = useState<PreviewScope>("cover");
+  const [exporting, setExporting] = useState<"pdf" | "docx" | null>(null);
   const exportScope = scope === "cover" ? "full" : scope;
   const exportLabel = useMemo(() => {
     if (exportScope === "full") return "Entire book";
@@ -96,14 +97,43 @@ export function BookBuilderClient({
     [config],
   );
 
+  // Fetched rather than opened in a new tab, so a failure shows here instead of
+  // as raw JSON on a blank page, and so a popup blocker can't swallow the download.
+  const download = useCallback(
+    async (format: "pdf" | "docx") => {
+      setExporting(format);
+      setStatus(null);
+      try {
+        const res = await fetch(`/api/book/export?format=${format}&scope=${exportScope}`);
+        const type = res.headers.get("content-type") ?? "";
+        if (type.includes("text/html")) throw new Error("Your session ended. Sign in again, then retry.");
+        if (!res.ok) {
+          const body = type.includes("json") ? ((await res.json()) as { error?: string }) : null;
+          throw new Error(body?.error ?? `The server answered ${res.status}.`);
+        }
+        const name = /filename="([^"]+)"/.exec(res.headers.get("content-disposition") ?? "")?.[1];
+        const url = URL.createObjectURL(await res.blob());
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = name ?? `koran-book.${format}`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 60_000);
+        setStatus({ ok: true, message: `Downloaded ${a.download}` });
+      } catch (e) {
+        setStatus({ ok: false, message: `Download failed: ${e instanceof Error ? e.message : String(e)}` });
+      } finally {
+        setExporting(null);
+      }
+    },
+    [exportScope],
+  );
+
   const handleExport = useCallback(
     (format: "pdf" | "docx") => {
-      const open = () =>
-        window.open(`/api/book/export?format=${format}&scope=${exportScope}`, "_blank");
-      if (dirty) save(open);
-      else open();
+      if (dirty) save(() => void download(format));
+      else void download(format);
     },
-    [dirty, save, exportScope],
+    [dirty, save, download],
   );
 
   return (
@@ -130,13 +160,13 @@ export function BookBuilderClient({
             Reset
           </Button>
           <div className="ml-auto flex items-center gap-2">
-            <Button size="sm" variant="outline" onClick={() => handleExport("pdf")} disabled={isPending}>
+            <Button size="sm" variant="outline" onClick={() => handleExport("pdf")} disabled={isPending || !!exporting}>
               <FileType className="h-3.5 w-3.5" />
-              PDF
+              {exporting === "pdf" ? "Preparing…" : "PDF"}
             </Button>
-            <Button size="sm" variant="outline" onClick={() => handleExport("docx")} disabled={isPending}>
+            <Button size="sm" variant="outline" onClick={() => handleExport("docx")} disabled={isPending || !!exporting}>
               <FileText className="h-3.5 w-3.5" />
-              DOCX
+              {exporting === "docx" ? "Preparing…" : "DOCX"}
             </Button>
           </div>
         </div>

@@ -10,12 +10,26 @@ import { bookScopeFilename, bookScopeKey, parseBookScope } from "@/lib/book/scop
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-export const maxDuration = 120;
+export const maxDuration = 300;
 
 const MIME = {
   pdf: "application/pdf",
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 } as const;
+
+// Vercel refuses a plain response over 4.5 MB, and the whole-book PDF is past
+// that; a streamed response has no such limit.
+function streamed(buf: Buffer): ReadableStream<Uint8Array> {
+  const CHUNK = 256 * 1024;
+  let offset = 0;
+  return new ReadableStream({
+    pull(controller) {
+      if (offset >= buf.length) return controller.close();
+      controller.enqueue(new Uint8Array(buf.subarray(offset, offset + CHUNK)));
+      offset += CHUNK;
+    },
+  });
+}
 
 export async function GET(req: NextRequest) {
   // Book exports are a reviewer/admin capability — comment-only volunteers excluded.
@@ -55,6 +69,7 @@ export async function GET(req: NextRequest) {
     }
     buf = format === "pdf" ? await renderBookPdf(book, config) : await renderBookDocx(book, config);
   } catch (e) {
+    console.error("[book.export] render failed", { format, scope: bookScopeKey(scope) }, e);
     return NextResponse.json(
       { error: `Book render failed: ${e instanceof Error ? e.message : String(e)}` },
       { status: 500 },
@@ -70,7 +85,7 @@ export async function GET(req: NextRequest) {
     metadata: { format, filename, scope: bookScopeKey(scope) },
   });
 
-  return new NextResponse(new Uint8Array(buf), {
+  return new NextResponse(streamed(buf), {
     status: 200,
     headers: {
       "Content-Type": MIME[format],
