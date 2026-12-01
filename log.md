@@ -1518,3 +1518,20 @@ Earlier rules re-checked across 37–114 drafts: `diverje`, `pran pitit`, `tizon
   28:31 `tap`, 30:11/30:27 `ki ap` (= `k'ap`), 33:6 `(frè nou nanrelij yon)`, 33:35 `Fanm` / `fanmki`, 33:51 `se piwòch`,
   16:92 `asepte`, 22:5 `ansuit`, 20:13 `donk`.
 - Still open from 2026-10-26: 10:68 / 19:35 `pran yon pitit`; 16:112 `rat grangou`.
+
+## 2026-11-30 — Gabriel throughout; Mouhammad confirmed (Randy's decision)
+
+Branch `fix/gabriel-mouhammad`. Randy: "Keep Gabriel throughout and make it Mouhammad."
+- **Approved text:** `Jibril` → `Gabriel` in 16:102, 19:17, 19:24, 19:64, 20:96, 21:91, 26:193 — batch
+  `2026-11-30-gabriel-approved.json`, `apply-text-edits.mjs --commit` (7/7, new versions through the RPC; maxSurah 35,
+  the sheikh is in 36). Translator notes on approved versions on 3 approved verses still mention Jibril (internal; not printed).
+- **Drafts:** 53:5, 53:13 text, and 11 draft notes (39:68 `Gabriel, Michel, Israfil`, 42:51, 53:5–13, 66:12, 69:40) —
+  `2026-11-30-gabriel-drafts.json`, loaded with `load-creole-drafts.mjs`.
+- **Book data:** Creole section headings (`Muhammad` ×3 → `Mouhammad`, `Jibril` ×3 → `Gabriel`) and surah intros (74, 96
+  `zanj Gabriel`; `Muhammad` → `Mouhammad`) in `scripts/data/{section-titles,intro}-ht.json`; `lib/book/clear-quran-*.ts`
+  regenerated (11 lines changed).
+- **Mouhammad:** no other spelling left in any verse text or note (the 14–35 audit fixed 32:3). In-app Glossary row
+  `Muhammad` → `Mouhammad` (+ audit_logs row).
+- `audit-surah.mjs` gains `style-angel-name` (flags `Jibril`/`Mikal`). TEMPLATE §2 angels row = decided.
+- Still stale in the in-app Glossary: `Jan Batis` and `Zacharie`, while the approved text uses `Yahya` (5×) and
+  `Zakariya` (9×).

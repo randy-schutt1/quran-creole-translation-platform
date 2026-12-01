@@ -30,29 +30,29 @@
     },
     {
       "ayah_number": 5,
-      "creole": "se yon [zanj] ki gen anpil fòs (Jibril) ki enstwi l li,",
-      "notes": "AKIDA — «chadid al-qouwa» = Jibril (Gabriel), dapre Ibn Mas'oud, Aicha ak majorite egzejèt yo (Ibn Kathir); se konsa Saheeh ak Hamidullah tou. Konpare 81:20 «ki gen gwo fòs» (bouyon anvan).",
+      "creole": "se yon [zanj] ki gen anpil fòs (Gabriel) ki enstwi l li,",
+      "notes": "AKIDA — «chadid al-qouwa» = Gabriel, dapre Ibn Mas'oud, Aicha ak majorite egzejèt yo (Ibn Kathir); se konsa Saheeh ak Hamidullah tou. Konpare 81:20 «ki gen gwo fòs» (bouyon anvan).",
       "confidence": 0.88,
       "flag_for_imam": true
     },
     {
       "ayah_number": 6,
       "creole": "ki gen yon konstitisyon solid; epi li parèt kanpe dwat [nan vrè fòm li],",
-      "notes": "AKIDA — «fastawa» isit la se Jibril ki parèt kanpe nan vrè fòm zanj li (Ibn Kathir; Hamidullah: «sous sa forme réelle»), PA istawa Allah sou Twòn nan (7:54). Pa itilize fòm «Li etabli Li… (istawa)» isit la. «Dhou mirra» = fòs/konstitisyon solid (Qatada), oswa bèl aparans (Ibn Abbas).",
+      "notes": "AKIDA — «fastawa» isit la se Gabriel ki parèt kanpe nan vrè fòm zanj li (Ibn Kathir; Hamidullah: «sous sa forme réelle»), PA istawa Allah sou Twòn nan (7:54). Pa itilize fòm «Li etabli Li… (istawa)» isit la. «Dhou mirra» = fòs/konstitisyon solid (Qatada), oswa bèl aparans (Ibn Abbas).",
       "confidence": 0.85,
       "flag_for_imam": true
     },
     {
       "ayah_number": 7,
       "creole": "pandan li te nan orizon ki pi wo a.",
-      "notes": "Konpare 81:23 «li te wè l (zanj Jibril) nan orizon ki klè a» (bouyon anvan).",
+      "notes": "Konpare 81:23 «li te wè l (zanj Gabriel) nan orizon ki klè a» (bouyon anvan).",
       "confidence": 0.9,
       "flag_for_imam": false
     },
     {
       "ayah_number": 8,
       "creole": "Apre sa, li pwoche, epi li desann vin pi pre,",
-      "notes": "AKIDA — vèsè 8–10: majorite (Aicha, Ibn Mas'oud — Boukhari, Mouslim) di se Jibril ki pwoche bò kote Pwofèt la. Gen yon rapò Charik nan Boukhari (hadith Mi'raj) ki atribiye «pwoche» a bay Allah; anpil savan kritike pawòl sa yo nan rapò Charik la. Tradiksyon an swiv majorite a (pwonon miniskil «li»); imam an konfime.",
+      "notes": "AKIDA — vèsè 8–10: majorite (Aicha, Ibn Mas'oud — Boukhari, Mouslim) di se Gabriel ki pwoche bò kote Pwofèt la. Gen yon rapò Charik nan Boukhari (hadith Mi'raj) ki atribiye «pwoche» a bay Allah; anpil savan kritike pawòl sa yo nan rapò Charik la. Tradiksyon an swiv majorite a (pwonon miniskil «li»); imam an konfime.",
       "confidence": 0.82,
       "flag_for_imam": true
     },
@@ -66,14 +66,14 @@
     {
       "ayah_number": 10,
       "creole": "Konsa, Li revele bay sèvitè Li a (Mouhammad) sa Li te revele a.",
-      "notes": "AKIDA — de lekti: (1) Allah revele bay sèvitè Li a (Mouhammad), atravè Jibril (Hamidullah: «Il révéla à Son serviteur»); (2) Jibril revele bay sèvitè Allah la sa li te revele a (Saheeh: «he revealed to His Servant»). Ibn Kathir site toude. Bouyon an kenbe «Li» majiskil (Allah kòm sous revelasyon an); si imam an pito lekti (2), ekri «li revele bay sèvitè Allah la».",
+      "notes": "AKIDA — de lekti: (1) Allah revele bay sèvitè Li a (Mouhammad), atravè Gabriel (Hamidullah: «Il révéla à Son serviteur»); (2) Gabriel revele bay sèvitè Allah la sa li te revele a (Saheeh: «he revealed to His Servant»). Ibn Kathir site toude. Bouyon an kenbe «Li» majiskil (Allah kòm sous revelasyon an); si imam an pito lekti (2), ekri «li revele bay sèvitè Allah la».",
       "confidence": 0.8,
       "flag_for_imam": true
     },
     {
       "ayah_number": 11,
       "creole": "Kè [Pwofèt la] pa t bay manti sou sa li te wè a.",
-      "notes": "AKIDA — Ibn Abbas: li te wè l ak kè l (Mouslim). Aicha: se Jibril li te wè, nan vrè fòm li (Boukhari, Mouslim); Pwofèt la di sou Allah: «Se yon limyè; kijan mwen ta wè L?» (Mouslim). Pa presize nan tèks la.",
+      "notes": "AKIDA — Ibn Abbas: li te wè l ak kè l (Mouslim). Aicha: se Gabriel li te wè, nan vrè fòm li (Boukhari, Mouslim); Pwofèt la di sou Allah: «Se yon limyè; kijan mwen ta wè L?» (Mouslim). Pa presize nan tèks la.",
       "confidence": 0.85,
       "flag_for_imam": true
     },
@@ -85,8 +85,8 @@
     },
     {
       "ayah_number": 13,
-      "creole": "E anverite, li te wè l (Jibril) yon lòt fwa, nan yon lòt desant,",
-      "notes": "AKIDA — «li te wè l»: Jibril nan vrè fòm li, dezyèm fwa (lannwit Mi'raj la). Aicha: «Mwen te mande Pwofèt la sou sa, li di: se Jibril» (Mouslim). Glòs (Jibril) swiv majorite a; imam an konfime.",
+      "creole": "E anverite, li te wè l (Gabriel) yon lòt fwa, nan yon lòt desant,",
+      "notes": "AKIDA — «li te wè l»: Gabriel nan vrè fòm li, dezyèm fwa (lannwit Mi'raj la). Aicha: «Mwen te mande Pwofèt la sou sa, li di: se Gabriel» (Mouslim). Glòs (Gabriel) swiv majorite a; imam an konfime.",
       "confidence": 0.85,
       "flag_for_imam": true
     },
