@@ -248,6 +248,12 @@ const REPORT_MECHANICAL = [
     re: new RegExp(`${LB}(?:Muhammad|Mohammad|Mohamed|Mouhamed|Mohammed)${RB}`, "gu"),
   },
   {
+    id: "style-angel-name",
+    severity: "medium",
+    label: 'Angel\'s name — house form is "Gabriel" (Randy, 2026-11-30); Mikal = "Michel" (2:98)',
+    re: new RegExp(`${LB}(?:Jibril|Djibril|Jibrīl|Mikal|Mikail)${RB}`, "gu"),
+  },
+  {
     id: "style-satan",
     severity: "medium",
     label: 'Satan — house form is "dyab la (shaytan)" / "dyab yo (shaytan yo)"',

@@ -1,0 +1,56 @@
+{
+ "batch": "2026-11-30-gabriel-approved",
+ "reason": "Randy 2026-11-30: the angel is Gabriel throughout (never Jibril), as approved at 2:97–98",
+ "maxSurah": 35,
+ "edits": [
+  {
+   "ref": "16:102",
+   "find": "Jibril",
+   "replace": "Gabriel",
+   "word": true,
+   "rule": "Gabriel"
+  },
+  {
+   "ref": "19:17",
+   "find": "Jibril",
+   "replace": "Gabriel",
+   "word": true,
+   "rule": "Gabriel"
+  },
+  {
+   "ref": "19:24",
+   "find": "Jibril",
+   "replace": "Gabriel",
+   "word": true,
+   "rule": "Gabriel"
+  },
+  {
+   "ref": "19:64",
+   "find": "Jibril",
+   "replace": "Gabriel",
+   "word": true,
+   "rule": "Gabriel"
+  },
+  {
+   "ref": "20:96",
+   "find": "Jibril",
+   "replace": "Gabriel",
+   "word": true,
+   "rule": "Gabriel"
+  },
+  {
+   "ref": "21:91",
+   "find": "Jibril",
+   "replace": "Gabriel",
+   "word": true,
+   "rule": "Gabriel"
+  },
+  {
+   "ref": "26:193",
+   "find": "Jibril",
+   "replace": "Gabriel",
+   "word": true,
+   "rule": "Gabriel"
+  }
+ ]
+}
