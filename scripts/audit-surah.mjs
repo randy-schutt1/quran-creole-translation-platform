@@ -24,6 +24,10 @@
 //   node scripts/audit-surah.mjs --surah 3 --commit     # apply mechanical fixes
 //   node scripts/audit-surah.mjs --surah 5 --status any # audit drafts too
 //   node scripts/audit-surah.mjs --surah 3 --json out.json
+//   node scripts/audit-surah.mjs --surah 21 --commit --skip 21:87,21:39
+//       --skip holds those verses' mechanical fixes back: a verse that also carries a
+//       judgment defect is annotated whole instead, so we don't mint a version that
+//       still has the defect.
 
 import { writeFileSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -42,6 +46,13 @@ const COMMIT = argv.includes("--commit");
 const SURAH = Number(flag("surah", 3));
 const STATUS = String(flag("status", "approved")); // "approved" | "any"
 const JSON_OUT = flag("json", null);
+const SKIP = new Set(
+  String(flag("skip", "") ?? "")
+    .split(",")
+    .map((r) => r.trim())
+    .filter(Boolean)
+    .map((r) => (r.includes(":") ? r : `${SURAH}:${r}`)),
+);
 
 if (!Number.isInteger(SURAH) || SURAH < 1 || SURAH > 114) {
   console.error(`Bad --surah: ${flag("surah")}`);
@@ -718,12 +729,17 @@ async function main() {
   }
 
   if (!COMMIT) {
-    console.log(`\nDRY RUN — nothing written. Re-run with --commit to apply the ${writes.length} mechanical fixes.`);
+    const wouldHold = writes.filter((w) => SKIP.has(`${SURAH}:${w.ayah}`));
+    if (wouldHold.length) console.log(`\n--skip would hold: ${wouldHold.map((w) => `${SURAH}:${w.ayah}`).join(", ")}`);
+    console.log(`\nDRY RUN — nothing written. Re-run with --commit to apply the ${writes.length - wouldHold.length} mechanical fixes.`);
     return;
   }
 
-  console.log(`\nCOMMITTING ${writes.length} mechanical fixes as new versions…`);
-  for (const w of writes) {
+  const held = writes.filter((w) => SKIP.has(`${SURAH}:${w.ayah}`));
+  const toWrite = writes.filter((w) => !SKIP.has(`${SURAH}:${w.ayah}`));
+  if (held.length) console.log(`\nHELD (--skip, judgment pending): ${held.map((w) => `${SURAH}:${w.ayah}`).join(", ")}`);
+  console.log(`\nCOMMITTING ${toWrite.length} mechanical fixes as new versions…`);
+  for (const w of toWrite) {
     const { data: maxRow } = await svc
       .from("translation_versions")
       .select("version_number")

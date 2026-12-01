@@ -1,0 +1,40 @@
+{
+  "author": "Odit otomatik (ash-Shu'ara)",
+  "findings": [
+    {
+      "ayah": 7,
+      "kind": "kontni",
+      "text": "«nan chak kalite [plant] yon bote» — «yon bote» rete san lyen ak rès fraz la. Arab la: «min kulli zawjin karīm» (EN: «every noble kind»; FR: «couples généreux de toutes sortes»). Pwopozisyon: «… nan chak kalite [plant] ki gen yon bote?» (oswa jan li te ye a: «… ki bèl?»)."
+    },
+    {
+      "ayah": 8,
+      "kind": "non",
+      "text": "«men pifò nan yo pa kwè» — menm refren an parèt 7 lòt fwa nan sourat la (26:67, 103, 121, 139, 158, 174, 190) e la ou chwazi pase a («pa t kwè»), jan arab la di «wa mā kāna» (pase). Pwopozisyon pou menm fòm nan tout kote: «men pifò nan yo pa t kwè.»"
+    },
+    {
+      "ayah": 37,
+      "kind": "kontni",
+      "text": "GRAV — «Konsa, majisyen yo te rasanble pou randevou yon jou ki byen koni.» — se tèks vèsè 26:38 la menm, mo pou mo; sa vèsè 26:37 di a pèdi. Arab la: «yaʾtūka bi-kulli saḥḥārin ʿalīm» (EN: «Who will bring you every learned, skilled magician»; FR: «et t'amener tout grand magicien savant»). Anplis, gimè «…» ki louvri nan 26:36 la pa fèmen ankò. Pwopozisyon: «pou yo pote ba ou tout gran majisyen ki save».»"
+    },
+    {
+      "ayah": 81,
+      "kind": "non",
+      "text": "«e Sila k'ap fè m mouri» — nan rès kòpis la, rasin *amāta* toujou tradui «bay lanmò» (8 fwa: 2:258, 7:158, 9:116…); «fè m mouri» parèt sèlman isit. Pwopozisyon: «e Sila k'ap ban mwen lanmò, e apre sa k'ap ban mwen lavi;»"
+    },
+    {
+      "ayah": 84,
+      "kind": "kontni",
+      "text": "«yon renome verite» — de non kole san lyen, fraz la pa koule. Arab la: «lisāna ṣidqin» (EN: «a mention of honor»; FR: «une mention honorable»). Nan 19:50 (menm ekspresyon) ou te apwouve «yon renome ki wo nan verite» (la gen «ʿaliyyā» an plis). Pwopozisyon: «E ban mwen yon renome nan verite pami jenerasyon k'ap vini yo.»"
+    },
+    {
+      "ayah": 181,
+      "kind": "ponktiyasyon",
+      "text": "«(byen mesure)» ak «( nan sa t'achète)» — de mo fransè (mesure, achète) ak yon espas anplis apre «(». Pwopozisyon: «Bay mezi a nèt (byen mezire), e pa pami moun k'ap fè [lòt] pèdi (nan sa yo achte).»"
+    },
+    {
+      "ayah": 215,
+      "kind": "kontni",
+      "text": "«E bese zèl e aji [ak dousè]» — «ou» tonbe: arab la di «janāḥaka» (zèl OU). Nan 15:88 (menm ekspresyon) ou te apwouve «bese zèl ou». Pwopozisyon: «E bese zèl ou e aji [ak dousè] pou kwayan k'ap swiv ou yo.»"
+    }
+  ]
+}

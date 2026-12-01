@@ -25,6 +25,8 @@ Run every script from the repo root (`node scripts/<name>.mjs …`).
   brackets, unnoted aqida verses, length-vs-Saheeh candidates). **Dry-run by default.**
   `--commit` applies ONLY the unambiguous mechanical class, as new append-only versions promoted
   through the RPC. `--status any` also lints `ai_drafted` segments. `--json <file>` for structured output.
+  `--skip 21:87,22:5` holds those verses' mechanical fixes back: a verse that also carries a judgment
+  note is annotated whole (typo included) instead of getting a new version that still has the defect.
 - `node scripts/post-audit-annotations.mjs --surah N --file scripts/data/audit-findings/surah-N.json --commit`
   — publishes non-mechanical findings as open annotations on `/read/surah/N` so the sheikh rules on
   them in context. The JSON is `{ author, findings: [{ ayah, kind, text }] }` with `kind` ∈
