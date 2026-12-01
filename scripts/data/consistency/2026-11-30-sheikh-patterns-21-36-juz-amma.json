@@ -1,0 +1,15 @@
+{
+  "batch": "2026-11-30-sheikh-patterns-21-36-juz-amma",
+  "reason": "Carry the sheikh's 21–36 edits forward into Juz Amma drafts with the same Arabic: refè (yuʿīd), gout espèm (nuṭfa), depase tout limit (ṭaghā)",
+  "dir": "final",
+  "minSurah": 78,
+  "maxSurah": 114,
+  "edits": [
+    { "ref": "79:17", "find": "li depase limit.", "replace": "li depase tout limit.", "rule": "innahu ṭaghā",
+      "why": "his 20:24, identical Arabic (idhhab ilā firʿawna innahu ṭaghā)" },
+    { "ref": "80:19", "find": "yon ti gout dlo (espèm)", "replace": "yon gout espèm", "rule": "nuṭfa",
+      "why": "approved 16:4, 18:37, 23:13–14, 35:11 «gout espèm»" },
+    { "ref": "85:13", "find": "epi ki repete l (fè l tounen ankò).", "replace": "epi k'ap refè l.", "rule": "yubdiʾu wa yuʿīd",
+      "why": "his 29:19, 30:11, 30:27 repete → refè (= 10:4, 27:64)" }
+  ]
+}

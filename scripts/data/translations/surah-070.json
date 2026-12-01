@@ -47,7 +47,7 @@
     },
     {
       "ayah_number": 8,
-      "creole": "Jou kote syèl la ap tankou metal fonn,",
+      "creole": "Jou kote syèl la ap tankou metal ki fonn,",
       "confidence": 0.87,
       "flag_for_imam": false
     },
@@ -201,7 +201,7 @@
     },
     {
       "ayah_number": 32,
-      "creole": "ak moun k'ap veye sou depo yo konfye yo ak angajman yo,",
+      "creole": "ak moun k'ap veye sou depo yo konfye yo e respekte angajman yo,",
       "confidence": 0.9,
       "flag_for_imam": false
     },
