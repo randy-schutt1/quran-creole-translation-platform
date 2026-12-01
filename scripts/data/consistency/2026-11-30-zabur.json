@@ -1,0 +1,10 @@
+{
+ "batch": "2026-11-30-zabur",
+ "reason": "Randy 2026-11-30: the Psalms (az-Zabūr given to David) = «Sòm yo (Zabur)», as approved at 3:184 and 35:25",
+ "maxSurah": 35,
+ "edits": [
+  { "ref": "4:163", "find": "Psòm yo (Az-Zabur)", "replace": "Sòm yo (Zabur)", "rule": "Zabur" },
+  { "ref": "17:55", "find": "Zabour la (Sòm yo)", "replace": "Sòm yo (Zabur)", "rule": "Zabur" },
+  { "ref": "21:105", "find": "Zabour la (Sòm yo)", "replace": "Sòm yo (Zabur)", "rule": "Zabur" }
+ ]
+}

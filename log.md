@@ -1535,3 +1535,20 @@ Branch `fix/gabriel-mouhammad`. Randy: "Keep Gabriel throughout and make it Mouh
 - `audit-surah.mjs` gains `style-angel-name` (flags `Jibril`/`Mikal`). TEMPLATE §2 angels row = decided.
 - Still stale in the in-app Glossary: `Jan Batis` and `Zacharie`, while the approved text uses `Yahya` (5×) and
   `Zakariya` (9×).
+
+## 2026-11-30 — Zabur, app Glossary, our own intros file (Randy's decisions)
+
+Branch `fix/zabur-glossary-intros`.
+- **Zabur:** Randy chose `Sòm yo (Zabur)`. Approved 4:163 (`Psòm yo (Az-Zabur)`), 17:55 and 21:105 (`Zabour la (Sòm yo)`)
+  aligned — `2026-11-30-zabur.json`, `apply-text-edits.mjs --commit` 3/3. 16:44 and draft 54:43 (*az-Zubur* = earlier
+  scriptures) unchanged.
+- **App Glossary aligned with the approved text** (41 → 63 terms, each write with an audit_logs row): `Jan Batis` →
+  `Yahya`, `Zacharie` → `Zakariya`, Salat `fè priyè a (As-Salat)` (dropped `etabli lapriyè`), Zakat `zakat (charite
+  obligatwa)`, `Kor'an an`, `Lanfè (Jahannam)`; added Ismayèl, Lout, Chouayb, Houd, Salih, Idris, Elize, Iblis, dyab la
+  (shaytan), jinn, Kay la (Ka'aba), Tora a, Sòm yo (Zabur), lavi aprè a and eight divine Names. Hajj left as is (for the
+  sheikh).
+- **`docs/SURAH_INTROS_AND_HEADINGS.md`:** a blank working file (114 surahs, place and verse count) for writing our own
+  introductions and headings to replace *The Clear Quran*'s, with the rules (our words, our passage breaks, house style,
+  sheikh review). The book builder still prints the Clear Quran material until we switch it.
+- **Kept for the sheikh** (Randy): `lestomak`/`kè` for ṣadr; `aprè/apre`, `vrè/vre`, `esplike/eksplike`, `Hajj/pelerinaj`;
+  `pran/gen yon pitit` (10:68, 19:35); the new divine Names in drafts 52–112; 32:22 `vanje`; `siy`/`vèsè`.
