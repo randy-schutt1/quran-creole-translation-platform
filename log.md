@@ -1518,3 +1518,54 @@ Earlier rules re-checked across 37–114 drafts: `diverje`, `pran pitit`, `tizon
   28:31 `tap`, 30:11/30:27 `ki ap` (= `k'ap`), 33:6 `(frè nou nanrelij yon)`, 33:35 `Fanm` / `fanmki`, 33:51 `se piwòch`,
   16:92 `asepte`, 22:5 `ansuit`, 20:13 `donk`.
 - Still open from 2026-10-26: 10:68 / 19:35 `pran yon pitit`; 16:112 `rat grangou`.
+
+## 2026-11-30 — Post-approval audit 14–35: mechanical + spelling committed, 70 notes for the sheikh
+
+Branch `audit/approved-14-35`. Works through the cleanup queue in the entry above. Live DB first: 1–35 approved except
+26:221 and 28:88 (`ai_drafted`); 36:1–57 approved, 36:58–83 drafts. **Nothing in 36 was touched**, nor 26:221 / 28:88.
+
+**Mechanical (`audit-surah.mjs --commit`, 14–35):** 35 verses committed: curly apostrophes, spacing, bracket padding,
+17:15 `p'ap`, 21:39 `lè-a`, 25:48 `pròp`, 28:7 `jwen`. Ten held with the new `--skip` because the same verse carries a
+judgment note (the typo is in the note): 16:9, 20:13, 21:87, 22:5, 23:44, 26:181, 26:215, 27:93, 28:42, 32:22.
+
+**Spelling batch** `scripts/data/consistency/2026-11-30-approved-14-35-cleanup.json` (`apply-text-edits`, `maxSurah` 35):
+55 edits in 53 verses, 0 problems, each a new `human_edit` version through the RPC.
+- D2: `pap`→`p ap` 9× in 8 verses + 13:31 (of the "12×", 18:101 is in a note and 36:9 waits); `pat`→`pa t` 19:28 and the 26 refrain ×7;
+  28:31 `pa t'ap`; `ki ap`→`k'ap` 22:20, 22:37, 30:11, 30:27.
+- 32:3 `Mouhammad`; 16:6 `maten`, 17:82 `pèt`, 20:135 `byen`, 24:14 `(akizasyon mansonjè a)`, 25:77 `(Pwofèt la)`,
+  26:23 `kiyès`, 26:54 `gwoup`, 33:6 `(frè nou nan relijyon)`, 33:35 `fanm ki` ×2, 33:51 `pi pwòch`.
+- 21 more from the meaning pass: `chemen` (19:76, 20:79, 22:37), `bebe a` (19:27, 19:30), 16:35 `responsablite`, 16:39
+  `ekspoze`, 18:26 `ladan l`, 18:42 `(ravaje)`, 20:18 `m fè`, 30:37 divine `Li`, stray `)` / `.n` / `w'` (21:92, 22:35,
+  18:68), missing `(` (21:58), spaces after commas (21:4, 23:52, 24:10), capitals after « (17:88, 23:27), 33:11 final period.
+- Queue corrections: 18:18 `de pat devan l` is "paw" — correct, so `pat` slips were 9, not 10. 36:9 `pap` waits for 36.
+
+**Meaning pass** (9 reviewers over all 1,953 approved ayat against AR/EN/FR and his pre-edit draft; every note re-read
+here before posting): **70 annotations** by `Odit otomatik (<surah>)` on `/read/surah/N`, files
+`scripts/data/audit-findings/surah-{14…28,30,32,33,34}.json`. 8 high, 29 medium, 33 low; 61 come from his edits, 9 from
+AI drafts he approved unchanged. Surahs 29, 31, 35 clean.
+- **21:54 holds 21:73's text** word for word — Abraham's reply is gone and 21:73 appears twice (the evaluation above
+  counted it as a "big rewrite").
+- **26:37 holds 26:38's text** word for word; "they will bring you every learned magician" is gone and the quote opened
+  in 26:36 never closes.
+- **16:47** `p ap` dropped: 16:45–47 is one "do they feel secure that He will not…" question, now reversed.
+- **15:20** *wa man lastum lahu bi-rāziqīn* became «e sa nou pa ka mange tou».
+- **22:5** the ʿalaqa stage is lost; `pou nou ka montre nou` (lowercase: Allah becomes "you"); `Omnipotans`, `ansuit`.
+- **27:8** «Beni Sila ki nan dife a, ak Sila ki toutotou» — capital `Sila` twice makes both divine (aqida).
+- **27:33** *fa-nẓurī mādhā taʾmurīn* dropped and replaced by a repeat of "the command is yours"; `menw`.
+- **28:42** `milye` (thousands) for *al-maqbūḥīn* (probably `imilye`); divine `nou` lowercase; `jou Jijman` for Qiyāma.
+- Queue items posted as questions, not edited: 21:87 (`éprouver` + the reading of *lan naqdira ʿalayh* + an added
+  clause), 22:5, 23:117 (`gent kont arann`, *innamā* lost), 24:5 (`enverite` + Names `padonè … Li se mizèrikòd`),
+  16:92 (`pat asepte` for *takhtalifūn*), 16:112 `rat grangou`, 19:35 `pran yon pitit`, 20:13 `donk`, 26:181
+  `mesure`/`t'achète`, 27:33. **15:79 `revanch` and 32:22 `(n'ap vanje)`** are the same move by him (back to vengeance
+  wording for Allah); both notes ask for one decision.
+- Not posted: 24:64 `San dout` for *alā inna* — approved text is mixed (see the 37:151 item above); Randy's call.
+
+**Re-audit 14–35:** structural clean, terminology 0, `repair-current-flags` 0 desynced. Mechanical 10 = exactly the held
+verses; report-only 1 = 15:53 `.»` (inside its note). Live grep: `pap` / `pat` / `k ap` / `enverite` remain only in noted
+verses (+ 18:18 paw, 36:9).
+
+**Tooling:** `audit-surah.mjs --skip 21:87,22:5` holds those verses' mechanical fixes (the dry run lists them).
+
+**Open for Randy:** 21:54, 26:37 and 16:47 are the class that was repaired directly on 2026-09-25 (3:17, 2:175, with
+«CHANJE (konfime tanpri)» notes). Here they are notes only, as asked; the proposals in the notes are the repair text if
+you want them applied through `apply-text-edits` now. Next audit: 36, when he marks it done (includes 36:9 `pap`).
