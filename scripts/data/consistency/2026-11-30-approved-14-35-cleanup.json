@@ -1,0 +1,353 @@
+{
+  "batch": "2026-11-30-approved-14-35-cleanup",
+  "reason": "Post-approval audit 14–35: D2 slips (pap/pat/tap/ki ap) and plain spelling in the sheikh's approved text",
+  "maxSurah": 35,
+  "edits": [
+    {
+      "ref": "13:31",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "16:6",
+      "find": "nan matin",
+      "replace": "nan maten",
+      "rule": "spelling maten (FR matin)"
+    },
+    {
+      "ref": "16:35",
+      "find": "responsabilite",
+      "replace": "responsablite",
+      "rule": "spelling responsablite"
+    },
+    {
+      "ref": "16:39",
+      "find": "ekpoze",
+      "replace": "ekspoze",
+      "rule": "spelling ekspoze"
+    },
+    {
+      "ref": "17:82",
+      "find": "péd",
+      "replace": "pèt",
+      "word": true,
+      "rule": "spelling pèt (AI draft had pèt)"
+    },
+    {
+      "ref": "17:88",
+      "find": "«menm si",
+      "replace": "«Menm si",
+      "rule": "capital after «"
+    },
+    {
+      "ref": "18:26",
+      "find": "ladann",
+      "replace": "ladan l",
+      "rule": "spelling variant 'ladann' for 'ladan l' (in it = the cave)"
+    },
+    {
+      "ref": "18:38",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "18:42",
+      "find": "(ravage)",
+      "replace": "(ravaje)",
+      "rule": "spelling ravaje (FR ravage)"
+    },
+    {
+      "ref": "18:68",
+      "find": "pa w'?»",
+      "replace": "pa w?»",
+      "rule": "stray apostrophe"
+    },
+    {
+      "ref": "19:27",
+      "find": "bebe ya",
+      "replace": "bebe a",
+      "rule": "determiner bebe a"
+    },
+    {
+      "ref": "19:28",
+      "find": "ki pat chas",
+      "replace": "ki pa t chas",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "19:30",
+      "find": "bebe ya",
+      "replace": "bebe a",
+      "rule": "determiner bebe a"
+    },
+    {
+      "ref": "19:76",
+      "find": "bon chimen yan",
+      "replace": "bon chemen an",
+      "rule": "spelling chemen an"
+    },
+    {
+      "ref": "20:18",
+      "find": "m'fè",
+      "replace": "m fè",
+      "rule": "m fè (no apostrophe)"
+    },
+    {
+      "ref": "20:79",
+      "find": "bon chimen yan",
+      "replace": "bon chemen an",
+      "rule": "spelling chemen an"
+    },
+    {
+      "ref": "20:119",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "all": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "20:135",
+      "find": "bien",
+      "replace": "byen",
+      "word": true,
+      "rule": "spelling byen (FR bien)"
+    },
+    {
+      "ref": "21:4",
+      "find": "Tande,e",
+      "replace": "Tande, e",
+      "rule": "space after comma"
+    },
+    {
+      "ref": "21:58",
+      "find": "mete yo zidòl yo)",
+      "replace": "mete yo (zidòl yo)",
+      "rule": "missing ("
+    },
+    {
+      "ref": "21:92",
+      "find": "inik])",
+      "replace": "inik]",
+      "rule": "stray )"
+    },
+    {
+      "ref": "22:20",
+      "find": "ki ap fè fonn",
+      "replace": "k'ap fè fonn",
+      "rule": "D2 k'ap"
+    },
+    {
+      "ref": "22:35",
+      "find": "pwovizyon.n",
+      "replace": "pwovizyon.",
+      "rule": "stray n after period"
+    },
+    {
+      "ref": "22:37",
+      "find": "sa ki ap rive",
+      "replace": "sa k'ap rive",
+      "rule": "D2 k'ap"
+    },
+    {
+      "ref": "22:37",
+      "find": "chimen dwat",
+      "replace": "chemen dwat",
+      "rule": "spelling chemen"
+    },
+    {
+      "ref": "23:27",
+      "find": "«konstwi",
+      "replace": "«Konstwi",
+      "rule": "capital after «"
+    },
+    {
+      "ref": "23:52",
+      "find": "an),li se",
+      "replace": "an), li se",
+      "rule": "space after comma"
+    },
+    {
+      "ref": "24:3",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "24:10",
+      "find": "repantans,e",
+      "replace": "repantans, e",
+      "rule": "space after comma"
+    },
+    {
+      "ref": "24:14",
+      "find": "(akizasyo mansongèa)",
+      "replace": "(akizasyon mansonjè a)",
+      "rule": "spelling akizasyon mansonjè a"
+    },
+    {
+      "ref": "25:58",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "25:65",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "25:77",
+      "find": "(Profèt la)",
+      "replace": "(Pwofèt la)",
+      "rule": "spelling Pwofèt"
+    },
+    {
+      "ref": "26:23",
+      "find": "ki yès",
+      "replace": "kiyès",
+      "rule": "spelling kiyès"
+    },
+    {
+      "ref": "26:50",
+      "find": "Pap",
+      "replace": "P ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "26:54",
+      "find": "group",
+      "replace": "gwoup",
+      "word": true,
+      "rule": "spelling gwoup (EN group)"
+    },
+    {
+      "ref": "26:67",
+      "find": "pat kwè",
+      "replace": "pa t kwè",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "26:103",
+      "find": "pat kwè",
+      "replace": "pa t kwè",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "26:121",
+      "find": "pat kwè",
+      "replace": "pa t kwè",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "26:139",
+      "find": "pat kwè",
+      "replace": "pa t kwè",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "26:158",
+      "find": "pat kwè",
+      "replace": "pa t kwè",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "26:174",
+      "find": "pat kwè",
+      "replace": "pa t kwè",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "26:190",
+      "find": "pat kwè",
+      "replace": "pa t kwè",
+      "rule": "D2 pa t"
+    },
+    {
+      "ref": "28:31",
+      "find": "pa tap",
+      "replace": "pa t'ap",
+      "rule": "D2 t'ap"
+    },
+    {
+      "ref": "28:80",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "28:82",
+      "find": "pap",
+      "replace": "p ap",
+      "word": true,
+      "rule": "D2 p ap"
+    },
+    {
+      "ref": "30:11",
+      "find": "epi ki ap refè",
+      "replace": "epi k'ap refè",
+      "rule": "D2 k'ap"
+    },
+    {
+      "ref": "30:27",
+      "find": "epi ki ap refè",
+      "replace": "epi k'ap refè",
+      "rule": "D2 k'ap"
+    },
+    {
+      "ref": "30:37",
+      "find": "redwi [li] pou nenpòt moun li vle",
+      "replace": "redwi [li] pou nenpòt moun Li vle",
+      "rule": "divine pronoun Li"
+    },
+    {
+      "ref": "32:3",
+      "find": "Mohammad",
+      "replace": "Mouhammad",
+      "word": true,
+      "rule": "house form Mouhammad"
+    },
+    {
+      "ref": "33:6",
+      "find": "nanrelij yon",
+      "replace": "nan relijyon",
+      "rule": "split/glued words"
+    },
+    {
+      "ref": "33:11",
+      "find": "gwo sekous",
+      "replace": "gwo sekous.",
+      "rule": "final period"
+    },
+    {
+      "ref": "33:35",
+      "find": "gason ak Fanm ki",
+      "replace": "gason ak fanm ki",
+      "rule": "stray capital"
+    },
+    {
+      "ref": "33:35",
+      "find": "fanmki",
+      "replace": "fanm ki",
+      "word": true,
+      "rule": "glued words"
+    },
+    {
+      "ref": "33:51",
+      "find": "piwòch",
+      "replace": "pi pwòch",
+      "word": true,
+      "rule": "spelling pi pwòch (AI draft had pi pwòch)"
+    }
+  ]
+}

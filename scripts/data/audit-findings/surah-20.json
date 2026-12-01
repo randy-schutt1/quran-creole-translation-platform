@@ -1,0 +1,20 @@
+{
+  "author": "Odit otomatik (Ta-Ha)",
+  "findings": [
+    {
+      "ayah": 13,
+      "kind": "ponktiyasyon",
+      "text": "«konsa, Koute donk sa M'ap revele» — «konsa» ak «donk» tou de bay «fa-» arab la (se menm lide a de fwa), e gen yon majiskil apre vigil la. Pwopozisyon: «E Mwen chwazi ou; konsa, koute sa M'ap revele [ba ou].» oswa «E Mwen chwazi ou; koute donk sa M'ap revele [ba ou].»"
+    },
+    {
+      "ayah": 15,
+      "kind": "kontni",
+      "text": "«Mwen fenk kache l» — «fenk» vle di «Mwen fèk/sot kache l» (yon aksyon ki fèk fèt). Arab la di «akādu ukhfīhā» (EN: «I almost conceal it»; FR: «Je la cache à peine» — «à peine» isit = prèske, pa «fèk»). Pwopozisyon: «Anverite, Lè a ap vini — Mwen prèske kache l — pou chak nanm jwenn rekonpans pou sa yo te fè kòm efò.»"
+    },
+    {
+      "ayah": 132,
+      "kind": "kontni",
+      "text": "«rezève pou moun ki pyete» — «pyete» se yon non, li bezwen yon vèb («gen»). Arab la: «wal-ʿāqibatu lit-taqwā» (EN: «the [best] outcome is for [those of] righteousness»). Kòpis la di «moun ki gen pyete yo» (7:128, 11:49). Pwopozisyon: «E [bon] rezilta a rezève pou moun ki gen pyete yo.»"
+    }
+  ]
+}

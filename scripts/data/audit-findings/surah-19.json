@@ -1,0 +1,20 @@
+{
+  "author": "Odit otomatik (Maryam)",
+  "findings": [
+    {
+      "ayah": 23,
+      "kind": "ponktiyasyon",
+      "text": "«bò kòt yon pye palmis» — «kòt» se kòt/rivaj (côte), li pa vle di «bò kote». Arab la di «jidhʿ an-nakhla» (EN: «the trunk of a palm tree»; FR: «au tronc du palmier»), e nan 19:25 ak 20:71 menm mo a se «tij pye palmis». Pwopozisyon: «E doulè akouchman an te mennen l bò tij yon pye palmis.» (oswa «bò kote yon pye palmis» si se sa ou te vle di)."
+    },
+    {
+      "ayah": 35,
+      "kind": "non",
+      "text": "«Li pa konvnab pou Allah pran yon pitit» — pou menm ekspresyon arab la (ittakhadha walad), ou te ekri «gen yon pitit» nan 18:4, 19:88 ak 19:92; isit la ak nan 10:68 se toujou «pran yon pitit». Ki fòm ou vle pou tout liv la? Si se «gen»: «Li pa konvnab pou Allah gen yon pitit.»"
+    },
+    {
+      "ayah": 59,
+      "kind": "kontni",
+      "text": "«Konsa, yo tonbe nan pèdisyon» — arab la di «fa-sawfa yalqawna ghayyā» (EN: «so they are going to meet evil»): «sawfa» se fiti, se yon menas pou pita. «yo tonbe» li tankou yon bagay ki deja fèt. Pwopozisyon: «Konsa, y'ap tonbe nan pèdisyon —»."
+    }
+  ]
+}
