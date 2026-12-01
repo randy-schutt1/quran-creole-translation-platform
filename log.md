@@ -1457,3 +1457,64 @@ signed-in click), opening the DOCX in real Word (checked in LibreOffice + python
 Test runs added audit rows to the live `audit_logs`: about 30 `book_exported`, one `export_generated`, two sign-ins
 labelled "Claude local export test".
 Open: the generic Exports page PDF still draws Arabic in Helvetica (no Arabic glyphs).
+
+## 2026-11-30 — Approved-corpus evaluation (1–36) + his 21–36 edits carried into drafts 37–85
+
+Branch `feat/approved-corpus-patterns`. Live DB first: **1–35 approved in full and 36:1–57** (3,760 verses). Not approved
+inside that range: 26:221 and 28:88 (skipped), 36:58–83 (he is in 36 — not touched). 37–77 `ai_drafted`, 78–114
+`awaiting_review`. Pairs = the last AI version before his first «Reviewer draft save» vs his last save (scripted
+consistency/normalisation versions excluded).
+
+**How much he still changes** (verses approved unchanged / words he touched):
+
+| Surahs | Approved | Edited by him | Unchanged | Words touched |
+|---|---|---|---|---|
+| 14–20 | 733 | 157 | 79% | 2.6% |
+| 21–28 | 855 | 181 | 79% | 3.6% (9 big rewrites, e.g. 22:5, 21:54, 28:42) |
+| 29–36:57 | 422 | 63 | 85% (31–36: 87%) | 1.3% |
+
+In 29–36 his 82 change spots split: 36 content-word choices, 31 small words (ki/ke/yon/nan/pou/yo), 9 glosses or
+brackets, 3 tense, 3 punctuation. Most content-word changes are one-offs — rules can't pre-empt them; the recurring ones
+are below.
+
+**Recurring edits in 21–36 → TEMPLATE §2 row "His edits in 21–36" + §4 (tense the other way; `pa ka` for inability).**
+Each was checked against the approved majority and only his settled form was carried forward:
+`pi bon nan Sila …` for divine *khayr al-…* (5×), `refè` for *yuʿīd* (4×), `redwi` for *yaqdiru* (3×; approved still
+3–3 with `limite`), `Beni Sila ki` for *tabāraka lladhī* (2×; 25:61 kept `Beni se`), `merite konfyans nou` (5×),
+`pa t kwè` for the 26 refrain (8×), `resisite` not `leve` (2×), `maltrete` not `peze` (2×), conditional result
+`t'ap`/`pa t'ap` (35:45, 36:43), promised outcome `ap` (25:71, 28:60, 33:71, 35:6), inability `pa ka` (4×).
+Checked and NOT made rules (approved majority goes the other way or he left it unchanged nearby): `fè priyè yo` (31× `a`
+vs 5× `yo`), `Anverite, gen nan sa` (15 vs 30 `nan sa gen`), `sa ki ladan yo de` (1 vs 3 `ant`), `e` between two Names
+(21:4, 22:59, 31:16 — majority `se Li ki X, ki Y`), `l'ap dire pi lontan` (1 vs 3 `li dire`), `Dife k'ap Flanbe` (1 vs 5),
+`moun ki nan bezwen` in 58:4/59:7 (both = their approved parallels 5:89 / 8:41 word for word).
+
+**Forward fixes** — drafts whose Arabic matches a verse he has since edited, or that still carry his pre-edit wording:
+batch `2026-11-30-sheikh-patterns-21-36.json` (17 verses: 37:125, 39:20, 39:52, 40:37, 41:35, 42:12, 43:17, 43:85, 44:18,
+44:45, 45:35, 46:8, 51:31, 52:33, 67:1, 70:8, 70:32; 11 notes that cited «bouyon anvan» wording now cite the approved
+verse) and `…-juz-amma.json` (79:17 = his 20:24, 80:19 `gout espèm`, 85:13 `k'ap refè l`). `apply-draft-edits` 0 problems;
+37–70 loaded with `load-creole-drafts.mjs --model claude-opus-5-5` (new non-current `ai_generated`), Juz Amma with
+`load-juz-amma-revisions.mjs` (3 × v2→v3 current, `awaiting_review`; re-run 0 to do).
+Earlier rules re-checked across 37–114 drafts: `diverje`, `pran pitit`, `tizon`, `pite`, `pa kapab anyen`, `lòt lavi a`,
+`gen krent Allah`, `djinn`, `Lot`, `padone` — 0 left. Idols are already `sa` in every draft.
+
+**Open for Randy (not changed):**
+- **Jibril vs Gabriel.** The 60–69 refrains row says `Gabriel`; the sheikh has since approved `Jibril` 7× in glosses
+  (16:102, 19:17, 19:24, 19:64, 20:96, 21:91, 26:193) and never edited either way. Drafts 66–97 were moved to `Gabriel` on
+  2026-10-03/08. Pick one; it doesn't cost him time either way.
+- **32:22 `( n'ap vanje )`** — his own gloss for *muntaqimūn*; the house rule from his 3:4 edit is "never `vanjans` for Allah".
+- **37:151** `Fè atansyon!` for *alā innahum*: approved *alā inna* is mixed (`Ebyen wi!` 10:55/62/66, 11:5; `An reyalite`
+  2:12; `San dout` 24:64; `Atansyon! Anverite` 2:214) — left as drafted.
+- **In-app Glossary** (`glossary_terms`, 41 terms) was last updated 2026-07-14 and still lists `Muhammad`; TEMPLATE §2 is
+  the live list.
+
+**Approved-text cleanup queue for the 14–36 audit pass (not touched here — approved text goes through `apply-text-edits`):**
+- `audit-surah.mjs` dry run 14–36: 49 mechanical (30 curly apostrophes, 4 space-before-punct, 3 double spaces, 3 bracket
+  padding, 2 hyphenated deictics 21:39 `lè-a` / 27:93 `nou-an`, 3 typos 21:87/25:48/28:7, 17:15 `p'ap`, 15:53 `.»`,
+  32:3 `Mohammad`), terminology 0, 183 Layer-D candidates.
+- The lint misses his `pap` (12×) and `pat` (10×) — D2 is `p ap` / `pa t`.
+- Words found only in his edits, to check with him or a copy-editor: 21:87 `éprouver` (French; also the reading of
+  *lan naqdira ʿalayh*), 26:181 `(byen mesure)` / `(nan sa t'achète)`, 17:82 `péd`, 20:135 `bien`, 16:6 `matin`, 26:54
+  `group`, 25:77 `(Profèt la)`, 23:117 `li gent kont arann`, 24:5 `enverite`, 24:14 `(akizasyo mansongèa)`, 27:33 `menw`,
+  28:31 `tap`, 30:11/30:27 `ki ap` (= `k'ap`), 33:6 `(frè nou nanrelij yon)`, 33:35 `Fanm` / `fanmki`, 33:51 `se piwòch`,
+  16:92 `asepte`, 22:5 `ansuit`, 20:13 `donk`.
+- Still open from 2026-10-26: 10:68 / 19:35 `pran yon pitit`; 16:112 `rat grangou`.
