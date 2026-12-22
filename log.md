@@ -1562,3 +1562,13 @@ Branch `fix/exports-pdf-arabic`. Written 2026-11-01, committed today.
 - **Exports page:** PDF uses the bundled Arabic font, one Page per surah; Word Arabic paragraphs are right-to-left and
   right-aligned; large files are streamed (`lib/server/streamed.ts`), and `next.config.mjs` traces the font.
 - Also: the surah workspace browser test looked for text the page does not show; it now checks the page heading.
+
+## 2026-12-22 — PDF exports failed on the live site
+
+Branch `fix/pdf-standard-fonts`.
+- Every PDF export (Exports page and book) answered 500: `Cannot find module …/pdfkit/js/standard-fonts/Helvetica.cjs`.
+  Word, CSV and JSON were not affected by this.
+- Cause: `pdfkit` requires its built-in fonts through `#standard-fonts/…`, which Next's file tracer does not follow, so
+  the deployed functions did not get them. It works locally, where all of `node_modules` is present. The build before
+  the 2026-12-22 Arabic release traces the same files, so that release did not cause it.
+- Fix: list the folder in `outputFileTracingIncludes` for both routes (`tests/pdf-packaging.test.ts` checks it).
