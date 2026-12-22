@@ -1561,3 +1561,4 @@ Branch `fix/exports-pdf-arabic`. Written 2026-11-01, committed today.
   now registers the font per render and prepares Arabic strings for `react-pdf` only (stored text is untouched).
 - **Exports page:** PDF uses the bundled Arabic font, one Page per surah; Word Arabic paragraphs are right-to-left and
   right-aligned; large files are streamed (`lib/server/streamed.ts`), and `next.config.mjs` traces the font.
+- Also: the surah workspace browser test looked for text the page does not show; it now checks the page heading.
