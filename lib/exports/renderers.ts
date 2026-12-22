@@ -1,5 +1,6 @@
 import "server-only";
 import { nodeRequire } from "@/lib/server/node-require";
+import { ARABIC_FONT, pdfArabic, registerArabicFont } from "@/lib/book/arabic-font";
 import type { ExportBundle } from "./data";
 
 // ---------- CSV ----------
@@ -99,7 +100,12 @@ export function renderMarkdown(bundle: ExportBundle): string {
 
 // ---------- DOCX ----------
 export async function renderDocx(bundle: ExportBundle): Promise<Buffer> {
-  const { Document, Packer, Paragraph, HeadingLevel, TextRun, AlignmentType } = await import("docx");
+  const { Document, Packer, Paragraph, HeadingLevel, TextRun } = await import("docx");
+
+  // A bidirectional paragraph starts at the right edge by default. Giving one
+  // AlignmentType.RIGHT would put it on the left, since Word flips it for RTL.
+  const arabicRun = (text: string, size: number, bold?: boolean) =>
+    new TextRun({ text, rightToLeft: true, size, bold, font: ARABIC_FONT });
 
   const children: InstanceType<typeof Paragraph>[] = [
     new Paragraph({
@@ -118,14 +124,14 @@ export async function renderDocx(bundle: ExportBundle): Promise<Buffer> {
         lastSurah = a.surahNumber;
       }
       children.push(new Paragraph({ text: `Ayah ${a.ayahNumber}`, heading: HeadingLevel.HEADING_2 }));
-      children.push(new Paragraph({ children: [new TextRun({ text: a.arabic, size: 32, rightToLeft: true })], alignment: AlignmentType.RIGHT }));
+      children.push(new Paragraph({ bidirectional: true, children: [arabicRun(a.arabic, 32)] }));
       children.push(new Paragraph({ children: [new TextRun({ text: a.creole })] }));
       children.push(new Paragraph({ children: [new TextRun({ text: `Status: ${a.status}`, italics: true, color: "777777" })] }));
       children.push(new Paragraph({ text: "" }));
     }
   } else if (bundle.glossary) {
     for (const g of bundle.glossary) {
-      children.push(new Paragraph({ children: [new TextRun({ text: g.arabic, bold: true, size: 28, rightToLeft: true })], alignment: AlignmentType.RIGHT }));
+      children.push(new Paragraph({ bidirectional: true, children: [arabicRun(g.arabic, 28, true)] }));
       children.push(new Paragraph({ children: [
         new TextRun({ text: `${g.transliteration || ""} → `, italics: true }),
         new TextRun({ text: g.creole, bold: true }),
@@ -165,7 +171,9 @@ export async function renderPdf(bundle: ExportBundle): Promise<Buffer> {
   // React used to create elements are the same React 18 copy — see
   // lib/server/node-require.ts for why Next's vendored React 19 breaks this.
   const React = nodeRequire<typeof import("react")>("react");
-  const { Document, Page, Text, View, StyleSheet, pdf } = await import("@react-pdf/renderer");
+  const { Document, Page, Text, View, StyleSheet, Font, pdf } = await import("@react-pdf/renderer");
+
+  const arabicFont = registerArabicFont(Font);
 
   const styles = StyleSheet.create({
     page: { padding: 40, fontSize: 11, fontFamily: "Helvetica", lineHeight: 1.4 },
@@ -173,28 +181,36 @@ export async function renderPdf(bundle: ExportBundle): Promise<Buffer> {
     subtitle: { fontSize: 10, color: "#666", marginBottom: 16 },
     h1: { fontSize: 14, marginTop: 14, marginBottom: 6, fontWeight: 700, color: "#00209F" },
     h2: { fontSize: 12, marginTop: 8, marginBottom: 2, fontWeight: 700 },
-    arabic: { fontSize: 13, textAlign: "right", marginBottom: 4 },
+    arabic: { fontSize: 15, fontFamily: arabicFont.family, direction: "rtl", textAlign: "right", lineHeight: 2, marginBottom: 4 },
     body: { fontSize: 11, marginBottom: 4 },
     note: { fontSize: 9, color: "#777", marginBottom: 8 },
     row: { flexDirection: "row", borderBottom: "1px solid #eee", paddingVertical: 3 },
     cell: { flex: 1, fontSize: 9, paddingRight: 6 },
+    cellAr: { flex: 1, fontSize: 12, fontFamily: arabicFont.family, direction: "rtl", textAlign: "right", lineHeight: 2, paddingRight: 6 },
     cellW: { width: 60, fontSize: 9 },
   });
 
   const c = React.createElement;
 
-  const sections: React.ReactElement[] = [];
+  // Each surah is its own Page: react-pdf's time grows much faster than the length
+  // of a Page (lib/book/render.ts does the same).
+  let sections: React.ReactElement[] = [
+    c(Text, { style: styles.title, key: "title" }, `Qur'an Creole Translation — ${bundle.type.replace(/_/g, " ")}`),
+    c(Text, { style: styles.subtitle, key: "subtitle" }, `Generated ${bundle.generatedAt}`),
+  ];
+  const pages = [sections];
 
   if (bundle.approvedContent) {
     let lastSurah = -1;
     for (const a of bundle.approvedContent) {
       if (a.surahNumber !== lastSurah) {
+        if (lastSurah !== -1) pages.push((sections = []));
         sections.push(c(Text, { style: styles.h1, key: `s-${a.surahNumber}` }, `Surah ${a.surahNumber} — ${a.surahName}`));
         lastSurah = a.surahNumber;
       }
       const k = `${a.surahNumber}-${a.ayahNumber}`;
       sections.push(c(Text, { style: styles.h2, key: `h-${k}` }, `Ayah ${a.ayahNumber}`));
-      sections.push(c(Text, { style: styles.arabic, key: `a-${k}` }, a.arabic));
+      sections.push(c(Text, { style: styles.arabic, key: `a-${k}` }, pdfArabic(a.arabic)));
       sections.push(c(Text, { style: styles.body, key: `c-${k}` }, a.creole));
       sections.push(c(Text, { style: styles.note, key: `n-${k}` }, `Status: ${a.status}`));
     }
@@ -211,7 +227,7 @@ export async function renderPdf(bundle: ExportBundle): Promise<Buffer> {
     bundle.glossary.forEach((g, i) => {
       sections.push(
         c(View, { style: styles.row, key: `g-${i}` },
-          c(Text, { style: styles.cell }, g.arabic),
+          c(Text, { style: styles.cellAr }, pdfArabic(g.arabic)),
           c(Text, { style: styles.cell }, g.transliteration),
           c(Text, { style: styles.cell }, g.creole),
           c(Text, { style: styles.cell }, g.category),
@@ -239,14 +255,14 @@ export async function renderPdf(bundle: ExportBundle): Promise<Buffer> {
   }
 
   const docEl = c(Document, null,
-    c(Page, { size: "LETTER", style: styles.page },
-      c(Text, { style: styles.title }, `Qur'an Creole Translation — ${bundle.type.replace(/_/g, " ")}`),
-      c(Text, { style: styles.subtitle }, `Generated ${bundle.generatedAt}`),
-      ...sections,
-    ),
+    ...pages.map((children, i) => c(Page, { key: i, size: "LETTER", style: styles.page }, ...children)),
   );
 
-  const blob = await pdf(docEl as never).toBlob();
-  const ab = await blob.arrayBuffer();
-  return Buffer.from(ab);
+  try {
+    const blob = await pdf(docEl as never).toBlob();
+    const ab = await blob.arrayBuffer();
+    return Buffer.from(ab);
+  } finally {
+    arabicFont.release();
+  }
 }

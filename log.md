@@ -1552,3 +1552,12 @@ Branch `fix/zabur-glossary-intros`.
   sheikh review). The book builder still prints the Clear Quran material until we switch it.
 - **Kept for the sheikh** (Randy): `lestomak`/`kè` for ṣadr; `aprè/apre`, `vrè/vre`, `esplike/eksplike`, `Hajj/pelerinaj`;
   `pran/gen yon pitit` (10:68, 19:35); the new divine Names in drafts 52–112; 32:22 `vanje`; `siy`/`vèsè`.
+
+## 2026-12-22 — Arabic in exported PDF and Word files
+
+Branch `fix/exports-pdf-arabic`. Written 2026-11-01, committed today.
+- **PDF (book and Exports page):** a line starting with a hamza-carrying alef kept losing that letter; a pause mark
+  could start a line on its own; a second export from the same warm server came out garbled. `lib/book/arabic-font.ts`
+  now registers the font per render and prepares Arabic strings for `react-pdf` only (stored text is untouched).
+- **Exports page:** PDF uses the bundled Arabic font, one Page per surah; Word Arabic paragraphs are right-to-left and
+  right-aligned; large files are streamed (`lib/server/streamed.ts`), and `next.config.mjs` traces the font.

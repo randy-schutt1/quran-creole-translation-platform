@@ -5,8 +5,8 @@
 // the exported file mirrors the on-screen preview.
 
 import "server-only";
-import { join } from "node:path";
 import { nodeRequire } from "@/lib/server/node-require";
+import { ARABIC_FONT, pdfArabic, registerArabicFont } from "@/lib/book/arabic-font";
 import {
   SECTION_ATTRIBUTION,
   type BookConfig,
@@ -16,14 +16,6 @@ import {
 
 const BISMILLAH_AR = "بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ";
 const BISMILLAH_HT = "Nan non Allah, Mizèrikòd la, ki gen Mizèrikòd";
-
-// Bundled for the PDF (next.config.mjs traces it into the function); the DOCX only
-// names it, and Word substitutes another Arabic font if it is not installed. Scheherazade
-// covers every codepoint in the mushaf text, and the renderer places its Qur'anic
-// pause marks on the right word — with Amiri they land away from it, even on
-// another line.
-const ARABIC_FONT = "Scheherazade New";
-const ARABIC_FONT_PATH = join(process.cwd(), "lib/book/fonts/ScheherazadeNew-Regular.ttf");
 
 function paragraphs(text: string): string[] {
   return text.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
@@ -69,7 +61,7 @@ export async function renderBookPdf(book: CompiledBook, config: BookConfig): Pro
   const React = nodeRequire<typeof import("react")>("react");
   const { Document, Page, Text, View, StyleSheet, Font, pdf } = await import("@react-pdf/renderer");
 
-  Font.register({ family: ARABIC_FONT, src: ARABIC_FONT_PATH });
+  const arabicFont = registerArabicFont(Font);
 
   // A line height set on the page reaches children as a fixed height, not as a
   // multiple of their own size, so anything much larger than the body sets its own.
@@ -92,12 +84,12 @@ export async function renderBookPdf(book: CompiledBook, config: BookConfig): Pro
     surahName: { fontSize: 22, lineHeight: 1.2, fontFamily: "Times-Bold", textAlign: "center" },
     surahSub: { fontSize: 12, fontStyle: "italic", color: "#6f665a", textAlign: "center", marginBottom: 2 },
     surahMeta: { fontSize: 9.5, color: "#9a8f7d", textAlign: "center", textTransform: "uppercase", marginBottom: 14 },
-    bismillahAr: { fontSize: 16, fontFamily: ARABIC_FONT, direction: "rtl", textAlign: "center", lineHeight: 2, marginBottom: 2 },
+    bismillahAr: { fontSize: 16, fontFamily: arabicFont.family, direction: "rtl", textAlign: "center", lineHeight: 2, marginBottom: 2 },
     bismillahHt: { fontSize: 11, fontStyle: "italic", color: "#6f665a", textAlign: "center", marginBottom: 12 },
-    ayahAr: { fontSize: 15, fontFamily: ARABIC_FONT, direction: "rtl", textAlign: "right", lineHeight: 2, marginBottom: 2 },
+    ayahAr: { fontSize: 15, fontFamily: arabicFont.family, direction: "rtl", textAlign: "right", lineHeight: 2, marginBottom: 2 },
     ayahHt: { fontSize: 11, marginBottom: 8, textAlign: "justify" },
     ayahNum: { fontFamily: "Times-Bold", color: "#9a7b2f" },
-    paraAr: { fontSize: 15, fontFamily: ARABIC_FONT, direction: "rtl", textAlign: "right", lineHeight: 2, marginBottom: 4 },
+    paraAr: { fontSize: 15, fontFamily: arabicFont.family, direction: "rtl", textAlign: "right", lineHeight: 2, marginBottom: 4 },
     verseNum: { fontSize: 7, fontFamily: "Times-Bold", color: "#9a7b2f", verticalAlign: "super" },
   });
 
@@ -178,7 +170,7 @@ export async function renderBookPdf(book: CompiledBook, config: BookConfig): Pro
         ...(el.intro ? paragraphs(el.intro).map((p) => c(Text, { key: k(), style: styles.para }, latin1(p))) : []),
         el.showBismillah
           ? c(View, { style: { marginTop: 8 } },
-              config.includeArabic ? c(Text, { style: styles.bismillahAr }, BISMILLAH_AR) : null,
+              config.includeArabic ? c(Text, { style: styles.bismillahAr }, pdfArabic(BISMILLAH_AR)) : null,
               c(Text, { style: styles.bismillahHt }, BISMILLAH_HT),
             )
           : null,
@@ -189,7 +181,7 @@ export async function renderBookPdf(book: CompiledBook, config: BookConfig): Pro
       if (el.omitted) continue;
       const numPrefix = config.includeArabic ? "" : `${el.ayahNumber}. `;
       flow.push(c(View, { key: k(), wrap: false },
-        config.includeArabic ? c(Text, { style: styles.ayahAr }, `${el.arabic} ﴿${el.ayahNumber}﴾`) : null,
+        config.includeArabic ? c(Text, { style: styles.ayahAr }, pdfArabic(`${el.arabic} ﴿${el.ayahNumber}﴾`)) : null,
         c(Text, { style: styles.ayahHt }, numPrefix + latin1(el.creole.trim() || UNTRANSLATED)),
       ));
     } else if (el.kind === "paragraph") {
@@ -198,7 +190,7 @@ export async function renderBookPdf(book: CompiledBook, config: BookConfig): Pro
       const shown = el.ayahs.filter((a) => !a.omitted);
       if (!shown.length) continue;
       flow.push(c(View, { key: k(), style: { marginBottom: 4 } },
-        config.includeArabic ? c(Text, { style: styles.paraAr }, arabicText(shown)) : null,
+        config.includeArabic ? c(Text, { style: styles.paraAr }, pdfArabic(arabicText(shown))) : null,
         c(Text, { style: styles.ayahHt },
           ...shown.flatMap((a, i) => [
             c(Text, { key: k(), style: styles.verseNum }, `${a.number} `),
@@ -212,9 +204,13 @@ export async function renderBookPdf(book: CompiledBook, config: BookConfig): Pro
   flushPage();
 
   const docEl = c(Document, null, ...pages);
-  const blob = await pdf(docEl as never).toBlob();
-  const ab = await blob.arrayBuffer();
-  return Buffer.from(ab);
+  try {
+    const blob = await pdf(docEl as never).toBlob();
+    const ab = await blob.arrayBuffer();
+    return Buffer.from(ab);
+  } finally {
+    arabicFont.release();
+  }
 }
 
 // ---------------------------------------------------------------------------
