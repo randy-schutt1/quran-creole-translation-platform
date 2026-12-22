@@ -12,7 +12,7 @@ test.beforeEach(async ({ page }) => {
 
 test("surah workspace loads with real ayah selector", async ({ page }) => {
   await page.goto("/surahs/1?ayah=1");
-  await expect(page.getByText("Surah Review Workspace")).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: /Al-Fatihah/ })).toBeVisible();
   await expect(page.locator(".arabic").first()).toBeVisible();
 });
 

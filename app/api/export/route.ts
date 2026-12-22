@@ -12,6 +12,7 @@ import {
 } from "@/lib/exports/renderers";
 import { checkRateLimit, rateLimitKey } from "@/lib/rate-limit";
 import { hasRole } from "@/lib/auth/roles";
+import { streamed } from "@/lib/server/streamed";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -142,7 +143,7 @@ export async function GET(req: NextRequest) {
     metadata: { type, format, filename },
   });
 
-  return new NextResponse(new Uint8Array(buf), {
+  return new NextResponse(streamed(buf), {
     status: 200,
     headers: {
       "Content-Type": MIME[format],

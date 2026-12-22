@@ -6,6 +6,7 @@ import { getBookConfig } from "@/lib/book/config";
 import { getBookContent } from "@/lib/book/content";
 import { compileBook } from "@/lib/book/types";
 import { renderBookPdf, renderBookDocx } from "@/lib/book/render";
+import { streamed } from "@/lib/server/streamed";
 import { bookScopeFilename, bookScopeKey, parseBookScope } from "@/lib/book/scope";
 
 export const runtime = "nodejs";
@@ -16,20 +17,6 @@ const MIME = {
   pdf: "application/pdf",
   docx: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 } as const;
-
-// Vercel refuses a plain response over 4.5 MB, and the whole-book PDF is past
-// that; a streamed response has no such limit.
-function streamed(buf: Buffer): ReadableStream<Uint8Array> {
-  const CHUNK = 256 * 1024;
-  let offset = 0;
-  return new ReadableStream({
-    pull(controller) {
-      if (offset >= buf.length) return controller.close();
-      controller.enqueue(new Uint8Array(buf.subarray(offset, offset + CHUNK)));
-      offset += CHUNK;
-    },
-  });
-}
 
 export async function GET(req: NextRequest) {
   // Book exports are a reviewer/admin capability — comment-only volunteers excluded.
