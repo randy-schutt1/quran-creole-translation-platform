@@ -188,7 +188,7 @@ const ht: Dict = {
 
   // nav
   "nav.dashboard": "Tablo Bò",
-  "nav.read": "Li Koran an",
+  "nav.read": "Li Kor'an an",
   "nav.import": "Enpòte (Imam)",
   "nav.surahs": "Sourat yo",
   "nav.reviewQueue": "Lis Revizyon",
@@ -232,7 +232,7 @@ const ht: Dict = {
 
   // surahs library
   "surahs.title": "Sourat yo",
-  "surahs.subtitle": "Tout 114 sourat Koran an — swiv pwogrè tradiksyon ak revizyon an.",
+  "surahs.subtitle": "Tout 114 sourat Kor'an an — swiv pwogrè tradiksyon ak revizyon an.",
 
   // surah workspace
   "ws.back": "Tounen nan Sourat yo",
@@ -296,13 +296,13 @@ const ht: Dict = {
   "rq.filtersInstant": "Filt yo mete ajou nan menm moman an.",
 
   // reader
-  "reader.title": "Li Koran an",
-  "reader.subtitle": "Li Koran an — pa sourat, pa juz, oswa depi nan kòmansman an. An Arab, an Kreyòl Ayisyen, oswa toulède.",
+  "reader.title": "Li Kor'an an",
+  "reader.subtitle": "Li Kor'an an — pa sourat, pa juz, oswa depi nan kòmansman an. An Arab, an Kreyòl Ayisyen, oswa toulède.",
   "reader.startTitle": "Kòmanse depi nan kòmansman an",
   "reader.startBody": "Kòmanse ak Sourat Al-Fatiha epi li pou pi devan, sourat apre sourat. Sèvi ak kontwòl paj la pou montre Arab, Kreyòl, oswa toulède.",
   "reader.openFatiha": "Ouvri Al-Fatiha",
   "reader.byJuz": "Li pa Juz",
-  "reader.byJuzSub": "Koran an an 30 pati — yon juz ka kòmanse nan mitan yon sourat. Pou li yon sourat depi vèsè 1, sèvi ak “Pa Sourat” anba a.",
+  "reader.byJuzSub": "Kor'an an an 30 pati — yon juz ka kòmanse nan mitan yon sourat. Pou li yon sourat depi vèsè 1, sèvi ak “Pa Sourat” anba a.",
   "reader.bySurah": "Li pa Sourat",
   "reader.bySurahSub": "Tout 114 sourat yo.",
   "reader.mode.both": "Toulède",
@@ -321,7 +321,7 @@ const ht: Dict = {
   "annot.resolve": "Make kòm rezoud",
   "annot.reopen": "Relouvri",
   "annot.resolved": "Rezoud",
-  "reader.allQuran": "Tout Koran an",
+  "reader.allQuran": "Tout Kor'an an",
   "reader.index": "Endèks",
   "reader.tone.approved": "Apwouve",
   "reader.tone.review": "An revizyon",
