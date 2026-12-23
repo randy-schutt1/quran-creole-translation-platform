@@ -36,7 +36,7 @@ const STEPS: Step[] = [
   {
     title: "Byenveni nan Platfòm nan",
     body:
-      "Asalamou alaykoum. Platfòm sa a se kote tout travay tradiksyon Koran an ann Kreyòl Ayisyen rasanble — pou revize l, kenbe chak vèsyon, epi pibliye l alafen. Ann fè yon ti vizit rapid ansanm pou montre w chak pati.",
+      "Asalamou alaykoum. Platfòm sa a se kote tout travay tradiksyon Kor'an an ann Kreyòl Ayisyen rasanble — pou revize l, kenbe chak vèsyon, epi pibliye l alafen. Ann fè yon ti vizit rapid ansanm pou montre w chak pati.",
     primaryLabel: "Kòmanse vizit la",
     icon: "welcome",
   },

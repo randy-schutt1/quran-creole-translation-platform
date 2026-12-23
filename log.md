@@ -1599,3 +1599,9 @@ Branch `fix/book-title-koran`. Title and copyright line now say `Kor'an an`, lik
 `book_config` (production, audit row `book_config_saved`) and in the defaults in `lib/book/types.ts`. Not changed: the
 Clear Quran introductions and headings still say `Koran an` (69 places in Surahs 1–50, 88 in all), and so does the app's
 own menu text.
+
+## 2026-12-22 — Kor'an everywhere (Randy's decision)
+
+Branch `fix/koran-spelling`. Every remaining `Koran` in the introductions (35), section headings (57), menus (6) and
+welcome tour (1) is now `Kor'an`, with the source files `scripts/data/intro-ht.json` and `section-titles-ht.json`
+changed to match. Spelling only. `tests/koran-spelling.test.ts` keeps it that way. Download file names keep `koran-`.
