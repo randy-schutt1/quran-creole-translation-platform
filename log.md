@@ -1572,3 +1572,23 @@ Branch `fix/pdf-standard-fonts`.
   the deployed functions did not get them. It works locally, where all of `node_modules` is present. The build before
   the 2026-12-22 Arabic release traces the same files, so that release did not cause it.
 - Fix: list the folder in `outputFileTracingIncludes` for both routes (`tests/pdf-packaging.test.ts` checks it).
+
+## 2026-12-22 — Book layout fixed; book set to approved-only
+
+Branch `fix/book-print-layout`. From the pre-print review (same day): the book printed drafts, and the layout had faults.
+- **Approved-only:** `book_config.contentSource` switched from `current` to `approved` in production through the Book
+  Builder's Save (audit row `book_config_saved`, actor "Claude layout check"). No other field changed. Now prints 50
+  surahs, 4,673 verses.
+- **An unapproved verse inside a printed surah** keeps its Arabic and prints `[Vèsè N — poko apwouve]`: 26:221, 28:88.
+- **PDF:** page number on every page but the title page; page numbers in the contents list; no heading left alone at the
+  foot of a page; long verses no longer cut off (2:282 line by line); no empty foreword/introduction pages; ﷺ prints;
+  Creole words no longer split by English hyphenation.
+- **Wording (PDF, Word, preview; `lib/book/wording.ts`):** basmala over each surah = the approved 1:1; `Revele
+  Lamèk/Medin` instead of English; English surah names removed; the Clear Quran credit in Creole; `Edisyon pasyèl: N nan
+  114 sourat yo` on the title page.
+- **`patches/@react-pdf+textkit+7.0.1.patch`** (applied by `postinstall`): react-pdf added a hyphen inside verse marks
+  such as ﴿48﴾. `tests/book-pdf-arabic.test.ts` fails without it.
+- **Checked:** full book in both layouts from saved data — every approved verse's Creole present, all 4,675 verse marks,
+  the same Arabic letters in both layouts, all 50 contents numbers right.
+- **Open (Randy):** `Koran an` or `Kor'an an` in the title; translator, reviewer and publisher names; foreword and
+  introduction; permission for the Clear Quran material (or our own); Creole surah names.

@@ -29,6 +29,9 @@ export function registerArabicFont(font: typeof FontStore): { family: string; re
   registrations += 1;
   const family = `${ARABIC_FONT} ${registrations}`;
   font.register({ family, src: ARABIC_FONT_PATH });
+  // The default hyphenates by English rules: it split "Al-lah", and put a hyphen
+  // into the Arabic when a verse number fell at the end of a line.
+  font.registerHyphenationCallback((word) => [word]);
   return {
     family,
     release: () => {

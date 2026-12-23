@@ -120,3 +120,18 @@ test("a render does not corrupt the renders after it", async () => {
     .filter((g) => g.codePoints.length === 0 && g.name !== "absAutoKashida");
   assert.deepEqual(empty.map((g) => g.name), []);
 });
+
+test("a line never breaks inside a verse mark or adds a hyphen to the Arabic", async () => {
+  const { Font } = require("@react-pdf/renderer");
+  const font = registerArabicFont(Font);
+  // react-pdf hyphenated ﴿142﴾ between its bracket and its number at some widths
+  // (patches/@react-pdf+textkit). Try enough widths to have hit one.
+  for (let width = 90; width < 420; width += 3) {
+    for (const line of await layOut(pdfArabic(`${PAUSE_VERSE} ﴿2﴾ ${VERSE}`), font.family, width)) {
+      assert.equal(line.string.includes("-"), false, `width ${width}: "${line.string}"`);
+      const count = (ch: string) => line.string.split(ch).length;
+      assert.equal(count("﴿"), count("﴾"), `width ${width}: "${line.string}"`);
+    }
+  }
+  font.release();
+});

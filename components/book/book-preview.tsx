@@ -12,7 +12,6 @@ import {
   APPROVED_STATUSES,
   effectiveSections,
   effectiveIntro,
-  SECTION_ATTRIBUTION,
   type BookConfig,
   type BookContent,
   type BookSurah,
@@ -26,6 +25,14 @@ import {
   usesParagraphs,
   type AyahLayout,
 } from "@/lib/book/scope";
+import {
+  bismillahCreole,
+  clearQuranCredit,
+  filledBlocks,
+  partialEditionNote,
+  surahMeta,
+  unapprovedNote,
+} from "@/lib/book/wording";
 
 // Surahs 1 (Al-Fatihah) and 9 (At-Tawbah) carry no Bismillah heading.
 const NO_BISMILLAH = new Set([1, 9]);
@@ -128,6 +135,7 @@ const SurahBlock = memo(function SurahBlock({
   contentSource,
   range,
   asParagraphs,
+  bismillah,
 }: {
   surah: BookSurah;
   section: { label: string; title: string; intro: string } | undefined;
@@ -140,6 +148,7 @@ const SurahBlock = memo(function SurahBlock({
   range: { start: number; end: number; continued: boolean } | null;
   /** Section by section: merge each passage's verses into one paragraph. */
   asParagraphs: boolean;
+  bismillah: string;
 }) {
   const { shown } = useReference();
   const continued = range?.continued ?? false;
@@ -180,19 +189,8 @@ const SurahBlock = memo(function SurahBlock({
           <div className="mt-1 text-[20px] font-semibold text-[#2a2722]">
             {surah.nameTransliteration}
           </div>
-          <div className="text-[14px] italic text-[#6f665a]">{surah.nameEnglish}</div>
           <div className="mt-2 text-[11.5px] uppercase tracking-wider text-[#9a8f7d]">
-            {range ? (
-              <>
-                {range.continued ? "kontinye · " : surah.revelationPlace ? `${surah.revelationPlace} · ` : ""}
-                vèsè {range.start}–{range.end} nan {surah.ayahCount}
-              </>
-            ) : (
-              <>
-                {surah.revelationPlace ? `${surah.revelationPlace} · ` : ""}
-                {surah.ayahCount} vèsè
-              </>
-            )}
+            {surahMeta({ ...surah, range })}
           </div>
         </header>
 
@@ -210,7 +208,7 @@ const SurahBlock = memo(function SurahBlock({
               </div>
             ) : null}
             <div className="mt-1 text-[13.5px] italic text-[#6f665a]">
-              Nan non Allah, Mizèrikòd la, ki gen Mizèrikòd
+              {bismillah}
             </div>
           </div>
         ) : null}
@@ -237,7 +235,7 @@ const SurahBlock = memo(function SurahBlock({
                       <span key={a.number}>
                         <VerseNum n={a.number} />
                         {isOmitted(a) ? (
-                          <span className="italic text-[#b4a98f]">[Vèsè {a.number} — poko apwouve]</span>
+                          <span className="italic text-[#b4a98f]">{unapprovedNote(a.number)}</span>
                         ) : a.creole.trim() ? (
                           a.creole
                         ) : (
@@ -270,7 +268,7 @@ const SurahBlock = memo(function SurahBlock({
                 <p className="text-[15.5px] leading-[1.85] text-[#322e29]" style={{ textAlign: "justify" }}>
                   {!includeArabic ? <VerseNum n={a.number} /> : null}
                   {omitted ? (
-                    <span className="italic text-[#b4a98f]">[Vèsè {a.number} — poko apwouve]</span>
+                    <span className="italic text-[#b4a98f]">{unapprovedNote(a.number)}</span>
                   ) : untranslated ? (
                     <span className="italic text-[#b4a98f]">[tradiksyon poko fèt]</span>
                   ) : (
@@ -446,11 +444,11 @@ export function BookPreview({
   );
 
   const toc = useMemo(() => {
-    const entries: { level: 0 | 1; label: string; detail?: string }[] = [];
+    const entries: { level: 0 | 1; label: string }[] = [];
     for (const s of includedSurahs) {
       const sec = sections.get(s.number);
       if (sec) entries.push({ level: 0, label: `${sec.label}${sec.title ? " — " + sec.title : ""}` });
-      entries.push({ level: 1, label: `${s.number}. ${s.nameTransliteration}`, detail: s.nameEnglish });
+      entries.push({ level: 1, label: `${s.number}. ${s.nameTransliteration}` });
     }
     return entries;
   }, [includedSurahs, sections]);
@@ -459,6 +457,9 @@ export function BookPreview({
     () => (scope === "cover" ? [] : surahsInScope(includedSurahs, parseBookScope(scope))),
     [scope, includedSurahs],
   );
+
+  const bismillah = useMemo(() => bismillahCreole(content.surahs), [content.surahs]);
+  const partialNote = partialEditionNote(includedSurahs.length);
 
   const hasContent = content.surahs.length > 0;
   const juzNumber = scope.startsWith("juz-") ? Number(scope.slice(4)) : null;
@@ -534,6 +535,7 @@ export function BookPreview({
           <div className="mt-auto pt-10 text-[12.5px] text-[#6f665a]">
             {config.publisher ? <div>{config.publisher}</div> : null}
             {config.year ? <div>{config.year}</div> : null}
+            {partialNote ? <div className="mt-3">{partialNote}</div> : null}
           </div>
         </Page>
 
@@ -548,13 +550,13 @@ export function BookPreview({
               {config.year ? <div>© {config.year}</div> : null}
               {config.isbn ? <div>ISBN {config.isbn}</div> : null}
               {config.copyright ? <p className="pt-3">{config.copyright}</p> : null}
-              <p className="pt-3 text-[10.5px] text-[#9a8f7d]">{SECTION_ATTRIBUTION}</p>
+              <p className="pt-3 text-[10.5px] text-[#9a8f7d]">{clearQuranCredit(config.includeSurahIntros)}</p>
             </div>
           </div>
         </Page>
 
         {/* Front matter */}
-        {config.frontMatter.map((b) => (
+        {filledBlocks(config.frontMatter).map((b) => (
           <Page key={b.id}>
             <h2 className="mb-5 text-center text-[24px] font-semibold text-[#1c1a17]">{b.title}</h2>
             <Prose text={b.body} />
@@ -577,9 +579,6 @@ export function BookPreview({
                   )}
                 >
                   <span className={cn(e.level === 1 && "pl-4")}>{e.label}</span>
-                  {e.detail ? (
-                    <span className="text-[12px] italic text-[#9a8f7d]">— {e.detail}</span>
-                  ) : null}
                 </li>
               ))}
               {toc.length === 0 ? (
@@ -633,6 +632,7 @@ export function BookPreview({
                   contentSource={config.contentSource}
                   range={range}
                   asParagraphs={usesParagraphs(config.ayahLayout, s.number)}
+                  bismillah={bismillah}
                 />
               );
             })}
@@ -641,7 +641,7 @@ export function BookPreview({
 
         {/* Back matter */}
         {scope === "full" &&
-          config.backMatter.map((b) => (
+          filledBlocks(config.backMatter).map((b) => (
             <Page key={b.id}>
               <h2 className="mb-5 text-center text-[24px] font-semibold text-[#1c1a17]">{b.title}</h2>
               <Prose text={b.body} />
