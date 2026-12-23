@@ -1,0 +1,15 @@
+diff --git a/node_modules/@react-pdf/textkit/lib/textkit.js b/node_modules/@react-pdf/textkit/lib/textkit.js
+index 7bfe0d9..45e4f92 100644
+--- a/node_modules/@react-pdf/textkit/lib/textkit.js
++++ b/node_modules/@react-pdf/textkit/lib/textkit.js
+@@ -2716,7 +2716,9 @@ const getNodes = (attributedString, { align }, options) => {
+             const end = start + s.length;
+             // Add box node. Box nodes are used to represent words.
+             acc.push(linebreak.box(width, start, end, hyphenated));
+-            if (syllables[index + 1] && hyphenated) {
++            // Only a break between two letters is a hyphenation point. Text is also cut
++            // where the direction changes, as inside a verse mark (﴿48﴾).
++            if (syllables[index + 1] && hyphenated && /\p{L}\p{M}*$/u.test(s) && /^\p{L}/u.test(syllables[index + 1])) {
+                 // Add penalty node. Penalty nodes are used to represent hyphenation points.
+                 acc.push(linebreak.penalty(hyphenWidth, hyphenPenalty, 1));
+             }

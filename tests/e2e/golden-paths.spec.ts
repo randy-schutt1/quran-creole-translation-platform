@@ -12,7 +12,8 @@ test.beforeEach(async ({ page }) => {
 
 test("surah workspace loads with real ayah selector", async ({ page }) => {
   await page.goto("/surahs/1?ayah=1");
-  await expect(page.getByRole("heading", { level: 1, name: /Al-Fatihah/ })).toBeVisible();
+  // Al-Fatihah in the mock data, Al-Faatiha in the database.
+  await expect(page.getByRole("heading", { level: 1, name: /Al-Fa+tihah?/ })).toBeVisible();
   await expect(page.locator(".arabic").first()).toBeVisible();
 });
 

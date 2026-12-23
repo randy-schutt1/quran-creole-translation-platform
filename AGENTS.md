@@ -150,6 +150,9 @@ in `0007` after the live function drifted). It atomically demotes the old `is_cu
   Scheherazade New — Amiri misplaces the pause marks. **Check rendered pages by eye after any react-pdf or font change.**
   A book export must stay streamed (Vercel caps plain responses at 4.5 MB). Load react-pdf with `import()`, not
   `nodeRequire`, or it drops out of the deployed function's file trace; check `.next/server/**/route.js.nft.json`.
+- Book PDF pages use react-pdf's opt-in page breaker (`experimentalPagination` / `layout` in `lib/book/render.ts`); the
+  default one strands headings and leaves gaps. Page numbers and the contents list are drawn in the `layout` template:
+  `render` nodes and `fixed` footers misbehave there. `patches/` holds a needed react-pdf fix — recheck it on upgrade.
 - Env names: see `.env.example` (Supabase URL/anon/service-role, `APP_PASSWORD`, `ADMIN_PASSWORD`,
   `VOLUNTEER_PASSWORD`, `AUTH_COOKIE_SECRET`, `OPENROUTER_API_KEY`, `AI_*`, `NEXT_PUBLIC_DEMO_MODE`, feature flags).
 

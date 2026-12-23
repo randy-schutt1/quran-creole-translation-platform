@@ -16,12 +16,9 @@ import {
   type AyahLayout,
   type BookScope,
 } from "@/lib/book/scope";
+import { bismillahCreole, filledBlocks } from "@/lib/book/wording";
 
 export const BOOK_CONFIG_KEY = "book_config";
-
-/** Credit for the Clear Quran section structure, shown on the copyright page. */
-export const SECTION_ATTRIBUTION =
-  "Section headings adapted from The Clear Quran® by Dr. Mustafa Khattab.";
 
 /** Which translation state to compile into the book. */
 export type ContentSource = "approved" | "current";
@@ -319,7 +316,6 @@ export type BookElement =
       number: number;
       nameArabic: string;
       nameTransliteration: string;
-      nameEnglish: string;
       revelationPlace: string | null;
       ayahCount: number;
       intro: string;
@@ -336,7 +332,7 @@ export type BookElement =
       arabic: string;
       creole: string;
       status: BookAyahStatus;
-      omitted: boolean; // true when filtered out by content source (placeholder)
+      omitted: boolean; // true when not approved in an approved-only book (prints a note)
     }
   | { kind: "paragraph"; surahNumber: number; ayahs: BookParagraphAyah[] }
   | { kind: "back-matter"; block: FrontMatterBlock };
@@ -353,13 +349,16 @@ export interface BookParagraphAyah {
 export interface TocEntry {
   level: 0 | 1; // 0 = section, 1 = surah
   label: string;
-  detail?: string;
+  /** The surah this entry points to, for its page number. */
+  surah?: number;
 }
 
 export interface CompiledBook {
   /** Whole book, or a single surah / juz printed without front & back matter. */
   scope: BookScope;
   elements: BookElement[];
+  /** The Creole basmala printed over each surah. */
+  bismillah: string;
   toc: TocEntry[];
   stats: {
     surahsIncluded: number;
@@ -406,6 +405,9 @@ export function compileBook(
     if (forExport && !a.creole.trim()) return false;
     return true;
   };
+  // An approved-only book keeps the place of an unapproved verse: its Arabic and a
+  // note. Dropping it would leave a silent gap in the numbering.
+  const printed = (a: BookAyah): boolean => renderable(a) || !isIncluded(a.status, config.contentSource);
 
   // --- Build TOC first (needed as an element and for stats) ---
   const toc: TocEntry[] = [];
@@ -444,7 +446,7 @@ export function compileBook(
   const elements: BookElement[] = [];
   if (!standalone) {
     elements.push({ kind: "title-page" }, { kind: "copyright" });
-    for (const block of config.frontMatter) {
+    for (const block of filledBlocks(config.frontMatter)) {
       elements.push({ kind: "front-matter", block });
     }
   } else if (scope.kind === "juz") {
@@ -485,7 +487,6 @@ export function compileBook(
       number: s.number,
       nameArabic: s.nameArabic,
       nameTransliteration: s.nameTransliteration,
-      nameEnglish: s.nameEnglish,
       revelationPlace: s.revelationPlace,
       ayahCount: s.ayahCount,
       intro,
@@ -495,7 +496,7 @@ export function compileBook(
     toc.push({
       level: 1,
       label: `${s.number}. ${s.nameTransliteration}`,
-      detail: s.nameEnglish,
+      surah: s.number,
     });
 
     surahsIncluded += 1;
@@ -504,8 +505,8 @@ export function compileBook(
     const sectionByStart = new Map(sections.map((sec) => [sec.start, sec]));
 
     if (usesParagraphs(config.ayahLayout, s.number)) {
-      const printed = forExport ? s.ayahs.filter(renderable) : s.ayahs;
-      for (const group of groupAyahsBySection(printed, sections.map((sec) => sec.start))) {
+      const verses = forExport ? s.ayahs.filter(printed) : s.ayahs;
+      for (const group of groupAyahsBySection(verses, sections.map((sec) => sec.start))) {
         const sec = group.section != null ? sectionByStart.get(group.section) : undefined;
         if (sec) {
           elements.push({
@@ -528,7 +529,7 @@ export function compileBook(
     }
 
     for (const a of s.ayahs) {
-      if (forExport && !renderable(a)) continue;
+      if (forExport && !printed(a)) continue;
       const sec = sectionByStart.get(a.number);
       if (sec) {
         elements.push({
@@ -555,7 +556,7 @@ export function compileBook(
   }
 
   if (!standalone) {
-    for (const block of config.backMatter) {
+    for (const block of filledBlocks(config.backMatter)) {
       elements.push({ kind: "back-matter", block });
     }
   }
@@ -567,6 +568,7 @@ export function compileBook(
   return {
     scope,
     elements,
+    bismillah: bismillahCreole(content.surahs),
     toc,
     stats: { surahsIncluded, ayahsIncluded, ayahsOmitted },
   };
