@@ -1590,5 +1590,12 @@ Branch `fix/book-print-layout`. From the pre-print review (same day): the book p
   such as ﴿48﴾. `tests/book-pdf-arabic.test.ts` fails without it.
 - **Checked:** full book in both layouts from saved data — every approved verse's Creole present, all 4,675 verse marks,
   the same Arabic letters in both layouts, all 50 contents numbers right.
-- **Open (Randy):** `Koran an` or `Kor'an an` in the title; translator, reviewer and publisher names; foreword and
+- **Open (Randy):** translator, reviewer and publisher names; foreword and
   introduction; permission for the Clear Quran material (or our own); Creole surah names.
+
+## 2026-12-22 — Book title: Kor'an an (Randy's decision)
+
+Branch `fix/book-title-koran`. Title and copyright line now say `Kor'an an`, like the verses: changed in the saved
+`book_config` (production, audit row `book_config_saved`) and in the defaults in `lib/book/types.ts`. Not changed: the
+Clear Quran introductions and headings still say `Koran an` (69 places in Surahs 1–50, 88 in all), and so does the app's
+own menu text.
