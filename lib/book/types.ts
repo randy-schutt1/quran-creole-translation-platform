@@ -174,14 +174,14 @@ export const FRONT_MATTER_KIND_LABELS: Record<FrontMatterKind, string> = {
 // ===========================================================================
 
 export const DEFAULT_BOOK_CONFIG: BookConfig = {
-  title: "Koran an",
+  title: "Kor'an an",
   subtitle: "Siyifikasyon an Kreyòl Ayisyen",
   translator: "",
   publisher: "",
   edition: "Premye Edisyon",
   year: "2026",
   isbn: "",
-  copyright: "Tradiksyon siyifikasyon Koran an an Kreyòl Ayisyen. Tout dwa rezève.",
+  copyright: "Tradiksyon siyifikasyon Kor'an an an Kreyòl Ayisyen. Tout dwa rezève.",
 
   contentSource: "current",
   sectionScheme: "parts",
