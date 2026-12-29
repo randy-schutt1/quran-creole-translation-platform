@@ -1,16 +1,17 @@
-import { BookOpen, Lock } from "lucide-react";
+import { BookOpen, Library, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { loginAction } from "@/lib/actions/auth";
+import { booksSignInEnabled } from "@/lib/auth/books";
 import { SUPABASE_AUTH_ENABLED } from "@/lib/auth/supabase-auth";
 import { MagicLinkForm } from "@/components/shared/magic-link-form";
 
 export default async function LoginPage({
   searchParams,
 }: {
-  searchParams: Promise<{ error?: string }>;
+  searchParams: Promise<{ error?: string; to?: string }>;
 }) {
-  const { error } = await searchParams;
+  const { error, to } = await searchParams;
   return (
     <main className="min-h-screen grid place-items-center bg-gradient-to-br from-haiti-blue via-haiti-navy to-haiti-deepest text-white p-6">
       <div className="w-full max-w-md">
@@ -43,6 +44,7 @@ export default async function LoginPage({
           </p>
 
           <form action={loginAction} className="space-y-3">
+            {to === "books" && <input type="hidden" name="to" value="books" />}
             <Input
               type="text"
               name="displayName"
@@ -65,13 +67,24 @@ export default async function LoginPage({
               <p className="text-[12.5px] text-red-200 bg-red-500/20 ring-1 ring-red-300/40 rounded-md px-3 py-2">
                 {error === "rate"
                   ? "Too many attempts. Wait a few minutes and try again."
-                  : "Incorrect password."}
+                  : error === "books"
+                    ? "The book platform did not answer. Sign in here."
+                    : "Incorrect password."}
               </p>
             )}
             <Button type="submit" className="w-full">
               Sign In
             </Button>
           </form>
+
+          {booksSignInEnabled() && (
+            <a
+              href="/auth/from-books"
+              className="mt-3 flex min-h-10 items-center justify-center gap-2 rounded-md bg-white/10 px-4 text-sm font-medium text-white ring-1 ring-white/25 transition-colors hover:bg-white/20"
+            >
+              <Library className="h-4 w-4" /> Use my book platform sign-in
+            </a>
+          )}
 
           {SUPABASE_AUTH_ENABLED && (
             <>

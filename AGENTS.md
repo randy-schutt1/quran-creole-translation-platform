@@ -71,6 +71,8 @@ speed. Treat every translation row as precious.
   (translation writes, AI, glossary, book, calendar, exports all do). Only `createDiscussion` includes `"commenter"`
   (and reader annotations — `createAnnotation` in `lib/actions/annotations.ts`, migration 0009). The sidebar/header
   slim down for `"c"` via `getGateRole()`.
+- **One sign-in with the book platform** (separate app and database): see
+  [`docs/books-platform-sign-in.md`](docs/books-platform-sign-in.md). Link to it with a plain `<a>`, never `<Link>`.
 - **Mock mode:** when Supabase env is absent, `lib/db/*` returns mock data and server actions no-op the DB write but
   still call `recordAudit()`, so flows are exercisable offline. Mock session has all roles (`hasRole` returns `true`
   in mock mode, so guards don't block offline).

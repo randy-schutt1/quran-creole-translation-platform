@@ -3,7 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
+  ArrowUpRight,
   LayoutDashboard,
+  Library,
   BookOpen,
   BookText,
   ListChecks,
@@ -25,6 +27,7 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useT } from "@/components/i18n/i18n-provider";
+import { IS_DEMO } from "@/lib/demo/mode";
 
 type NavItem = {
   href: string;
@@ -157,6 +160,22 @@ export function Sidebar({
               </Link>
             );
           })}
+          {/* The book platform: a separate app with the same sign-in. A plain
+              link, because Next would prefetch a <Link> and use up the ticket. */}
+          {IS_DEMO ? null : (
+            <a
+              href="/auth/to-books"
+              title={collapsed ? t("nav.booksPlatform") : undefined}
+              className={cn(
+                "!mt-3 flex items-center gap-3 rounded-md bg-white/5 px-3 py-2 text-[13.5px] font-medium text-white ring-1 ring-white/10 transition-colors hover:bg-white/15",
+                collapsed && "lg:justify-center lg:px-2",
+              )}
+            >
+              <Library className="h-4 w-4 shrink-0 text-gold" />
+              <span className={cn("flex-1", collapsed && "lg:hidden")}>{t("nav.booksPlatform")}</span>
+              <ArrowUpRight className={cn("h-4 w-4 opacity-70", collapsed && "lg:hidden")} />
+            </a>
+          )}
         </nav>
 
         {/* Collapse / expand toggle — desktop only */}

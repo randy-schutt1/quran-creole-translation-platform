@@ -44,6 +44,7 @@ const en: Dict = {
   "nav.introEditor": "Intro Editor",
   "nav.exports": "Exports",
   "nav.admin": "Admin",
+  "nav.booksPlatform": "Book translations",
 
   // dashboard
   "dash.commandCenter": "Command Center",
@@ -203,6 +204,7 @@ const ht: Dict = {
   "nav.introEditor": "Editè Entwodiksyon",
   "nav.exports": "Ekspòtasyon",
   "nav.admin": "Administrasyon",
+  "nav.booksPlatform": "Tradiksyon liv yo",
 
   // dashboard
   "dash.commandCenter": "Sant Kòmand",

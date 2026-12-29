@@ -11,8 +11,10 @@
 import { type NextRequest, NextResponse } from "next/server";
 import { updateSession } from "@/lib/supabase/middleware";
 import { SUPABASE_ENABLED } from "@/lib/supabase/config";
+import { BOOKS_URL, booksSignInEnabled } from "@/lib/auth/books";
 import {
   AUTH_COOKIE_NAME,
+  BOOKS_CHECKED_COOKIE_NAME,
   gateEnabled,
   verifyCookieDetailed,
 } from "@/lib/auth/gate";
@@ -27,6 +29,31 @@ export async function middleware(request: NextRequest) {
     : NextResponse.next({ request });
 
   const { pathname } = request.nextUrl;
+
+  // Signed out here, but maybe signed in on the book platform: ask it once,
+  // then show the form.
+  const q = request.nextUrl.searchParams;
+  if (
+    pathname === "/login" &&
+    request.method === "GET" &&
+    // a real page visit, not a prefetch (Next hides its own headers here)
+    request.headers.get("sec-fetch-mode") === "navigate" &&
+    !q.has("checked") &&
+    !q.has("error") &&
+    !request.cookies.has(BOOKS_CHECKED_COOKIE_NAME) &&
+    booksSignInEnabled() &&
+    !(await verifyCookieDetailed(request.cookies.get(AUTH_COOKIE_NAME)?.value)).ok
+  ) {
+    const ask = NextResponse.redirect(`${BOOKS_URL}/to-quran?silent=1`);
+    ask.cookies.set(BOOKS_CHECKED_COOKIE_NAME, "1", {
+      path: "/",
+      maxAge: 300,
+      httpOnly: true,
+      sameSite: "lax",
+      secure: process.env.NODE_ENV === "production",
+    });
+    return ask;
+  }
 
   // Public paths bypass the gate.
   if (PUBLIC_PATHS.some((p) => pathname.startsWith(p))) return response;

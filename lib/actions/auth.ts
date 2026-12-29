@@ -2,7 +2,8 @@
 
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
-import { AUTH_COOKIE_NAME, rolePasswordMatches, signCookie } from "@/lib/auth/gate";
+import { AUTH_COOKIE_NAME, BOOKS_PERSON_COOKIE_NAME, rolePasswordMatches, signBooksTicket, signCookie } from "@/lib/auth/gate";
+import { BOOKS_URL, booksSignInEnabled } from "@/lib/auth/books";
 import {
   ACTOR_COOKIE_NAME,
   IS_ADMIN_HINT_COOKIE_NAME,
@@ -29,6 +30,9 @@ export async function loginAction(formData: FormData) {
   const password = String(formData.get("password") ?? "");
   const displayName = String(formData.get("displayName") ?? "").trim();
 
+  // They came from the book platform and want to go back there signed in.
+  const toBooks = formData.get("to") === "books";
+
   // Throttle guessing on the shared password: 10 attempts per IP per
   // 15 minutes. Successful logins also consume a slot, which is fine —
   // a real user signs in once.
@@ -43,7 +47,7 @@ export async function loginAction(formData: FormData) {
       ipAddress: meta0.ipAddress,
       userAgent: meta0.userAgent,
     });
-    redirect("/login?error=rate");
+    redirect(`/login?error=rate${toBooks ? "&to=books" : ""}`);
   }
 
   const role = rolePasswordMatches(password);
@@ -63,7 +67,7 @@ export async function loginAction(formData: FormData) {
       ipAddress: meta.ipAddress,
       userAgent: meta.userAgent,
     });
-    redirect("/login?error=1");
+    redirect(`/login?error=1${toBooks ? "&to=books" : ""}`);
   }
 
   const cookieStore = await cookies();
@@ -74,6 +78,8 @@ export async function loginAction(formData: FormData) {
     path: "/",
     maxAge: THIRTY_DAYS,
   });
+  // The name typed here decides who this is, not an earlier visit from the book platform.
+  cookieStore.delete(BOOKS_PERSON_COOKIE_NAME);
   if (displayName) {
     cookieStore.set(ACTOR_COOKIE_NAME, displayName.slice(0, 80), {
       httpOnly: false, // readable in the client header chip
@@ -107,6 +113,11 @@ export async function loginAction(formData: FormData) {
     userAgent: meta.userAgent,
   });
 
+  // Straight to the other site: a redirect to our own /auth/to-books would be
+  // fetched by the client router, which cannot follow it across sites.
+  if (toBooks && booksSignInEnabled()) {
+    redirect(`${BOOKS_URL}/sso#${await signBooksTicket({ name: displayName, role, person: null })}`);
+  }
   redirect("/dashboard");
 }
 
@@ -120,6 +131,7 @@ export async function logoutAction() {
   cookieStore.delete(AUTH_COOKIE_NAME);
   cookieStore.delete(ACTOR_COOKIE_NAME);
   cookieStore.delete(IS_ADMIN_HINT_COOKIE_NAME);
+  cookieStore.delete(BOOKS_PERSON_COOKIE_NAME);
 
   await recordAudit({
     actorId: null,
@@ -130,5 +142,6 @@ export async function logoutAction() {
     userAgent: meta.userAgent,
   });
 
-  redirect("/login");
+  // "checked": do not come straight back in through the book platform.
+  redirect("/login?checked=1");
 }
