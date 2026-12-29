@@ -22,6 +22,7 @@ export const AUTH_COOKIE_NAME = "qctp_auth";
 /** Cookie role values. "u" = user/reviewer, "a" = admin, "c" = comment-only volunteer. */
 export type AuthRole = "u" | "a" | "c";
 
+const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 const DEV_FALLBACK_SECRET = "dev-secret-please-change";
 
 function getSecret(): string {
@@ -116,8 +117,10 @@ export function passwordMatches(submitted: string): boolean {
  * The HMAC binds the timestamp AND the role so a reviewer cannot
  * promote themselves to admin by flipping a single byte.
  */
-export async function signCookie(role: AuthRole = "u"): Promise<string> {
-  const ts = String(Date.now());
+export async function signCookie(role: AuthRole = "u", maxAgeMs = THIRTY_DAYS_MS): Promise<string> {
+  // Verification always allows 30 days from the timestamp, so a shorter
+  // session is one that starts in the past.
+  const ts = String(Date.now() - Math.max(0, THIRTY_DAYS_MS - maxAgeMs));
   const message = `${ts}.${role}`;
   const mac = await hmacHex(message, getSecret());
   return `${ts}.${role}.${mac}`;
@@ -164,8 +167,7 @@ export async function verifyCookieDetailed(value: string | undefined): Promise<V
   if (!safeEqual(mac, expectedMac)) return { ok: false, role: null };
   const ageMs = Date.now() - Number(ts);
   if (!Number.isFinite(ageMs) || ageMs < 0) return { ok: false, role: null };
-  const THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
-  if (ageMs >= THIRTY_DAYS) return { ok: false, role: null };
+  if (ageMs >= THIRTY_DAYS_MS) return { ok: false, role: null };
   return { ok: true, role };
 }
 
@@ -190,3 +192,68 @@ export function gateEnabled(): boolean {
 export function adminGateEnabled(): boolean {
   return Boolean(getAdminPassword());
 }
+
+// ---------------------------------------------------------------------------
+// One sign-in with the book platform (see docs/books-platform-sign-in.md)
+// ---------------------------------------------------------------------------
+
+/** Who is asking the book platform for a sign-in. `person` = their id there, once known. */
+export interface BooksTicket {
+  name: string;
+  role: AuthRole;
+  person: string | null;
+  nonce: string;
+  expires: number;
+}
+
+/** Signed httpOnly cookie: which person of the book platform this session belongs to. */
+export const BOOKS_PERSON_COOKIE_NAME = "qctp_books_person";
+/** Set while we ask the book platform for a sign-in, so /login asks only once. */
+export const BOOKS_CHECKED_COOKIE_NAME = "qctp_books_checked";
+
+const UUID = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/;
+
+/** Every signed thing starts with its own prefix, so none can stand in for another. */
+async function signed(prefix: string, value: string): Promise<string> {
+  return `${value}.${await hmacHex(`${prefix}:${value}`, getSecret())}`;
+}
+async function openSigned(prefix: string, text: string | undefined): Promise<string | null> {
+  const dot = text?.lastIndexOf(".") ?? -1;
+  if (!text || dot < 1) return null;
+  const value = text.slice(0, dot);
+  return safeEqual(text, await signed(prefix, value)) ? value : null;
+}
+
+export async function signBooksTicket(
+  who: Pick<BooksTicket, "name" | "role" | "person">,
+  now = Date.now(),
+): Promise<string> {
+  const ticket: BooksTicket = { ...who, nonce: crypto.randomUUID(), expires: now + 60_000 };
+  const bytes = new TextEncoder().encode(JSON.stringify(ticket));
+  const value = btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  return signed("books-ticket", value);
+}
+
+export async function openBooksTicket(text: string | undefined, now = Date.now()): Promise<BooksTicket | null> {
+  const value = await openSigned("books-ticket", text);
+  if (!value) return null;
+  const bytes = Uint8Array.from(atob(value.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+  const ticket = JSON.parse(new TextDecoder().decode(bytes)) as BooksTicket;
+  return ticket.expires > now ? ticket : null;
+}
+
+export const signBooksPerson = (id: string) => signed("books-person", id);
+export async function openBooksPerson(text: string | undefined): Promise<string | null> {
+  const id = await openSigned("books-person", text);
+  return id && UUID.test(id) ? id : null;
+}
+
+/**
+ * What a person of the book platform may do here. Approving a verse needs the
+ * same trust as approving a chapter there; everybody else may read and comment.
+ */
+export function roleFromBooks(p: { role: string; can_approve: boolean }): AuthRole {
+  return p.role === "admin" ? "a" : p.can_approve && p.role !== "viewer" ? "u" : "c";
+}
+const POWER: Record<AuthRole, number> = { c: 1, u: 2, a: 3 };
+export const hasAtLeast = (have: AuthRole | null, need: AuthRole) => have !== null && POWER[have] >= POWER[need];

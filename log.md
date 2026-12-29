@@ -1605,3 +1605,9 @@ own menu text.
 Branch `fix/koran-spelling`. Every remaining `Koran` in the introductions (35), section headings (57), menus (6) and
 welcome tour (1) is now `Kor'an`, with the source files `scripts/data/intro-ht.json` and `section-titles-ht.json`
 changed to match. Spelling only. `tests/koran-spelling.test.ts` keeps it that way. Download file names keep `koran-`.
+
+## 2026-12-29 — One sign-in with the book translation platform (Randy's decision)
+
+Branch `feat/books-platform-link`. A "Book translations" link in the menu opens the new book platform, and the other way
+round, without a second sign-in. How it works and who gets which rights: `docs/books-platform-sign-in.md`. No database
+change and no new environment variable. Password sign-in is unchanged.
