@@ -165,7 +165,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "epi syèl la pral ouvri, l'ap tounen [tankou] yon pakèt pòt,",
+      "creole": "epi syèl la pral louvri, l'ap tounen [tankou] yon pakèt pòt,",
       "notes": "",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "eksepte yon dlo k'ap bouyi byen cho ak yon likid pouri ki soti nan blesi yo,",
+      "creole": "sof yon dlo k'ap bouyi byen cho ak yon likid pouri ki soti nan blesi yo,",
       "notes": "\"Ḥamīm\" = dlo cho k'ap bouyi; \"ghassāq\" = pi/likid pouri ki soti nan blesi moun nan Lanfè.",
       "confidence": 0.82,
       "flag_for_imam": true,

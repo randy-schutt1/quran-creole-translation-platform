@@ -84,7 +84,7 @@
     },
     {
       "ayah_number": 10,
-      "creole": "epi lè yo ouvri liv (dosye) zèv yo,",
+      "creole": "epi lè yo louvri liv (dosye) zèv yo,",
       "notes": "\"As-suhuf\" — fèy/dosye kote zèv chak moun ekri.",
       "confidence": 0.93,
       "flag_for_imam": false,
@@ -237,8 +237,8 @@
     },
     {
       "ayah_number": 27,
-      "creole": "Li (Kor'an an) se sèlman yon rapèl pou lemonn yo,",
-      "notes": "",
+      "creole": "Se sèlman yon rapèl pou lemonn,",
+      "notes": "«Li» = Kor'an an. Menm Arab ak 38:87 (apwouve).",
       "confidence": 0.94,
       "flag_for_imam": false,
       "review_action": "edited",

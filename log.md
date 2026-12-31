@@ -1611,3 +1611,16 @@ changed to match. Spelling only. `tests/koran-spelling.test.ts` keeps it that wa
 Branch `feat/books-platform-link`. A "Book translations" link in the menu opens the new book platform, and the other way
 round, without a second sign-in. How it works and who gets which rights: `docs/books-platform-sign-in.md`. No database
 change and no new environment variable. Password sign-in is unchanged.
+
+## 2026-12-31 — Approved wording (up to 56:60) carried into drafts 57–114
+
+Branch `claude/sheikh-patterns-57-114`. The sheikh had approved up to 56:60. Drafts he has not reached now use the wording
+of approved ayat with the same Arabic. 44 verses; statuses unchanged, nothing approved, surahs 1–56 not touched.
+- **57–77:** batch `2026-12-31-sheikh-patterns-37-56.json`, 13 verses (57:6, 59:8, 60:1, 62:10, 65:2, 68:30, 69:19, 69:25,
+  72:6, 72:14, 73:20, 75:8, 75:9). `apply-draft-edits` 0 problems; loaded with `load-creole-drafts.mjs --model
+  claude-opus-5-6` (13 created, 0 failed; new non-current `ai_generated`, still `ai_drafted`).
+- **Juz Amma:** batch `2026-12-31-sheikh-patterns-37-56-juz-amma.json`, 31 verses in 16 surahs. Loaded with
+  `load-juz-amma-revisions.mjs` (31 written, 0 failed; new version current, still `awaiting_review`).
+- **Checked:** before loading, all 281 verses of the 10 draft files in 57–75 matched the DB. After: 44/44 DB text = file,
+  statuses as before, `is_current` = `translation_current` for the 31; re-runs of both loaders had 0 to do.
+- **Rules → TEMPLATE §2 row "Approved wording up to 56:60".**

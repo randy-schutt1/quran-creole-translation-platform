@@ -115,7 +115,7 @@
     },
     {
       "ayah_number": 19,
-      "creole": "Konsa, pou moun yo bay liv (dosye zèv) li nan men dwat li, moun sa a ap di: «Men li! Vin li liv mwen an!",
+      "creole": "Konsa, pou moun yo bay rejis li nan men dwat li, moun sa a ap di: «Men li! Vin li rejis mwen an!",
       "confidence": 0.86,
       "flag_for_imam": false
     },
@@ -151,7 +151,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "Men pou moun yo bay liv (dosye zèv) li nan men goch li, moun sa a ap di: «Si sèlman yo pa t ban m liv mwen an,",
+      "creole": "Men pou moun yo bay rejis li nan men goch li, moun sa a ap di: «Si sèlman yo pa t ban m rejis mwen an,",
       "confidence": 0.86,
       "flag_for_imam": false
     },

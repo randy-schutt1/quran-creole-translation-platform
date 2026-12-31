@@ -3,7 +3,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "creole": "Lè syèl la fann (ouvri),",
+      "creole": "Lè syèl la fann (louvri),",
       "notes": "\"Inshaqqat\" — fann/dechire. Se tit sourat la (Al-Inshiqaaq).",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -57,8 +57,8 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Konsa, pou moun yo bay liv (dosye zèv) li nan men dwat li,",
-      "notes": "Resevwa liv la nan men dwat se siy moun ki sove yo.",
+      "creole": "Konsa, pou moun yo bay rejis li nan men dwat li,",
+      "notes": "Resevwa rejis la nan men dwat se siy moun ki sove yo.",
       "confidence": 0.93,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -84,8 +84,8 @@
     },
     {
       "ayah_number": 10,
-      "creole": "Men pou moun yo bay liv li dèyè do li,",
-      "notes": "Resevwa liv la dèyè do se siy moun ki kondane yo.",
+      "creole": "Men pou moun yo bay rejis li dèyè do li,",
+      "notes": "Resevwa rejis la dèyè do se siy moun ki kondane yo.",
       "confidence": 0.91,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -219,7 +219,7 @@
     },
     {
       "ayah_number": 25,
-      "creole": "eksepte moun ki kwè epi ki fè bon zèv yo: gen pou yo yon rekonpans ki p ap janm fini.",
+      "creole": "sof moun ki kwè yo e ki fè bon zèv yo — gen pou yo yon rekonpans ki p ap janm fini.",
       "notes": "\"Ajr ghayr mamnun\" — rekonpans san fen/san koupe.",
       "confidence": 0.93,
       "flag_for_imam": false,

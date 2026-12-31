@@ -36,8 +36,8 @@
     },
     {
       "ayah_number": 6,
-      "creole": "E te gen kèk gason pami lèzòm ki te konn chèche refij kote kèk gason pami jinn yo; konsa, [jinn yo] te ogmante yo nan peche ak laperèz.",
-      "notes": "Chèche refij kote jinn se chirk: refij se kote Allah sèlman (113, 114). Rahaq = peche/chay (Saheeh), laperèz (Ibn Kathir), detrès (Hamidullah). Lòt lekti: se lèzòm ki te ogmante awogans jinn yo.",
+      "creole": "E te gen kèk gason pami lèzòm ki te konn chache refij kote kèk gason pami jinn yo; konsa, [jinn yo] te ogmante yo nan peche ak laperèz.",
+      "notes": "Chache refij kote jinn se chirk: refij se kote Allah sèlman (113, 114). Rahaq = peche/chay (Saheeh), laperèz (Ibn Kathir), detrès (Hamidullah). Lòt lekti: se lèzòm ki te ogmante awogans jinn yo.",
       "confidence": 0.84,
       "flag_for_imam": true
     },
@@ -88,7 +88,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "E pami nou gen moun ki soumèt (Mizilman), e pami nou gen moun ki enjis [ki devye]. Nenpòt moun ki soumèt — se moun sa yo ki chèche bon chemen an.",
+      "creole": "E pami nou gen moun ki soumèt (Mizilman), e pami nou gen moun ki enjis [ki devye]. Nenpòt moun ki soumèt — se moun sa yo ki chache bon chemen an.",
       "confidence": 0.9,
       "flag_for_imam": false
     },

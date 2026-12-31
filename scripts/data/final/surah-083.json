@@ -57,7 +57,7 @@
     },
     {
       "ayah_number": 7,
-      "creole": "Non! Anverite, rejis malfektè yo nan Sijjin.",
+      "creole": "Non! Anverite, rejis mechan yo nan Sijjin.",
       "notes": "\"Sijjin\" se yon non pwòp—kite l transliterasyon. Tafsir: yon rejis/kote ki ba kote zèv mechan yo anrejistre.",
       "confidence": 0.85,
       "flag_for_imam": true,
@@ -201,7 +201,7 @@
     },
     {
       "ayah_number": 23,
-      "creole": "sou bèl divan, y'ap gade.",
+      "creole": "sou kabann ki dekore, y'ap gade.",
       "notes": "\"Al-ara'ik\" = divan/kabann dekore; y'ap kontanple bèlte sa Allah ba yo.",
       "confidence": 0.9,
       "flag_for_imam": false,
@@ -309,7 +309,7 @@
     },
     {
       "ayah_number": 35,
-      "creole": "sou bèl divan, y'ap gade.",
+      "creole": "sou kabann ki dekore, y'ap gade.",
       "notes": "",
       "confidence": 0.91,
       "flag_for_imam": false,

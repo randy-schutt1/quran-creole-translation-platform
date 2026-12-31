@@ -111,8 +111,8 @@
     },
     {
       "ayah_number": 13,
-      "creole": "An reyalite, se yon sèl gwo rèl [souf Twonpèt la],",
-      "notes": "\"Zajratun wāḥida\" = yon sèl rèl/kòmandman (dezyèm souf twonpèt la).",
+      "creole": "Se yon sèl gwo kri ase [souf Twonpèt la],",
+      "notes": "\"Zajratun wāḥida\" = yon sèl kri/kòmandman (dezyèm souf twonpèt la); menm Arab ak 37:19 (apwouve).",
       "confidence": 0.9,
       "flag_for_imam": false,
       "review_action": "kept",
@@ -120,7 +120,7 @@
     },
     {
       "ayah_number": 14,
-      "creole": "epi vwala, yo tout ap kanpe sou sifas tè a [vivan].",
+      "creole": "e men yo tout kanpe sou sifas tè a [vivan].",
       "notes": "\"As-sāhira\" = sifas tè a (kote moun yo ap leve apre rezirèksyon).",
       "confidence": 0.86,
       "flag_for_imam": false,

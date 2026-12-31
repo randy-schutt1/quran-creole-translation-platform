@@ -1,0 +1,243 @@
+{
+  "batch": "2026-12-31-sheikh-patterns-37-56-juz-amma",
+  "reason": "Carry the wording of the ayat approved up to 56:60 into the drafts the sheikh has not reached (same Arabic, same Creole)",
+  "dir": "final",
+  "minSurah": 78,
+  "maxSurah": 114,
+  "edits": [
+    {
+      "ref": "78:19",
+      "find": "syèl la pral ouvri",
+      "replace": "syèl la pral louvri",
+      "rule": "louvri",
+      "why": "approved text always «louvri» (15 verses), never «ouvri»"
+    },
+    {
+      "ref": "78:25",
+      "find": "eksepte yon dlo",
+      "replace": "sof yon dlo",
+      "rule": "illā = sof",
+      "why": "approved «sof» in 244 verses, «eksepte» in 4"
+    },
+    {
+      "ref": "79:13",
+      "find": "An reyalite, se yon sèl gwo rèl [souf Twonpèt la],",
+      "replace": "Se yon sèl gwo kri ase [souf Twonpèt la],",
+      "rule": "fa-innamā hiya zajratun wāḥida",
+      "why": "approved 37:19, same Arabic",
+      "setNote": "\"Zajratun wāḥida\" = yon sèl kri/kòmandman (dezyèm souf twonpèt la); menm Arab ak 37:19 (apwouve)."
+    },
+    {
+      "ref": "79:14",
+      "find": "epi vwala, yo tout ap kanpe sou",
+      "replace": "e men yo tout kanpe sou",
+      "rule": "fa-idhā hum = e men yo",
+      "why": "approved 37:19; «vwala» is never used in approved text"
+    },
+    {
+      "ref": "80:17",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "80:24",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "89:15",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "89:23",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "90:4",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "95:4",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "96:2",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "96:5",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "96:6",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "99:3",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "100:6",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "103:2",
+      "find": "lèzòm",
+      "replace": "lòm",
+      "rule": "al-insān = lòm",
+      "why": "approved «lòm» in 16 of 17 places (e.g. 17:83, 22:66, 50:16)",
+      "word": true
+    },
+    {
+      "ref": "80:42",
+      "find": "malfektè yo",
+      "replace": "mechan yo",
+      "rule": "al-fujjār / al-fajara = mechan",
+      "why": "approved 38:28; draft 82:14"
+    },
+    {
+      "ref": "81:10",
+      "find": "yo ouvri liv",
+      "replace": "yo louvri liv",
+      "rule": "louvri",
+      "why": "approved text always «louvri» (15 verses), never «ouvri»"
+    },
+    {
+      "ref": "81:27",
+      "find": "Li (Kor'an an) se sèlman yon rapèl pou lemonn yo,",
+      "replace": "Se sèlman yon rapèl pou lemonn,",
+      "rule": "in huwa illā dhikrun lil-ʿālamīn",
+      "why": "approved 38:87, same Arabic",
+      "setNote": "«Li» = Kor'an an. Menm Arab ak 38:87 (apwouve)."
+    },
+    {
+      "ref": "83:7",
+      "find": "rejis malfektè yo",
+      "replace": "rejis mechan yo",
+      "rule": "al-fujjār = mechan",
+      "why": "approved 38:28; draft 82:14"
+    },
+    {
+      "ref": "83:23",
+      "find": "sou bèl divan",
+      "replace": "sou kabann ki dekore",
+      "rule": "al-arāʾik = kabann ki dekore",
+      "why": "approved 18:31, 36:56; draft 76:13"
+    },
+    {
+      "ref": "83:35",
+      "find": "sou bèl divan",
+      "replace": "sou kabann ki dekore",
+      "rule": "al-arāʾik = kabann ki dekore",
+      "why": "approved 18:31, 36:56; draft 76:13"
+    },
+    {
+      "ref": "84:1",
+      "find": "(ouvri)",
+      "replace": "(louvri)",
+      "rule": "louvri",
+      "why": "approved text always «louvri» (15 verses), never «ouvri»"
+    },
+    {
+      "ref": "84:7",
+      "find": "bay liv (dosye zèv) li nan men dwat li",
+      "replace": "bay rejis li nan men dwat li",
+      "rule": "kitāb (record of deeds) = rejis",
+      "why": "approved 17:71 (same Arabic), 17:13, 17:14, 45:28",
+      "setNote": "Resevwa rejis la nan men dwat se siy moun ki sove yo."
+    },
+    {
+      "ref": "84:10",
+      "find": "bay liv li dèyè do li",
+      "replace": "bay rejis li dèyè do li",
+      "rule": "kitāb (record of deeds) = rejis",
+      "why": "approved 17:71 (same Arabic), 17:13, 17:14, 45:28",
+      "setNote": "Resevwa rejis la dèyè do se siy moun ki kondane yo."
+    },
+    {
+      "ref": "84:25",
+      "find": "eksepte moun ki kwè epi ki fè bon zèv yo: gen",
+      "replace": "sof moun ki kwè yo e ki fè bon zèv yo — gen",
+      "rule": "illā alladhīna āmanū wa ʿamilū ṣ-ṣāliḥāt",
+      "why": "approved 38:24; draft 95:6 has the whole verse"
+    },
+    {
+      "ref": "85:4",
+      "find": "Madichon sou moun twou dife yo (moun ki te fouye gwo twou dife a),",
+      "replace": "Ke moun twou dife yo peri (moun ki te fouye gwo twou dife a),",
+      "rule": "qutila",
+      "why": "approved 51:10 «Ke mantè yo peri»"
+    },
+    {
+      "ref": "85:11",
+      "find": "moun ki kwè epi ki fè bon zèv yo, y'ap gen Jaden",
+      "replace": "moun ki kwè yo e ki fè bon zèv yo — gen pou yo Jaden",
+      "rule": "inna alladhīna āmanū … lahum jannāt",
+      "why": "approved 31:8, same Arabic"
+    },
+    {
+      "ref": "93:11",
+      "find": "benediksyon Senyè ou yo",
+      "replace": "favè Senyè ou yo",
+      "rule": "niʿma = favè",
+      "why": "approved 52:29 (bi-niʿmati rabbika)"
+    },
+    {
+      "ref": "94:1",
+      "find": "pa t ouvri lestomak",
+      "replace": "pa t louvri lestomak",
+      "rule": "sharaḥa ṣadr = louvri lestomak",
+      "why": "approved 16:106, 39:22",
+      "setNote": "\"sharh as-sadr\" = louvri/elaji pwatrin lan, sa vle di bay rasireman ak limyè lafwa. Adrese bay Pwofèt la."
+    },
+    {
+      "ref": "103:3",
+      "find": "eksepte moun ki kwè yo, ki fè bon zèv, ki",
+      "replace": "sof moun ki kwè yo e ki fè bon zèv yo, ki",
+      "rule": "illā alladhīna āmanū wa ʿamilū ṣ-ṣāliḥāt",
+      "why": "approved 38:24; draft 95:6"
+    }
+  ]
+}
