@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "ki kreye lèzòm ak yon bagay ki kole (san kaye).",
+      "creole": "ki kreye lòm ak yon bagay ki kole (san kaye).",
       "notes": "'alaq = bagay ki kole (san kaye): etap anbriyon an lè l kole nan matris la (gade 22:5, 23:14).",
       "confidence": 0.88,
       "flag_for_imam": true,
@@ -39,7 +39,7 @@
     },
     {
       "ayah_number": 5,
-      "creole": "te anseye lèzòm sa li pa t konnen.",
+      "creole": "te anseye lòm sa li pa t konnen.",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -48,7 +48,7 @@
     },
     {
       "ayah_number": 6,
-      "creole": "Non! Anverite, lèzòm depase limit (rebele),",
+      "creole": "Non! Anverite, lòm depase limit (rebele),",
       "notes": "tagha = depase tout limit, vin awogan/rebèl.",
       "confidence": 0.9,
       "flag_for_imam": false,

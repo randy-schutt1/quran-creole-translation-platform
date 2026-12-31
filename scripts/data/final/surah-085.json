@@ -30,7 +30,7 @@
     },
     {
       "ayah_number": 4,
-      "creole": "Madichon sou moun twou dife yo (moun ki te fouye gwo twou dife a),",
+      "creole": "Ke moun twou dife yo peri (moun ki te fouye gwo twou dife a),",
       "notes": "\"Qutila\" isit la se yon malediksyon: \"ke yo madichonnen/detwi.\" \"Al-Ukhdood\" se gwo tranche oswa twou yo te fouye epi plen ak dife pou pèsekite kwayan yo.",
       "confidence": 0.85,
       "flag_for_imam": false,
@@ -93,7 +93,7 @@
     },
     {
       "ayah_number": 11,
-      "creole": "Anverite, moun ki kwè epi ki fè bon zèv yo, y'ap gen Jaden (Paradi) kote rivyè ap koule anba yo. Sa se gwo reyisit la.",
+      "creole": "Anverite, moun ki kwè yo e ki fè bon zèv yo — gen pou yo Jaden (Paradi) kote rivyè ap koule anba yo. Sa se gwo reyisit la.",
       "notes": "",
       "confidence": 0.96,
       "flag_for_imam": false,

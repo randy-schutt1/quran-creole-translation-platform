@@ -12,7 +12,7 @@
     },
     {
       "ayah_number": 2,
-      "creole": "anverite, lèzòm nan pèt,",
+      "creole": "anverite, lòm nan pèt,",
       "notes": "'Khusr' = pèt, ruin.",
       "confidence": 0.92,
       "flag_for_imam": false,
@@ -21,7 +21,7 @@
     },
     {
       "ayah_number": 3,
-      "creole": "eksepte moun ki kwè yo, ki fè bon zèv, ki konseye youn lòt pou verite a, epi ki konseye youn lòt pou pasyans.",
+      "creole": "sof moun ki kwè yo e ki fè bon zèv yo, ki konseye youn lòt pou verite a, epi ki konseye youn lòt pou pasyans.",
       "notes": "'Tawasaw bil-haqq' = ankouraje youn lòt nan verite; 'tawasaw bis-sabr' = ankouraje youn lòt nan pasyans/andirans.",
       "confidence": 0.93,
       "flag_for_imam": false,

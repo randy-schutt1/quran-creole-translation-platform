@@ -1,0 +1,116 @@
+{
+  "batch": "2026-12-31-sheikh-patterns-37-56",
+  "reason": "Carry the wording of the ayat approved up to 56:60 into the drafts the sheikh has not reached (same Arabic, same Creole)",
+  "minSurah": 57,
+  "maxSurah": 77,
+  "edits": [
+    {
+      "ref": "57:6",
+      "find": "Li fè lannwit antre nan lajounen, e Li fè lajounen antre nan lannwit.",
+      "replace": "Li fè nwit la antre nan jounen an, e Li fè jounen an antre nan nwit la.",
+      "rule": "yūliju l-layla fī n-nahār",
+      "why": "approved 22:61, 31:29 (same Arabic; 3:27 is the only older form)"
+    },
+    {
+      "ref": "59:8",
+      "find": "chache gras Allah ak agreman [Li]",
+      "replace": "chache favè Allah ak agreman [Li]",
+      "rule": "faḍlan min Allāhi wa riḍwānan",
+      "why": "approved 48:29, same Arabic phrase",
+      "setNote": "FIQH — 59:8, 59:9 ak 59:10 kontinye lis moun ki gen dwa nan fay' la; Saheeh ak Hamidullah mete «[Li se tou]» an kwochè. «Mouhajiroun yo (moun ki te emigre yo)» = 9:100 (apwouve); «favè Allah ak agreman» = 48:29 (apwouve)."
+    },
+    {
+      "ref": "60:1",
+      "find": "pou chèche agreman Mwen",
+      "replace": "pou chache agreman Mwen",
+      "rule": "ibtighāʾ = chache",
+      "why": "approved text uses «chache» in 71 verses, «chèche» in 2"
+    },
+    {
+      "ref": "62:10",
+      "find": "e chèche nan favè Allah",
+      "replace": "e chache nan favè Allah",
+      "rule": "ibtighāʾ = chache",
+      "why": "approved text uses «chache» in 71 verses, «chèche» in 2",
+      "setNote": "Fiqh: lòd «gaye» ak «chache» isit la se yon pèmisyon (ibaha) aprè entèdiksyon an, se pa yon obligasyon. Fen vèsè a = 8:45 (apwouve)."
+    },
+    {
+      "ref": "65:2",
+      "find": "L'ap ouvri yon chemen",
+      "replace": "L'ap louvri yon chemen",
+      "rule": "louvri",
+      "why": "approved text always «louvri» (15 verses), never «ouvri»"
+    },
+    {
+      "ref": "68:30",
+      "find": "Epi yo vire youn sou lòt,",
+      "replace": "Konsa, yo vire youn sou lòt,",
+      "rule": "fa-aqbala baʿḍuhum ʿalā baʿḍ",
+      "why": "approved 37:50, same Arabic"
+    },
+    {
+      "ref": "69:19",
+      "find": "bay liv (dosye zèv) li nan men dwat li",
+      "replace": "bay rejis li nan men dwat li",
+      "rule": "kitāb (record of deeds) = rejis",
+      "why": "approved 17:71 (same Arabic), 17:13, 17:14, 45:28"
+    },
+    {
+      "ref": "69:19",
+      "find": "Vin li liv mwen an!",
+      "replace": "Vin li rejis mwen an!",
+      "rule": "kitāb (record of deeds) = rejis",
+      "why": "approved 17:71 (same Arabic), 17:13, 17:14, 45:28"
+    },
+    {
+      "ref": "69:25",
+      "find": "bay liv (dosye zèv) li nan men goch li",
+      "replace": "bay rejis li nan men goch li",
+      "rule": "kitāb (record of deeds) = rejis",
+      "why": "approved 17:71 (same Arabic), 17:13, 17:14, 45:28"
+    },
+    {
+      "ref": "69:25",
+      "find": "ban m liv mwen an",
+      "replace": "ban m rejis mwen an",
+      "rule": "kitāb (record of deeds) = rejis",
+      "why": "approved 17:71 (same Arabic), 17:13, 17:14, 45:28"
+    },
+    {
+      "ref": "72:6",
+      "find": "te konn chèche refij",
+      "replace": "te konn chache refij",
+      "rule": "ibtighāʾ = chache",
+      "why": "approved text uses «chache» in 71 verses, «chèche» in 2",
+      "setNote": "Chache refij kote jinn se chirk: refij se kote Allah sèlman (113, 114). Rahaq = peche/chay (Saheeh), laperèz (Ibn Kathir), detrès (Hamidullah). Lòt lekti: se lèzòm ki te ogmante awogans jinn yo."
+    },
+    {
+      "ref": "72:14",
+      "find": "ki chèche bon chemen an",
+      "replace": "ki chache bon chemen an",
+      "rule": "ibtighāʾ = chache",
+      "why": "approved text uses «chache» in 71 verses, «chèche» in 2"
+    },
+    {
+      "ref": "73:20",
+      "find": "pou chèche [yon pati] nan gras Allah",
+      "replace": "pou chache [yon pati] nan favè Allah",
+      "rule": "min faḍli llāh",
+      "why": "approved «favè Allah» in 23 verses (e.g. 12:38, same phrase); draft 62:10 too"
+    },
+    {
+      "ref": "75:8",
+      "find": "lalin lan",
+      "replace": "lalin nan",
+      "rule": "al-qamar = lalin nan",
+      "why": "approved «lalin nan» 7 to 2; drafts 71:16, 74:32"
+    },
+    {
+      "ref": "75:9",
+      "find": "lalin lan",
+      "replace": "lalin nan",
+      "rule": "al-qamar = lalin nan",
+      "why": "as 75:8"
+    }
+  ]
+}

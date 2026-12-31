@@ -147,7 +147,7 @@
     },
     {
       "ayah_number": 17,
-      "creole": "Se pou lèzòm peri (madichon sou li)! Ala engra li engra!",
+      "creole": "Se pou lòm peri (madichon sou li)! Ala engra li engra!",
       "notes": "\"Qutila\" se yon ekspresyon malediksyon/repwòch. \"Ma akfarahu\" = jan li mekreyan/engra. Konfime ton fò a ak imam nan.",
       "confidence": 0.83,
       "flag_for_imam": true,
@@ -210,7 +210,7 @@
     },
     {
       "ayah_number": 24,
-      "creole": "Konsa, se pou lèzòm gade manje l,",
+      "creole": "Konsa, se pou lòm gade manje l,",
       "notes": "",
       "confidence": 0.94,
       "flag_for_imam": false,
@@ -372,7 +372,7 @@
     },
     {
       "ayah_number": 42,
-      "creole": "Se moun sa yo ki enkredil yo, malfektè yo.",
+      "creole": "Se moun sa yo ki enkredil yo, mechan yo.",
       "notes": "\"Al-kafara\" = moun ki pa kwè yo; \"al-fajara\" = moun ki kòwonpi/malfektè.",
       "confidence": 0.91,
       "flag_for_imam": false,
